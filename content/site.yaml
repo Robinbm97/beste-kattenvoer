@@ -18,6 +18,7 @@ author:
 nav:
   - { label: Vergelijken, url: /kattenvoer-vergelijken/ }
   - { label: Beste kattenvoer, url: /beste-kattenvoer/ }
+  - { label: Alle lijstjes, url: /beste-lijstjes/ }
   - { label: Veel eiwit, url: /beste-eiwitrijk-kattenvoer/ }
   - { label: Goedkoop, url: /beste-goedkope-kattenvoer/ }
   - { label: Merken, url: /merken/ }
@@ -27,6 +28,7 @@ footer:
     links:
       - { label: Kattenvoer vergelijken, url: /kattenvoer-vergelijken/ }
       - { label: Beste kattenvoer, url: /beste-kattenvoer/ }
+      - { label: Alle beste-lijstjes, url: /beste-lijstjes/ }
       - { label: Goedkoop kattenvoer, url: /beste-goedkope-kattenvoer/ }
       - { label: Beste droogvoer, url: /beste-droogvoer-katten/ }
       - { label: Beste natvoer, url: /beste-natvoer-kat/ }
