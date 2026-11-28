@@ -20,6 +20,10 @@ faq:
     a: "Vaak een beetje, maar lang niet altijd naar verhouding. In mijn vergelijking zit er tussen de duurste en de voordeligste eiwitrijke brokken soms een factor twee in prijs per gram eiwit."
   - q: "Is premium kattenvoer beter dan supermarktvoer?"
     a: "Niet altijd. Premiumvoer heeft vaak een duidelijker etiket en meer vlees, maar sommige supermarktvoer scoort op eiwit net zo hoog voor veel minder geld."
+  - q: "Zijn Orijen en Acana van hetzelfde bedrijf?"
+    a: "Ja. Orijen en Acana worden allebei gemaakt door Champion Petfoods. Orijen is de duurdere lijn met meer vlees, Acana iets goedkoper."
+  - q: "Waarom is premium kattenvoer zo duur?"
+    a: "Meer vlees en vis, vaak vers in plaats van gedroogd meel, en minder goedkope vulling zoals granen. Daarnaast betaal je voor het merk en de marketing."
 top10: 'form=droog,nat class=premium sort=score'
 top10_kw: 'premium kattenvoer'
 top_n: 7
@@ -78,3 +82,20 @@ Koop premium als je kat goed reageert op een kort etiket, of als je bewust minde
 **Acana is de iets goedkopere broer van Orijen, van dezelfde fabrikant.** Iets minder vlees, iets lagere prijs:
 
 [[mini brand=acana sort=score n=1]]
+
+## Waarom is premium kattenvoer zo duur?
+
+- **Meer vlees en vis.** Dat is het duurste ingrediënt in kattenvoer.
+- **Vers vlees in plaats van meel.** Duurder in inkoop en verwerking.
+- **Minder vulling.** Granen en aardappel zijn goedkoop. Minder vulling betekent een duurdere brok.
+- **Merk en marketing.** Een deel van de prijs is gewoon de naam op de zak.
+
+**Dat laatste deel is waar je op kunt besparen.** Er is voer met bijna net zoveel eiwit voor de helft van de prijs. Die staan in mijn lijst onder "topkwaliteit, normale prijs".
+
+## Is duur kattenvoer beter voor je kat?
+
+**Vaak een beetje, niet altijd.** Duur voer heeft gemiddeld meer eiwit en minder koolhydraten, en een duidelijker etiket. Maar je kat merkt het verschil tussen 45% en 50% eiwit nauwelijks. Het verschil tussen 30% en 45% wel. Mijn advies: kies het beste voer dat je elke maand kunt volhouden. Een goede middenklasser die je altijd geeft, is beter dan een duur merk dat je na twee maanden opgeeft.
+
+## Zijn Orijen en Acana van hetzelfde bedrijf?
+
+**Ja, allebei van Champion Petfoods.** Orijen is de topklasse met het meeste vlees. Acana is iets goedkoper, met iets minder vlees. Wil je die kwaliteit zonder de Orijen-prijs? Dan is Acana het eerste alternatief om naar te kijken.

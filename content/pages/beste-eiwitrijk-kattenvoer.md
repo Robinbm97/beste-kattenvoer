@@ -23,6 +23,8 @@ faq:
     a: "Voor een gezonde kat is veel dierlijk eiwit prima en past het bij hoe een kat van nature eet. Bij nierproblemen kan de dierenarts juist minder eiwit adviseren. Overleg dan altijd eerst."
   - q: "Hoeveel eiwit heeft een kat nodig?"
     a: "Het wettelijke minimum voor volwassen katten ligt volgens FEDIAF rond 25 tot 33 gram eiwit per 100 gram droge stof. Ik vind 40% een goede ondergrens, omdat een kat eiwit ook als energiebron gebruikt."
+  - q: "Wat eten katten van nature?"
+    a: "Kleine prooidieren zoals muizen, vogels en insecten. Een muis bestaat voor het grootste deel uit water, eiwit en vet, met heel weinig koolhydraten. Daar is een kat op gebouwd."
 top10: 'form=droog,nat mineiwit=45 sort=p100'
 top10_kw: 'eiwitrijk kattenvoer'
 top_n: 9
@@ -71,3 +73,26 @@ Ik leg de lat hoger:
 ## Waarom heeft een kat zoveel eiwit nodig?
 
 **Een kat gebruikt eiwit niet alleen voor spieren, maar ook als brandstof.** Hij kan zijn eiwitverbruik niet goed omlaag zetten, zoals een hond of mens dat kan. Krijgt hij te weinig, dan breekt hij eigen spieren af. Daarom hebben katten veel meer eiwit nodig dan honden.
+
+## Wat eten katten van nature?
+
+**Een wilde kat eet zo'n tien kleine prooien per dag, vooral muizen.** Een muis bestaat grotendeels uit water, eiwit en vet. Koolhydraten zitten er bijna niet in.
+
+| Voedingsstof | Muis (droge stof, ongeveer) | Gemiddelde brok |
+|---|---|---|
+| Eiwit | ±55% | 30–40% |
+| Vet | ±25% | 12–20% |
+| Koolhydraten | onder 5% | 25–40% |
+
+**Daarom kijk ik bij kattenvoer zo naar eiwit.** Hoe dichter een voer bij een prooi zit, hoe beter het past bij wat een kat nodig heeft. Natvoer komt daar vaak dichter bij dan brokken.
+
+## Is te veel eiwit slecht voor de nieren?
+
+**Bij een gezonde kat niet.** Een gezonde kat kan veel eiwit prima aan. Bij een kat met nierproblemen ligt het anders. Dan wordt vooral fosfor beperkt, en vaak ook eiwit. Dat doe je altijd in overleg met de dierenarts. Zie [kattenvoer bij nierproblemen](/beste-kattenvoer-nierproblemen/).
+
+## Eiwitrijk voer voor elke levensfase
+
+- **Kitten:** heeft het meeste eiwit nodig voor de groei. Zie [kittenvoer](/beste-kittenvoer/).
+- **Volwassen:** minstens 40% in de droge stof vind ik een goede ondergrens.
+- **Gesteriliseerd:** juist veel eiwit en minder vet. Dan houdt je kat zijn spieren en wordt hij minder snel dik.
+- **Senior:** genoeg eiwit om spieren te behouden, tenzij de nieren minder werken.

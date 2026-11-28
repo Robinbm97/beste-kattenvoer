@@ -22,6 +22,10 @@ faq:
     a: "Churu is een aanvullende snack, geen maaltijd. Als traktatie of om een pil in te verstoppen is het prima. Geef het niet als vervanging van gewoon voer."
   - q: "Hoeveel tubes Churu mag een kat per dag?"
     a: "Voor de meeste katten is één tot twee tubes per dag genoeg. Houd je aan de regel dat snacks onder 10% van de dagelijkse energie blijven."
+  - q: "Hoeveel moet een kat drinken per dag?"
+    a: "Een kat heeft ongeveer 50 ml vocht per kilo per dag nodig, uit voer en drinkbak samen. Voor een kat van 4 kilo is dat zo'n 200 ml. Een kat die alleen natvoer eet, haalt bijna alles uit zijn voer."
+  - q: "Is kattenmelk goed voor katten?"
+    a: "Kattenmelk is lactosearm, dus de meeste katten krijgen er geen diarree van. Het is wel een snack met calorieën, geen vervanging van water. Af en toe een bakje is prima."
 top10: 'form=snack zoek=churu|puree|lik|lick|cream|creamy|soep|soup|broth sort=prijs'
 top10_kw: 'vloeibaar kattenvoer'
 top_n: 5
@@ -57,3 +61,32 @@ Eén tube per dag is prima. Meer niet: per kilo zijn ze veel duurder dan natvoer
 ## Helpt vloeibaar voer je kat om meer te drinken?
 
 **Een beetje.** Een tube bestaat grotendeels uit water, maar het is maar 10 tot 15 gram. Voor echt meer vocht helpt natvoer veel meer: één zakje geeft al zo'n 70 ml water. Zie [het beste natvoer](/beste-natvoer-kat/).
+
+## Hoeveel moet een kat drinken?
+
+**Een kat heeft ongeveer 50 ml vocht per kilo per dag nodig.** Dat komt uit het voer én uit de drinkbak samen. Hoeveel hij echt moet drinken, hangt dus af van wat hij eet:
+
+| Wat je kat eet (4 kg) | Vocht uit voer | Moet nog drinken |
+|---|---|---|
+| Alleen natvoer (±240 g) | ±190 ml | bijna niets |
+| Half nat, half brokken | ±100 ml | ±100 ml |
+| Alleen brokken (±52 g) | ±5 ml | ±195 ml |
+
+Een kat op brokken moet dus bijna een glas water per dag drinken. Veel katten doen dat niet. Daarom is natvoer of extra vocht zo'n goed idee, zeker bij [blaasgruis](/beste-urinary-kattenvoer/).
+
+## Hoe laat je je kat meer drinken?
+
+- **Geef natvoer**, of doe een scheutje lauw water door het natvoer.
+- **Zet de waterbak bij het voer vandaan.** Katten drinken liever niet naast hun eten.
+- **Gebruik een brede, ondiepe bak.** Veel katten houden niet van snorharen die de rand raken.
+- **Probeer een drinkfontein.** Stromend water trekt veel katten aan.
+- **Zet op meerdere plekken water neer**, ook boven en bij het raam.
+- **Een likbare snack** geeft een beetje extra vocht, maar is vooral een traktatie.
+
+## Wat drinken katten het liefst?
+
+**Vers, koel water, het liefst stromend.** Veel katten drinken liever uit een glas op tafel of de kraan dan uit hun eigen bak. Dat komt vaak door de plek of een bak die naar afwasmiddel ruikt. Ververs het water elke dag en spoel de bak met alleen water na.
+
+## Is kattenmelk goed voor katten?
+
+**Als traktatie wel.** Gewone koemelk niet: de meeste volwassen katten verdragen lactose slecht en krijgen er diarree van. Kattenmelk is lactosearm. Het blijft een snack met calorieën. Geef het af en toe, niet als vervanging van water. Een kitten heeft na het spenen geen melk meer nodig.

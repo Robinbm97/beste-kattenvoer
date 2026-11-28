@@ -20,6 +20,10 @@ faq:
     a: "Afgedekt in de koelkast ongeveer twee dagen. Laat het voor het voeren even op kamertemperatuur komen; koud voer ruikt minder en katten laten het dan vaker staan."
   - q: "Hoeveel blikvoer geef je een kat per dag?"
     a: "Een kat van 4 kilo die alleen natvoer eet, heeft ongeveer 240 gram per dag nodig. Dat is iets meer dan een half blik van 400 gram, of ruim een blik van 200 gram."
+  - q: "Hoe lang is een dicht blik kattenvoer houdbaar?"
+    a: "Meestal een tot drie jaar. Kijk op de datum op het blik. Bewaar het koel en droog, en gebruik geen blik met een bolle of beschadigde bovenkant."
+  - q: "Is blikvoer gezond voor katten?"
+    a: "Ja, compleet blikvoer is net zo gezond als zakjes. Het heeft veel vocht en vaak veel eiwit. Kijk wel of er compleet op staat, niet aanvullend."
 top10: 'form=nat zoek=blik|\bcan\b|dose sort=score'
 top10_kw: 'kattenvoer in blik'
 top_n: 5
@@ -65,3 +69,18 @@ Eén kat en een groot blik? Dan blijft er elke keer de helft over. Die moet binn
 ## Blik of zakjes: wat is beter?
 
 **Voor je kat maakt het niet uit, voor je portemonnee wel.** Blik is per kilo meestal goedkoper en geeft minder afval. Zakjes zijn handig als je kat elke maaltijd iets anders wil, of als je maar één kat hebt.
+
+## Hoe lang blijft een dichte verpakking goed?
+
+**Meestal een tot drie jaar.** Kijk op de datum. Gebruik geen blik met een bolle bovenkant, een flinke deuk in de naad of roest. Dan kan er lucht bij zijn gekomen.
+
+## Is blikvoer gezond voor katten?
+
+**Ja, compleet blikvoer is net zo gezond als zakjes.** Het heeft dezelfde voordelen: veel vocht en vaak veel eiwit. Let op twee dingen:
+
+- **Compleet of aanvullend?** Veel blikjes met "filets" of "in bouillon" zijn aanvullend. Dat is een snack.
+- **Paté of brokjes in saus?** Paté heeft vaak meer vlees. Saus en gelei zijn lekker, maar je betaalt voor water en bindmiddel.
+
+## Hoe serveer je een restje uit de koelkast?
+
+**Laat het een kwartier op kamertemperatuur komen,** of roer er een scheutje warm water door. Koud voer ruikt minder, en een kat eet op zijn neus. Doe het blik nooit in de magnetron: zet een portie op een schoteltje en verwarm dat kort.

@@ -21,6 +21,8 @@ faq:
     a: "Als je kat aantoonbaar slecht reageert op granen, of als je het etiket en de samenstelling van een graanvrij merk gewoon beter vindt. Overleg bij klachten met je dierenarts."
   - q: "Is graanvrij kattenvoer beter?"
     a: "Niet vanzelf. Graanvrij voer kan nog steeds veel koolhydraten bevatten, uit aardappel of erwten. Kijk naar het eiwit en de koolhydraten, niet alleen naar het woord graanvrij."
+  - q: "Waarom eten katten gras?"
+    a: "Waarschijnlijk om haarballen en onverteerde resten makkelijker uit te braken, en misschien voor wat extra vezels. Het is normaal gedrag. Kattengras is een veilige keuze, veel kamerplanten zijn giftig."
 top10: 'ranking=graanvrij'
 top10_kw: 'graanvrij kattenvoer'
 top_n: 7
@@ -68,3 +70,17 @@ Waar ik naar kijk: veel dierlijk eiwit en weinig koolhydraten. Of die koolhydrat
 - **tapioca**
 
 Erwten en linzen geven ook plantaardig eiwit. Daardoor lijkt het eiwitgehalte hoger dan het vleesgehalte. Kijk dus of er een dier vooraan in de samenstelling staat.
+
+## Hebben katten groente en vezels nodig?
+
+**Een kat heeft geen groente nodig, wel een beetje vezel.** Vezels helpen de darmen en haarballen. In goed kattenvoer zit daar genoeg van, ook in graanvrij voer. Groente op het etiket is vooral voor het mooie plaatje.
+
+## Waarom eten katten gras?
+
+**Waarschijnlijk om haarballen en resten makkelijker kwijt te raken.** Na het gras eten braken veel katten. Dat is normaal. Het zegt niet dat je kat iets mist in zijn voer.
+
+Zet voor een binnenkat een bakje kattengras neer. **Let op: veel kamerplanten zijn giftig voor katten**, zoals lelies. Daar kan een kat ernstig ziek van worden.
+
+## Is graanvrij voer geschikt voor kittens en oudere katten?
+
+**Ja, als er "compleet" en de juiste levensfase op staat.** Graanvrij zegt niets over de leeftijd. Voor een kitten kies je graanvrij kittenvoer, voor een oudere kat let je op fosfor en smakelijkheid. Zie [kittenvoer](/beste-kittenvoer/) en [senior kattenvoer](/beste-kattenvoer-oudere-katten/).

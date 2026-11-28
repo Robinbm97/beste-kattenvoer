@@ -20,6 +20,10 @@ faq:
     a: "Nee. Een binnenkat kan prima gewoon compleet voer eten, zolang je de porties afweegt. Indoor-voer kan helpen als je kat snel aankomt."
   - q: "Hoe oud wordt een binnenkat?"
     a: "Een binnenkat wordt gemiddeld ouder dan een buitenkat, vaak 15 jaar of meer. Hij loopt minder risico op verkeer, ruzies en besmettelijke ziektes. Overgewicht is voor een binnenkat wel het grootste risico."
+  - q: "Is mijn kat te dik?"
+    a: "Voel met een vlakke hand over de zij. Voel je de ribben zonder te drukken, dan zit hij goed. Voel je ze niet, of zie je van bovenaf geen taille, dan is hij te zwaar."
+  - q: "Hoe vaak heeft een kat een haarbal?"
+    a: "Af en toe een haarbal is normaal, bij langharige katten vaker. Braakt je kat vaker dan eens per week, of kokhalst hij zonder dat er iets komt? Ga dan naar de dierenarts."
 top10: 'flag=binnenkat sort=score'
 top10_kw: 'indoor kattenvoer'
 top_n: 7
@@ -69,3 +73,30 @@ Weeg je kat elke maand. Komt hij aan, geef dan 10% minder.
 ## Helpt indoorvoer tegen haarballen?
 
 **Een beetje.** Indoorvoer heeft vaak meer vezels. Die helpen haren door de darmen te laten gaan in plaats van ze uit te braken. Wat meer helpt: je kat regelmatig borstelen, zeker in de verharingstijd in het voorjaar en najaar.
+
+## Is mijn kat te dik?
+
+**Binnenkatten worden het snelst te dik.** Zo check je het in een halve minuut:
+
+| Check | Goed gewicht | Te zwaar |
+|---|---|---|
+| Ribben | voel je met een vlakke hand | voel je alleen als je drukt |
+| Taille van bovenaf | lichte deuk achter de ribben | recht of bol |
+| Zijkant | buik loopt iets omhoog | buik hangt of is rond |
+
+Te zwaar? Haal 10% van de dagportie af en weeg hem over vier weken opnieuw. Meer tips bij [kattenvoer voor een gesteriliseerde kat](/beste-kattenvoer-gesteriliseerde-kat/).
+
+## Hoe vaak heeft een kat een haarbal?
+
+**Af en toe is normaal, bij langharige katten vaker.** Een haarbal ziet eruit als een langwerpig, vochtig plukje haar, vaak met wat slijm of voer.
+
+Ga naar de dierenarts als:
+
+- je kat vaker dan eens per week braakt
+- hij kokhalst maar er komt niets uit
+- hij niet eet of niet poept
+- hij sloom is
+
+## Is een binnenkat zielig?
+
+**Niet als hij genoeg te doen heeft.** Een binnenkat leeft vaak langer en veiliger. Wat hij wel nodig heeft: spelen, klimmen, krabben en uit het raam kijken. Voer kan daarbij helpen. Verstop brokjes in een voerpuzzel of snuffelmat, dan moet hij zijn eten "vangen".

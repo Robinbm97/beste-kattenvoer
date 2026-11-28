@@ -23,6 +23,8 @@ faq:
     a: "Koop grote verpakkingen, combineer natvoer met brokken, geef niet te veel en blijf bij één merk. Dat scheelt al snel tientallen euro’s per jaar."
   - q: "Wat kost kattenvoer per maand?"
     a: "Met goede goedkope brokken ben je zo'n 7 euro per maand kwijt voor een kat. Alleen natvoer kost al snel 25 tot 35 euro per maand. Combineren zit daar tussenin."
+  - q: "Welk kattenvoer is goed en goedkoop?"
+    a: "In mijn vergelijking scoren vooral natvoer uit de supermarkt en een paar brokken van grote merken goed voor weinig geld. Mijn nummer 1 staat bovenaan deze pagina en wordt elke dag bijgewerkt."
 top10: 'stage=adult minscore=5.5 sort=ppd'
 top10_kw: 'goedkope kattenvoer'
 top_n: 9
@@ -74,3 +76,21 @@ Reken het voor je eigen kat uit bij [kosten kattenvoer per maand](/kennisbank/ko
 ## Is goedkoop kattenvoer slecht?
 
 **Nee, niet vanzelf.** Een deel van de best scorende voer in mijn vergelijking komt uit de supermarkt. Waar ik wel oppas: brokken met minder dan een derde eiwit in de droge stof. Dan betaal je vooral voor graan en vulling.
+
+## Welk kattenvoer is goed én goedkoop?
+
+**Goed en goedkoop gaat prima samen.** In mijn lijst staat alleen voer met een voldoende score. Wat ik zie in de data:
+
+- **Supermarktnatvoer** scoort vaak verrassend goed op eiwit voor weinig geld.
+- **Brokken van grote merken** zijn per dag het goedkoopst, maar het verschil in eiwit is groot. Kies er een met minstens een derde eiwit in de droge stof.
+- **Huismerken** zijn soms prima en soms mager. Kijk naar het etiket, niet naar het logo.
+
+## Natvoer of brokken: wat is voordeliger?
+
+| | Goedkope brokken | Goedkoop natvoer |
+|---|---|---|
+| Prijs per dag (4 kg kat) | ±€0,20 tot €0,30 | ±€0,90 tot €1,20 |
+| Vocht | weinig, kat moet drinken | veel |
+| Eiwit | wisselend | vaak hoog |
+
+**De goedkoopste goede combinatie: brokken als basis en één zakje natvoer per dag.** Dan krijgt je kat extra vocht voor zo'n €0,30 per dag extra.

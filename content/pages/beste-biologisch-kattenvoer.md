@@ -20,6 +20,10 @@ faq:
     a: "Yarrah en Lily's Kitchen zijn de bekendste. Kijk per product naar het eiwit in droge stof en de prijs per dag; die verschillen binnen één merk flink."
   - q: "Wat is het verschil tussen biologisch en natuurlijk kattenvoer?"
     a: "Biologisch is een beschermde term: het voer moet aan de EU-regels voldoen en heeft het groene EU-bioblad. Natuurlijk is geen beschermde term. Daar mag elke fabrikant zijn eigen invulling aan geven."
+  - q: "Is rauw vlees goed voor katten?"
+    a: "Rauw vlees kan, als het compleet kattenvoer is (KVV) en je goed op hygiëne let. Alleen los vlees uit de supermarkt mist vitamines en mineralen zoals taurine en calcium."
+  - q: "Hoeveel vers vlees geef je een kat per dag?"
+    a: "Voor een kat van 4 kilo ongeveer 130 tot 170 gram compleet vers vlees per dag. Hoe vetter het vlees, hoe minder je nodig hebt. Kijk op de verpakking hoeveel kcal erin zit."
 top10: 'flag=bio sort=score permerk=nee'
 top10_kw: 'biologisch kattenvoer'
 top_n: 5
@@ -65,3 +69,29 @@ Wil je biologisch voor je geweten? Kies dan biologisch natvoer, daar zit het mee
 ## Is biologisch kattenvoer gezonder?
 
 **Niet per se voor je kat.** Biologisch zegt iets over hoe de dieren en gewassen gehouden zijn, niet over hoeveel eiwit erin zit. Er is biologisch voer met weinig vlees en veel granen. Kies je biologisch voor het dierenwelzijn of het milieu? Dan is het een goede keuze. Kijk wel naar het eiwit, net als bij ander voer.
+
+## Vers vlees voor katten: is dat beter?
+
+**Vers vlees is populair, en daar zitten goede kanten aan.** Veel vocht, veel eiwit en weinig koolhydraten. Maar let op het verschil:
+
+| Soort | Compleet? | Geschikt als enige voer? |
+|---|---|---|
+| Vers kattenvoer (KVV) uit de diepvries | Ja, als er compleet op staat | Ja |
+| Los vlees uit de supermarkt | Nee | Nee, mist taurine, calcium en vitamines |
+| Gekookt vlees als snoepje | Nee | Alleen als traktatie |
+
+## Welk rauw vlees mag een kat?
+
+- **Wel:** kip, kalkoen, rund, konijn en lam, liefst als compleet KVV
+- **Met mate:** lever. Te veel geeft te veel vitamine A.
+- **Liever niet rauw:** varkensvlees en rauwe vis zoals zalm, tenzij het diepgevroren KVV is dat daarvoor bedoeld is
+
+**Hygiëne is het belangrijkst.** Ontdooi in de koelkast, gooi restjes na een uur weg, was de bak en je handen. Rauw vlees kan salmonella of listeria bevatten, ook voor jou.
+
+## Hoeveel vers vlees per dag?
+
+**Voor een kat van 4 kilo ongeveer 130 tot 170 gram compleet vers vlees.** Vet vlees zit aan de onderkant, mager vlees aan de bovenkant. Weeg je kat elke maand en stuur bij.
+
+## Kun je vers vlees en brokken combineren?
+
+**Ja, dat kan.** Veel baasjes geven 's ochtends brokken en 's avonds vers vlees. Reken het wel samen: geef je de helft vers vlees, geef dan ook de helft van de normale portie brokken. Wissel langzaam, in zeven tot tien dagen, zie [kat overzetten op ander voer](/kennisbank/kat-overzetten-op-ander-voer/).
