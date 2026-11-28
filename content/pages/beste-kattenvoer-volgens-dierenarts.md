@@ -7,7 +7,7 @@ synonyms: [dierenartsvoer, dieetvoer, voer van de dierenarts, speciaal kattenvoe
 breadcrumb: Volgens de dierenarts
 h1: 'Beste kattenvoer volgens de dierenarts'
 seo_title: 'Beste kattenvoer volgens dierenarts: top {{top_n}} (per probleem)'
-meta_description: "Beste kattenvoer volgens de dierenarts? Top 10 van Royal Canin en Hill's per probleem: blaas, nieren, maag en gewicht. Plus waarom je niet blind koopt."
+meta_description: "Beste kattenvoer volgens dierenarts? Bij blaasproblemen is mijn nummer 1 {{top1}}. Plus mijn top {{top_n}} per probleem: nieren, maag, gewicht en allergie."
 image: kitten
 image_alt: "Kitten bij de dierenarts naast een bak met het beste kattenvoer volgens de dierenarts"
 featured: royal-canin

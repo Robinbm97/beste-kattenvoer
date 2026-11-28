@@ -15,3 +15,4 @@ iris_dieet: { title: "IRIS – Diets for cats with chronic kidney disease", url:
 nrc_energie: { title: "Metabolisable energy content in canine and feline foods is best predicted by the NRC2006 equation (PLoS ONE, 2019)", url: "https://livrepository.liverpool.ac.uk/id/eprint/3063996" }
 fediaf_energie: { title: "FEDIAF (2021) energiebehoefte volwassen katten: gecastreerd/binnen 52–75 × kg^0,67 (via Vet Nursing Journal)", url: "https://vnj.bvna.org.uk/volume-38-july-2022/0150847001656508635/p30" }
 consumentenbond: { title: "Consumentenbond – Het beste kattenvoer: waar moet je op letten?", url: "https://www.consumentenbond.nl/test/voeding-gezondheid/het-beste-kattenvoer" }
+test_aankoop: { title: "Test Aankoop – Wat is het beste kattenvoer? (test van 24 soorten brokken en 22 soorten natvoer)", url: "https://www.test-aankoop.be/woning-energie/kattenvoer/nieuws/beste-kattenvoer" }

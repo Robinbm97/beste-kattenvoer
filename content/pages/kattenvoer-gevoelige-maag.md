@@ -6,7 +6,7 @@ primary_keyword: kattenvoer gevoelige darmen
 breadcrumb: Gevoelige maag
 h1: 'Beste kattenvoer voor een gevoelige maag'
 seo_title: 'Beste kattenvoer gevoelige maag 2026: top {{top_n}} (rustig voer)'
-meta_description: 'Kattenvoer voor gevoelige darmen? Mijn nummer 1 is {{top1}}: score {{top1_score}} voor {{top1_dag}} per dag. Bekijk mijn hele top {{top_n}} met eiwit en prijs per dag.'
+meta_description: 'Beste kattenvoer gevoelige maag? Mijn nummer 1 is {{top1}}: score {{top1_score}} voor {{top1_dag}} per dag. Plus mijn top {{top_n}} rustig voer voor gevoelige darmen.'
 image: bak
 image_alt: "Kat zit rustig in een voerbak met kattenvoer voor een gevoelige maag"
 featured: pro-plan

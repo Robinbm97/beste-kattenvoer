@@ -1,0 +1,66 @@
+---
+title: Kattenvoer bij gebitsproblemen
+slug: /kattenvoer-gebitsproblemen/
+template: landing
+primary_keyword: beste kattenvoer voor gebitsproblemen
+secondary_keywords: [beste kattenvoer voor slechte tanden, beste kattenvoer voor tanden, beste kattenvoer voor paradontitis, beste kattenvoer gebit, beste kattenvoer voor oudere katten met slechte tanden]
+search_intent: commercial
+breadcrumb: Gebitsproblemen
+h1: 'Beste kattenvoer voor gebitsproblemen'
+seo_title: 'Beste kattenvoer voor gebitsproblemen 2026: top {{top_n}} dental'
+meta_description: 'Beste kattenvoer voor gebitsproblemen? Mijn nummer 1 is {{top1}} voor {{top1_dag}} per dag. Plus mijn top {{top_n}} dental brokken en zacht voer bij slechte tanden.'
+image: senior
+image_alt: "Oudere kat met slechte tanden eet zacht kattenvoer uit een bakje"
+updated: 2026-11-28
+published: 2026-11-28
+sources: [wsava, fediaf]
+related: [/senior-kattenvoer/, /beste-droogvoer-katten/, /beste-natvoer-kat/, /beste-kattenvoer-volgens-dierenarts/]
+faq:
+  - q: Welk kattenvoer is goed voor het gebit?
+    a: "Dental brokken zijn groter en vezeliger, zodat de tand er dieper in zakt voordat de brok breekt. Dat schraapt tandplak weg. Gewone kleine brokken doen dat nauwelijks: die slikt een kat bijna heel door."
+  - q: Wat geef je een kat met slechte tanden of na het trekken van tanden?
+    a: "Zacht voer: natvoer in paté of mousse, of brokken die je laat weken in lauw water. Een kat zonder tanden kan prima eten, hij slikt zijn voer toch al grotendeels in hapjes door."
+  - q: Helpt voer tegen parodontitis?
+    a: "Voer kan tandplak beperken, maar geneest geen ontstoken tandvlees of losse tanden. Bij rode randjes, een vieze adem of moeite met eten moet je kat eerst naar de dierenarts."
+top10: 'form=droog zoek=dental|oral care|t/d dieet=ja permerk=nee sort=ppd'
+top10_kw: 'kattenvoer voor gebitsproblemen'
+top_n: 5
+keuze: |
+  **Wat is het beste kattenvoer voor gebitsproblemen?** Mijn keuze is **{{top1}}**: een dental brok die tandplak wegschuurt, voor {{top1_dag}} per dag. Hij scoort laag op eiwit, dus geef hem naast natvoer.
+
+  **Heeft je kat al pijn, losse tanden of ontstoken tandvlees? Dan helpt een harde brok niet en geef je juist zacht voer.** Hieronder mijn top {{top_n}}. Daarna: zacht voer bij slechte tanden en wanneer je naar de dierenarts gaat.
+---
+## Zo werkt kattenvoer voor gebitsproblemen
+
+**Een dental brok werkt als een tandenborstel: de tand zakt erin voordat de brok breekt.** Daarvoor is de brok groot en vezelig. Gewone brokken zijn klein en hard. Die breken meteen of gaan heel naar binnen.
+
+**Eerlijk: dental brokken scoren laag in mijn gewone score.** Ze bevatten zo'n 32% eiwit in de droge stof, en wat koolhydraten nodig zijn voor de stevige brok. Je ruilt dus wat eiwit in voor een schoner gebit. Daarom geef ik ze liefst als deel van het menu, niet als enige voer.
+
+Dental voer is vooral **preventie**: minder tandplak en tandsteen bij een kat met een gezond gebit. Het lost bestaand tandsteen niet op. Dat haalt de dierenarts weg.
+
+## Zacht voer bij slechte tanden
+
+Heeft je kat al tanden verloren of moeite met kauwen? Kies dan natvoer in paté of mousse. Dat eet makkelijker dan stukjes in saus.
+
+[[mini form=nat zoek=pat[eé]|mousse minscore=6.5 sort=score n=3]]
+
+Liever brokken? Laat ze tien minuten weken in lauw water. Dan worden ze zacht.
+
+## Oudere kat met slechte tanden
+
+**Bij oudere katten zie je gebitsproblemen het vaakst.** Ze eten dan opeens langzamer, laten brokjes vallen of eten alleen nog natvoer. Zacht en smakelijk voer helpt ze op gewicht te blijven. Meer over voer voor oudere katten lees je bij [senior kattenvoer](/senior-kattenvoer/).
+
+## Wanneer naar de dierenarts?
+
+Ga naar de dierenarts als je dit ziet:
+
+- een vieze adem die niet weggaat
+- rood of bloedend tandvlees (een rood randje langs de tand)
+- kwijlen, met de kop schudden of voer laten vallen
+- je kat wil wel eten, maar loopt weg van de bak
+
+Dat zijn signalen van tandvleesontsteking (parodontitis) of een kapotte tand. Voer lost dat niet op. Daarna kan de dierenarts een dental dieet zoals Hill's t/d adviseren. Zie ook [kattenvoer volgens de dierenarts](/beste-kattenvoer-volgens-dierenarts/).
+
+## Natvoer of brokken voor het gebit?
+
+Natvoer plakt iets meer aan de tanden dan brokken. Maar gewone kleine brokken poetsen ook niet. Alleen echte dental brokken maken verschil. Veel baasjes combineren: een handje dental brokken per dag en verder natvoer voor het vocht. Lees meer in [natvoer of droogvoer](/kennisbank/natvoer-of-droogvoer/).

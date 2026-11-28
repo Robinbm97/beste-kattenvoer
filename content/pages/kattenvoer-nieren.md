@@ -6,7 +6,7 @@ primary_keyword: kattenvoer nieren
 breadcrumb: Nierproblemen
 h1: 'Beste kattenvoer bij nierproblemen'
 seo_title: 'Beste kattenvoer bij nierproblemen 2026: top {{top_n}} (op fosfor)'
-meta_description: "Kattenvoer bij nierproblemen: fosfor per 1000 kcal voor {{nier_n}} nierdiëten en {{nier_n_p}} soorten gewoon voer naast elkaar. Kies altijd met je dierenarts."
+meta_description: "Beste kattenvoer bij nierproblemen? Mijn nummer 1 is {{top1}}: de minste fosfor. Plus mijn top {{top_n}} nierdiëten. Kies altijd met je dierenarts."
 image: senior
 image_alt: "Oudere kat met nierproblemen bij een bak renal kattenvoer"
 updated: 2026-11-28

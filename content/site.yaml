@@ -54,6 +54,9 @@ footer:
       - { label: Biologisch, url: /biologisch-kattenvoer/ }
       - { label: Vloeibaar kattenvoer, url: /vloeibaar-kattenvoer/ }
       - { label: Volgens de dierenarts, url: /beste-kattenvoer-volgens-dierenarts/ }
+      - { label: Uit de test, url: /kattenvoer-test/ }
+      - { label: Gebitsproblemen, url: /kattenvoer-gebitsproblemen/ }
+      - { label: Kattenvoer per ras, url: /kattenvoer-per-ras/ }
   - title: Merken
     links:
       - { label: Edgard & Cooper, url: /merken/edgard-en-cooper/ }

@@ -6,7 +6,7 @@ primary_keyword: goedkoop kattenvoer
 breadcrumb: Goedkoop kattenvoer
 h1: 'Beste goedkope kattenvoer'
 seo_title: 'Beste goedkope kattenvoer 2026: top {{top_n}} (dat wél deugt)'
-meta_description: 'Goedkoop kattenvoer? Mijn nummer 1 is {{top1}}: score {{top1_score}} voor {{top1_dag}} per dag. Alleen voer met een voldoende score in mijn top {{top_n}}.'
+meta_description: 'Beste goedkope kattenvoer? Mijn nummer 1 is {{top1}}: score {{top1_score}} voor {{top1_dag}} per dag. Alleen voer met een voldoende score in mijn top {{top_n}}.'
 image: duo
 image_alt: "Twee katten eten samen goedkoop kattenvoer uit een voerbak"
 featured: iams

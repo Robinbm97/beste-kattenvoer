@@ -6,7 +6,7 @@ primary_keyword: biologisch kattenvoer
 breadcrumb: Biologisch kattenvoer
 h1: 'Beste biologisch kattenvoer'
 seo_title: 'Beste biologisch kattenvoer 2026: top {{top_n}} (eerlijk oordeel)'
-meta_description: 'Beste biologisch kattenvoer? Mijn nummer 1 is {{top1}}: score {{top1_score}} voor {{top1_dag}} per dag. Bekijk mijn hele top {{top_n}} met eiwit en prijs per dag.'
+meta_description: 'Beste biologisch kattenvoer? Mijn nummer 1 is {{top1}}: score {{top1_score}} voor {{top1_dag}} per dag. Plus mijn top {{top_n}} en wat natuurlijk echt betekent.'
 image: oranje
 image_alt: "Rode kat bij een bak biologisch kattenvoer"
 updated: 2026-11-28

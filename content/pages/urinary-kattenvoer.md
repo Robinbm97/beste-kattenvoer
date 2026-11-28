@@ -5,8 +5,8 @@ template: landing
 primary_keyword: urinary kattenvoer
 breadcrumb: Urinary kattenvoer
 h1: 'Beste urinary kattenvoer'
-seo_title: 'Beste urinary kattenvoer 2026: top {{top_n}} (+ wat écht helpt)'
-meta_description: 'Beste urinary kattenvoer? Mijn nummer 1 is {{top1}}: score {{top1_score}} voor {{top1_dag}} per dag. Bekijk mijn hele top {{top_n}} met eiwit en prijs per dag.'
+seo_title: 'Beste urinary kattenvoer 2026: top {{top_n}} bij blaasgruis'
+meta_description: 'Beste urinary kattenvoer? Mijn nummer 1 is {{top1}}: score {{top1_score}} voor {{top1_dag}} per dag. Plus mijn top {{top_n}} bij blaasgruis en wat écht helpt.'
 image: tabbies
 image_alt: "Twee katten drinken water naast een bak urinary kattenvoer"
 updated: 2026-11-28

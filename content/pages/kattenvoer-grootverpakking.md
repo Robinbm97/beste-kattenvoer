@@ -6,7 +6,7 @@ primary_keyword: kattenvoer grootverpakking
 breadcrumb: Grootverpakking
 h1: 'Beste kattenvoer in grootverpakking'
 seo_title: 'Beste kattenvoer in grootverpakking 2026: top {{top_n}} zakken'
-meta_description: 'Kattenvoer in grootverpakking? Mijn nummer 1 is {{top1}}: score {{top1_score}} voor {{top1_dag}} per dag. Bekijk mijn hele top {{top_n}} met eiwit en prijs per dag.'
+meta_description: 'Beste kattenvoer in grootverpakking? Mijn nummer 1 is {{top1}}: score {{top1_score}} voor {{top1_dag}} per dag. Bekijk mijn top {{top_n}} grote zakken.'
 image: brokken
 image_alt: "Grote zak kattenvoer in grootverpakking met brokken in een schep"
 updated: 2026-11-28
