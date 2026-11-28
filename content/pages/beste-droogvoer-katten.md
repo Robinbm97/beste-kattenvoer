@@ -28,6 +28,10 @@ faq:
     a: "Ook het beste droogvoer voor katten is alleen genoeg als het compleet is. Compleet droogvoer bevat alle voedingsstoffen die een kat nodig heeft. Zorg wel voor genoeg vers water, want katten drinken van nature weinig. Een drinkfontein of een extra waterbak helpt."
   - q: Hoeveel droogvoer geef je een kat per dag?
     a: "Een volwassen kat van 4 kilo eet gemiddeld zo'n 50 tot 60 gram droogvoer per dag. Kijk altijd naar de tabel op de zak, want ook bij het beste droogvoer voor katten verschilt de energie per merk."
+  - q: "Hoe lang blijven kattenbrokken goed?"
+    a: "Een open zak blijft vier tot zes weken goed, als je hem goed sluit en koel en droog bewaart. In het voerbakje ververs je brokken elke dag."
+  - q: "Hoeveel gram kattenbrokken per dag?"
+    a: "Een volwassen kat van 4 kilo eet ongeveer 52 gram brokken per dag. Een kat van 3 kilo zo'n 43 gram, een kat van 6 kilo ongeveer 68 gram."
 top10: 'form=droog stage=adult sort=score'
 top10_kw: 'beste droogvoer voor katten'
 top_n: 9
@@ -70,6 +74,33 @@ Ja, als er "compleet" op de zak staat. Eén ding: er zit bijna geen vocht in. Du
 - Probeer een drinkfontein. Veel katten drinken daar meer uit.
 - Of geef één zakje natvoer per dag erbij.
 
-## Zo check je een zak in 10 seconden
+## Wat zijn goede kattenbrokken? Zo check je een zak in 10 seconden
 
 Draai de zak om. Staat er een dier vooraan, zoals kip of zalm? Goed teken. Staat er "granen" of "vlees en dierlijke bijproducten"? Dan weet je minder goed wat erin zit. Meer uitleg bij [etiket lezen](/kennisbank/kattenvoer-etiket-lezen/).
+
+## Hoeveel gram kattenbrokken per dag?
+
+**Een volwassen kat van 4 kilo eet ongeveer 52 gram brokken per dag.** Dat is gerekend met een gemiddelde brok van 380 kcal per 100 gram.
+
+| Gewicht kat | Gram brokken per dag |
+|---|---|
+| 3 kg | ±43 gram |
+| 4 kg | ±52 gram |
+| 5 kg | ±60 gram |
+| 6 kg | ±68 gram |
+
+Gesteriliseerd of een rustige binnenkat? Dan is 35 tot 50 gram vaak genoeg voor een kat van 4 kilo. Zie [kattenvoer voor een gesteriliseerde kat](/beste-kattenvoer-gesteriliseerde-kat/). Geef je ook natvoer? Elk zakje vervangt ongeveer 18 gram brokken.
+
+## Hoe lang blijven kattenbrokken goed?
+
+- **Dichte zak:** tot de datum op de verpakking.
+- **Open zak:** vier tot zes weken. Daarna worden de vetten ranzig en eet je kat het minder graag.
+- **In het voerbakje:** ververs het elke dag en was het bakje een paar keer per week.
+
+Mijn tip: laat de brokken in de originele zak en zet die zak in een afgesloten bak. Dan blijven ze vers en heb je de houdbaarheidsdatum nog.
+
+## Kattenbrokken weken: wanneer en hoe?
+
+**Weken is handig voor kittens, oude katten en katten met slechte tanden.** Zet de brokken tien tot vijftien minuten in lauw water. Geweekte brokken bederven net zo snel als natvoer: haal ze na een paar uur weg.
+
+Heeft je kat gebitsproblemen? Kijk bij [kattenvoer bij gebitsproblemen](/beste-kattenvoer-gebitsproblemen/).

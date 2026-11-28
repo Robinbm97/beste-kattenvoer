@@ -20,6 +20,12 @@ faq:
     a: "Gewoon urinary-voer uit de winkel kan geen kwaad voor de meeste katten, maar is ook niet nodig. Echt dieetvoer zoals 'Urinary S/O' geef je alleen op advies van de dierenarts."
   - q: Wanneer moet ik met spoed naar de dierenarts?
     a: "Als een kater herhaaldelijk op de bak zit en er niets of bijna niets uitkomt. Een verstopte urinebuis is levensgevaarlijk en is altijd een spoedgeval."
+  - q: "Wat is blaasgruis bij een kat?"
+    a: "Blaasgruis zijn kleine kristallen in de urine. Ze kunnen de blaas irriteren en samenklonteren tot een prop of steentje. De twee bekendste soorten zijn struviet en calciumoxalaat."
+  - q: "Wat mag een kat met blaasgruis niet eten?"
+    a: "Geef geen gewoon voer of snoepjes naast een dieet dat struviet moet oplossen, dan werkt het niet. Beperk brokken zonder extra vocht en voer met veel magnesium."
+  - q: "Hoe lang duurt blaasgruis bij een kat?"
+    a: "Struviet lost met dieetvoer vaak binnen een paar weken op. De dierenarts controleert meestal na twee tot vier weken de urine. Calciumoxalaat lost niet op met voer."
 top10: 'ranking=urinary_nat+urinary_droog'
 top10_kw: 'urinary kattenvoer'
 top_n: 5
@@ -61,3 +67,50 @@ Een zak met "blaasgruis" erop zegt niets over de kwaliteit. Sommige hebben minde
 ## Stress telt ook mee
 
 Veel blaasontstekingen bij katten komen door stress: verhuizen, een nieuwe kat, ruzie met de buurkat. Zorg voor genoeg kattenbakken (één per kat plus één), vaste etenstijden en een plek om te schuilen.
+
+## Wat is blaasgruis bij katten?
+
+**Blaasgruis zijn kleine kristallen in de urine.** Ze schuren in de blaas en kunnen samenklonteren tot een prop. Bij katers kan zo'n prop de dunne plasbuis afsluiten. Er zijn twee hoofdsoorten:
+
+- **Struviet:** ontstaat in te weinig zure urine. Kan oplossen met dieetvoer.
+- **Calciumoxalaat:** ontstaat in te zure urine. Lost niet op, soms is een operatie nodig.
+
+## Hoe weet je of je kat blaasgruis heeft?
+
+Let op deze signalen:
+
+- vaak naar de kattenbak, met steeds kleine plasjes
+- persen of miauwen tijdens het plassen
+- bloed of roze urine
+- plassen buiten de kattenbak, bijvoorbeeld op de badmat
+- veel likken bij de geslachtsdelen
+
+**Zit een kater in de bak en komt er niets? Dat is spoed.** Bel meteen de dierenarts, ook 's nachts.
+
+## Hoe ontstaat blaasgruis bij katten?
+
+- **Te weinig vocht.** Geconcentreerde urine maakt sneller kristallen.
+- **Overgewicht en weinig beweging.** Daardoor plast een kat minder vaak.
+- **Castratie bij katers.** Ze worden zwaarder en hebben een smalle plasbuis.
+- **Stress.** Een verhuizing of een nieuwe kat in huis.
+- **Voer.** Veel magnesium en fosfor, of voer dat de urine te zuur of juist niet zuur genoeg maakt.
+
+## Wat mag een kat met blaasgruis wel en niet eten?
+
+**Wel:**
+
+- natvoer, liefst elke dag
+- dieetvoer als de dierenarts dat voorschrijft
+- extra water, bijvoorbeeld een scheutje door het natvoer
+
+**Niet:**
+
+- snoepjes of gewoon voer naast een oplossend dieet. Dan werkt het dieet niet.
+- alleen brokken zonder extra vocht
+- zelf een urinary-dieet kiezen zonder dat je weet welk gruis het is
+
+Vers vlees kan, het geeft veel vocht. Het moet dan wel compleet zijn, en niet naast een dieet dat struviet moet oplossen.
+
+## Hoe lang duurt het voordat blaasgruis weg is?
+
+**Struviet lost met dieetvoer vaak binnen een paar weken op.** De dierenarts controleert meestal na twee tot vier weken de urine. Daarna blijft preventie belangrijk: veel vocht, een gezond gewicht en weinig stress. Calciumoxalaat lost niet op met voer.

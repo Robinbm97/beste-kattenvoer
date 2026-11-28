@@ -19,6 +19,12 @@ faq:
     a: "Een volwassen kat van 4 kilo die alleen natvoer eet, heeft gemiddeld zo’n 200 tot 250 gram per dag nodig. Combineer je met brokken, dan geef je minder van allebei."
   - q: Hoe lang mag natvoer in de bak blijven staan?
     a: "Niet te lang, zeker niet als het warm is. Haal restjes na een paar uur weg. Een open blik bewaar je afgedekt in de koelkast en gebruik je binnen een dag of twee."
+  - q: "Hoeveel zakjes natvoer geef je een kat per dag?"
+    a: "Een kat van 4 kilo die alleen natvoer eet, heeft ongeveer drie zakjes van 85 gram per dag nodig. Een kat van 3 kilo zo'n twee tot tweeënhalf, een kat van 6 kilo bijna vier."
+  - q: "Is natvoer goed voor katten?"
+    a: "Ja. Compleet natvoer geeft alles wat een kat nodig heeft, plus veel vocht. Dat is goed voor de blaas en nieren. Het is wel duurder per dag dan brokken."
+  - q: "Hoe vaak geef je natvoer per dag?"
+    a: "Verdeel het over twee of drie maaltijden. Katten eten van nature vaak kleine porties."
 top10: 'form=nat stage=adult sort=score'
 top10_kw: 'beste natvoer voor katten'
 top_n: 7
@@ -35,7 +41,7 @@ keuze: |
 
 Een kat van 4 kilo eet zo'n drie zakjes per dag. Wil je het goedkoper? Geef één zakje en de rest brokken.
 
-## Beste natvoer voor een kieskeurige kat
+## Laat je kat zijn bakje staan?
 
 **Laat je kat het staan? Probeer eerst een andere vorm, niet een duurder merk.** Veel katten kiezen óf paté, óf brokjes in saus. Deze paté's scoren goed:
 
@@ -43,24 +49,59 @@ Een kat van 4 kilo eet zo'n drie zakjes per dag. Wil je het goedkoper? Geef éé
 
 Mijn tip: haal natvoer een kwartier van tevoren uit de koelkast. Een kat eet op geur, en koud voer ruikt naar niks.
 
-## Beste natvoer in blik
+## Beste blikvoer
 
 [[mini form=nat stage=adult zoek=blik sort=score n=3]]
 
 Blik is per kilo vaak goedkoper en je hebt minder afval. Open blik? Deksel erop, koelkast in, binnen twee dagen op. Meer bij [kattenvoer in blik](/beste-kattenvoer-in-blik/).
 
-## Beste natvoer als geld niet uitmaakt
+## Als geld niet uitmaakt
 
 [[mini form=nat stage=adult class=premium sort=score n=3]]
 
 Goed voer, maar per dag een veelvoud van mijn nummer 1. Je betaalt voor mooie stukjes, niet voor meer voeding.
 
-## Duur natvoer dat ik zou laten liggen
+## Dure zakjes die ik zou laten liggen
 
 [[mini ids=sheba-kattenvoer-nat-filets-witte-vis-in-saus-multipack-6x60-gr-17r72,royal-canin-instinctive-12x85-g-jelly-in-jelly-kattenvoer-4ehew,schesir-special-cat-mousse-skin-en-coat-zalm-en-kip-70-gr-1fa2f]]
 
 **Vijf tot negen keer zo duur, en toch een lagere score.** Let ook op het woord "aanvullend" op de verpakking. Dan is het een snack, geen maaltijd.
 
-## Hoeveel natvoer geef je?
+## Hoeveel zakjes natvoer per dag?
 
-Ongeveer 200 tot 250 gram per dag voor een kat van 4 kilo, als hij alleen natvoer eet. Reken het na bij [hoeveel kattenvoer per dag](/kennisbank/hoeveel-kattenvoer-per-dag/).
+**Een kat van 4 kilo die alleen natvoer eet, heeft ongeveer drie zakjes van 85 gram per dag nodig.** Ik reken met 85 kcal per 100 gram. Er zijn ook zakjes van 50 of 100 gram, kijk dus even op de verpakking.
+
+| Gewicht kat | Gram natvoer per dag | Zakjes van 85 gram |
+|---|---|---|
+| 3 kg | ±200 gram | 2 à 2,5 |
+| 4 kg | ±240 gram | ±3 |
+| 5 kg | ±280 gram | 3 à 3,5 |
+| 6 kg | ±315 gram | 3,5 à 4 |
+
+Is je kat gesteriliseerd of een rustige binnenkat? Geef dan ongeveer een half zakje minder. Meer bij [hoeveel kattenvoer per dag](/kennisbank/hoeveel-kattenvoer-per-dag/).
+
+## Zakjes en brokken combineren: hoeveel van elk?
+
+**Een zakje natvoer vervangt ongeveer 18 gram brokken.** Voor een kat van 4 kilo:
+
+| Natvoer | Brokken erbij |
+|---|---|
+| 1 zakje (85 g) | ±34 gram |
+| 2 zakjes | ±16 gram |
+| 3 zakjes | geen |
+
+Dit is ook de goedkoopste manier om toch vocht te geven: één zakje per dag en de rest brokken.
+
+## Hoe vaak geef je natvoer per dag?
+
+**Twee tot drie keer.** Katten eten van nature veel kleine porties. Geef je natvoer en brokken? Natvoer 's ochtends en 's avonds, brokken in een voerpuzzel voor tussendoor.
+
+## Hoe lang mag een open zakje blijven staan?
+
+- **In de bak:** haal restjes na twee tot vier uur weg. In de zomer eerder.
+- **Open zakje of blik:** afgedekt in de koelkast, binnen een tot twee dagen op.
+- **Uit de koelkast:** laat het een kwartier op kamertemperatuur komen. Koud voer ruikt minder lekker.
+
+## Is natvoer beter dan brokken?
+
+**Niet beter, wel anders.** Natvoer geeft vocht, brokken zijn goedkoper. Beide zijn prima als er "compleet" op staat. De voor- en nadelen naast elkaar staan bij [natvoer of droogvoer](/kennisbank/natvoer-of-droogvoer/).

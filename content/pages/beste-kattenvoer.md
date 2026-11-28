@@ -21,6 +21,12 @@ faq:
     a: "Niet automatisch. Duur voer heeft vaak een duidelijker etiket en meer benoemd vlees, maar een deel van de prijs is merk en verpakking. Degelijk middenklassevoer is voor veel katten prima."
   - q: Hoe vaak mag ik van kattenvoer wisselen?
     a: "Zo weinig mogelijk. Wissel je toch, bouw het nieuwe voer dan in 7 tot 10 dagen op om maagklachten te voorkomen."
+  - q: "Is Purina One goed kattenvoer?"
+    a: "Ja. Purina One is compleet voer met een redelijk eiwitgehalte en een lage prijs per dag. Het etiket is minder duidelijk dan bij premiummerken. Mijn score per product staat op de merkpagina."
+  - q: "Welk merk kattenvoer is het beste?"
+    a: "Geen enkel merk wint op alles. Binnen elk merk zit goed en minder goed voer. Daarom vergelijk ik per product, niet per merk."
+  - q: "Hoeveel kattenvoer geef je per dag?"
+    a: "Een volwassen kat van 4 kilo eet ongeveer 52 gram brokken of 240 gram natvoer per dag, als hij maar één soort krijgt. Een gesteriliseerde of rustige binnenkat iets minder."
 top10: 'form=droog,nat stage=adult sort=score'
 top10_kw: 'beste kattenvoer'
 top_n: 9
@@ -47,7 +53,7 @@ Felix en Gourmet bovenaan, ik weet het. Het etiket is niet mooi, maar de cijfers
 
 Mijn regel bij brokken: minstens 40% eiwit in de droge stof. Daaronder koop je vooral vulling. Alles op een rij bij [het beste droogvoer](/beste-droogvoer-katten/).
 
-## Beste kattenvoer met weinig geld
+## Goed én goedkoop
 
 **Goed voer hoeft niet duur te zijn.** Deze brokken scoren een 6 of hoger en kosten het minst:
 
@@ -55,7 +61,7 @@ Mijn regel bij brokken: minstens 40% eiwit in de droge stof. Daaronder koop je v
 
 Mijn tip: koop een grote zak en weeg het voer af. De meeste katten krijgen te veel, en dat kost je geld én je kat gewicht.
 
-## Beste kattenvoer als geld niet uitmaakt
+## Als geld niet uitmaakt
 
 [[mini form=droog stage=adult class=premium sort=score n=3]]
 
@@ -74,3 +80,60 @@ Niet slecht voor je kat. Maar je betaalt meer voor minder eiwit. Voor hetzelfde 
 - **Laat je kat beslissen.** Een voer met een 8 dat hij laat staan, is voor hem geen goed voer.
 
 Hoe mijn score werkt, lees je bij [hoe ik score](/hoe-wij-scoren/).
+
+## Wat is goed kattenvoer?
+
+**Goed kattenvoer is compleet, heeft veel dierlijk eiwit en weinig koolhydraten.** Dat zijn mijn vijf checks:
+
+1. **Er staat "compleet" op.** Staat er "aanvullend", dan is het een snack.
+2. **Een dier staat vooraan** in de samenstelling, zoals kip of zalm.
+3. **Minstens 40% eiwit** in de droge stof bij brokken. Dat reken ik voor je uit.
+4. **Weinig koolhydraten.** Een kat heeft geen granen nodig, wel eiwit en vet.
+5. **Je kat eet het graag** en blijft op gewicht.
+
+Uitgebreider bij [wat is goed kattenvoer](/wat-is-goed-kattenvoer/).
+
+## Is Purina One, IAMS, Royal Canin of Whiskas goed?
+
+Dit zijn de merken waar het vaakst naar gezocht wordt. Allemaal compleet voer, maar met grote verschillen in eiwit en prijs. Per merk het beste product uit mijn vergelijking:
+
+**Purina One:**
+
+[[mini brand=purina-one sort=score n=1]]
+
+**IAMS:**
+
+[[mini brand=iams sort=score n=1]]
+
+**Royal Canin:**
+
+[[mini brand=royal-canin sort=score n=1]]
+
+**Whiskas:**
+
+[[mini brand=whiskas sort=score n=1]]
+
+**Felix:**
+
+[[mini brand=felix sort=score n=1]]
+
+Mijn oordeel per merk, met alle producten, staat bij [kattenvoer merken](/merken/).
+
+## Welk merk is het beste?
+
+**Er is geen merk dat op alles wint.** Royal Canin heeft voer dat ik goed vind en voer dat ik zou laten liggen. Hetzelfde geldt voor Felix of IAMS. Daarom kijk ik per product naar eiwit, koolhydraten en prijs per dag, niet naar de naam op de zak.
+
+## Hoeveel voer geef je per dag?
+
+| Gewicht kat | Alleen brokken | Alleen natvoer |
+|---|---|---|
+| 3 kg | ±43 gram | ±200 gram |
+| 4 kg | ±52 gram | ±240 gram |
+| 5 kg | ±60 gram | ±280 gram |
+| 6 kg | ±68 gram | ±315 gram |
+
+Dit geldt voor een gemiddelde volwassen kat. Is je kat gesteriliseerd? Geef dan minder, zie [kattenvoer voor een gesteriliseerde kat](/beste-kattenvoer-gesteriliseerde-kat/). Meer uitleg bij [hoeveel kattenvoer per dag](/kennisbank/hoeveel-kattenvoer-per-dag/).
+
+## Is vers voer beter?
+
+**Niet per se.** Vers of rauw voer (KVV) heeft veel vocht en eiwit, dat is mooi. Maar het moet wel compleet zijn, anders mist je kat vitamines en mineralen zoals taurine en calcium. En rauw vlees vraagt goede hygiëne: koel bewaren, snel opmaken en handen wassen. Goed blik- of zakjesvoer haalt dezelfde voordelen met minder gedoe.

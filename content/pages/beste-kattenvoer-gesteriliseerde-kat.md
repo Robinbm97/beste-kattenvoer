@@ -19,8 +19,12 @@ faq:
     a: "Na sterilisatie of castratie daalt de energiebehoefte, terwijl de eetlust vaak gelijk blijft of toeneemt. Geef je evenveel als ervoor, dan komt je kat aan."
   - q: Is sterilised-voer verplicht na castratie?
     a: "Nee. Het kan helpen omdat het minder energierijk is, maar minder geven van gewoon compleet voer werkt ook. Weeg je kat regelmatig."
+  - q: "Hoeveel mag een gesteriliseerde kat eten?"
+    a: "Een gesteriliseerde kat van 4 kilo heeft zo'n 130 tot 190 kcal per dag nodig. Dat is ongeveer 35 tot 50 gram brokken, of 155 tot 225 gram natvoer. Weeg af en weeg je kat elke maand."
+  - q: "Hoeveel brokjes geef je een gecastreerde kater?"
+    a: "Reken voor een kater van 5 kilo op ongeveer 40 tot 58 gram brokken per dag. Rustige binnenkaters zitten aan de onderkant, actieve buitenkaters aan de bovenkant."
 top10: 'ranking=steri'
-top10_kw: 'kattenvoer voor een gesteriliseerde kat'
+top10_kw: 'kattenvoer gesteriliseerde kat'
 top_n: 7
 keuze: |
   **Wat is het beste kattenvoer voor een gesteriliseerde kat?** Mijn keuze is **{{top1}}**: niet te veel energie, wel veel eiwit per kcal. {{top1_dag}} per dag.
@@ -48,3 +52,40 @@ Allebei kan. Speciaal voer is handig: je hoeft de portie minder te verkleinen, d
 ## Mijn tip voor gecastreerde katers
 
 Katers krijgen na castratie vaker blaasproblemen. Geef ze natvoer en houd het gewicht in de gaten. Meer bij [urinary kattenvoer](/beste-urinary-kattenvoer/).
+
+## Hoeveel mag een gesteriliseerde kat eten?
+
+**Een gesteriliseerde kat van 4 kilo heeft ongeveer 130 tot 190 kcal per dag nodig.** Dat is zo'n 35 tot 50 gram brokken. Een rustige binnenkat zit aan de onderkant, een kat die veel buiten loopt aan de bovenkant.
+
+| Gewicht kat | Energie per dag | Alleen brokken | Alleen natvoer |
+|---|---|---|---|
+| 3 kg | 110–155 kcal | 29–41 gram | 130–185 gram |
+| 4 kg | 130–190 kcal | 35–50 gram | 155–225 gram |
+| 5 kg | 155–220 kcal | 40–58 gram | 180–260 gram |
+| 6 kg | 175–250 kcal | 45–66 gram | 205–295 gram |
+
+Ik reken met gemiddeld 380 kcal per 100 gram brokken en 85 kcal per 100 gram natvoer. Staat er op jouw zak iets anders? Dan schuift het aantal grammen mee. De energie komt uit de richtlijn van FEDIAF voor gecastreerde en binnenkatten.
+
+## Hoeveel brokjes geef je een gecastreerde kater?
+
+**Een gecastreerde kater van 5 kilo eet ongeveer 40 tot 58 gram brokken per dag.** Katers zijn vaak wat zwaarder en worden na castratie snel gulzig. Mijn tips:
+
+- **Weeg het voer af** met een keukenweegschaal. Een maatbeker zit er snel 20% naast.
+- **Verdeel over twee of drie porties.** Dan bedelt hij minder.
+- **Geef snoepjes uit de dagportie**, niet erbovenop.
+
+## Wanneer stap je over op voer voor een gesteriliseerde kat?
+
+**Direct na de operatie.** De energiebehoefte daalt binnen een paar weken, de eetlust juist niet. Je hoeft niet meteen ander voer te kopen: minder geven van het huidige voer kan ook.
+
+Is je kat nog geen jaar? Geef dan gewoon [kittenvoer](/beste-kittenvoer/) door, maar in kleinere porties. Een kitten groeit nog, ook na sterilisatie.
+
+Wissel je toch van voer? Doe het in zeven tot tien dagen. Het schema staat bij [kat overzetten op ander voer](/kennisbank/kat-overzetten-op-ander-voer/).
+
+## Zo zie je of je kat te dik wordt
+
+- **Ribben:** je voelt ze met een vlakke hand zonder te drukken. Voel je ze niet? Dan is hij te zwaar.
+- **Taille:** van bovenaf zie je een lichte deuk achter de ribben.
+- **Buik:** een kleine hangbuik is normaal, een ronde buik niet.
+
+Komt je kat aan? Haal 10% van de dagportie af en weeg hem over vier weken opnieuw.
