@@ -18,6 +18,10 @@ faq:
     a: "Nee, het is compleet voer en je kat kan er gezond op leven. Wel staat er vaker een vage omschrijving als 'vlees en dierlijke bijproducten' op, en bij brokken zit er vaak veel graan in."
   - q: Is huismerk kattenvoer van AH, Jumbo of Lidl goed?
     a: "Huismerken staan niet in mijn vergelijking, omdat ik er geen betrouwbare etiketgegevens van heb. Lees zelf het etiket: staat er een benoemde vleessoort vooraan en hoeveel eiwit is het in droge stof?"
+  - q: "Is Whiskas goed kattenvoer?"
+    a: "Whiskas is compleet voer, dus je kat krijgt alles wat hij nodig heeft. Het natvoer scoort bij mij beter dan de brokken. Het etiket is vaag: er staat vaak vlees en dierlijke bijproducten zonder percentage."
+  - q: "Is Felix goed kattenvoer?"
+    a: "Ja, het natvoer van Felix scoort in mijn vergelijking verrassend goed: veel eiwit en weinig koolhydraten voor weinig geld."
 top10: 'brand=felix,gourmet,whiskas,sheba,perfect-fit sort=score'
 top10_kw: 'kattenvoer uit de supermarkt'
 top_n: 9
@@ -26,13 +30,13 @@ keuze: |
 
   Hieronder mijn top {{top_n}}. Daarna: het beste natvoer per merk, supermarktbrokken en wat er op het etiket beter kan.
 ---
-## Beste natvoer uit de supermarkt
+## Beste natvoer uit het schap
 
 **Het natvoer van Felix en Gourmet scoort hoger dan veel voer uit de dierenwinkel.** Veel dierlijk eiwit, weinig koolhydraten, lage prijs.
 
 [[mini brand=felix,gourmet,sheba,whiskas form=nat stage=adult sort=score n=4 permerk=ja]]
 
-## Beste brokken uit de supermarkt
+## Beste brokken uit het schap
 
 [[mini brand=felix,whiskas,perfect-fit,purina-one form=droog stage=adult sort=score n=3 permerk=ja]]
 
@@ -45,3 +49,33 @@ Vaak staat er "vlees en dierlijke bijproducten" in plaats van een vleessoort. En
 ## En de huismerken van AH, Jumbo, Lidl en Aldi?
 
 Die staan niet in mijn vergelijking, want de supermarkten delen geen productfeed. Mijn tip: draai het blikje om. Zoek naar minstens 8% eiwit bij natvoer en 30% bij brokken, en vlees of vis als eerste ingrediënt.
+
+## Is Whiskas goed kattenvoer?
+
+**Ja, het is compleet voer.** Het natvoer scoort bij mij beter dan de brokken. Het best scorende product:
+
+[[mini brand=whiskas sort=score n=1]]
+
+Mijn bezwaar: het etiket is vaag. Er staat vaak "vlees en dierlijke bijproducten" zonder te zeggen welk dier. Meer bij [Whiskas](/merken/whiskas/).
+
+## Is Felix goed kattenvoer?
+
+**Het natvoer wel, verrassend goed zelfs.** Veel eiwit, weinig koolhydraten, lage prijs per dag:
+
+[[mini brand=felix sort=score n=1]]
+
+Meer bij [Felix](/merken/felix/).
+
+## Is Sheba goed?
+
+**Compleet en smakelijk, maar duur per dag.** De kleine bakjes zijn handig, je betaalt er wel voor. Het best scorende product:
+
+[[mini brand=sheba sort=score n=1]]
+
+Let op: niet al het Sheba-voer is compleet. Sommige soorten zijn aanvullend, dat zijn snacks. Meer bij [Sheba](/merken/sheba/).
+
+## Is Perfect Fit goed?
+
+**Prima brokken voor een normale prijs.** Perfect Fit heeft brokken voor gesteriliseerde katten en binnenkatten. Het best scorende product:
+
+[[mini brand=perfect-fit sort=score n=1]]

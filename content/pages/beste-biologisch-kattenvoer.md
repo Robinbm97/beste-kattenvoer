@@ -18,6 +18,8 @@ faq:
     a: "Niet automatisch. Het biologische keurmerk gaat over teelt en dierenwelzijn: geen kunstmest, geen chemische bestrijdingsmiddelen en meer ruimte voor de dieren. Hoeveel eiwit erin zit, staat daar los van."
   - q: Welk merk biologisch kattenvoer is goed?
     a: "Yarrah en Lily's Kitchen zijn de bekendste. Kijk per product naar het eiwit in droge stof en de prijs per dag; die verschillen binnen één merk flink."
+  - q: "Wat is het verschil tussen biologisch en natuurlijk kattenvoer?"
+    a: "Biologisch is een beschermde term: het voer moet aan de EU-regels voldoen en heeft het groene EU-bioblad. Natuurlijk is geen beschermde term. Daar mag elke fabrikant zijn eigen invulling aan geven."
 top10: 'flag=bio sort=score permerk=nee'
 top10_kw: 'biologisch kattenvoer'
 top_n: 5
@@ -26,26 +28,40 @@ keuze: |
 
   Hieronder mijn top {{top_n}}. Daarna: biologisch natvoer, biologische brokken en wanneer ik het wel zou kopen.
 ---
-## Beste biologische natvoer
+## Beste natvoer met EU-bioblad
 
 [[mini form=nat flag=bio sort=score n=3]]
 
 Biologisch natvoer scoort duidelijk beter dan biologische brokken.
 
-## Beste biologische brokken
+## Beste brokken met EU-bioblad
 
 [[mini form=droog flag=bio sort=score n=3]]
 
 **Let op het eiwit.** Biologisch vlees is duur, granen zijn goedkoop. Daardoor hebben biologische brokken vaak weinig eiwit.
 
-## Wat biologisch wél betekent
+## Wat het EU-bioblad wél betekent
 
 Het vlees komt van dieren met meer ruimte, en er is geteeld zonder kunstmest of chemische bestrijdingsmiddelen. Een prima reden om het te kopen. Je kat merkt er alleen weinig van. Voor hem tellen eiwit, vocht en een compleet voer.
 
-## Beste biologische kattenvoer met weinig geld
+## Bio met weinig geld
 
 [[mini flag=bio minscore=4 sort=ppd n=3]]
 
-## Mijn mening over biologisch kattenvoer
+## Mijn mening
 
 Wil je biologisch voor je geweten? Kies dan biologisch natvoer, daar zit het meeste eiwit in. Gaat het je alleen om je kat? Dan krijg je bij [het beste kattenvoer](/beste-kattenvoer/) meer voor minder geld.
+
+## Wat is het verschil tussen biologisch en natuurlijk kattenvoer?
+
+**Biologisch is een beschermd keurmerk. Natuurlijk niet.**
+
+| Op de verpakking | Wat het betekent | Gecontroleerd? |
+|---|---|---|
+| Biologisch, met EU-bioblad | Ingrediënten van biologische boerderijen, geen kunstmest of standaard antibiotica | Ja, volgens EU-regels |
+| Natuurlijk | Wat de fabrikant ervan maakt | Nee |
+| Vers of rauw | Vlees dat niet of nauwelijks verhit is | Nee, het zegt niets over de kwaliteit |
+
+## Is biologisch kattenvoer gezonder?
+
+**Niet per se voor je kat.** Biologisch zegt iets over hoe de dieren en gewassen gehouden zijn, niet over hoeveel eiwit erin zit. Er is biologisch voer met weinig vlees en veel granen. Kies je biologisch voor het dierenwelzijn of het milieu? Dan is het een goede keuze. Kijk wel naar het eiwit, net als bij ander voer.

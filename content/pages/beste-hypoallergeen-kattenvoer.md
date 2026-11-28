@@ -20,6 +20,8 @@ faq:
     a: "Alleen met een eliminatiedieet van zes tot acht weken, onder begeleiding van je dierenarts. Bloedtests voor voedselallergie bij katten zijn niet betrouwbaar."
   - q: Is graanvrij hetzelfde als hypoallergeen?
     a: "Nee. Katten reageren veel vaker op een eiwitbron zoals kip, rund of vis dan op granen."
+  - q: "Waar kan een kat allergisch voor zijn?"
+    a: "In voer meestal voor een eiwit, vaak rund, zuivel, vis of kip. Granen zijn zelden de oorzaak. Daarnaast kunnen katten allergisch zijn voor vlooien, pollen of huisstofmijt."
 top10: 'ranking=hypo'
 top10_kw: 'hypoallergeen kattenvoer'
 top_n: 5
@@ -53,3 +55,25 @@ Jeuk en dunne ontlasting kunnen ook iets anders zijn. Laat je kat eerst nakijken
 ## Mijn mening over hypoallergeen voer
 
 Begin niet met het duurste dieetvoer. Probeer eerst een voer met een andere eiwitbron dan je kat nu eet, bijvoorbeeld konijn of eend in plaats van kip.
+
+## Waar kan een kat allergisch voor zijn?
+
+**Bij voer is het bijna altijd een eiwit.** Rund, zuivel, vis en kip worden het vaakst genoemd. Dat zijn ook de eiwitten die het meest in kattenvoer zitten. Granen zijn zelden de oorzaak.
+
+Niet elke allergie komt door voer. Katten kunnen ook reageren op:
+
+- **vlooien**, de meest voorkomende oorzaak van jeuk
+- **pollen**, vaak alleen in het voorjaar en de zomer
+- **huisstofmijt**, het hele jaar door
+
+## Hoe herken je een voedselallergie bij een kat?
+
+- jeuk, vooral aan de kop, oren en nek
+- krabwondjes en kale plekken
+- veel likken aan de buik of poten
+- braken of diarree
+- de klachten blijven het hele jaar, niet alleen in een seizoen
+
+## Helpt graanvrij voer bij een allergie?
+
+**Meestal niet.** Granen zijn zelden de boosdoener. Een voer met één eiwitbron dat je kat nog nooit heeft gehad, helpt vaker. Of een dieetvoer met gehydrolyseerd eiwit: daarin zijn de eiwitten zo klein gemaakt dat het lichaam ze niet herkent.

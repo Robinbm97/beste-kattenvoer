@@ -19,6 +19,8 @@ faq:
     a: "Niet automatisch. Katten hebben geen granen nodig, maar in compleet voer zijn kleine hoeveelheden voor de meeste katten geen probleem. Graanvrij voer bevat vaak aardappel, erwten of andere vervangers."
   - q: Wanneer kies je graanvrij kattenvoer?
     a: "Als je kat aantoonbaar slecht reageert op granen, of als je het etiket en de samenstelling van een graanvrij merk gewoon beter vindt. Overleg bij klachten met je dierenarts."
+  - q: "Is graanvrij kattenvoer beter?"
+    a: "Niet vanzelf. Graanvrij voer kan nog steeds veel koolhydraten bevatten, uit aardappel of erwten. Kijk naar het eiwit en de koolhydraten, niet alleen naar het woord graanvrij."
 top10: 'ranking=graanvrij'
 top10_kw: 'graanvrij kattenvoer'
 top_n: 7
@@ -27,24 +29,42 @@ keuze: |
 
   Hieronder mijn top {{top_n}}. Daarna: de beste graanvrije brokken, natvoer en of je kat graanvrij eigenlijk wel nodig heeft.
 ---
-## Let hierop bij graanvrij
+## Let hierop
 
 **Graanvrij betekent niet weinig koolhydraten.** Veel graanvrije brokken gebruiken aardappel, erwten of tapioca. Daarom zet ik alleen voer in mijn lijst met hooguit 25% koolhydraten in de droge stof.
 
-## Beste graanvrije brokken
+## Beste brokken zonder graan
 
 [[mini form=droog flag=graanvrij sort=score n=3]]
 
-## Beste graanvrije natvoer
+## Beste natvoer zonder graan
 
 [[mini form=nat flag=graanvrij sort=score n=3]]
 
 Natvoer heeft bijna altijd weinig koolhydraten. Op natvoer zegt "graanvrij" dus nog minder.
 
-## Beste graanvrije brok met weinig geld
+## Zonder graan en met weinig geld
 
 [[mini form=droog flag=graanvrij minscore=5.5 sort=ppd n=3]]
 
 ## Heeft je kat graanvrij nodig?
 
 **Meestal niet.** Een allergie voor graan is zeldzaam bij katten. Vaker reageert een kat op kip of vis. Denk je aan een allergie? Kijk bij [hypoallergeen kattenvoer](/beste-hypoallergeen-kattenvoer/).
+
+## Waarom kiezen mensen graanvrij kattenvoer?
+
+**Omdat een kat een vleeseter is.** In het wild eet een kat bijna geen koolhydraten. Graanvrij voer voelt daarom natuurlijker. Andere redenen die ik vaak hoor: een gevoelige maag, een allergie, of minder poep in de bak.
+
+## Is graanvrij kattenvoer beter?
+
+**Niet vanzelf.** In veel graanvrije brokken zit aardappel, erwt of tapioca in plaats van granen. Dat zijn ook koolhydraten. Een graanvrije brok kan dus evenveel koolhydraten hebben als een gewone.
+
+Waar ik naar kijk: veel dierlijk eiwit en weinig koolhydraten. Of die koolhydraten uit maïs of uit erwten komen, maakt voor je kat weinig uit.
+
+## Wat zit er in plaats van granen in?
+
+- **aardappel en zoete aardappel**
+- **erwten, linzen en kikkererwten**
+- **tapioca**
+
+Erwten en linzen geven ook plantaardig eiwit. Daardoor lijkt het eiwitgehalte hoger dan het vleesgehalte. Kijk dus of er een dier vooraan in de samenstelling staat.

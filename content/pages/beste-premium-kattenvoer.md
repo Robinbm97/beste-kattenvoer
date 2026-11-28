@@ -18,6 +18,8 @@ faq:
     a: "Een marketingterm zonder vaste regels. Meestal bedoelt een merk er voer mee met meer vlees, een korter etiket en een hogere prijs. Of dat klopt, zie je aan het eiwit in droge stof en de samenstelling."
   - q: Is duur kattenvoer beter?
     a: "Vaak een beetje, maar lang niet altijd naar verhouding. In mijn vergelijking zit er tussen de duurste en de voordeligste eiwitrijke brokken soms een factor twee in prijs per gram eiwit."
+  - q: "Is premium kattenvoer beter dan supermarktvoer?"
+    a: "Niet altijd. Premiumvoer heeft vaak een duidelijker etiket en meer vlees, maar sommige supermarktvoer scoort op eiwit net zo hoog voor veel minder geld."
 top10: 'form=droog,nat class=premium sort=score'
 top10_kw: 'premium kattenvoer'
 top_n: 7
@@ -26,19 +28,19 @@ keuze: |
 
   Hieronder mijn top {{top_n}}. Daarna: wat je bij premium krijgt, premium kwaliteit voor een normale prijs en dure merken die tegenvallen.
 ---
-## Wat krijg je bij premium?
+## Wat krijg je voor dat geld?
 
 **Vooral een korter etiket, benoemd vlees en minder granen.** Dat is iets waard. Meer eiwit krijg je er niet altijd voor.
 
-## Beste premium brokken
+## Beste dure brokken
 
 [[mini form=droog stage=adult class=premium sort=score n=3]]
 
-## Beste premium natvoer
+## Beste dure natvoer
 
 [[mini form=nat stage=adult class=premium sort=score n=3]]
 
-## Premium kwaliteit, normale prijs
+## Topkwaliteit, normale prijs
 
 **Mijn favorieten: 42% eiwit of meer, voor weinig geld per gram eiwit.**
 
@@ -50,6 +52,29 @@ keuze: |
 
 Niet slecht. Maar per gram eiwit betaal je hier vaak twee keer zoveel als bij het voer hierboven.
 
-## Mijn mening over premium kattenvoer
+## Mijn mening
 
 Koop premium als je kat goed reageert op een kort etiket, of als je bewust minder granen wilt. Niet omdat duur beter klinkt.
+
+## Wat is het verschil tussen premium en supermarktvoer?
+
+| | Premium | Supermarkt |
+|---|---|---|
+| Etiket | Vaak per dier en met percentages | Vaak "vlees en dierlijke bijproducten" |
+| Eiwit | Meestal hoog | Wisselend, natvoer vaak hoog |
+| Koolhydraten | Vaak laag | Brokken vaak hoger |
+| Prijs per dag | Hoog | Laag |
+
+**Het grootste verschil zit in het etiket, niet altijd in de voeding.** Daarom vergelijk ik op eiwit en prijs per dag.
+
+## Is Orijen goed kattenvoer?
+
+**Ja, Orijen heeft veel dierlijk eiwit en weinig koolhydraten.** Je betaalt er wel flink voor:
+
+[[mini brand=orijen sort=score n=1]]
+
+## Is Acana goed?
+
+**Acana is de iets goedkopere broer van Orijen, van dezelfde fabrikant.** Iets minder vlees, iets lagere prijs:
+
+[[mini brand=acana sort=score n=1]]

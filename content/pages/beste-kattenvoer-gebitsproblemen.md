@@ -22,6 +22,10 @@ faq:
     a: "Zacht voer: natvoer in paté of mousse, of brokken die je laat weken in lauw water. Een kat zonder tanden kan prima eten, hij slikt zijn voer toch al grotendeels in hapjes door."
   - q: Helpt voer tegen parodontitis?
     a: "Voer kan tandplak beperken, maar geneest geen ontstoken tandvlees of losse tanden. Bij rode randjes, een vieze adem of moeite met eten moet je kat eerst naar de dierenarts."
+  - q: "Hoeveel tanden heeft een kat?"
+    a: "Een volwassen kat heeft 30 tanden. Een kitten heeft 26 melktanden."
+  - q: "Hoe poets je de tanden van een kat?"
+    a: "Met speciale kattentandpasta en een kleine tandenborstel of vingerborstel. Begin rustig met alleen de tandpasta laten proeven en bouw het op. Gebruik nooit tandpasta voor mensen."
 top10: 'form=droog zoek=dental|oral care|t/d dieet=ja permerk=nee sort=ppd'
 top10_kw: 'kattenvoer voor gebitsproblemen'
 top_n: 5
@@ -64,3 +68,18 @@ Dat zijn signalen van tandvleesontsteking (parodontitis) of een kapotte tand. Vo
 ## Natvoer of brokken voor het gebit?
 
 Natvoer plakt iets meer aan de tanden dan brokken. Maar gewone kleine brokken poetsen ook niet. Alleen echte dental brokken maken verschil. Veel baasjes combineren: een handje dental brokken per dag en verder natvoer voor het vocht. Lees meer in [natvoer of droogvoer](/kennisbank/natvoer-of-droogvoer/).
+
+## Hoeveel tanden heeft een kat?
+
+**Een volwassen kat heeft 30 tanden, een kitten 26 melktanden.** Tussen ongeveer 3 en 6 maanden wisselt een kitten van tanden. Je vindt dan soms een klein tandje op de grond of in het voerbakje. Dat is normaal.
+
+## Hoe poets je de tanden van een kat?
+
+**Poetsen helpt meer tegen tandplak dan welk voer ook.** Zo bouw je het op:
+
+1. **Week 1:** laat je kat kattentandpasta van je vinger likken. Gebruik nooit tandpasta voor mensen.
+2. **Week 2:** wrijf met je vinger over de tanden en het tandvlees.
+3. **Week 3:** gebruik een vingerborstel of kleine kattentandenborstel.
+4. **Daarna:** het liefst elke dag, minstens een paar keer per week.
+
+Kort en rustig, en altijd een beloning na afloop.

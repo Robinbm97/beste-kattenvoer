@@ -19,8 +19,12 @@ faq:
     a: "Bij herhaald braken op één dag, bloed, sloomheid, niet eten of afvallen ga je direct. Af en toe een haarbal uitbraken is bij veel katten normaal."
   - q: Helpt monoproteïne voer bij een gevoelige maag?
     a: "Voer met één eiwitbron kan helpen uitzoeken waar je kat op reageert. Doe zo’n eliminatiedieet bij voorkeur samen met je dierenarts."
+  - q: "Waarom heeft mijn kat diarree?"
+    a: "Vaak door een te snelle voerwissel, koemelk, wormen of stress. Soms door een allergie of ziekte. Duurt het langer dan twee dagen, zit er bloed in of is je kat sloom? Ga dan naar de dierenarts."
+  - q: "Hoe vaak mag een kat overgeven?"
+    a: "Af en toe een haarbal is normaal. Geeft je kat vaker dan eens per week over, of meerdere keren op een dag? Laat hem dan nakijken."
 top10: 'ranking=gevoelig'
-top10_kw: 'kattenvoer voor gevoelige darmen'
+top10_kw: 'kattenvoer voor een gevoelige maag'
 top_n: 7
 keuze: |
   **Wat is het beste kattenvoer voor een gevoelige maag?** Mijn keuze is **{{top1}}**: niet te vet, niet te veel ruwe celstof en goed verteerbaar. {{top1_dag}} per dag.
@@ -54,3 +58,36 @@ Licht verteerbaar en vetarm. Gebruik het op advies van de dierenarts, bijvoorbee
 - of afvalt.
 
 Schrokt je kat? Dan helpt een anti-schrokbak vaak meer dan ander voer.
+
+## Waarom heeft mijn kat diarree?
+
+De meest voorkomende oorzaken:
+
+- **Te snel van voer gewisseld.** Neem altijd zeven tot tien dagen.
+- **Koemelk of mensenvoer.** De meeste katten verdragen lactose slecht.
+- **Wormen.** Ontworm je kat volgens het advies van de dierenarts.
+- **Stress.** Een verhuizing, een nieuwe kat, of de vakantie.
+- **Een voedselallergie.** Zie [hypoallergeen kattenvoer](/beste-hypoallergeen-kattenvoer/).
+
+## Welk voer geef je een kat met diarree?
+
+**Licht verteerbaar voer, in kleine porties.** Laat je kat niet vasten. Katten hebben het niet goed als ze lang niets eten.
+
+- Geef vier tot vijf kleine porties per dag.
+- Kies voer met één eiwitbron, of tijdelijk een gastro-dieet.
+- Zet extra water neer. Bij diarree verliest je kat veel vocht.
+
+Gaat het beter? Bouw dan in een week weer op naar het gewone voer.
+
+## Hoe lang mag een kat diarree hebben?
+
+**Een dag of twee kan, als je kat verder vrolijk is en eet.** Ga eerder naar de dierenarts als:
+
+- er bloed of slijm in de ontlasting zit
+- je kat sloom is of niet eet
+- hij ook overgeeft
+- het om een kitten of een oude kat gaat
+
+## Hoe vaak mag een kat overgeven?
+
+**Af en toe een haarbal is normaal.** Geeft je kat vaker dan eens per week over, of meerdere keren op een dag? Dan is het niet meer normaal. Schrokt hij? Probeer dan een voerpuzzel of een anti-schrokbak.
