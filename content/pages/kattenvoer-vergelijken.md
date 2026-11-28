@@ -13,7 +13,7 @@ image_alt: "Rode kat eet uit een zwarte kom, kattenvoer vergelijken"
 updated: 2026-11-21
 published: 2026-11-18
 sources: [fediaf]
-related: [/beste-kattenvoer/, /goedkoop-kattenvoer/, /kennisbank/kosten-kattenvoer-per-maand/]
+related: [/beste-kattenvoer/, /beste-goedkope-kattenvoer/, /kennisbank/kosten-kattenvoer-per-maand/]
 faq:
   - q: Hoe reken je de prijs per dag uit?
     a: "Ik neem de prijs per kilo en vermenigvuldig die met wat een volwassen kat van 4 kilo gemiddeld per dag eet: ongeveer 52 gram droogvoer of 240 gram natvoer als hij alleen dat eet."
@@ -61,7 +61,7 @@ En dan het sorteren. Ik zou beginnen met **hoogste score** of **goedkoopste eiwi
 
 **1. Ik heb een vast budget.** Kies de soort, zet het maximum per dag op je budget en sorteer op hoogste score. Alles wat je ziet, past in je budget, met het beste voer bovenaan.
 
-**2. Ik wil zoveel mogelijk eiwit.** Zet "veel eiwit" aan en sorteer op goedkoopste eiwit. Zo vind je eiwitrijk voer zonder de premiumprijs. Meer daarover lees je bij [veel eiwit voor weinig geld](/veel-eiwit-kattenvoer/).
+**2. Ik wil zoveel mogelijk eiwit.** Zet "veel eiwit" aan en sorteer op goedkoopste eiwit. Zo vind je eiwitrijk voer zonder de premiumprijs. Meer daarover lees je bij [veel eiwit voor weinig geld](/beste-eiwitrijk-kattenvoer/).
 
 **3. Mijn kat eet nu merk X, is er iets beters?** Zoek op de naam van je huidige voer, open de analyse en kijk onderaan bij "Beter voor ongeveer hetzelfde geld". Daar staan voeders die hoger scoren en per dag niet meer dan 15% duurder zijn.
 
@@ -83,4 +83,4 @@ De vergelijker werkt ook op je telefoon. De filters zitten daar achter de knop "
 
 Heb je meerdere katten, reken de prijs per dag dan keer het aantal katten. De calculator op de pagina over [kosten kattenvoer per maand](/kennisbank/kosten-kattenvoer-per-maand/) doet dat voor je. Een verschil van tien cent per dag per kat lijkt weinig, maar met drie katten is dat ruim honderd euro per jaar.
 
-Kom je er niet uit met de filters? Begin dan gewoon bij [het beste kattenvoer](/beste-kattenvoer/) of [goedkoop kattenvoer dat wel deugt](/goedkoop-kattenvoer/). Daar heb ik de keuze al voor je ingeperkt, met uitleg waarom.
+Kom je er niet uit met de filters? Begin dan gewoon bij [het beste kattenvoer](/beste-kattenvoer/) of [goedkoop kattenvoer dat wel deugt](/beste-goedkope-kattenvoer/). Daar heb ik de keuze al voor je ingeperkt, met uitleg waarom.

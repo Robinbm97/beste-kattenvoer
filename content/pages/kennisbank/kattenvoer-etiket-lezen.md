@@ -13,7 +13,7 @@ image_alt: "Kat zit in een voerbak terwijl het baasje het kattenvoer etiket lees
 updated: 2026-11-21
 published: 2026-11-18
 sources: [fediaf_label, claims, fediaf, wsava]
-related: [/beste-kattenvoer/, /merken/almo-nature/, /graanvrij-kattenvoer/]
+related: [/beste-kattenvoer/, /merken/almo-nature/, /beste-graanvrij-kattenvoer/]
 faq:
   - q: Wat betekent ‘vlees en dierlijke bijproducten’?
     a: "Dat is een open omschrijving. De fabrikant mag dan wisselen in welke dieren en welke delen hij gebruikt. Dat is legaal en niet per se slecht, maar je weet minder precies wat erin zit."

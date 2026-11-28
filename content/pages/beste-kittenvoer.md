@@ -1,6 +1,6 @@
 ---
 title: Kittenvoer
-slug: /kittenvoer/
+slug: /beste-kittenvoer/
 template: landing
 primary_keyword: kittenvoer
 breadcrumb: Kittenvoer

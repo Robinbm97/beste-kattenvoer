@@ -13,7 +13,7 @@ image_alt: "Twee katten bij een voerbak, kosten kattenvoer per maand"
 updated: 2026-11-21
 published: 2026-11-18
 sources: [fediaf]
-related: [/goedkoop-kattenvoer/, /kennisbank/natvoer-of-droogvoer/, /kattenvoer-vergelijken/]
+related: [/beste-goedkope-kattenvoer/, /kennisbank/natvoer-of-droogvoer/, /kattenvoer-vergelijken/]
 faq:
   - q: Wat kost een kat per maand aan voer?
     a: "Met gemiddeld droogvoer ongeveer {{droog_mid_maand}} per maand voor een kat van 4 kilo. Met alleen gemiddeld natvoer ongeveer {{nat_mid_maand}}."
@@ -41,7 +41,7 @@ Het grootste verschil zit niet in het merk, maar in nat of droog. Een kat die al
 - Weeg het voer af in plaats van te scheppen.
 - Blijf bij één merk dat je kat goed verdraagt.
 
-Meer tips en voordelige keuzes staan bij [goedkoop kattenvoer](/goedkoop-kattenvoer/).
+Meer tips en voordelige keuzes staan bij [goedkoop kattenvoer](/beste-goedkope-kattenvoer/).
 
 ## Zo rekent de calculator de kosten van kattenvoer per maand
 
@@ -61,7 +61,7 @@ Het verschil tussen alleen brokken en alleen natvoer is gemiddeld een factor {{v
 
 Met twee of drie katten tellen kleine verschillen hard op. Tien cent per dag per kat scheelt met drie katten al ruim honderd euro per jaar. Daar zitten ook kansen:
 
-- **Koop groter.** Met meerdere katten heb je een grote zak brokken snel genoeg leeg om hem vers te houden. Een zak vanaf 7 kilo is per kilo gemiddeld {{groot_besparing}} goedkoper; zie [kattenvoer in grootverpakking](/kattenvoer-grootverpakking/).
+- **Koop groter.** Met meerdere katten heb je een grote zak brokken snel genoeg leeg om hem vers te houden. Een zak vanaf 7 kilo is per kilo gemiddeld {{groot_besparing}} goedkoper; zie [kattenvoer in grootverpakking](/beste-kattenvoer-grootverpakking/).
 - **Natvoer in grote blikken.** Een blik van 400 gram is per kilo vaak goedkoper dan losse zakjes, en met meer katten is het in één maaltijd op.
 - **Eén voer voor iedereen.** Tenzij een van je katten een dieet nodig heeft, maakt het het een stuk makkelijker als iedereen hetzelfde eet.
 
@@ -87,6 +87,6 @@ Wil je echt weten wat je kat kost, schrijf dan een maand lang op wat je koopt en
 
 ## Kosten kattenvoer per maand bij een kitten
 
-Een kitten eet per kilo veel meer dan een volwassen kat, en kittenvoer is vaak iets duurder. Toch valt het in euro's mee, omdat een kitten nog klein is. Reken in het eerste jaar op ongeveer hetzelfde bedrag als voor een volwassen kat, met een piek rond een maand of vijf als je kitten het hardst groeit. Na sterilisatie daalt de behoefte weer. Kittenvoer met een goede score vind je bij [kittenvoer](/kittenvoer/).
+Een kitten eet per kilo veel meer dan een volwassen kat, en kittenvoer is vaak iets duurder. Toch valt het in euro's mee, omdat een kitten nog klein is. Reken in het eerste jaar op ongeveer hetzelfde bedrag als voor een volwassen kat, met een piek rond een maand of vijf als je kitten het hardst groeit. Na sterilisatie daalt de behoefte weer. Kittenvoer met een goede score vind je bij [kittenvoer](/beste-kittenvoer/).
 
 Zet het bedrag dat je per maand kwijt bent eens naast de prijs per dag in de productanalyses. Vaak blijkt dat een beter voer maar een paar euro per maand meer kost dan je dacht.

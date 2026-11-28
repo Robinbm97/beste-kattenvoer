@@ -56,7 +56,7 @@ Bij katten die slecht drinken, oudere katten, katten met een urinewegprobleem in
 
 Een kat in het wild eet muizen, vogels en insecten. Zo'n prooi bestaat voor ongeveer zeventig procent uit water. Daarom drinken katten van zichzelf weinig: ze zijn gewend dat het vocht uit hun eten komt. Natvoer zit met zo'n 80% vocht daar dichtbij. Droogvoer heeft maar 8 tot 10% vocht.
 
-Dat betekent niet dat brokken slecht zijn. Een kat op droogvoer gaat meer drinken. Alleen haalt hij het verschil meestal niet helemaal in. Voor de meeste gezonde katten is dat geen probleem, maar bij katten met blaas- of nierproblemen telt elke extra slok. Lees daarover bij [urinary kattenvoer](/urinary-kattenvoer/).
+Dat betekent niet dat brokken slecht zijn. Een kat op droogvoer gaat meer drinken. Alleen haalt hij het verschil meestal niet helemaal in. Voor de meeste gezonde katten is dat geen probleem, maar bij katten met blaas- of nierproblemen telt elke extra slok. Lees daarover bij [urinary kattenvoer](/beste-urinary-kattenvoer/).
 
 ## Eiwit eerlijk vergeleken
 
@@ -82,7 +82,7 @@ Je hoort vaak dat brokken de tanden schoonhouden. Dat klopt maar een beetje. Een
 
 ## Mijn advies per situatie
 
-- **Krap budget:** goede brokken als basis, af en toe een zakje natvoer. Kijk bij [goedkoop kattenvoer](/goedkoop-kattenvoer/).
+- **Krap budget:** goede brokken als basis, af en toe een zakje natvoer. Kijk bij [goedkoop kattenvoer](/beste-goedkope-kattenvoer/).
 - **Kat met blaas- of nierproblemen:** zoveel mogelijk natvoer, in overleg met je dierenarts.
 - **Kat die te zwaar is:** natvoer helpt, want het vult meer per calorie.
 - **Kat die alleen thuis is:** brokken in een voerpuzzel of automaat, en 's avonds natvoer.
@@ -91,7 +91,7 @@ Welk natvoer en welke brokken goed scoren, zie je bij [het beste natvoer](/beste
 
 ## Natvoer of droogvoer voor een kitten
 
-Kittens kunnen beide eten, en het is juist slim om ze aan allebei te laten wennen. Katten krijgen op jonge leeftijd een voorkeur voor bepaalde geuren en structuren. Een kat die als kitten alleen brokken heeft gehad, weigert later soms natvoer, en dat is lastig als hij ooit voor zijn blaas of nieren meer vocht nodig heeft. Geef een kitten dus allebei, het liefst van een paar verschillende soorten. Bekijk het beste voer voor jonge katten bij [kittenvoer](/kittenvoer/).
+Kittens kunnen beide eten, en het is juist slim om ze aan allebei te laten wennen. Katten krijgen op jonge leeftijd een voorkeur voor bepaalde geuren en structuren. Een kat die als kitten alleen brokken heeft gehad, weigert later soms natvoer, en dat is lastig als hij ooit voor zijn blaas of nieren meer vocht nodig heeft. Geef een kitten dus allebei, het liefst van een paar verschillende soorten. Bekijk het beste voer voor jonge katten bij [kittenvoer](/beste-kittenvoer/).
 
 ## Hoeveel water drinkt je kat?
 

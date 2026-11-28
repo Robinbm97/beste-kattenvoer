@@ -14,7 +14,7 @@ featured: royal-canin
 updated: 2026-11-28
 published: 2026-11-18
 sources: [wsava, fediaf, icatcare_flutd, iris]
-related: [/urinary-kattenvoer/, /kattenvoer-nieren/, /hypoallergeen-kattenvoer/, /merken/royal-canin/, /beste-droogvoer-katten/]
+related: [/beste-urinary-kattenvoer/, /beste-kattenvoer-nierproblemen/, /beste-hypoallergeen-kattenvoer/, /merken/royal-canin/, /beste-droogvoer-katten/]
 faq:
   - q: Wat is het beste kattenvoer volgens de dierenarts?
     a: "Dierenartsen raden meestal Royal Canin of Hill's aan, soms Purina Pro Plan. Die merken hebben voor bijna elk probleem een eigen dieetvoer, zoals voor de blaas, de nieren, de maag of overgewicht. Voor een gezonde kat is dierenartsvoer niet automatisch het beste: kijk dan vooral naar veel eiwit."
@@ -40,11 +40,11 @@ keuze: |
 
 [[mini brand=royal-canin,hill-s dieet=alleen flag=urinewegen sort=score n=3 permerk=nee]]
 
-Alleen geven als struviet is vastgesteld. Meer bij [urinary kattenvoer](/urinary-kattenvoer/).
+Alleen geven als struviet is vastgesteld. Meer bij [urinary kattenvoer](/beste-urinary-kattenvoer/).
 
 ## Bij nierproblemen
 
-Hier draait het om minder fosfor. Welk dieet past, hangt af van het stadium. Ik zet ze naast elkaar bij [kattenvoer bij nierproblemen](/kattenvoer-nieren/).
+Hier draait het om minder fosfor. Welk dieet past, hangt af van het stadium. Ik zet ze naast elkaar bij [kattenvoer bij nierproblemen](/beste-kattenvoer-nierproblemen/).
 
 ## Waarom altijd Royal Canin en Hill's?
 

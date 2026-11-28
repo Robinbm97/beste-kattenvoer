@@ -13,7 +13,7 @@ image_alt: "Twee katten eten de juiste hoeveelheid kattenvoer per dag"
 updated: 2026-11-21
 published: 2026-11-18
 sources: [fediaf, wsava]
-related: [/kattenvoer-gesteriliseerde-kat/, /kennisbank/kosten-kattenvoer-per-maand/, /beste-droogvoer-katten/]
+related: [/beste-kattenvoer-gesteriliseerde-kat/, /kennisbank/kosten-kattenvoer-per-maand/, /beste-droogvoer-katten/]
 faq:
   - q: Hoeveel gram droogvoer per dag voor een kat van 4 kilo?
     a: "Gemiddeld zo’n 50 tot 60 gram, afhankelijk van het merk en hoe actief je kat is. Kijk altijd naar de voertabel op de zak."
@@ -39,11 +39,11 @@ Geef je nat en droog door elkaar, deel dan allebei ongeveer door twee. Snoepjes 
 
 ## Hoeveel kattenvoer per dag na sterilisatie?
 
-Na sterilisatie of castratie daalt de energiebehoefte. Veel dierenartsen adviseren dan zo’n 20 procent minder te geven, of over te stappen op voer voor gesteriliseerde katten. Meer daarover bij [kattenvoer voor een gesteriliseerde kat](/kattenvoer-gesteriliseerde-kat/).
+Na sterilisatie of castratie daalt de energiebehoefte. Veel dierenartsen adviseren dan zo’n 20 procent minder te geven, of over te stappen op voer voor gesteriliseerde katten. Meer daarover bij [kattenvoer voor een gesteriliseerde kat](/beste-kattenvoer-gesteriliseerde-kat/).
 
 ## Hoeveel kattenvoer per dag voor een kitten?
 
-Kittens hebben per kilo lichaamsgewicht veel meer energie nodig. Volg de voertabel van het kittenvoer, die gaat uit van leeftijd en gewicht. Lees verder bij [kittenvoer](/kittenvoer/).
+Kittens hebben per kilo lichaamsgewicht veel meer energie nodig. Volg de voertabel van het kittenvoer, die gaat uit van leeftijd en gewicht. Lees verder bij [kittenvoer](/beste-kittenvoer/).
 
 ## Te dik of te dun van het kattenvoer per dag?
 

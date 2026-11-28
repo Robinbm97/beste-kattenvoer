@@ -1,6 +1,6 @@
 ---
 title: Vloeibaar kattenvoer
-slug: /vloeibaar-kattenvoer/
+slug: /beste-vloeibaar-kattenvoer/
 template: landing
 primary_keyword: vloeibaar kattenvoer
 breadcrumb: Vloeibaar kattenvoer
@@ -12,7 +12,7 @@ image_alt: "Kat likt aan vloeibaar kattenvoer uit een tube"
 updated: 2026-11-28
 published: 2026-11-18
 sources: [fediaf]
-related: [/kattensnoepjes/, /beste-natvoer-kat/, /urinary-kattenvoer/, /kattenvoer-nieren/]
+related: [/beste-kattensnoepjes/, /beste-natvoer-kat/, /beste-urinary-kattenvoer/, /beste-kattenvoer-nierproblemen/]
 faq:
   - q: Is vloeibaar kattenvoer een volledige maaltijd?
     a: "Meestal niet. De meeste likbare tubes en soepen zijn aanvullend voer. Kijk op de verpakking: alleen 'compleet' of 'volledig diervoeder' is een hoofdmaaltijd."

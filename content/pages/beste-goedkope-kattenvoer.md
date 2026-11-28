@@ -1,6 +1,6 @@
 ---
 title: Goedkoop kattenvoer
-slug: /goedkoop-kattenvoer/
+slug: /beste-goedkope-kattenvoer/
 template: landing
 primary_keyword: goedkoop kattenvoer
 breadcrumb: Goedkoop kattenvoer
@@ -53,6 +53,6 @@ Een paar cent per dag besparen is het niet waard als je kat minder eiwit krijgt.
 
 - **Koop groot.** Een zak van 10 kilo is per kilo flink goedkoper.
 - **Weeg af.** Bijna iedereen geeft te veel.
-- **Sla in bij aanbiedingen** van voer dat je kat al kent. Zie [kattenvoer aanbieding](/kattenvoer-aanbieding/).
+- **Sla in bij aanbiedingen** van voer dat je kat al kent. Zie [kattenvoer aanbieding](/beste-kattenvoer-aanbiedingen/).
 
 [[budgettabel]]

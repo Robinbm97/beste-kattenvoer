@@ -14,7 +14,7 @@ featured: iams
 updated: 2026-11-28
 published: 2026-11-18
 sources: [consumentenbond, fediaf, wsava, claims]
-related: [/beste-natvoer-kat/, /veel-eiwit-kattenvoer/, /kattenvoer-grootverpakking/, /goedkoop-kattenvoer/, /beste-kattenvoer/]
+related: [/beste-natvoer-kat/, /beste-eiwitrijk-kattenvoer/, /beste-kattenvoer-grootverpakking/, /beste-goedkope-kattenvoer/, /beste-kattenvoer/]
 faq:
   - q: Welk droogvoer is het beste voor katten?
     a: "In mijn vergelijking scoort Natural Health Graanvrij Adult Carnivore het hoogst: {{p:natural-health-graanvrij-kattenvoer-adult-carnivore-10-kg-kat-1u0sh:eiwit}} eiwit en ongeveer {{p:natural-health-graanvrij-kattenvoer-adult-carnivore-10-kg-kat-1u0sh:kh}} koolhydraten in droge stof, voor {{p:natural-health-graanvrij-kattenvoer-adult-carnivore-10-kg-kat-1u0sh:dag}} per dag. Wil je het beste droogvoer voor katten voor weinig geld, dan is IAMS Adult Kip in de zak van 10 kilo mijn keuze."

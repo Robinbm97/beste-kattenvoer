@@ -1,6 +1,6 @@
 ---
 title: Kattenvoer bij gebitsproblemen
-slug: /kattenvoer-gebitsproblemen/
+slug: /beste-kattenvoer-gebitsproblemen/
 template: landing
 primary_keyword: beste kattenvoer voor gebitsproblemen
 secondary_keywords: [beste kattenvoer voor slechte tanden, beste kattenvoer voor tanden, beste kattenvoer voor paradontitis, beste kattenvoer gebit, beste kattenvoer voor oudere katten met slechte tanden]
@@ -14,7 +14,7 @@ image_alt: "Oudere kat met slechte tanden eet zacht kattenvoer uit een bakje"
 updated: 2026-11-28
 published: 2026-11-28
 sources: [wsava, fediaf]
-related: [/senior-kattenvoer/, /beste-droogvoer-katten/, /beste-natvoer-kat/, /beste-kattenvoer-volgens-dierenarts/]
+related: [/beste-kattenvoer-oudere-katten/, /beste-droogvoer-katten/, /beste-natvoer-kat/, /beste-kattenvoer-volgens-dierenarts/]
 faq:
   - q: Welk kattenvoer is goed voor het gebit?
     a: "Dental brokken zijn groter en vezeliger, zodat de tand er dieper in zakt voordat de brok breekt. Dat schraapt tandplak weg. Gewone kleine brokken doen dat nauwelijks: die slikt een kat bijna heel door."
@@ -48,7 +48,7 @@ Liever brokken? Laat ze tien minuten weken in lauw water. Dan worden ze zacht.
 
 ## Oudere kat met slechte tanden
 
-**Bij oudere katten zie je gebitsproblemen het vaakst.** Ze eten dan opeens langzamer, laten brokjes vallen of eten alleen nog natvoer. Zacht en smakelijk voer helpt ze op gewicht te blijven. Meer over voer voor oudere katten lees je bij [senior kattenvoer](/senior-kattenvoer/).
+**Bij oudere katten zie je gebitsproblemen het vaakst.** Ze eten dan opeens langzamer, laten brokjes vallen of eten alleen nog natvoer. Zacht en smakelijk voer helpt ze op gewicht te blijven. Meer over voer voor oudere katten lees je bij [senior kattenvoer](/beste-kattenvoer-oudere-katten/).
 
 ## Wanneer naar de dierenarts?
 

@@ -43,7 +43,7 @@ Dit zijn de bedragen die ik vandaag in de feed zie. Voordelig is de goedkoopste 
 
 Het grootste verschil zit niet tussen merken, maar tussen **nat en droog**. Gemiddeld natvoer kost per dag ongeveer {{verschil_nat_droog}} keer zoveel als gemiddeld droogvoer. Dat betekent niet dat natvoer onzin is. Het extra vocht is fijn voor veel katten. Maar het betekent wel dat je met slim combineren veel kunt besparen.
 
-[[band samen "Goed voer hoeft niet duur" "Het grootste verschil zit niet in het merk, maar in nat of droog. Met slim combineren geef je je kat het beste en houd je de maand betaalbaar." "/goedkoop-kattenvoer/|Bekijk voordelig voer"]]
+[[band samen "Goed voer hoeft niet duur" "Het grootste verschil zit niet in het merk, maar in nat of droog. Met slim combineren geef je je kat het beste en houd je de maand betaalbaar." "/beste-goedkope-kattenvoer/|Bekijk voordelig voer"]]
 
 ## Goedkoop kattenvoer dat wel deugt
 
@@ -51,7 +51,7 @@ Je hoeft niet het duurste voer te kopen om goed voor je kat te zorgen. Dit zijn 
 
 [[lijst form=droog sort=ppd n=4]]
 
-Wil je meer weten over wat je voor weinig geld kunt kopen? Kijk bij [goedkoop kattenvoer](/goedkoop-kattenvoer/). Daar zet ik ook op een rij wanneer goedkoop juist duurkoop is.
+Wil je meer weten over wat je voor weinig geld kunt kopen? Kijk bij [goedkoop kattenvoer](/beste-goedkope-kattenvoer/). Daar zet ik ook op een rij wanneer goedkoop juist duurkoop is.
 
 ## Mijn favoriete kattenvoer per categorie
 
@@ -72,7 +72,7 @@ Het volledige overzicht staat bij [het beste kattenvoer van {{jaar}}](/beste-kat
 
 **Een benoemde vleessoort.** “Kip” zegt meer dan “vlees en dierlijke bijproducten”. En “met kip” betekent volgens de etiketregels minimaal 4 procent kip. Hoe je een etiket leest, leg ik uit in [kattenvoer etiket lezen](/kennisbank/kattenvoer-etiket-lezen/).
 
-**De juiste levensfase.** Een kitten heeft ander voer nodig dan een kat van twaalf. Zie [kittenvoer](/kittenvoer/) en [senior kattenvoer](/senior-kattenvoer/).
+**De juiste levensfase.** Een kitten heeft ander voer nodig dan een kat van twaalf. Zie [kittenvoer](/beste-kittenvoer/) en [senior kattenvoer](/beste-kattenvoer-oudere-katten/).
 
 **Iets wat je kunt volhouden.** Het beste voer is voer dat je kat goed verdraagt en dat jij elke maand kunt betalen. Wisselen kost je kat elke keer gewenning.
 

@@ -1,6 +1,6 @@
 ---
 title: Kattenvoer gesteriliseerde kat
-slug: /kattenvoer-gesteriliseerde-kat/
+slug: /beste-kattenvoer-gesteriliseerde-kat/
 template: landing
 primary_keyword: beste kattenvoer gesteriliseerde kat
 breadcrumb: Gesteriliseerde kat
@@ -47,4 +47,4 @@ Allebei kan. Speciaal voer is handig: je hoeft de portie minder te verkleinen, d
 
 ## Mijn tip voor gecastreerde katers
 
-Katers krijgen na castratie vaker blaasproblemen. Geef ze natvoer en houd het gewicht in de gaten. Meer bij [urinary kattenvoer](/urinary-kattenvoer/).
+Katers krijgen na castratie vaker blaasproblemen. Geef ze natvoer en houd het gewicht in de gaten. Meer bij [urinary kattenvoer](/beste-urinary-kattenvoer/).

@@ -1,6 +1,6 @@
 ---
 title: Kattenvoer grootverpakking
-slug: /kattenvoer-grootverpakking/
+slug: /beste-kattenvoer-grootverpakking/
 template: landing
 primary_keyword: kattenvoer grootverpakking
 breadcrumb: Grootverpakking
@@ -12,7 +12,7 @@ image_alt: "Grote zak kattenvoer in grootverpakking met brokken in een schep"
 updated: 2026-11-28
 published: 2026-11-18
 sources: [plein_feed, bol_api]
-related: [/goedkoop-kattenvoer/, /beste-droogvoer-katten/, /kattenvoer-aanbieding/, /merken/iams/]
+related: [/beste-goedkope-kattenvoer/, /beste-droogvoer-katten/, /beste-kattenvoer-aanbiedingen/, /merken/iams/]
 faq:
   - q: Is een grote zak kattenvoer goedkoper?
     a: "Ja. In mijn vergelijking is een zak vanaf 7 kilo per kilo gemiddeld {{groot_besparing}} goedkoper dan een zak tot 2,5 kilo van hetzelfde voer. Dat heb ik bij {{groot_aantal}} droogvoeders kunnen vergelijken."

@@ -1,6 +1,6 @@
 ---
 title: Veel eiwit kattenvoer
-slug: /veel-eiwit-kattenvoer/
+slug: /beste-eiwitrijk-kattenvoer/
 template: landing
 primary_keyword: eiwitrijk kattenvoer
 breadcrumb: Veel eiwit, eerlijke prijs
@@ -13,7 +13,7 @@ featured: wellness-core
 updated: 2026-11-28
 published: 2026-11-18
 sources: [fediaf, fediaf_label, wsava]
-related: [/hoe-wij-scoren/, /kattenvoer/, /kennisbank/kattenvoer-etiket-lezen/, /goedkoop-kattenvoer/]
+related: [/hoe-wij-scoren/, /kattenvoer/, /kennisbank/kattenvoer-etiket-lezen/, /beste-goedkope-kattenvoer/]
 faq:
   - q: Hoeveel eiwit moet er in kattenvoer zitten?
     a: "De Europese richtlijn (FEDIAF) noemt voor volwassen katten een minimum van ongeveer 25 tot 33 gram eiwit per 100 gram droge stof, afhankelijk van de energie in het voer. Veel goed voer zit daar ruim boven, rond de 40 tot 50 procent."
@@ -47,7 +47,7 @@ Natvoer is bijna altijd eiwitrijker dan brokken, als je het water eruit rekent.
 
 ## Kan een kat te veel eiwit krijgen?
 
-**Een gezonde kat eigenlijk niet.** Katten zijn gemaakt om vlees te eten. Alleen bij nierproblemen adviseert de dierenarts soms minder. Zie [kattenvoer bij nierproblemen](/kattenvoer-nieren/).
+**Een gezonde kat eigenlijk niet.** Katten zijn gemaakt om vlees te eten. Alleen bij nierproblemen adviseert de dierenarts soms minder. Zie [kattenvoer bij nierproblemen](/beste-kattenvoer-nierproblemen/).
 
 ## Zo reken je eiwit zelf uit
 

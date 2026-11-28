@@ -1,6 +1,6 @@
 ---
 title: Kattenvoer aanbieding
-slug: /kattenvoer-aanbieding/
+slug: /beste-kattenvoer-aanbiedingen/
 template: landing
 primary_keyword: kattenvoer aanbieding
 breadcrumb: Kattenvoer aanbieding
@@ -12,7 +12,7 @@ image_alt: "Twee katten bij een bak kattenvoer uit de aanbieding"
 updated: 2026-11-28
 published: 2026-11-18
 sources: [plein_feed, bol_api]
-related: [/goedkoop-kattenvoer/, /kattenvoer-grootverpakking/, /merken/felix/]
+related: [/beste-goedkope-kattenvoer/, /beste-kattenvoer-grootverpakking/, /merken/felix/]
 faq:
   - q: Waar vind ik kattenvoer in de aanbieding?
     a: "Op deze pagina staan de aanbiedingen van Plein.nl en bol.com van vandaag, met de korting ten opzichte van de doorgestreepte prijs. Ik werk de lijst elke dag bij."

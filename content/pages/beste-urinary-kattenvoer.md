@@ -1,6 +1,6 @@
 ---
 title: Urinary kattenvoer
-slug: /urinary-kattenvoer/
+slug: /beste-urinary-kattenvoer/
 template: landing
 primary_keyword: urinary kattenvoer
 breadcrumb: Urinary kattenvoer
@@ -12,7 +12,7 @@ image_alt: "Twee katten drinken water naast een bak urinary kattenvoer"
 updated: 2026-11-28
 published: 2026-11-18
 sources: [icatcare_flutd, buckley2011, summers2020, wsava]
-related: [/beste-natvoer-kat/, /kattenvoer-gesteriliseerde-kat/, /beste-kattenvoer-volgens-dierenarts/, /kattenvoer-nieren/]
+related: [/beste-natvoer-kat/, /beste-kattenvoer-gesteriliseerde-kat/, /beste-kattenvoer-volgens-dierenarts/, /beste-kattenvoer-nierproblemen/]
 faq:
   - q: Welk kattenvoer is goed bij blaasgruis?
     a: "Dat hangt af van het soort gruis. Struviet kan met speciaal dieetvoer oplossen, calciumoxalaat niet. Je dierenarts stelt vast wat het is en kiest het voer. Daarnaast helpt alles wat je kat meer laat drinken, zoals natvoer."

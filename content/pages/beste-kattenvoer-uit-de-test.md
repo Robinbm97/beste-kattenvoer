@@ -1,6 +1,6 @@
 ---
 title: Kattenvoer test
-slug: /kattenvoer-test/
+slug: /beste-kattenvoer-uit-de-test/
 template: landing
 primary_keyword: beste kattenvoer consumentenbond
 secondary_keywords: [beste kattenvoer test aankoop, best getest kattenvoer, beste kattenvoer test, beste koop kattenvoer, kattenvoer beste uit de test, nat kattenvoer beste uit de test, droog kattenvoer beste getest]
@@ -14,7 +14,7 @@ image_alt: "Verschillende soorten kattenvoer naast elkaar voor een test"
 updated: 2026-11-28
 published: 2026-11-28
 sources: [consumentenbond, test_aankoop, plantinga, fediaf]
-related: [/beste-kattenvoer/, /hoe-wij-scoren/, /supermarkt-kattenvoer/, /goedkoop-kattenvoer/]
+related: [/beste-kattenvoer/, /hoe-wij-scoren/, /beste-kattenvoer-supermarkt/, /beste-goedkope-kattenvoer/]
 faq:
   - q: Wat is volgens de Consumentenbond het beste kattenvoer?
     a: "De Consumentenbond zet de precieze uitslag achter een betaalmuur. Wat ze openbaar zeggen: goed voer bevat veel vocht en eiwit, en weinig koolhydraten, groente en kruiden. In eerdere tests scoorde goedkoop supermarktvoer vaak net zo goed als duur voer."
@@ -34,7 +34,7 @@ keuze: |
 
 **De Consumentenbond kijkt vooral naar de samenstelling.** Hun expert noemt goed voer: veel vocht, veel eiwit en zo weinig mogelijk koolhydraten zoals zetmeel. Dat sluit aan bij onderzoek naar wat wilde katten eten: vooral eiwit en vet.
 
-Een opvallende uitkomst uit eerdere tests: **goedkoop supermarktvoer deed niet onder voor duur voer.** Een paté van de Plus kreeg bijvoorbeeld een 8,5. Daarom staat er in mijn top ook supermarktvoer. Zie [supermarkt kattenvoer](/supermarkt-kattenvoer/).
+Een opvallende uitkomst uit eerdere tests: **goedkoop supermarktvoer deed niet onder voor duur voer.** Een paté van de Plus kreeg bijvoorbeeld een 8,5. Daarom staat er in mijn top ook supermarktvoer. Zie [supermarkt kattenvoer](/beste-kattenvoer-supermarkt/).
 
 ## Test Aankoop: de Belgische kattenvoertest
 

@@ -1,6 +1,6 @@
 ---
 title: Senior kattenvoer
-slug: /senior-kattenvoer/
+slug: /beste-kattenvoer-oudere-katten/
 template: landing
 primary_keyword: senior kattenvoer
 breadcrumb: Senior kattenvoer
@@ -13,7 +13,7 @@ featured: iams
 updated: 2026-11-28
 published: 2026-11-18
 sources: [fediaf, fediaf_mineralen, summers2020, wsava]
-related: [/beste-kattenvoer/, /kennisbank/natvoer-of-droogvoer/, /kattenvoer-gevoelige-maag/]
+related: [/beste-kattenvoer/, /kennisbank/natvoer-of-droogvoer/, /beste-kattenvoer-gevoelige-maag/]
 faq:
   - q: Vanaf welke leeftijd geef je senior kattenvoer?
     a: "Veel merken noemen 7 jaar of ouder. Er is geen harde grens: een fitte kat van negen kan prima volwassen voer blijven eten. Let op gewicht, energie en eetlust."
@@ -51,4 +51,4 @@ Kijk bij goedkope seniorbrokken goed naar het eiwit. Onder de 32% vind ik het te
 
 - **Weeg hem elke maand.** Afvallen is vaak het eerste teken dat er iets is.
 - **Drinkt hij ineens meer?** Laat het bloed nakijken.
-- **Nierproblemen?** Kijk bij [kattenvoer voor de nieren](/kattenvoer-nieren/).
+- **Nierproblemen?** Kijk bij [kattenvoer voor de nieren](/beste-kattenvoer-nierproblemen/).

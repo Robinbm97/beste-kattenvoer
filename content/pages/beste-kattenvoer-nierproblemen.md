@@ -1,6 +1,6 @@
 ---
 title: Kattenvoer bij nierproblemen
-slug: /kattenvoer-nieren/
+slug: /beste-kattenvoer-nierproblemen/
 template: landing
 primary_keyword: kattenvoer nieren
 breadcrumb: Nierproblemen
@@ -12,7 +12,7 @@ image_alt: "Oudere kat met nierproblemen bij een bak renal kattenvoer"
 updated: 2026-11-28
 published: 2026-11-18
 sources: [iris, iris_dieet, summers2020, wsava]
-related: [/senior-kattenvoer/, /urinary-kattenvoer/, /beste-kattenvoer-volgens-dierenarts/, /beste-natvoer-kat/]
+related: [/beste-kattenvoer-oudere-katten/, /beste-urinary-kattenvoer/, /beste-kattenvoer-volgens-dierenarts/, /beste-natvoer-kat/]
 faq:
   - q: Welk kattenvoer is goed voor de nieren?
     a: "Bij een kat met vastgestelde nierziekte adviseert de dierenarts meestal een nierdieet met minder fosfor en aangepast eiwit. Voor een gezonde kat is speciaal niervoer niet nodig."

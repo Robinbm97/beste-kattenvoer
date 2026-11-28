@@ -1,6 +1,6 @@
 ---
 title: Kattenvoer gevoelige maag
-slug: /kattenvoer-gevoelige-maag/
+slug: /beste-kattenvoer-gevoelige-maag/
 template: landing
 primary_keyword: kattenvoer gevoelige darmen
 breadcrumb: Gevoelige maag
@@ -13,7 +13,7 @@ featured: pro-plan
 updated: 2026-11-28
 published: 2026-11-18
 sources: [fediaf, wsava]
-related: [/graanvrij-kattenvoer/, /kennisbank/kat-overzetten-op-ander-voer/, /beste-kattenvoer/]
+related: [/beste-graanvrij-kattenvoer/, /kennisbank/kat-overzetten-op-ander-voer/, /beste-kattenvoer/]
 faq:
   - q: Wanneer moet ik met braken naar de dierenarts?
     a: "Bij herhaald braken op één dag, bloed, sloomheid, niet eten of afvallen ga je direct. Af en toe een haarbal uitbraken is bij veel katten normaal."

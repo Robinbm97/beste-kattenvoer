@@ -1,6 +1,6 @@
 ---
 title: Kattensnoepjes
-slug: /kattensnoepjes/
+slug: /beste-kattensnoepjes/
 template: landing
 primary_keyword: kattensnoepjes
 breadcrumb: Kattensnoepjes
@@ -12,7 +12,7 @@ image_alt: "Kat likt zijn poot na kattensnoepjes"
 updated: 2026-11-28
 published: 2026-11-18
 sources: [fediaf]
-related: [/kattenvoer-gesteriliseerde-kat/, /kennisbank/hoeveel-kattenvoer-per-dag/, /beste-kattenvoer/]
+related: [/beste-kattenvoer-gesteriliseerde-kat/, /kennisbank/hoeveel-kattenvoer-per-dag/, /beste-kattenvoer/]
 faq:
   - q: Hoeveel kattensnoepjes mag een kat per dag?
     a: "Als vuistregel geldt: snacks maximaal 10 procent van wat je kat per dag eet. Haal dat van het gewone voer af."
@@ -30,7 +30,7 @@ keuze: |
 
 [[mini form=snack zoek=churu|puree|lick|cream|creamy sort=prijs n=3]]
 
-Mijn tip: smeer een pil in een likbare snack. De meeste katten merken er niks van. Meer bij [vloeibaar kattenvoer](/vloeibaar-kattenvoer/).
+Mijn tip: smeer een pil in een likbare snack. De meeste katten merken er niks van. Meer bij [vloeibaar kattenvoer](/beste-vloeibaar-kattenvoer/).
 
 ## Waar let je op bij snoepjes?
 

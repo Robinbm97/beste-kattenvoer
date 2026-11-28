@@ -1,6 +1,6 @@
 ---
 title: Kattenvoer per ras
-slug: /kattenvoer-per-ras/
+slug: /beste-kattenvoer-per-ras/
 template: landing
 primary_keyword: beste kattenvoer per ras
 secondary_keywords: [beste kattenvoer maine coon, beste kattenvoer britse korthaar, beste kattenvoer ragdoll, beste kattenvoer raskat]
@@ -14,7 +14,7 @@ image_alt: "Grijze Britse Korthaar kat naast een voerbak"
 updated: 2026-11-28
 published: 2026-11-28
 sources: [wsava, fediaf, fediaf_energie]
-related: [/kittenvoer/, /beste-droogvoer-katten/, /merken/royal-canin/, /kennisbank/hoeveel-kattenvoer-per-dag/]
+related: [/beste-kittenvoer/, /beste-droogvoer-katten/, /merken/royal-canin/, /kennisbank/hoeveel-kattenvoer-per-dag/]
 faq:
   - q: Heeft een raskat speciaal voer nodig?
     a: "Nee. Elk compleet kattenvoer is geschikt voor elk ras. Rasvoer past vooral de vorm van de brok en de energie aan. Dat kan handig zijn, maar het is geen must."
@@ -38,7 +38,7 @@ Rasvoer is er bijna alleen van Royal Canin, en dat scoort in mijn vergelijking m
 
 ## Maine Coon
 
-Een Maine Coon weegt als volwassen kater vaak 7 tot 9 kilo en groeit lang door. Geef tot zijn tweede jaar gerust [kittenvoer](/kittenvoer/). Let op zijn gewicht: een grote kat is niet altijd een dikke kat, maar zwaarder is wel zwaarder voor de gewrichten.
+Een Maine Coon weegt als volwassen kater vaak 7 tot 9 kilo en groeit lang door. Geef tot zijn tweede jaar gerust [kittenvoer](/beste-kittenvoer/). Let op zijn gewicht: een grote kat is niet altijd een dikke kat, maar zwaarder is wel zwaarder voor de gewrichten.
 
 ## Britse Korthaar
 

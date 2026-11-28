@@ -1,6 +1,6 @@
 ---
 title: Kattenvoer in blik
-slug: /kattenvoer-in-blik/
+slug: /beste-kattenvoer-in-blik/
 template: landing
 primary_keyword: kattenvoer blik
 breadcrumb: Kattenvoer in blik
@@ -12,7 +12,7 @@ image_alt: "Kom met kattenvoer uit blik op een keukenvloer"
 updated: 2026-11-28
 published: 2026-11-18
 sources: [plein_feed, bol_api]
-related: [/beste-natvoer-kat/, /goedkoop-kattenvoer/, /kattenvoer-aanbieding/, /kennisbank/kosten-kattenvoer-per-maand/]
+related: [/beste-natvoer-kat/, /beste-goedkope-kattenvoer/, /beste-kattenvoer-aanbiedingen/, /kennisbank/kosten-kattenvoer-per-maand/]
 faq:
   - q: Is kattenvoer in blik goedkoper dan zakjes?
     a: "In mijn vergelijking kost natvoer in blik gemiddeld {{blik_kg}} per kilo, en natvoer in zakjes {{zak_kg}}. Blik is dus {{blik_verschil}} {{blik_goedkoper}}. Grote blikken zijn per kilo meestal het voordeligst."

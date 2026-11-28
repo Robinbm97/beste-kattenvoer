@@ -18,8 +18,8 @@ author:
 nav:
   - { label: Vergelijken, url: /kattenvoer-vergelijken/ }
   - { label: Beste kattenvoer, url: /beste-kattenvoer/ }
-  - { label: Veel eiwit, url: /veel-eiwit-kattenvoer/ }
-  - { label: Goedkoop, url: /goedkoop-kattenvoer/ }
+  - { label: Veel eiwit, url: /beste-eiwitrijk-kattenvoer/ }
+  - { label: Goedkoop, url: /beste-goedkope-kattenvoer/ }
   - { label: Merken, url: /merken/ }
   - { label: Kennisbank, url: /kennisbank/ }
 footer:
@@ -27,36 +27,36 @@ footer:
     links:
       - { label: Kattenvoer vergelijken, url: /kattenvoer-vergelijken/ }
       - { label: Beste kattenvoer, url: /beste-kattenvoer/ }
-      - { label: Goedkoop kattenvoer, url: /goedkoop-kattenvoer/ }
+      - { label: Goedkoop kattenvoer, url: /beste-goedkope-kattenvoer/ }
       - { label: Beste droogvoer, url: /beste-droogvoer-katten/ }
       - { label: Beste natvoer, url: /beste-natvoer-kat/ }
-      - { label: Kittenvoer, url: /kittenvoer/ }
-      - { label: Senior kattenvoer, url: /senior-kattenvoer/ }
-      - { label: Graanvrij kattenvoer, url: /graanvrij-kattenvoer/ }
-      - { label: Gesteriliseerde kat, url: /kattenvoer-gesteriliseerde-kat/ }
-      - { label: Gevoelige maag, url: /kattenvoer-gevoelige-maag/ }
-      - { label: Kattensnoepjes, url: /kattensnoepjes/ }
-      - { label: Veel eiwit, weinig geld, url: /veel-eiwit-kattenvoer/ }
+      - { label: Kittenvoer, url: /beste-kittenvoer/ }
+      - { label: Senior kattenvoer, url: /beste-kattenvoer-oudere-katten/ }
+      - { label: Graanvrij kattenvoer, url: /beste-graanvrij-kattenvoer/ }
+      - { label: Gesteriliseerde kat, url: /beste-kattenvoer-gesteriliseerde-kat/ }
+      - { label: Gevoelige maag, url: /beste-kattenvoer-gevoelige-maag/ }
+      - { label: Kattensnoepjes, url: /beste-kattensnoepjes/ }
+      - { label: Veel eiwit, weinig geld, url: /beste-eiwitrijk-kattenvoer/ }
       - { label: Alle kattenvoer met score, url: /kattenvoer/ }
       - { label: Hoe ik score, url: /hoe-wij-scoren/ }
   - title: Keuzehulpen
     links:
       - { label: Wat is goed kattenvoer?, url: /wat-is-goed-kattenvoer/ }
-      - { label: Kattenvoer aanbieding, url: /kattenvoer-aanbieding/ }
-      - { label: Grootverpakking, url: /kattenvoer-grootverpakking/ }
-      - { label: Kattenvoer in blik, url: /kattenvoer-in-blik/ }
-      - { label: Premium kattenvoer, url: /premium-kattenvoer/ }
-      - { label: Supermarkt kattenvoer, url: /supermarkt-kattenvoer/ }
-      - { label: Hypoallergeen, url: /hypoallergeen-kattenvoer/ }
-      - { label: Urinary en blaasgruis, url: /urinary-kattenvoer/ }
-      - { label: Nierproblemen, url: /kattenvoer-nieren/ }
-      - { label: Indoor kattenvoer, url: /indoor-kattenvoer/ }
-      - { label: Biologisch, url: /biologisch-kattenvoer/ }
-      - { label: Vloeibaar kattenvoer, url: /vloeibaar-kattenvoer/ }
+      - { label: Kattenvoer aanbieding, url: /beste-kattenvoer-aanbiedingen/ }
+      - { label: Grootverpakking, url: /beste-kattenvoer-grootverpakking/ }
+      - { label: Kattenvoer in blik, url: /beste-kattenvoer-in-blik/ }
+      - { label: Premium kattenvoer, url: /beste-premium-kattenvoer/ }
+      - { label: Supermarkt kattenvoer, url: /beste-kattenvoer-supermarkt/ }
+      - { label: Hypoallergeen, url: /beste-hypoallergeen-kattenvoer/ }
+      - { label: Urinary en blaasgruis, url: /beste-urinary-kattenvoer/ }
+      - { label: Nierproblemen, url: /beste-kattenvoer-nierproblemen/ }
+      - { label: Indoor kattenvoer, url: /beste-indoor-kattenvoer/ }
+      - { label: Biologisch, url: /beste-biologisch-kattenvoer/ }
+      - { label: Vloeibaar kattenvoer, url: /beste-vloeibaar-kattenvoer/ }
       - { label: Volgens de dierenarts, url: /beste-kattenvoer-volgens-dierenarts/ }
-      - { label: Uit de test, url: /kattenvoer-test/ }
-      - { label: Gebitsproblemen, url: /kattenvoer-gebitsproblemen/ }
-      - { label: Kattenvoer per ras, url: /kattenvoer-per-ras/ }
+      - { label: Uit de test, url: /beste-kattenvoer-uit-de-test/ }
+      - { label: Gebitsproblemen, url: /beste-kattenvoer-gebitsproblemen/ }
+      - { label: Kattenvoer per ras, url: /beste-kattenvoer-per-ras/ }
   - title: Merken
     links:
       - { label: Edgard & Cooper, url: /merken/edgard-en-cooper/ }

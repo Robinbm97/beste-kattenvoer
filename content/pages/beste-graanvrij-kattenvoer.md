@@ -1,6 +1,6 @@
 ---
 title: Graanvrij kattenvoer
-slug: /graanvrij-kattenvoer/
+slug: /beste-graanvrij-kattenvoer/
 template: landing
 primary_keyword: graanvrij kattenvoer
 breadcrumb: Graanvrij kattenvoer
@@ -13,7 +13,7 @@ featured: wellness-core
 updated: 2026-11-28
 published: 2026-11-18
 sources: [fediaf, wsava]
-related: [/kattenvoer-gevoelige-maag/, /kennisbank/kattenvoer-etiket-lezen/, /beste-kattenvoer/]
+related: [/beste-kattenvoer-gevoelige-maag/, /kennisbank/kattenvoer-etiket-lezen/, /beste-kattenvoer/]
 faq:
   - q: Is graanvrij kattenvoer gezonder?
     a: "Niet automatisch. Katten hebben geen granen nodig, maar in compleet voer zijn kleine hoeveelheden voor de meeste katten geen probleem. Graanvrij voer bevat vaak aardappel, erwten of andere vervangers."
@@ -47,4 +47,4 @@ Natvoer heeft bijna altijd weinig koolhydraten. Op natvoer zegt "graanvrij" dus 
 
 ## Heeft je kat graanvrij nodig?
 
-**Meestal niet.** Een allergie voor graan is zeldzaam bij katten. Vaker reageert een kat op kip of vis. Denk je aan een allergie? Kijk bij [hypoallergeen kattenvoer](/hypoallergeen-kattenvoer/).
+**Meestal niet.** Een allergie voor graan is zeldzaam bij katten. Vaker reageert een kat op kip of vis. Denk je aan een allergie? Kijk bij [hypoallergeen kattenvoer](/beste-hypoallergeen-kattenvoer/).

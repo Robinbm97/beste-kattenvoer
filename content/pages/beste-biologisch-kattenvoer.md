@@ -1,6 +1,6 @@
 ---
 title: Biologisch kattenvoer
-slug: /biologisch-kattenvoer/
+slug: /beste-biologisch-kattenvoer/
 template: landing
 primary_keyword: biologisch kattenvoer
 breadcrumb: Biologisch kattenvoer
@@ -12,7 +12,7 @@ image_alt: "Rode kat bij een bak biologisch kattenvoer"
 updated: 2026-11-28
 published: 2026-11-18
 sources: [fediaf]
-related: [/merken/yarrah/, /merken/lilys-kitchen/, /graanvrij-kattenvoer/, /premium-kattenvoer/]
+related: [/merken/yarrah/, /merken/lilys-kitchen/, /beste-graanvrij-kattenvoer/, /beste-premium-kattenvoer/]
 faq:
   - q: Is biologisch kattenvoer gezonder?
     a: "Niet automatisch. Het biologische keurmerk gaat over teelt en dierenwelzijn: geen kunstmest, geen chemische bestrijdingsmiddelen en meer ruimte voor de dieren. Hoeveel eiwit erin zit, staat daar los van."

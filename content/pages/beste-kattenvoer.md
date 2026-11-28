@@ -13,7 +13,7 @@ featured: smolke
 updated: 2026-11-28
 published: 2026-11-18
 sources: [fediaf, claims, wsava]
-related: [/goedkoop-kattenvoer/, /kattenvoer-vergelijken/, /kennisbank/kattenvoer-etiket-lezen/, /merken/]
+related: [/beste-goedkope-kattenvoer/, /kattenvoer-vergelijken/, /kennisbank/kattenvoer-etiket-lezen/, /merken/]
 faq:
   - q: Welk kattenvoer raden dierenartsen aan?
     a: "Dierenartsen kijken vooral of voer compleet is, past bij de levensfase en gemaakt wordt door een fabrikant met voedingskennis. Een vast merk dat voor elke kat het beste is, bestaat niet."

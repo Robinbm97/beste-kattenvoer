@@ -1,6 +1,6 @@
 ---
 title: Hypoallergeen kattenvoer
-slug: /hypoallergeen-kattenvoer/
+slug: /beste-hypoallergeen-kattenvoer/
 template: landing
 primary_keyword: hypoallergeen kattenvoer
 breadcrumb: Hypoallergeen kattenvoer
@@ -12,7 +12,7 @@ image_alt: "Grijze kat met een gevoelige huid bij een bak hypoallergeen kattenvo
 updated: 2026-11-28
 published: 2026-11-18
 sources: [wsava, fediaf]
-related: [/kattenvoer-gevoelige-maag/, /graanvrij-kattenvoer/, /beste-kattenvoer-volgens-dierenarts/, /kennisbank/kat-overzetten-op-ander-voer/]
+related: [/beste-kattenvoer-gevoelige-maag/, /beste-graanvrij-kattenvoer/, /beste-kattenvoer-volgens-dierenarts/, /kennisbank/kat-overzetten-op-ander-voer/]
 faq:
   - q: Wat is hypoallergeen kattenvoer?
     a: "Voer dat de kans op een allergische reactie kleiner moet maken, meestal door één eiwitbron die je kat nog niet kent, of door gehydrolyseerd eiwit dat in heel kleine stukjes is geknipt. Het woord zelf is niet wettelijk beschermd."

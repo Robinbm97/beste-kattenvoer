@@ -1,6 +1,6 @@
 ---
 title: Premium kattenvoer
-slug: /premium-kattenvoer/
+slug: /beste-premium-kattenvoer/
 template: landing
 primary_keyword: premium kattenvoer
 breadcrumb: Premium kattenvoer
@@ -12,7 +12,7 @@ image_alt: "Twee katten bij een bak premium kattenvoer"
 updated: 2026-11-28
 published: 2026-11-18
 sources: [fediaf, plein_feed, bol_api]
-related: [/veel-eiwit-kattenvoer/, /beste-kattenvoer/, /merken/orijen/, /kattenvoer-vergelijken/]
+related: [/beste-eiwitrijk-kattenvoer/, /beste-kattenvoer/, /merken/orijen/, /kattenvoer-vergelijken/]
 faq:
   - q: Wat is premium kattenvoer?
     a: "Een marketingterm zonder vaste regels. Meestal bedoelt een merk er voer mee met meer vlees, een korter etiket en een hogere prijs. Of dat klopt, zie je aan het eiwit in droge stof en de samenstelling."

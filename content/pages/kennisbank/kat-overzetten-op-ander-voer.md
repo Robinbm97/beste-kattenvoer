@@ -13,7 +13,7 @@ image_alt: "Kat eet uit een bak tijdens het overzetten op ander voer"
 updated: 2026-11-21
 published: 2026-11-18
 sources: [wsava]
-related: [/kattenvoer-gevoelige-maag/, /kittenvoer/, /beste-kattenvoer/]
+related: [/beste-kattenvoer-gevoelige-maag/, /beste-kittenvoer/, /beste-kattenvoer/]
 faq:
   - q: Wat als mijn kat het nieuwe voer weigert?
     a: "Ga een stap terug in het schema en bouw langzamer op. Verwarm natvoer een beetje. Laat een kat nooit langer dan een dag niet eten; dat kan gevaarlijk zijn."
@@ -47,7 +47,7 @@ Heeft je kat een gevoelige maag, neem dan twee weken in plaats van tien dagen.
 
 ## Wanneer stop je met je kat overzetten op ander voer?
 
-Krijgt je kat diarree, gaat hij braken of eet hij een dag niet, ga dan terug naar het oude voer en bel bij aanhoudende klachten de dierenarts. Soms past een voer gewoon niet. Lees verder bij [kattenvoer voor een gevoelige maag](/kattenvoer-gevoelige-maag/).
+Krijgt je kat diarree, gaat hij braken of eet hij een dag niet, ga dan terug naar het oude voer en bel bij aanhoudende klachten de dierenarts. Soms past een voer gewoon niet. Lees verder bij [kattenvoer voor een gevoelige maag](/beste-kattenvoer-gevoelige-maag/).
 
 ## Waarom zo langzaam?
 
@@ -70,7 +70,7 @@ Daarnaast zijn katten gewoontedieren. Geur, vorm en structuur van het voer doen 
 
 Heeft je kat snel last van zijn maag, neem dan twee weken in plaats van één. Begin met tien procent nieuw voer en verhoog pas als de ontlasting drie dagen goed is. Gaat het mis, ga dan een stap terug en blijf daar een paar dagen.
 
-Wissel ook niet te veel tegelijk. Als je van merk wisselt, kies dan bij voorkeur dezelfde soort (droog voor droog) en een vergelijkbare eiwitbron. Van kip naar kip is makkelijker dan van kip naar vis. Bij aanhoudende klachten loont het om naar [kattenvoer voor een gevoelige maag](/kattenvoer-gevoelige-maag/) of [hypoallergeen kattenvoer](/hypoallergeen-kattenvoer/) te kijken, en natuurlijk om met je dierenarts te praten.
+Wissel ook niet te veel tegelijk. Als je van merk wisselt, kies dan bij voorkeur dezelfde soort (droog voor droog) en een vergelijkbare eiwitbron. Van kip naar kip is makkelijker dan van kip naar vis. Bij aanhoudende klachten loont het om naar [kattenvoer voor een gevoelige maag](/beste-kattenvoer-gevoelige-maag/) of [hypoallergeen kattenvoer](/beste-hypoallergeen-kattenvoer/) te kijken, en natuurlijk om met je dierenarts te praten.
 
 > Wat ik vaak hoor: "Mijn kat lust het nieuwe voer niet." Meestal is het dan te snel gegaan. Geef het tijd, en geef niet na één dag toe met het oude voer.
 
