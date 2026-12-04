@@ -492,8 +492,8 @@ function fillAuto(b) {
   lines.push(`> ${eiw >= 5 ? `Bij ${b.name} zie ik wat ik graag zie: het eiwit zit boven het gemiddelde.` : eiw <= -5 ? `Bij ${b.name} zou ik verder kijken dan de verpakking. Het eiwit zit onder het midden, en dat is voor een kat het belangrijkste getal.` : `${b.name} is geen merk waar ik enthousiast of boos over word. Kies hier per product, niet op de merknaam.`}`, '');
   lines.push(`## Wat kost het per dag?`, '');
   for (const f of forms) { const s = st[f]; lines.push(`Voor een kat van 4 kilo die alleen ${b.name} ${vn(f)} eet, betaal je gemiddeld ${eur(s.ppd)} per dag (${eur0(s.ppd * 30.4)} per maand). Het midden van de markt ligt op ${eur(SC[f].ppd)} per dag.${s.p100 ? ` Per 100 gram eiwit betaal je gemiddeld ${eur(s.p100)}, tegen ${eur(SC[f].p100)} gemiddeld.` : ''}`, ''); }
-  lines.push(`## Het beste volgens mijn score`, '');
-  lines.push(`De hoogste score binnen ${b.name} haalt [${best.short}](${purl(best)}) met een ${score(best.score.total)}: ${pct1(best.nut.pDM)} eiwit in droge stof en ${eur(best.ppd)} per dag.${cheap && cheap !== best ? ` Wil je het voordeliger, kijk dan naar [${cheap.short}](${purl(cheap)}): ${eur(cheap.ppd)} per dag met een ${score(cheap.score.total)}.` : ''} Hoe ik score, lees je bij [hoe ik kattenvoer beoordeel](/hoe-wij-scoren/).`, '');
+  if (best) lines.push(`## Het beste volgens mijn score`, '');
+  if (best) lines.push(`De hoogste score binnen ${b.name} haalt [${best.short}](${purl(best)}) met een ${score(best.score.total)}: ${pct1(best.nut.pDM)} eiwit in droge stof en ${eur(best.ppd)} per dag.${cheap && cheap !== best ? ` Wil je het voordeliger, kijk dan naar [${cheap.short}](${purl(cheap)}): ${eur(cheap.ppd)} per dag met een ${score(cheap.score.total)}.` : ''} Hoe ik score, lees je bij [hoe ik kattenvoer beoordeel](/hoe-wij-scoren/).`, '');
   if (dieet > 0.4) lines.push(`Veel van het ${b.name}-assortiment is dieetvoer voor katten met een aandoening. Mijn score kijkt naar eiwit, koolhydraten, etiket en prijs. Of dieetvoer werkt bij jouw kat, bepaal je samen met je dierenarts, niet met mijn score.`, '');
   lines.push(`## Hoe ik heb gerekend`, '');
   lines.push(`Ik wil eerlijk zijn over wat deze pagina wel en niet is. Ik heb niet alle ${xs.length} producten van ${b.name} zelf aan mijn katten gegeven. Wat ik wel heb gedaan: van elk product met een etiket de analytische bestanddelen omgerekend naar droge stof, de koolhydraten uitgerekend, de samenstelling gelezen waar die beschikbaar was en de prijs omgerekend naar wat het je per dag kost. Het cijfer bovenaan is het gemiddelde van die productscores, geen gevoel. Of jouw kat het lust, weet je pas als je het probeert.`, '');
@@ -502,7 +502,7 @@ function fillAuto(b) {
   b.body = lines.join('\n');
   b.faq = [
     { q: `Is ${b.name} kattenvoer goed?`, a: `${b.verdict} Ik baseer dat op ${sc.length} etiketten: eiwit in droge stof, koolhydraten, de samenstelling en de prijs per 100 gram eiwit.` },
-    { q: `Wat kost ${b.name} kattenvoer per maand?`, a: `Gemiddeld ${ppdAll ? eur0(ppdAll * 30.4) : 'een onbekend bedrag'} per maand voor een kat van 4 kilo die alleen dit merk eet. De prijzen komen uit de feeds van Plein.nl en bol.com en worden dagelijks bijgewerkt.` },
+    { q: `Wat kost ${b.name} kattenvoer per maand?`, a: `Gemiddeld ${ppdAll ? eur0(ppdAll * 30.4) : 'een onbekend bedrag'} per maand voor een kat van 4 kilo die alleen dit merk eet. De prijzen komen uit de feed van bol.com en worden dagelijks bijgewerkt.` },
   ];
   return b;
 }
@@ -701,7 +701,6 @@ ${site.google_verification ? `<meta name="google-site-verification" content="${s
 <link rel="preload" href="/fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/work-sans.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preconnect" href="https://images.unsplash.com">
-<link rel="preconnect" href="https://prod.cdn.plein.nl">
 <style>${css}</style>
 <script type="application/ld+json">${schemaFor(p, bc)}</script>
 </head>
@@ -730,7 +729,7 @@ ${/data-widget=/.test(main) ? `<script src="/assets/app.js?v=${buildHash}" defer
 const heroImg = (k, alt, cls = 'hero-photo') => `<figure class="${cls}"><img src="${imgUrl(k, 1100, 1100)}" srcset="${imgUrl(k, 600, 600)} 600w, ${imgUrl(k, 1100, 1100)} 1100w" sizes="(max-width: 860px) 100vw, 46vw" alt="${esc(alt)}" width="1100" height="1100" fetchpriority="high"></figure>`;
 const byline = (p) => `<p class="byline">Door <a href="${site.author.url}">Robin</a> · bijgewerkt ${nlDate(p.updated || CHECKED)}</p>`;
 const faqHtml = (p) => p.faq && p.faq.length ? `<section class="faq"><h2>Vragen van andere kattenbaasjes</h2>${p.faq.map((f) => `<details><summary>${esc(f.q)}</summary><p>${esc(subst(f.a))}</p></details>`).join('')}</section>` : '';
-const sourcesHtml = (p) => { const ks = [...new Set(['plein_feed', 'bol_api', ...(p.sources || [])])].filter((k) => extSources[k]); return ks.length ? `<section class="sources"><h2>Waar ik dit vandaan heb</h2><ul>${ks.map((k) => `<li><a href="${extSources[k].url}"${extSources[k].url.startsWith('http') ? ' rel="noopener" target="_blank"' : ''}>${esc(extSources[k].title.replace('{datum}', nlDate(CHECKED)))}</a></li>`).join('')}</ul></section>` : ''; };
+const sourcesHtml = (p) => { const ks = [...new Set(['bol_api', ...(p.sources || [])])].filter((k) => extSources[k]); return ks.length ? `<section class="sources"><h2>Waar ik dit vandaan heb</h2><ul>${ks.map((k) => `<li><a href="${extSources[k].url}"${extSources[k].url.startsWith('http') ? ' rel="noopener" target="_blank"' : ''}>${esc(extSources[k].title.replace('{datum}', nlDate(CHECKED)))}</a></li>`).join('')}</ul></section>` : ''; };
 const related = (p) => p.related && p.related.length ? `<section class="related"><h2>Lees ook</h2><ul>${p.related.map((u) => { const r = pages.find((x) => x.slug === u); return r ? `<li><a href="${u}">${esc(r.breadcrumb || r.h1 || r.title)}</a></li>` : ''; }).join('')}</ul></section>` : '';
 
 function pageHead(p, opts = {}) {

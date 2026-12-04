@@ -11,7 +11,7 @@ image: tabbies
 image_alt: "Twee katten bij een bak premium kattenvoer"
 updated: 2026-11-28
 published: 2026-11-18
-sources: [fediaf, plein_feed, bol_api]
+sources: [fediaf, bol_api]
 related: [/beste-eiwitrijk-kattenvoer/, /beste-kattenvoer/, /merken/orijen/, /kattenvoer-vergelijken/]
 faq:
   - q: Wat is premium kattenvoer?

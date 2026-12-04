@@ -11,7 +11,7 @@ image: duo
 image_alt: "Twee katten eten kattenvoer uit de supermarkt"
 updated: 2026-11-28
 published: 2026-11-18
-sources: [fediaf_label, claims, plein_feed, bol_api]
+sources: [fediaf_label, claims, bol_api]
 related: [/merken/felix/, /merken/whiskas/, /beste-goedkope-kattenvoer/, /wat-is-goed-kattenvoer/]
 faq:
   - q: Is kattenvoer van de supermarkt slecht?
