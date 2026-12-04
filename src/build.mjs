@@ -108,6 +108,8 @@ function prijsHist(p) {
   const nu = v.price;
   return { dagen: dagen.length, min, max, gem, nu, laagst: max > min && nu <= min, verschil: (nu - gem) / gem };
 }
+const sterren = (r) => '★★★★★'.slice(0, Math.round(r)) + '☆☆☆☆☆'.slice(0, 5 - Math.round(r));
+const ratingRegel = (p) => { const r = Number(p.best && p.best.rating); return r >= 1 ? `<p class="prating" aria-label="Gemiddeld ${String(r).replace('.', ',')} uit 5 bij kopers op bol.com"><span aria-hidden="true">${sterren(r)}</span> ${String(r).replace('.', ',')} bij kopers op bol.com</p>` : ''; };
 const histRegel = (p) => {
   const h = prijsHist(p);
   if (!h || h.max === h.min) return '';
@@ -139,9 +141,9 @@ function card(p, opts = {}) {
 <div class="pcard-img"><img src="${esc(p.image)}" alt="${esc(p.short)}" loading="lazy" width="300" height="300"></div>
 <div class="pcard-body">${opts.pick ? `<p class="pick-tag">${esc(opts.pick)}</p>` : ''}<p class="pcard-brand">${esc(p.brand)} · ${formLabel[p.form]}</p>
 <${T2} class="pcard-name">${name}</${T2}>
-${stats}${warn}${histRegel(p)}
+${stats}${warn}${histRegel(p)}${ratingRegel(p)}
 <p class="pmeta">${eur(v.price)} · ${packLabel(v) || 'verpakking'}${p.ppk ? ` · ${eur(p.ppk)}/kg` : ''}${tags.length ? ` <span class="ptags">${tags.map((t) => `<i>${esc(t)}</i>`).join('')}</span>` : ''}</p>
-${cta(p, v, `Bekijk bij ${v.shop}`, 'btn btn-buy')}</div></article>`;
+${cta(p, v, `Bekijk bij ${v.shop} · ${eur(v.price)}`, 'btn btn-buy')}</div></article>`;
 }
 
 // selectie op basis van filters (shortcode [[lijst ...]])
@@ -638,9 +640,14 @@ function populairNietGekozen(pg, rows) {
     const duurder = p.ppd > een.ppd * 1.05, goedkoper = p.ppd < een.ppd * 0.95, minder = p.nut.pDM < een.nut.pDM - 2, meer = p.nut.pDM > een.nut.pDM + 2;
     const hoger = p.score.total >= een.score.total;
     const slot = hoger ? (goedkoper ? 'Op mijn algemene score doet het niet onder en het is goedkoper. Voor deze lijst weegt alleen meer mee dan die score; hieronder lees je wat.' : 'Op mijn algemene score doet het niet onder. Voor deze lijst weegt alleen meer mee dan die score; hieronder lees je wat.') : duurder && minder ? 'Je betaalt dus meer, en je kat krijgt minder eiwit.' : goedkoper && minder ? 'Het is goedkoper, maar je kat krijgt minder eiwit binnen.' : duurder && meer ? 'Meer eiwit, maar je betaalt er ook flink meer voor.' : goedkoper && !minder ? 'Een prima goedkoper alternatief als je kat mijn keuze niet lust.' : 'Op mijn score verliest het het van mijn keuze.';
-    return `<li><a href="${purl(p)}"><b>${esc(p.short || p.name)}</b></a> <small>(${esc(p.brand)}, ${formLabel[p.form].toLowerCase()})</small><br>Score ${score(p.score.total)}, ${pct(p.nut.pDM)} eiwit, ${eur(p.ppd)} per dag. ${plek === 1 ? 'Mijn nummer 1' : `Mijn beste ${formLabel[p.form].toLowerCase()} in deze lijst (plek ${plek}), <a href="${purl(een)}">${esc(een.short || een.name)}</a>,`} haalt ${score(een.score.total)} met ${pct(een.nut.pDM)} eiwit voor ${eur(een.ppd)} per dag. ${slot}</li>`;
+    return `<li><a href="${purl(p)}"><b>${esc(p.short || p.name)}</b></a> <small>(${esc(p.brand)}, ${formLabel[p.form].toLowerCase()})</small><br>Score ${score(p.score.total)}, ${pct(p.nut.pDM)} eiwit, ${eur(p.ppd)} per dag. ${plek === 1 ? 'Mijn nummer 1' : `Mijn beste ${formLabel[p.form].toLowerCase()} in deze lijst (plek ${plek}), <a href="${purl(een)}">${esc(een.short || een.name)}</a>,`} haalt ${score(een.score.total)} met ${pct(een.nut.pDM)} eiwit voor ${eur(een.ppd)} per dag. ${slot}${Math.abs(p.ppd - een.ppd) * 30.4 >= 2 ? ` Per maand scheelt dat ongeveer ${eur0(Math.abs(p.ppd - een.ppd) * 30.4)}${p.ppd > een.ppd ? ' in het voordeel van mijn keuze' : ' in het voordeel van deze'}.` : ''}</li>`;
   };
   return `<section class="populair"><h2>Wat de meeste baasjes kopen (en waarom het niet in mijn top staat)</h2><p>Dit zijn de best verkochte soorten op bol.com die níet in mijn lijstje staan. Ik snap best waarom ze populair zijn: je kat kent ze, ze liggen overal en je hoeft er niet over na te denken. Ik zet ze naast mijn beste keuze van dezelfde soort, want droogvoer is per dag altijd goedkoper dan natvoer:</p><ul class="populair-lijst">${xs.map(vgl).join('')}</ul><p class="fine">Populariteit: de volgorde van de best verkochte kattenvoer op bol.com, opgehaald op ${nlDate(CHECKED)}. Prijs per dag voor een volwassen kat van 4 kilo die alleen dit voer eet.</p></section>`;
+}
+function stickyCta(rows) {
+  const p = rows && rows[0] && rows[0].p;
+  if (!p || !p.best) return '';
+  return `<div class="sticky-cta" data-sticky hidden><div class="sticky-in"><p><small>Mijn nummer 1</small><b>${esc(p.short || p.name)}</b><span>${p.ppd ? `${eur(p.ppd)} per dag` : eur(p.best.price)}</span></p>${cta(p, p.best, `Bekijk · ${eur(p.best.price)}`, 'btn btn-sm')}<button type="button" class="sticky-x" aria-label="Sluiten" data-sticky-x>×</button></div></div>`;
 }
 function top10Html(pg) {
   const rows = pg._top10;
@@ -649,10 +656,10 @@ function top10Html(pg) {
   const line = (r, i) => { const p = r.p; const bits = []; if (p.score) bits.push(`score ${score(p.score.total)}`); if (p.score && p.nut) bits.push(`${pct(p.nut.pDM)} eiwit`); bits.push(p.ppd ? `${eur(p.ppd)} per dag` : eur(p.best.price)); return `<li><a href="#top-${i + 1}">${esc(p.short || p.name)}</a>${r.label && i > 0 ? ` (${esc(r.label.charAt(0).toLowerCase() + r.label.slice(1))})` : ''}: ${bits.join(', ')}.</li>`; };
   const fine = (grid([rows[0].p]).match(/<p class="fine">[\s\S]*<\/p>$/) || [''])[0];
   const keuze = pg.keuze ? `<div class="keuze"><p class="keuze-kop">Mijn keuze</p>${marked.parse(subst(pg.keuze.replace(/\{\{(top1\w*|top_n)\}\}/g, (_, x) => pg._tv[x] ?? '')))}</div>` : '';
-  return `${keuze}<section class="top10" aria-labelledby="top10-kop"><p class="top10-intro">Dit is mijn top ${rows.length} ${kw}, bijgewerkt op ${nlDate(CHECKED)}. ${ORDER_TXT[rows.mode] || ORDER_TXT.score}</p>
+  return `${keuze}<ul class="trust" aria-label="Waarom je dit lijstje kunt vertrouwen"><li>Van kattenbaasje voor kattenbaasjes</li><li>${vars.aantal} producten vergeleken</li><li>Prijzen van ${nlDate(CHECKED)}</li><li>Geen betaalde plekken</li></ul><section class="top10" aria-labelledby="top10-kop"><p class="top10-intro">Dit is mijn top ${rows.length} ${kw}, bijgewerkt op ${nlDate(CHECKED)}. ${ORDER_TXT[rows.mode] || ORDER_TXT.score}</p>
 <ol class="top10-tekst">${rows.map(line).join('')}</ol>
 <h2 id="top10-kop">Top ${rows.length} ${kw}</h2>
-<div class="pgrid top10-grid">${rows.map((r, i) => `<div class="top10-item" id="top-${i + 1}"><span class="top10-nr" aria-label="Plek ${i + 1}">${i + 1}</span>${card(r.p, { pick: r.label || undefined })}</div>`).join('')}</div>${fine}</section>${populairNietGekozen(pg, rows)}`;
+<div class="pgrid top10-grid">${rows.map((r, i) => `<div class="top10-item" id="top-${i + 1}"><span class="top10-nr" aria-label="Plek ${i + 1}">${i + 1}</span>${card(r.p, { pick: r.label || undefined })}</div>`).join('')}</div>${fine}</section>${populairNietGekozen(pg, rows)}${stickyCta(rows)}`;
 }
 for (const p of pages) {
   if (!p.top10) continue;
