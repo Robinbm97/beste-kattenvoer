@@ -91,6 +91,39 @@ const pct = (n) => String(Math.round(n)).replace('.', ',') + '%';
 const pct1 = (n) => Number(n).toFixed(1).replace('.', ',') + '%';
 const perDay = (p) => p.ppd != null ? eur(p.ppd) : '–';
 const packLabel = (v) => v.grams ? (v.grams >= 1000 ? `${nf(+(v.grams / 1000).toFixed(2))} kg` : `${nf(Math.round(v.grams))} gram`) : '';
+// ---------- prijsgeschiedenis (data/feed/prijshistorie.json) ----------
+const HIST = fs.existsSync(path.join(ROOT, 'data/feed/prijshistorie.json')) ? JSON.parse(fs.readFileSync(path.join(ROOT, 'data/feed/prijshistorie.json'), 'utf8')) : null;
+const dagNr = (d) => Math.round(Date.parse(d + 'T12:00:00Z') / 864e5);
+const HIST_DAGEN = HIST ? dagNr(HIST.bijgewerkt) - dagNr(HIST.start) + 1 : 0;
+// prijs per dag uitgerold (laatste bekende prijs loopt door), alleen als we minstens 14 dagen hebben
+function prijsHist(p) {
+  const v = p.best;
+  if (!HIST || HIST_DAGEN < 14 || !v || !(v.price > 0)) return null;
+  const rij = HIST.ean[String(v.ean || p.ean || '').replace(/^0+/, '')];
+  if (!rij || !rij.length) return null;
+  const dagen = []; let i = 0, cur = null;
+  for (let d = dagNr(HIST.start); d <= dagNr(HIST.bijgewerkt); d++) { while (i < rij.length && dagNr(rij[i][0]) <= d) cur = rij[i++][1]; if (cur != null) dagen.push(cur); }
+  if (dagen.length < 14) return null;
+  const min = Math.min(...dagen), max = Math.max(...dagen), gem = dagen.reduce((a, b) => a + b, 0) / dagen.length;
+  const nu = v.price;
+  return { dagen: dagen.length, min, max, gem, nu, laagst: max > min && nu <= min, verschil: (nu - gem) / gem };
+}
+const histRegel = (p) => {
+  const h = prijsHist(p);
+  if (!h || h.max === h.min) return '';
+  if (h.laagst) return `<p class="phist is-laag">Laagste prijs in ${h.dagen} dagen</p>`;
+  if (h.verschil <= -0.08) return `<p class="phist is-laag">${Math.round(-h.verschil * 100)}% onder de gemiddelde prijs van ${h.dagen} dagen</p>`;
+  if (h.verschil >= 0.08) return `<p class="phist is-hoog">Nu ${Math.round(h.verschil * 100)}% duurder dan gemiddeld (${h.dagen} dagen)</p>`;
+  return '';
+};
+
+const prijsAlinea = (p) => {
+  const h = prijsHist(p);
+  if (!h) return '';
+  const oordeel = h.max === h.min ? 'de prijs is in die tijd niet veranderd, dus haast is niet nodig' : h.laagst ? 'dat is de laagste prijs die ik heb gezien. Als je dit voer toch al koopt, is nu een goed moment om in te slaan' : h.verschil <= -0.05 ? `dat is ${Math.round(-h.verschil * 100)}% onder het gemiddelde, een prima moment` : h.verschil >= 0.05 ? `dat is ${Math.round(h.verschil * 100)}% boven het gemiddelde. Heb je nog voer in huis, dan zou ik even wachten` : 'dat is ongeveer de gemiddelde prijs';
+  return `<h3>Is dit een goede prijs?</h3><p>Ik houd de prijs van dit voer elke dag bij bij ${esc(p.best.shop)}. In de afgelopen ${h.dagen} dagen lag hij tussen ${eur(h.min)} en ${eur(h.max)}, gemiddeld ${eur(h.gem)}. Vandaag kost dezelfde verpakking ${eur(h.nu)}: ${oordeel}.</p>`;
+};
+
 function card(p, opts = {}) {
   const v = p.best;
   const bc = budgetClass(p, T);
@@ -106,7 +139,7 @@ function card(p, opts = {}) {
 <div class="pcard-img"><img src="${esc(p.image)}" alt="${esc(p.short)}" loading="lazy" width="300" height="300"></div>
 <div class="pcard-body">${opts.pick ? `<p class="pick-tag">${esc(opts.pick)}</p>` : ''}<p class="pcard-brand">${esc(p.brand)} · ${formLabel[p.form]}</p>
 <${T2} class="pcard-name">${name}</${T2}>
-${stats}${warn}
+${stats}${warn}${histRegel(p)}
 <p class="pmeta">${eur(v.price)} · ${packLabel(v) || 'verpakking'}${p.ppk ? ` · ${eur(p.ppk)}/kg` : ''}${tags.length ? ` <span class="ptags">${tags.map((t) => `<i>${esc(t)}</i>`).join('')}</span>` : ''}</p>
 ${cta(p, v, `Bekijk bij ${v.shop}`, 'btn btn-buy')}</div></article>`;
 }
@@ -314,7 +347,7 @@ function productPage(pg) {
   const altHtml = alts.length ? `<h2>Beter voor ongeveer hetzelfde geld</h2><p>Deze ${p.form === 'nat' ? 'natvoeders' : 'droogvoeders'} scoren hoger en kosten per dag niet meer dan ${eur(p.ppd * 1.15)}:</p>${grid(alts)}` : '';
   const note = noteFor(p);
   const noteHtml = note ? `<section class="note"><h2>Mijn ervaring met ${esc(p.short)}</h2>${String(note.tekst).trim().split(/\n\s*\n/).map((t) => `<p>${esc(t)}</p>`).join('')}${note.datum ? `<p class="fine">Geschreven op ${nlDate(note.datum)}.</p>` : ''}</section>` : `<p class="fine">Dit is een automatische analyse van het etiket en de prijs. Hoe die werkt, lees je bij <a href="/hoe-wij-scoren/">hoe ik kattenvoer score</a>.</p>`;
-  const body = `<div class="prose">${noteHtml}${facts}${r.sections.map((x) => `<h2>${x.h}</h2>${x.ps.map((t) => `<p>${t}</p>`).join('')}`).join('')}<section class="verdict"><div class="verdict-score"><span class="ring-big">${score(sc.total)}</span><small>onze score</small></div><div><p class="verdict-line">${esc(r.verdict)}</p><div class="procon"><div><p class="procon-h">Pluspunten op het etiket</p><ul>${(r.pros.length ? r.pros : ['Compleet voer']).map((x) => `<li>${esc(x)}</li>`).join('')}</ul></div><div><p class="procon-h">Waar je op moet letten</p><ul>${(r.cons.length ? r.cons : ['Geen grote minpunten op het etiket']).map((x) => `<li>${esc(x)}</li>`).join('')}</ul></div></div></div></section>${bars}<h2>Hoeveel ${esc(p.short)} geef je per dag?</h2><p>Dit zijn startporties als je kat alleen dit voer eet, gerekend met ±${n.kcal100} kcal per 100 gram. Weeg af, en stuur bij als je kat aankomt of afvalt.</p><div class="table-wrap"><table class="ttable"><caption>Portie, eiwit en kosten per dag naar gewicht</caption><thead><tr><th scope="col">Gewicht kat</th><th scope="col">Gram per dag</th><th scope="col">Eiwit per dag</th><th scope="col">Kosten per dag</th></tr></thead><tbody>${r.portions.map((x) => `<tr><th scope="row">${x.kg} kg</th><td>${x.gr} g</td><td>${x.eiwit} g</td><td>${eur(x.ppd)}</td></tr>`).join('')}</tbody></table></div>${tbl}${sam}${buy}${altHtml}${sourcesHtml(pg)}<section class="related"><h2>Lees ook</h2><ul>${brandFor(p) ? `<li><a href="/merken/${brandFor(p).slug}/">Mijn oordeel over ${esc(p.brand)}</a></li>` : ''}<li><a href="/kattenvoer/">Alle kattenvoer met score</a></li><li><a href="/beste-eiwitrijk-kattenvoer/">Veel eiwit voor weinig geld</a></li><li><a href="/kennisbank/kattenvoer-etiket-lezen/">Zo lees je een etiket</a></li></ul></section></div>`;
+  const body = `<div class="prose">${noteHtml}${facts}${r.sections.map((x) => `<h2>${x.h}</h2>${x.ps.map((t) => `<p>${t}</p>`).join('')}`).join('')}<section class="verdict"><div class="verdict-score"><span class="ring-big">${score(sc.total)}</span><small>onze score</small></div><div><p class="verdict-line">${esc(r.verdict)}</p><div class="procon"><div><p class="procon-h">Pluspunten op het etiket</p><ul>${(r.pros.length ? r.pros : ['Compleet voer']).map((x) => `<li>${esc(x)}</li>`).join('')}</ul></div><div><p class="procon-h">Waar je op moet letten</p><ul>${(r.cons.length ? r.cons : ['Geen grote minpunten op het etiket']).map((x) => `<li>${esc(x)}</li>`).join('')}</ul></div></div></div></section>${bars}<h2>Hoeveel ${esc(p.short)} geef je per dag?</h2><p>Dit zijn startporties als je kat alleen dit voer eet, gerekend met ±${n.kcal100} kcal per 100 gram. Weeg af, en stuur bij als je kat aankomt of afvalt.</p><div class="table-wrap"><table class="ttable"><caption>Portie, eiwit en kosten per dag naar gewicht</caption><thead><tr><th scope="col">Gewicht kat</th><th scope="col">Gram per dag</th><th scope="col">Eiwit per dag</th><th scope="col">Kosten per dag</th></tr></thead><tbody>${r.portions.map((x) => `<tr><th scope="row">${x.kg} kg</th><td>${x.gr} g</td><td>${x.eiwit} g</td><td>${eur(x.ppd)}</td></tr>`).join('')}</tbody></table></div>${tbl}${sam}${buy}${prijsAlinea(p)}${altHtml}${sourcesHtml(pg)}<section class="related"><h2>Lees ook</h2><ul>${brandFor(p) ? `<li><a href="/merken/${brandFor(p).slug}/">Mijn oordeel over ${esc(p.brand)}</a></li>` : ''}<li><a href="/kattenvoer/">Alle kattenvoer met score</a></li><li><a href="/beste-eiwitrijk-kattenvoer/">Veel eiwit voor weinig geld</a></li><li><a href="/kennisbank/kattenvoer-etiket-lezen/">Zo lees je een etiket</a></li></ul></section></div>`;
   return `${head}<div class="wrap content">${body}</div>`;
 }
 
@@ -583,6 +616,31 @@ const ORDER_TXT = {
   ranking: 'De volgorde komt uit mijn ranglijst voor deze categorie. Hoe ik die opstel, lees je verderop.',
   ids: 'Ik heb deze tien zelf gekozen, elk voor een eigen situatie.',
 };
+// "Wat de meeste baasjes kopen": populairste voer op bol.com dat niet in de top staat, eerlijk naast mijn nummer 1
+function populairNietGekozen(pg, rows) {
+  if (!rows || ['ids', 'prijs', 'korting'].includes(rows.mode)) return '';
+  const top = rows.map((r) => r.p), een = top[0];
+  if (!een || !een.score || !een.ppd || een.form === 'snack') return '';
+  const vormen = new Set(top.map((p) => p.form));
+  const fase = een.stage;
+  const dieet = top.some((p) => p.flags.includes('dieet'));
+  const namen = new Set(top.map((p) => (p.short || p.name).toLowerCase()));
+  const merken = new Set();
+  const xs = FOOD.filter((p) => HASPAGE(p) && p.bolRank && vormen.has(p.form) && p.stage === fase && !p.flags.includes('aanvullend') && p.flags.includes('dieet') === dieet && !top.includes(p) && !namen.has((p.short || p.name).toLowerCase()))
+    .sort((a, b) => a.bolRank - b.bolRank)
+    .filter((p) => { const k = String(p.brand).toLowerCase().replace(/[^a-z]/g, '').slice(0, 6); return !merken.has(k) && merken.add(k); })
+    .slice(0, 3);
+  if (xs.length < 2) return '';
+  const vgl = (p) => {
+    const een = top.find((x) => x.form === p.form && x.score && x.ppd) || top[0];
+    const plek = top.indexOf(een) + 1;
+    const duurder = p.ppd > een.ppd * 1.05, goedkoper = p.ppd < een.ppd * 0.95, minder = p.nut.pDM < een.nut.pDM - 2, meer = p.nut.pDM > een.nut.pDM + 2;
+    const hoger = p.score.total >= een.score.total;
+    const slot = hoger ? (goedkoper ? 'Op mijn algemene score doet het niet onder en het is goedkoper. Voor deze lijst weegt alleen meer mee dan die score; hieronder lees je wat.' : 'Op mijn algemene score doet het niet onder. Voor deze lijst weegt alleen meer mee dan die score; hieronder lees je wat.') : duurder && minder ? 'Je betaalt dus meer, en je kat krijgt minder eiwit.' : goedkoper && minder ? 'Het is goedkoper, maar je kat krijgt minder eiwit binnen.' : duurder && meer ? 'Meer eiwit, maar je betaalt er ook flink meer voor.' : goedkoper && !minder ? 'Een prima goedkoper alternatief als je kat mijn keuze niet lust.' : 'Op mijn score verliest het het van mijn keuze.';
+    return `<li><a href="${purl(p)}"><b>${esc(p.short || p.name)}</b></a> <small>(${esc(p.brand)}, ${formLabel[p.form].toLowerCase()})</small><br>Score ${score(p.score.total)}, ${pct(p.nut.pDM)} eiwit, ${eur(p.ppd)} per dag. ${plek === 1 ? 'Mijn nummer 1' : `Mijn beste ${formLabel[p.form].toLowerCase()} in deze lijst (plek ${plek}), <a href="${purl(een)}">${esc(een.short || een.name)}</a>,`} haalt ${score(een.score.total)} met ${pct(een.nut.pDM)} eiwit voor ${eur(een.ppd)} per dag. ${slot}</li>`;
+  };
+  return `<section class="populair"><h2>Wat de meeste baasjes kopen (en waarom het niet in mijn top staat)</h2><p>Dit zijn de best verkochte soorten op bol.com die níet in mijn lijstje staan. Ik snap best waarom ze populair zijn: je kat kent ze, ze liggen overal en je hoeft er niet over na te denken. Ik zet ze naast mijn beste keuze van dezelfde soort, want droogvoer is per dag altijd goedkoper dan natvoer:</p><ul class="populair-lijst">${xs.map(vgl).join('')}</ul><p class="fine">Populariteit: de volgorde van de best verkochte kattenvoer op bol.com, opgehaald op ${nlDate(CHECKED)}. Prijs per dag voor een volwassen kat van 4 kilo die alleen dit voer eet.</p></section>`;
+}
 function top10Html(pg) {
   const rows = pg._top10;
   if (!rows) return '';
@@ -593,7 +651,7 @@ function top10Html(pg) {
   return `${keuze}<section class="top10" aria-labelledby="top10-kop"><p class="top10-intro">Dit is mijn top ${rows.length} ${kw}, bijgewerkt op ${nlDate(CHECKED)}. ${ORDER_TXT[rows.mode] || ORDER_TXT.score}</p>
 <ol class="top10-tekst">${rows.map(line).join('')}</ol>
 <h2 id="top10-kop">Top ${rows.length} ${kw}</h2>
-<div class="pgrid top10-grid">${rows.map((r, i) => `<div class="top10-item" id="top-${i + 1}"><span class="top10-nr" aria-label="Plek ${i + 1}">${i + 1}</span>${card(r.p, { pick: r.label || undefined })}</div>`).join('')}</div>${fine}</section>`;
+<div class="pgrid top10-grid">${rows.map((r, i) => `<div class="top10-item" id="top-${i + 1}"><span class="top10-nr" aria-label="Plek ${i + 1}">${i + 1}</span>${card(r.p, { pick: r.label || undefined })}</div>`).join('')}</div>${fine}</section>${populairNietGekozen(pg, rows)}`;
 }
 for (const p of pages) {
   if (!p.top10) continue;
