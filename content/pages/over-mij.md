@@ -5,7 +5,7 @@ template: about
 breadcrumb: Over mij
 h1: Hoi, ik ben Robin, baasje van Mila en Nala
 lead: "Ik maak deze site omdat ik wilde weten welk kattenvoer echt goed is, en wat het écht kost. Geen fabrikant, geen webshop. Gewoon een kattenbaasje."
-seo_title: "Over Robin, de maker van Beste-kattenvoer.nl en kattenbaasje"
+seo_title: "Over Robin, kattenbaasje achter Beste-kattenvoer.nl"
 meta_description: "Wie maakt Beste-kattenvoer.nl? Robin, baasje van Mila en Nala. Hoe ik kattenvoer vergelijk, waar de prijzen vandaan komen en hoe ik eerlijk geld verdien."
 image: duo
 image_alt: "Twee katten eten samen uit een voerbak"

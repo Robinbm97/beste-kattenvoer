@@ -5,8 +5,8 @@ template: landing
 primary_keyword: kattenvoer aanbieding
 breadcrumb: Kattenvoer aanbieding
 h1: 'Beste kattenvoer aanbiedingen'
-seo_title: 'Beste kattenvoer aanbiedingen: top {{top_n}} deals (dagelijks nieuw)'
-meta_description: 'Beste kattenvoer aanbieding? Mijn nummer 1 is {{top1}}: score {{top1_score}} voor {{top1_dag}} per dag. Alleen deals met een goede score in mijn top {{top_n}}.'
+seo_title: 'Kattenvoer aanbieding: top {{top_n}} echte deals van vandaag'
+meta_description: 'Kattenvoer aanbieding van vandaag? Mijn beste deal is {{top1}}: score {{top1_score}} voor {{top1_dag}} per dag. Ik check of de korting echt is.'
 image: samen
 image_alt: "Twee katten bij een bak kattenvoer uit de aanbieding"
 updated: 2026-11-28

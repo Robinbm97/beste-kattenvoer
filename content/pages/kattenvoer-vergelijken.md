@@ -44,7 +44,7 @@ De filters helpen je de juiste groep te vinden, maar kijk daarna altijd even naa
 
 Hoe je een etiket leest, leg ik stap voor stap uit in [kattenvoer etiket lezen](/kennisbank/kattenvoer-etiket-lezen/). En mijn oordeel per merk staat bij [alle merken](/merken/).
 
-## De filters gebruiken
+## Kattenvoer vergelijken met de filters
 
 De vergelijker hierboven heeft een paar filters die je misschien niet meteen ziet. Even kort wat ze doen:
 
@@ -79,7 +79,7 @@ Een paar dingen die je moet weten. De prijs per dag is een schatting voor een vo
 
 De vergelijker werkt ook op je telefoon. De filters zitten daar achter de knop "Filters", zodat je meer ruimte hebt voor de resultaten. Tik de filters aan die je wilt en sluit het menu weer; het aantal resultaten past zich direct aan. Wil je opnieuw beginnen, gebruik dan "Wis filters". Handig in de winkel: zoek op de naam van het voer dat voor je in het schap staat, en je ziet meteen de score en de prijs per dag online.
 
-## Met meer katten in huis
+## Kattenvoer vergelijken met meer katten in huis
 
 Heb je meerdere katten, reken de prijs per dag dan keer het aantal katten. De calculator op de pagina over [kosten kattenvoer per maand](/kennisbank/kosten-kattenvoer-per-maand/) doet dat voor je. Een verschil van tien cent per dag per kat lijkt weinig, maar met drie katten is dat ruim honderd euro per jaar.
 

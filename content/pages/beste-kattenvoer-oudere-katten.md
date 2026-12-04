@@ -6,9 +6,9 @@ zooplus_titel: "Seniorvoer voor katten bij Zooplus"
 zooplus: senior_kattenvoer
 primary_keyword: senior kattenvoer
 breadcrumb: Senior kattenvoer
-h1: 'Beste kattenvoer voor oudere katten'
-seo_title: 'Beste kattenvoer voor oudere katten 2026: top {{top_n}} (+ tips)'
-meta_description: 'Beste kattenvoer voor oudere katten? Mijn nummer 1 is {{top1}}: score {{top1_score}} voor {{top1_dag}} per dag. Bekijk mijn hele top {{top_n}} met eiwit en prijs per dag.'
+h1: 'Beste senior kattenvoer voor oudere katten'
+seo_title: 'Senior kattenvoer 2026: top {{top_n}} voor oudere katten'
+meta_description: 'Senior kattenvoer voor je oudere kat? Mijn nummer 1 is {{top1}}: score {{top1_score}} voor {{top1_dag}} per dag. Bekijk mijn hele top {{top_n}} met tips.'
 image: senior
 image_alt: "Oudere grijze kat rust bij zijn voerbak met senior kattenvoer"
 featured: iams

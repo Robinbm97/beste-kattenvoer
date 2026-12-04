@@ -26,7 +26,7 @@ Dit is de belangrijkste regel van het hele etiket. Staat er **compleet diervoede
 
 > Dit is de fout die ik het vaakst zie. Mensen kopen mooie blikjes met hele stukken vis, denken dat ze hun kat iets heel goeds geven, en geven eigenlijk elke dag een snack. Zonde, want het is ook nog eens duur.
 
-## Stap 2: ‘met kip’ op het kattenvoer etiket
+## Stap 2: wat ‘met kip’ echt betekent
 
 De Europese diervoederindustrie heeft afspraken over hoe je een ingrediënt in de naam mag gebruiken:
 
@@ -41,7 +41,7 @@ Dus “met kip” kan betekenen dat er 4 procent kip in zit. De rest van het vle
 
 [[foto brokken "Brokken in een kom, kattenvoer etiket lezen"]]
 
-## Stap 3: open of gesloten samenstelling op het kattenvoer etiket
+## Stap 3: open of gesloten samenstelling
 
 Bij een **open samenstelling** lees je categorieën: “vlees en dierlijke bijproducten”, “granen”, “plantaardige eiwitextracten”. Bij een **gesloten samenstelling** worden ingrediënten bij naam genoemd: “kip (30%), rijst, zalmolie”. Gesloten is duidelijker. Open is legaal en niet automatisch slechter, maar je weet minder.
 
@@ -52,7 +52,7 @@ Hier staan de percentages ruw eiwit, ruw vet, ruwe celstof, ruwe as en vocht. Tw
 - **Vergelijk nat en droog niet zomaar.** Natvoer bestaat voor zo’n 80 procent uit water, dus de percentages zijn veel lager. Om eerlijk te vergelijken moet je terugrekenen naar droge stof.
 - **Ruwe as is geen as die erin gestopt is.** Het zijn de mineralen.
 
-## Stap 5: de voertabel op het kattenvoer etiket
+## Stap 5: de voertabel
 
 Op de verpakking staat hoeveel gram je kat per dag nodig heeft. Gebruik dat om de echte prijs uit te rekenen. Dat doe ik voor je in de [kattenvoer-vergelijker](/kattenvoer-vergelijken/). Wil je weten wat jouw kat per maand kost, gebruik dan de [kostencalculator](/kennisbank/kosten-kattenvoer-per-maand/).
 

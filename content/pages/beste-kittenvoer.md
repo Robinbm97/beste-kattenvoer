@@ -7,8 +7,8 @@ zooplus: kitten
 primary_keyword: kittenvoer
 breadcrumb: Kittenvoer
 h1: 'Beste kittenvoer'
-seo_title: 'Beste kittenvoer 2026: top {{top_n}} (goedkoper dan je denkt)'
-meta_description: 'Beste kittenvoer? Mijn nummer 1 is {{top1}}: score {{top1_score}} voor {{top1_dag}} per dag. Bekijk mijn hele top {{top_n}} met eiwit en prijs per dag.'
+seo_title: 'Beste kittenvoer 2026: top {{top_n}} voor een gezonde groei'
+meta_description: 'Beste kittenvoer voor een gezonde groei? Mijn nummer 1 is {{top1}}: score {{top1_score}} voor {{top1_dag}} per dag. Bekijk mijn top {{top_n}} met eiwit en prijs.'
 image: kittens
 image_alt: "Twee kittens op een krabpaal wachten op kittenvoer"
 featured: edgard-en-cooper
@@ -45,7 +45,7 @@ keuze: |
 
 Minder dan de bekende merken uit de dierenwinkel, met minstens zoveel eiwit.
 
-## Beste natvoer voor een kitten
+## Beste natvoer voor kittens
 
 [[mini form=nat stage=kitten sort=score n=3]]
 
@@ -81,7 +81,7 @@ Royal Canin Kitten krijg je vaak mee van de fokker. Prima voer, maar je krijgt e
 
 **Groeit je kitten goed?** De eerste maanden komt een gezond kitten zo'n 80 tot 120 gram per week aan. Komt hij minder aan, of krijgt hij een dikke buik? Vraag dan de dierenarts.
 
-## Hoe voed je een kitten goed op?
+## Wat is het beste voer voor kittens om te groeien?
 
 - **Begin met het voer van de fokker of het asiel.** Een verhuizing is al spannend genoeg. Wissel pas na een week of twee.
 - **Combineer nat en droog.** Natvoer geeft vocht, brokjes zijn goed voor tussendoor.

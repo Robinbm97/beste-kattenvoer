@@ -7,7 +7,7 @@ secondary_keywords: [beste kattenvoer test aankoop, best getest kattenvoer, best
 search_intent: commercial
 breadcrumb: Kattenvoer test
 h1: 'Beste kattenvoer uit de test (Consumentenbond en Test Aankoop)'
-seo_title: 'Beste kattenvoer Consumentenbond 2026: test + mijn top {{top_n}}'
+seo_title: 'Beste kattenvoer Consumentenbond: test + mijn top {{top_n}}'
 meta_description: 'Beste kattenvoer volgens Consumentenbond en Test Aankoop? Wat de tests zeggen, en mijn nummer 1 is {{top1}}: score {{top1_score}} voor {{top1_dag}} per dag.'
 image: brokken
 image_alt: "Verschillende soorten kattenvoer naast elkaar voor een test"

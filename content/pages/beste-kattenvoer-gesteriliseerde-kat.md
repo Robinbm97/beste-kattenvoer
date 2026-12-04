@@ -7,7 +7,7 @@ zooplus: kattenvoer_droog/sterilised
 primary_keyword: beste kattenvoer gesteriliseerde kat
 breadcrumb: Gesteriliseerde kat
 h1: 'Beste kattenvoer voor een gesteriliseerde kat'
-seo_title: 'Beste kattenvoer gesteriliseerde kat 2026: top {{top_n}} (+ tips)'
+seo_title: 'Beste kattenvoer gesteriliseerde kat: top {{top_n}} (2026)'
 meta_description: 'Beste kattenvoer gesteriliseerde kat? Mijn nummer 1 is {{top1}}: score {{top1_score}} voor {{top1_dag}} per dag. Plus mijn top {{top_n}} brokken en natvoer na sterilisatie.'
 image: duo
 image_alt: "Twee katten eten kattenvoer voor een gesteriliseerde kat"

@@ -3,9 +3,9 @@ title: Home
 slug: /
 template: home
 primary_keyword: kattenvoer
-h1: Het beste kattenvoer zonder poespas
+h1: Het beste kattenvoer vergeleken, zonder poespas
 lead: "Ik vergelijk kattenvoer op wat het écht kost per dag en wat er écht op het etiket staat. Voor als je het beste wilt voor je kat, ook als je portemonnee wat kleiner is."
-seo_title: "Kattenvoer vergelijken op prijs per dag | Beste-kattenvoer"
+seo_title: "Kattenvoer vergelijken op prijs per dag en etiket"
 meta_description: "Kattenvoer eerlijk vergeleken: prijs per dag, prijs per kilo en een kritische blik op het etiket. Vind goed voer voor je kat, ook als je op de kosten let."
 image: hero
 image_alt: "Rode kat kijkt omhoog naar zijn baasje, wachtend op kattenvoer"
@@ -35,7 +35,7 @@ Waar ben je naar op zoek? Kies hieronder, dan zie je meteen het voer dat past en
 
 [[tegels]]
 
-## Wat kost kattenvoer echt per dag?
+## Wat kost voer voor je kat echt per dag?
 
 Dit zijn de bedragen die ik vandaag in de feed zie. Voordelig is de goedkoopste 10 procent, duur de duurste 10 procent.
 
@@ -45,7 +45,7 @@ Het grootste verschil zit niet tussen merken, maar tussen **nat en droog**. Gemi
 
 [[band samen "Goed voer hoeft niet duur" "Het grootste verschil zit niet in het merk, maar in nat of droog. Met slim combineren geef je je kat het beste en houd je de maand betaalbaar." "/beste-goedkope-kattenvoer/|Bekijk voordelig voer"]]
 
-## Goedkoop kattenvoer dat wel deugt
+## Goedkoop, maar wel goed voor je kat
 
 Je hoeft niet het duurste voer te kopen om goed voor je kat te zorgen. Dit zijn de voordeligste complete brokken per dag, één per merk:
 
@@ -53,7 +53,7 @@ Je hoeft niet het duurste voer te kopen om goed voor je kat te zorgen. Dit zijn 
 
 Wil je meer weten over wat je voor weinig geld kunt kopen? Kijk bij [goedkoop kattenvoer](/beste-goedkope-kattenvoer/). Daar zet ik ook op een rij wanneer goedkoop juist duurkoop is.
 
-## Mijn favoriete kattenvoer per categorie
+## Mijn favorieten per categorie
 
 Mijn oordeel per merk is gebaseerd op het etiket, het assortiment en de prijs per dag. Ik test niet in een lab, en dat zal ik ook nooit doen alsof. Wat ik wel doe: lezen wat er staat, rekenen wat het kost en eerlijk zeggen wat ik ervan vind.
 

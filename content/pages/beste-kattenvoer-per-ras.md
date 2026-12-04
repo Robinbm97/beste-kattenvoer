@@ -7,7 +7,7 @@ secondary_keywords: [beste kattenvoer maine coon, beste kattenvoer britse kortha
 search_intent: commercial
 breadcrumb: Kattenvoer per ras
 h1: 'Beste kattenvoer per ras: Maine Coon, Britse Korthaar en Ragdoll'
-seo_title: 'Beste kattenvoer per ras 2026: top {{top_n}} (Maine Coon & meer)'
+seo_title: 'Beste kattenvoer per ras: Maine Coon, Brits en meer'
 meta_description: 'Beste kattenvoer per ras? Voor een Maine Coon is mijn nummer 1 {{top1}} voor {{top1_dag}} per dag. Plus Britse Korthaar, Ragdoll en meer.'
 image: grijs
 image_alt: "Grijze Britse Korthaar kat naast een voerbak"
@@ -40,11 +40,11 @@ keuze: |
 
 Rasvoer is er bijna alleen van Royal Canin, en dat scoort in mijn vergelijking matig: rond een derde eiwit in de droge stof. Wil je meer eiwit? Dan is gewoon compleet voer met een hogere score net zo geschikt.
 
-## Maine Coon
+## Kattenvoer voor een Maine Coon
 
 Een Maine Coon weegt als volwassen kater vaak 7 tot 9 kilo en groeit lang door. Geef tot zijn tweede jaar gerust [kittenvoer](/beste-kittenvoer/). Let op zijn gewicht: een grote kat is niet altijd een dikke kat, maar zwaarder is wel zwaarder voor de gewrichten.
 
-## Britse Korthaar
+## Kattenvoer voor een Britse Korthaar
 
 **De Britse Korthaar is een bankhanger en wordt snel te zwaar.** Kies voer met niet te veel kcal en weeg af. Hoeveel je geeft, lees je in [hoeveel kattenvoer per dag](/kennisbank/hoeveel-kattenvoer-per-dag/).
 

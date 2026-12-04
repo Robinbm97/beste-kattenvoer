@@ -5,7 +5,7 @@ template: landing
 primary_keyword: premium kattenvoer
 breadcrumb: Premium kattenvoer
 h1: 'Beste premium kattenvoer'
-seo_title: 'Beste premium kattenvoer 2026: top {{top_n}} (wel z''n geld waard)'
+seo_title: 'Beste premium kattenvoer 2026: top {{top_n}} vergeleken'
 meta_description: 'Beste premium kattenvoer? Mijn nummer 1 is {{top1}}: score {{top1_score}} voor {{top1_dag}} per dag. Bekijk mijn hele top {{top_n}} met eiwit en prijs per dag.'
 image: tabbies
 image_alt: "Twee katten bij een bak premium kattenvoer"

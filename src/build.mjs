@@ -31,7 +31,7 @@ for (const p of ALL) { const ds = p.variants.filter((v) => v.price_old && v.pric
   for (const p of ALL) (byBrand[p.brand] ??= []).push(p);
   for (const [name, xs] of Object.entries(byBrand)) {
     const sc = xs.filter((p) => p.score && (p.form === 'droog' || p.form === 'nat'));
-    if (sc.length < 3 || brands.some((b) => has(b, name)) || /^(kattenvoer|natural|veterinary|pets|2x|bf)$/i.test(name)) continue;
+    if (sc.length < 3 || brands.some((b) => has(b, name)) || /^(kattenvoer|natural|veterinary|pets|2x|bf|biologisch|bio|graanvrij)$/i.test(name)) continue;
     const avg = sc.reduce((a, p) => a + p.score.total, 0) / sc.length;
     brands.push({ slug: slug(name), name, match: '^' + name.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '$', auto: true, score: +avg.toFixed(1) });
   }
@@ -508,7 +508,8 @@ function fillAuto(b) {
   if (!b.pros.length) b.pros.push('Compleet voer met bekende etiketgegevens');
   if (!b.cons.length) b.cons.push('Geen grote uitschieters op het etiket');
   const best = sc[0], cheap = [...sc].filter((p) => p.score.total >= 5).sort((a, c) => a.ppd - c.ppd)[0];
-  b.seo_title = `${b.name} kattenvoer: etiketten, eiwit en prijs per dag`.slice(0, 60);
+  // max 55 tekens (huisregel): kies de langste variant die past
+  b.seo_title = [`${b.name} kattenvoer: etiket, eiwit en prijs per dag`, `${b.name} kattenvoer: eiwit en prijs per dag`, `${b.name} kattenvoer: review en prijs per dag`, `${b.name} kattenvoer review`].find((t) => t.length <= 55) || `${b.name} kattenvoer`;
   const md0 = [
     `Is ${b.name} kattenvoer goed? Ik las ${sc.length} etiketten: eiwit in droge stof, granen, koolhydraten en prijs per dag. Met een eerlijke score per product.`,
     `Is ${b.name} kattenvoer goed? Ik las ${sc.length} etiketten: eiwit in droge stof, granen, koolhydraten en prijs per dag. Met score per product.`,

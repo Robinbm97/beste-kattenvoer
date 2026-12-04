@@ -7,7 +7,7 @@ zooplus: kattenvoer_droog/biologisch
 primary_keyword: biologisch kattenvoer
 breadcrumb: Biologisch kattenvoer
 h1: 'Beste biologisch kattenvoer'
-seo_title: 'Beste biologisch kattenvoer 2026: top {{top_n}} (eerlijk oordeel)'
+seo_title: 'Beste biologisch kattenvoer 2026: top {{top_n}} met bioblad'
 meta_description: 'Beste biologisch kattenvoer? Mijn nummer 1 is {{top1}}: score {{top1_score}} voor {{top1_dag}} per dag. Plus mijn top {{top_n}} en wat natuurlijk echt betekent.'
 image: oranje
 image_alt: "Rode kat bij een bak biologisch kattenvoer"
@@ -34,13 +34,13 @@ keuze: |
 
   Hieronder mijn top {{top_n}}. Daarna: biologisch natvoer, biologische brokken en wanneer ik het wel zou kopen.
 ---
-## Beste natvoer met EU-bioblad
+## Beste biologische natvoer met EU-bioblad
 
 [[mini form=nat flag=bio sort=score n=3]]
 
 Biologisch natvoer scoort duidelijk beter dan biologische brokken.
 
-## Beste brokken met EU-bioblad
+## Biologische kattenbrokken met EU-bioblad
 
 [[mini form=droog flag=bio sort=score n=3]]
 
@@ -50,7 +50,7 @@ Biologisch natvoer scoort duidelijk beter dan biologische brokken.
 
 Het vlees komt van dieren met meer ruimte, en er is geteeld zonder kunstmest of chemische bestrijdingsmiddelen. Een prima reden om het te kopen. Je kat merkt er alleen weinig van. Voor hem tellen eiwit, vocht en een compleet voer.
 
-## Bio met weinig geld
+## Biologisch kattenvoer met weinig geld
 
 [[mini flag=bio minscore=4 sort=ppd n=3]]
 
