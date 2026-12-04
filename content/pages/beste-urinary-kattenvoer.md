@@ -48,13 +48,13 @@ Mijn tips voor meer vocht:
 - Zet een drinkfontein neer.
 - Zet water op een paar plekken, niet naast het eten.
 
-## Beste brokken met weinig magnesium
+## Urinary brokken met weinig magnesium
 
 [[mini ranking=urinary_droog n=3]]
 
 Niet elke brok hier heet "urinary", maar ze hebben allemaal weinig magnesium per kcal. Daar gaat het om. Geef er altijd vocht bij.
 
-## Beste dieetvoer bij struviet
+## Urinary dieetvoer bij struviet
 
 **Struviet kan oplossen met dieetvoer. Calciumoxalaat niet.** Welk gruis je kat heeft, ziet alleen de dierenarts.
 
@@ -97,7 +97,7 @@ Let op deze signalen:
 - **Stress.** Een verhuizing of een nieuwe kat in huis.
 - **Voer.** Veel magnesium en fosfor, of voer dat de urine te zuur of juist niet zuur genoeg maakt.
 
-## Wat mag een kat met blaasgruis wel en niet eten?
+## Welk kattenvoer bij blaasgruis, en wat niet?
 
 **Wel:**
 

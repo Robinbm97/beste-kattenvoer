@@ -5,13 +5,13 @@ template: landing
 primary_keyword: kattenvoer supermarkt
 breadcrumb: Supermarkt
 h1: 'Beste kattenvoer uit de supermarkt'
-seo_title: 'Beste kattenvoer uit de supermarkt 2026: top {{top_n}} (verrassend)'
+seo_title: 'Beste kattenvoer uit de supermarkt: top {{top_n}} (2026)'
 meta_description: 'Beste kattenvoer uit de supermarkt? Mijn nummer 1 is {{top1}}: score {{top1_score}} voor {{top1_dag}} per dag. Bekijk mijn hele top {{top_n}} met eiwit en prijs per dag.'
 image: duo
 image_alt: "Twee katten eten kattenvoer uit de supermarkt"
 updated: 2026-11-28
 published: 2026-11-18
-sources: [fediaf_label, claims, plein_feed, bol_api]
+sources: [fediaf_label, claims, bol_api]
 related: [/merken/felix/, /merken/whiskas/, /beste-goedkope-kattenvoer/, /wat-is-goed-kattenvoer/]
 faq:
   - q: Is kattenvoer van de supermarkt slecht?

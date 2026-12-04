@@ -1,7 +1,8 @@
-// Haalt kattenvoer en kattensnacks op uit de Plein-feed (Daisycon) en, als er
+// Haalt kattenvoer en kattensnacks op (Plein is sinds december 2026 uitgeschakeld) en, als er
 // bol-gegevens zijn, uit de bol Marketing Catalog API. Schrijft compacte JSON
 // naar data/feed/. Draait dagelijks in GitHub Actions (zie .github/workflows/feeds.yml).
 import { writeFileSync, mkdirSync, readFileSync, existsSync } from 'node:fs';
+import { laad, voegToe, bewaar } from './prijshistorie.mjs';
 
 const OUT = new URL('../data/feed/', import.meta.url);
 mkdirSync(OUT, { recursive: true });
@@ -161,12 +162,10 @@ async function specs(api, eans) {
 }
 
 const now = new Date().toISOString();
-try {
-  const p = await plein();
-  writeFileSync(new URL('plein-kat.json', OUT), JSON.stringify({ fetched: now, count: p.length, products: p }));
-  console.log('Plein:', p.length, 'kattenproducten');
-} catch (e) { console.error('Plein mislukt (vorige versie blijft staan):', e.message); }
+// Plein wordt sinds december 2026 niet meer gebruikt: alleen bol.com (en straks Zooplus via Awin).
 try {
   const b = await bol();
   if (b) { writeFileSync(new URL('bol-kat.json', OUT), JSON.stringify({ fetched: now, count: b.length, products: b })); console.log('bol:', b.length, 'kattenproducten'); }
+  // prijsgeschiedenis bijhouden (alleen wijzigingen), voor 'Is dit een goede prijs?' en 'laagste prijs in … dagen'
+  if (b) { const h = voegToe(laad(), now.slice(0, 10), b); bewaar(h); console.log('prijshistorie:', Object.keys(h.ean).length, 'EANs sinds', h.start); }
 } catch (e) { console.error('bol mislukt:', e.message); }

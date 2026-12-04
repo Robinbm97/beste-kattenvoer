@@ -5,7 +5,7 @@ template: landing
 primary_keyword: hypoallergeen kattenvoer
 breadcrumb: Hypoallergeen kattenvoer
 h1: 'Beste hypoallergeen kattenvoer'
-seo_title: 'Beste hypoallergeen kattenvoer 2026: top {{top_n}} (één eiwitbron)'
+seo_title: 'Hypoallergeen kattenvoer 2026: top {{top_n}} met 1 eiwitbron'
 meta_description: 'Beste hypoallergeen kattenvoer? Mijn nummer 1 is {{top1}}: score {{top1_score}} voor {{top1_dag}} per dag. Bekijk mijn hele top {{top_n}} met eiwit en prijs per dag.'
 image: grijs
 image_alt: "Grijze kat met een gevoelige huid bij een bak hypoallergeen kattenvoer"
@@ -34,7 +34,7 @@ keuze: |
 
 **"Hypoallergeen" mag iedereen op de zak zetten.** Wat wel werkt: voer met zo min mogelijk verschillende dieren erin. Dan weet je waar je kat op reageert.
 
-## Beste voer met één eiwitbron
+## Hypoallergene kattenvoeding met één eiwitbron
 
 [[mini ranking=hypo n=4]]
 

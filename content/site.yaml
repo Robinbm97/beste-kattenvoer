@@ -5,7 +5,7 @@ language: nl-NL
 data_checked: 2026-11-18
 google_tag: ""
 google_verification: ""
-# Daisycon: media-ID van deze site (wordt in de Plein-links gezet). Nu nog Dierenartsprijzenvergelijker.nl, tot beste-kattenvoer.nl is goedgekeurd.
+# Daisycon: niet meer in gebruik sinds december 2026 (Plein is eruit). Laten staan voor oude links.
 daisycon:
   media_id: "443549"
 # Awin: publisher-ID en programma-ID van Zooplus NL-BE (goedgekeurd dec 2026)

@@ -4,9 +4,9 @@ slug: /beste-kattenvoer-nierproblemen/
 template: landing
 primary_keyword: kattenvoer nieren
 breadcrumb: Nierproblemen
-h1: 'Beste kattenvoer bij nierproblemen'
-seo_title: 'Beste kattenvoer bij nierproblemen 2026: top {{top_n}} (op fosfor)'
-meta_description: "Beste kattenvoer bij nierproblemen? Mijn nummer 1 is {{top1}}: de minste fosfor. Plus mijn top {{top_n}} nierdiëten. Kies altijd met je dierenarts."
+h1: 'Beste kattenvoer voor nieren en nierproblemen'
+seo_title: 'Kattenvoer voor nieren: top {{top_n}} bij nierproblemen'
+meta_description: 'Kattenvoer voor nieren of een nierdieet nodig? Mijn nummer 1 bij nierproblemen is {{top1}}: de minste fosfor. Plus mijn top {{top_n}} renal voer.'
 image: senior
 image_alt: "Oudere kat met nierproblemen bij een bak renal kattenvoer"
 updated: 2026-11-28
@@ -38,13 +38,13 @@ keuze: |
 
 Let op: nierdiëten scoren laag in mijn gewone score, omdat er weinig eiwit in zit. Hier is dat juist de bedoeling.
 
-## Beste natte dieet
+## Beste natvoer voor de nieren (nierdieet)
 
 [[mini dieet=alleen form=nat zoek=renal|nierdieet|\bnier\b|kidney sort=ppd n=3]]
 
 Natvoer geeft extra vocht. Zieke nieren houden slecht water vast, dus dat is extra belangrijk.
 
-## Beste dieet als brok
+## Beste nierdieet als brok
 
 [[mini dieet=alleen form=droog zoek=renal|nierdieet|\bnier\b|kidney sort=ppd n=3]]
 

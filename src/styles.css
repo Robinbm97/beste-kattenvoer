@@ -438,3 +438,4 @@ p{margin:0 0 1em}
 .mini li span{color:var(--ink-2);font-size:.92em;white-space:nowrap}
 
 .zoo{margin:28px 0;padding:18px 20px;border-radius:18px;background:var(--mint-soft,#EAF8F2);border:1px solid rgba(0,0,0,.06)}.zoo-t{font-weight:800;margin:0 0 10px}.zoo-a{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 8px}.zoo .fine{margin:0}
+.phist{font-size:.85rem;font-weight:700;margin:6px 0 0}.phist.is-laag{color:#1E7A55}.phist.is-hoog{color:#A4412A}.populair{margin:36px 0;padding:22px;border-radius:18px;background:#FFF7E8}.populair-lijst{padding-left:20px}.populair-lijst li{margin:0 0 12px}

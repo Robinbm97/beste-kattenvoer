@@ -43,7 +43,7 @@ Het grootste verschil zit niet in het merk, maar in nat of droog. Een kat die al
 
 Meer tips en voordelige keuzes staan bij [goedkoop kattenvoer](/beste-goedkope-kattenvoer/).
 
-## Zo rekent de calculator de kosten van kattenvoer per maand
+## Zo rekent de calculator
 
 Ik neem de prijs per kilo van elk compleet voer en reken met de hoeveelheid die een volwassen kat van 4 kilo gemiddeld per dag eet: 52 gram droogvoer of 240 gram natvoer. Voor een zwaardere of lichtere kat schaal ik dat mee met de energiebehoefte. Het blijft een schatting; de voertabel op de verpakking gaat altijd voor.
 
@@ -75,17 +75,17 @@ Besparen is prima, maar er zijn een paar dingen waar ik het niet zou doen:
 
 > Het goedkoopste voer is niet altijd de beste deal. Kijk naar de prijs per 100 gram eiwit: soms betaal je voor een paar cent per dag meer een heel ander voer.
 
-## Kosten kattenvoer per maand vergeleken met andere kosten
+## Vergeleken met andere kosten van je kat
 
 Voer is meestal de grootste vaste kostenpost, maar niet de enige. Kattenbakkorrels, vaccinaties, ontwormen en vlooienmiddel komen er elk jaar bij. En dan zijn er de onverwachte rekeningen bij de dierenarts. Juist daarom is het fijn als je het voer goed op orde hebt: een gezonde kat op een goed gewicht kost je op de lange termijn minder.
 
 Wil je per voer zien wat het per maand kost, kijk dan bij elke productanalyse: daar staat de prijs per dag en per maand voor katten van 3 tot 6 kilo. Of gebruik de [vergelijker](/kattenvoer-vergelijken/) en sorteer op prijs per dag.
 
-## Kosten kattenvoer per maand bijhouden
+## Zo houd je het bij
 
 Wil je echt weten wat je kat kost, schrijf dan een maand lang op wat je koopt en hoe lang het meegaat. Veel mensen schrikken van de snoepjes en de losse zakjes die ze tussendoor halen. Een vast lijstje met één droogvoer en één natvoer, gekocht in grote verpakkingen, maakt het voorspelbaar. En voorspelbaar is meestal ook goedkoper.
 
-## Kosten kattenvoer per maand bij een kitten
+## Wat een kitten kost aan voer
 
 Een kitten eet per kilo veel meer dan een volwassen kat, en kittenvoer is vaak iets duurder. Toch valt het in euro's mee, omdat een kitten nog klein is. Reken in het eerste jaar op ongeveer hetzelfde bedrag als voor een volwassen kat, met een piek rond een maand of vijf als je kitten het hardst groeit. Na sterilisatie daalt de behoefte weer. Kittenvoer met een goede score vind je bij [kittenvoer](/beste-kittenvoer/).
 

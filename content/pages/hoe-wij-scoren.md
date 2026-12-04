@@ -16,7 +16,7 @@ sources: [fediaf, fediaf_label, nrc_energie, fediaf_energie, wsava]
 related: [/beste-eiwitrijk-kattenvoer/, /kattenvoer/, /kennisbank/kattenvoer-etiket-lezen/]
 faq:
   - q: Waar komen de etiketgegevens vandaan?
-    a: "Uit de productinformatie die bol.com per artikel deelt, de analytische bestanddelen van het etiket. Is hetzelfde product ook bij Plein te koop, dan koppel ik het via de EAN-code."
+    a: "Uit de productinformatie die bol.com per artikel deelt, de analytische bestanddelen van het etiket."
   - q: Waarom heeft niet elk voer een score?
     a: "Zonder analytische bestanddelen kan ik niet eerlijk rekenen. Die producten staan wel in de vergelijker, maar zonder score."
 ---

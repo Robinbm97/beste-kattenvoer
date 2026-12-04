@@ -7,7 +7,7 @@ zooplus: kattenvoer_droog/graanvrij
 primary_keyword: graanvrij kattenvoer
 breadcrumb: Graanvrij kattenvoer
 h1: 'Beste graanvrij kattenvoer'
-seo_title: 'Beste graanvrij kattenvoer 2026: top {{top_n}} (let hierop)'
+seo_title: 'Beste graanvrij kattenvoer 2026: top {{top_n}} zonder granen'
 meta_description: 'Beste graanvrij kattenvoer? Mijn nummer 1 is {{top1}}: score {{top1_score}} voor {{top1_dag}} per dag. Bekijk mijn hele top {{top_n}} met eiwit en prijs per dag.'
 image: grijs
 image_alt: "Kat eet graanvrij kattenvoer uit een metalen voerbak"
@@ -37,11 +37,11 @@ keuze: |
 
 **Graanvrij betekent niet weinig koolhydraten.** Veel graanvrije brokken gebruiken aardappel, erwten of tapioca. Daarom zet ik alleen voer in mijn lijst met hooguit 25% koolhydraten in de droge stof.
 
-## Beste brokken zonder graan
+## Beste kattenbrokken zonder granen
 
 [[mini form=droog flag=graanvrij sort=score n=3]]
 
-## Beste natvoer zonder graan
+## Beste natvoer zonder granen
 
 [[mini form=nat flag=graanvrij sort=score n=3]]
 

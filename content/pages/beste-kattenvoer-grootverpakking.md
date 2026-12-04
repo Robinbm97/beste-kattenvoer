@@ -5,13 +5,13 @@ template: landing
 primary_keyword: kattenvoer grootverpakking
 breadcrumb: Grootverpakking
 h1: 'Beste kattenvoer in grootverpakking'
-seo_title: 'Beste kattenvoer in grootverpakking 2026: top {{top_n}} zakken'
-meta_description: 'Beste kattenvoer in grootverpakking? Mijn nummer 1 is {{top1}}: score {{top1_score}} voor {{top1_dag}} per dag. Bekijk mijn top {{top_n}} grote zakken.'
+seo_title: 'Kattenvoer grootverpakking 2026: top {{top_n}} grote zakken'
+meta_description: 'Kattenvoer in grootverpakking kopen? Mijn nummer 1 is {{top1}}: score {{top1_score}} voor {{top1_dag}} per dag. Zo bespaar je echt met een grote zak.'
 image: brokken
 image_alt: "Grote zak kattenvoer in grootverpakking met brokken in een schep"
 updated: 2026-11-28
 published: 2026-11-18
-sources: [plein_feed, bol_api]
+sources: [bol_api]
 related: [/beste-goedkope-kattenvoer/, /beste-droogvoer-katten/, /beste-kattenvoer-aanbiedingen/, /merken/iams/]
 faq:
   - q: Is een grote zak kattenvoer goedkoper?
@@ -28,11 +28,11 @@ keuze: |
 
   Hieronder mijn top {{top_n}}. Daarna: hoeveel je bespaart, de beste grote zakken en wanneer groot kopen niet slim is.
 ---
-## Hoeveel bespaar je?
+## Hoeveel bespaar je met kattenvoer in grootverpakking?
 
 **Een zak vanaf 7 kilo is per kilo gemiddeld {{groot_besparing}} goedkoper dan een kleine zak van hetzelfde voer.** Over een jaar scheelt dat tientallen euro's.
 
-## Beste grote zakken met weinig geld
+## Goedkoopste kattenvoer in een grote zak
 
 [[mini form=droog stage=adult mingram=7000 minscore=5.5 sort=ppd n=3]]
 
@@ -40,7 +40,7 @@ keuze: |
 
 [[mini form=droog stage=adult mingram=7000 sort=eiwit n=3]]
 
-## Wanneer is groot kopen níet slim?
+## Wanneer is een grootverpakking níet slim?
 
 **Bij één kat doe je met 10 kilo zo'n vijf maanden.** Open brokken worden oud: het vet wordt ranzig en de geur gaat eraf.
 
