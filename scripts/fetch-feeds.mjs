@@ -161,11 +161,7 @@ async function specs(api, eans) {
 }
 
 const now = new Date().toISOString();
-try {
-  const p = await plein();
-  writeFileSync(new URL('plein-kat.json', OUT), JSON.stringify({ fetched: now, count: p.length, products: p }));
-  console.log('Plein:', p.length, 'kattenproducten');
-} catch (e) { console.error('Plein mislukt (vorige versie blijft staan):', e.message); }
+// Plein wordt sinds december 2026 niet meer gebruikt: alleen bol.com (en straks Zooplus via Awin).
 try {
   const b = await bol();
   if (b) { writeFileSync(new URL('bol-kat.json', OUT), JSON.stringify({ fetched: now, count: b.length, products: b })); console.log('bol:', b.length, 'kattenproducten'); }

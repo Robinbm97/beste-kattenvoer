@@ -67,7 +67,7 @@ En dan het sorteren. Ik zou beginnen met **hoogste score** of **goedkoopste eiwi
 
 ## Waar de gegevens vandaan komen
 
-Alle prijzen komen uit de productfeeds van Plein.nl en bol.com en worden elke dag bijgewerkt. De etiketgegevens haal ik uit de productinformatie van bol.com. Van {{etiket_aantal}} soorten voer ken ik de analytische bestanddelen; die hebben een score. Van de rest zie je wel de prijs, maar geen score.
+Alle prijzen komen uit de productfeed van bol.com en worden elke dag bijgewerkt. De etiketgegevens haal ik uit de productinformatie van bol.com. Van {{etiket_aantal}} soorten voer ken ik de analytische bestanddelen; die hebben een score. Van de rest zie je wel de prijs, maar geen score.
 
 > Mis je een voer, of zie je een fout in een etiket? Laat het me weten via de contactpagina. Ik pas het graag aan.
 

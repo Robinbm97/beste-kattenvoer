@@ -11,7 +11,7 @@ image: brokken
 image_alt: "Grote zak kattenvoer in grootverpakking met brokken in een schep"
 updated: 2026-11-28
 published: 2026-11-18
-sources: [plein_feed, bol_api]
+sources: [bol_api]
 related: [/beste-goedkope-kattenvoer/, /beste-droogvoer-katten/, /beste-kattenvoer-aanbiedingen/, /merken/iams/]
 faq:
   - q: Is een grote zak kattenvoer goedkoper?
