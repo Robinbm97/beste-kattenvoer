@@ -5,7 +5,7 @@ template: landing
 primary_keyword: indoor kattenvoer
 breadcrumb: Indoor kattenvoer
 h1: 'Beste indoor kattenvoer'
-seo_title: 'Beste indoor kattenvoer 2026: top {{top_n}} (nodig of niet?)'
+seo_title: 'Beste indoor kattenvoer 2026: top {{top_n}} voor binnenkatten'
 meta_description: 'Beste indoor kattenvoer? Mijn nummer 1 is {{top1}}: score {{top1_score}} voor {{top1_dag}} per dag. Bekijk mijn hele top {{top_n}} met eiwit en prijs per dag.'
 image: senior
 image_alt: "Binnenkat op de bank naast een bak indoor kattenvoer"
@@ -32,11 +32,11 @@ keuze: |
 
   Hieronder mijn top {{top_n}}. Daarna: goedkoop indoorvoer, indoorbrokken met veel eiwit en wat een binnenkat echt nodig heeft.
 ---
-## Wat is er anders aan voer voor binnen?
+## Wat is er anders aan indoor kattenvoer?
 
 **Iets minder energie en meer vezels.** Een binnenkat beweegt minder en wordt sneller dik. De vezels helpen tegen haarballen.
 
-## Beste keuze met weinig geld
+## Goedkoop indoor kattenvoer dat deugt
 
 [[mini flag=binnenkat minscore=5 sort=ppd n=3]]
 

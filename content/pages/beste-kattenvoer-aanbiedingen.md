@@ -5,17 +5,17 @@ template: landing
 primary_keyword: kattenvoer aanbieding
 breadcrumb: Kattenvoer aanbieding
 h1: 'Beste kattenvoer aanbiedingen'
-seo_title: 'Beste kattenvoer aanbiedingen: top {{top_n}} deals (dagelijks nieuw)'
-meta_description: 'Beste kattenvoer aanbieding? Mijn nummer 1 is {{top1}}: score {{top1_score}} voor {{top1_dag}} per dag. Alleen deals met een goede score in mijn top {{top_n}}.'
+seo_title: 'Kattenvoer aanbieding: top {{top_n}} echte deals van vandaag'
+meta_description: 'Kattenvoer aanbieding van vandaag? Mijn beste deal is {{top1}}: score {{top1_score}} voor {{top1_dag}} per dag. Ik check of de korting echt is.'
 image: samen
 image_alt: "Twee katten bij een bak kattenvoer uit de aanbieding"
 updated: 2026-11-28
 published: 2026-11-18
-sources: [plein_feed, bol_api]
+sources: [bol_api]
 related: [/beste-goedkope-kattenvoer/, /beste-kattenvoer-grootverpakking/, /merken/felix/]
 faq:
   - q: Waar vind ik kattenvoer in de aanbieding?
-    a: "Op deze pagina staan de aanbiedingen van Plein.nl en bol.com van vandaag, met de korting ten opzichte van de doorgestreepte prijs. Ik werk de lijst elke dag bij."
+    a: "Op deze pagina staan de aanbiedingen van bol.com van vandaag, met de korting ten opzichte van de doorgestreepte prijs. Ik werk de lijst elke dag bij."
   - q: Is kattenvoer in de aanbieding altijd voordelig?
     a: "Nee. Een 'van-voor'-prijs zegt iets over de winkel, niet over het voer. Kijk naar de prijs per dag na korting: soms is ander voer zonder korting nog steeds goedkoper."
   - q: "Is 2+1 gratis kattenvoer altijd voordelig?"

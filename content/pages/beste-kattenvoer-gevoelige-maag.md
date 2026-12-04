@@ -4,11 +4,11 @@ slug: /beste-kattenvoer-gevoelige-maag/
 template: landing
 zooplus_titel: "Voer voor een gevoelige maag bij Zooplus"
 zooplus: kattenvoer_droog/sensitive
-primary_keyword: kattenvoer gevoelige darmen
+primary_keyword: kattenvoer gevoelige maag
 breadcrumb: Gevoelige maag
 h1: 'Beste kattenvoer voor een gevoelige maag'
-seo_title: 'Beste kattenvoer gevoelige maag 2026: top {{top_n}} (rustig voer)'
-meta_description: 'Beste kattenvoer gevoelige maag? Mijn nummer 1 is {{top1}}: score {{top1_score}} voor {{top1_dag}} per dag. Plus mijn top {{top_n}} rustig voer voor gevoelige darmen.'
+seo_title: 'Kattenvoer gevoelige maag: top {{top_n}} licht verteerbaar'
+meta_description: 'Kattenvoer voor een gevoelige maag of gevoelige darmen? Mijn nummer 1 is {{top1}}: licht verteerbaar, {{top1_dag}} per dag. Bekijk mijn top {{top_n}}.'
 image: bak
 image_alt: "Kat zit rustig in een voerbak met kattenvoer voor een gevoelige maag"
 featured: pro-plan
@@ -33,11 +33,11 @@ keuze: |
 
   Hieronder mijn top {{top_n}}. Daarna: brokken, natvoer, dieetvoer van de dierenarts en wanneer het niet aan het voer ligt.
 ---
-## Rustig en simpel voer
+## Licht verteerbaar kattenvoer: rustig en simpel
 
 **Bij een gevoelige maag kies ik voer dat niet te vet is en weinig verschillende ingrediënten heeft.** Te veel vet en te veel ruwe celstof kunnen de darmen van streek maken.
 
-## Beste brokken voor gevoelige darmen
+## Beste brokken voor een gevoelige maag en darmen
 
 [[mini form=droog flag=gevoelig sort=score n=3]]
 
@@ -71,7 +71,7 @@ De meest voorkomende oorzaken:
 - **Stress.** Een verhuizing, een nieuwe kat, of de vakantie.
 - **Een voedselallergie.** Zie [hypoallergeen kattenvoer](/beste-hypoallergeen-kattenvoer/).
 
-## Welk voer geef je een kat met diarree?
+## Welk kattenvoer geef je bij diarree?
 
 **Licht verteerbaar voer, in kleine porties.** Laat je kat niet vasten. Katten hebben het niet goed als ze lang niets eten.
 

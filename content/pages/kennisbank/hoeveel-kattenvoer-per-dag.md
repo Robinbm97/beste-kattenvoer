@@ -6,7 +6,7 @@ primary_keyword: hoeveel kattenvoer per dag
 breadcrumb: Hoeveel voer per dag
 h1: Hoeveel kattenvoer per dag heeft je kat nodig?
 lead: "Te veel voer is duur én slecht voor je kat. Zo bepaal je hoeveel gram nat- of droogvoer je kat per dag nodig heeft."
-seo_title: "Hoeveel kattenvoer per dag? Tabel voor nat en droog voer"
+seo_title: 'Hoeveel kattenvoer per dag? Tabel voor nat en droog'
 meta_description: "Hoeveel kattenvoer per dag heeft een kat nodig? Een duidelijke tabel voor droogvoer en natvoer per gewicht, plus tips om je kat op een gezond gewicht te houden."
 image: duo
 image_alt: "Twee katten eten de juiste hoeveelheid kattenvoer per dag"
@@ -45,11 +45,11 @@ Na sterilisatie of castratie daalt de energiebehoefte. Veel dierenartsen adviser
 
 Kittens hebben per kilo lichaamsgewicht veel meer energie nodig. Volg de voertabel van het kittenvoer, die gaat uit van leeftijd en gewicht. Lees verder bij [kittenvoer](/beste-kittenvoer/).
 
-## Te dik of te dun van het kattenvoer per dag?
+## Te dik of te dun? Zo stuur je bij
 
 Voel aan de ribben: die moet je kunnen voelen onder een dun laagje vet. Van bovenaf zie je een lichte taille. Is je kat te zwaar, verminder dan geleidelijk met ongeveer 10 procent en weeg na een maand opnieuw. Valt je kat af zonder dat je iets veranderd hebt, ga dan naar de dierenarts.
 
-## Wat kost die hoeveelheid kattenvoer per dag?
+## Wat kost die hoeveelheid?
 
 Met deze hoeveelheden reken ik op deze site de prijs per dag uit. Zo zie je dat gemiddeld droogvoer {{droog_mid_dag}} per dag kost en gemiddeld natvoer {{nat_mid_dag}}. Reken het voor jouw kat uit met de [kostencalculator](/kennisbank/kosten-kattenvoer-per-maand/).
 
@@ -90,6 +90,6 @@ Heb je meerdere katten, let dan op wie wat eet. Vaak eet de ene kat zijn eigen b
 
 Een drachtige poes heeft in de laatste weken meer energie nodig, en een poes die kittens zoogt al snel twee tot drie keer zoveel als normaal. Dan mag ze gerust zoveel eten als ze wil, het liefst kittenvoer: dat heeft meer energie en eiwit. Na het spenen bouw je de portie weer langzaam af naar haar normale hoeveelheid. Overleg bij twijfel met je dierenarts.
 
-## Hoeveel kattenvoer per dag als je weg bent
+## Als je een paar dagen weg bent
 
 Ga je een weekend weg, dan is een voerautomaat met een timer handiger dan een grote bak brokken neerzetten. Met een volle bak eet de ene kat alles in één dag op en heeft de andere niets meer. Een automaat geeft op vaste tijden een afgewogen portie. Voor langer dan een dag of twee is een oppas die ook even naar je kat kijkt nog altijd het beste.

@@ -13,7 +13,7 @@ image: kom
 image_alt: "Kom met kattenvoer uit blik op een keukenvloer"
 updated: 2026-11-28
 published: 2026-11-18
-sources: [plein_feed, bol_api]
+sources: [bol_api]
 related: [/beste-natvoer-kat/, /beste-goedkope-kattenvoer/, /beste-kattenvoer-aanbiedingen/, /kennisbank/kosten-kattenvoer-per-maand/]
 faq:
   - q: Is kattenvoer in blik goedkoper dan zakjes?

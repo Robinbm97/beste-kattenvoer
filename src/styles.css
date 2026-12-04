@@ -438,3 +438,8 @@ p{margin:0 0 1em}
 .mini li span{color:var(--ink-2);font-size:.92em;white-space:nowrap}
 
 .zoo{margin:28px 0;padding:18px 20px;border-radius:18px;background:var(--mint-soft,#EAF8F2);border:1px solid rgba(0,0,0,.06)}.zoo-t{font-weight:800;margin:0 0 10px}.zoo-a{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 8px}.zoo .fine{margin:0}
+.phist{font-size:.85rem;font-weight:700;margin:6px 0 0}.phist.is-laag{color:#1E7A55}.phist.is-hoog{color:#A4412A}.populair{margin:36px 0;padding:22px;border-radius:18px;background:#FFF7E8}.populair-lijst{padding-left:20px}.populair-lijst li{margin:0 0 12px}
+.prating{font-size:.85rem;margin:4px 0 0;color:#5B4A1F}.prating span{color:#E0A100;letter-spacing:1px}
+.trust{list-style:none;display:flex;flex-wrap:wrap;gap:8px 16px;padding:0;margin:0 0 18px;font-size:.85rem;font-weight:700}.trust li::before{content:'✓ ';color:#1E7A55}
+.sticky-cta{position:fixed;left:0;right:0;bottom:0;z-index:50;background:#fff;box-shadow:0 -4px 18px rgba(0,0,0,.12);padding:10px 14px}.sticky-cta[hidden]{display:none}.sticky-in{display:flex;align-items:center;gap:10px;max-width:720px;margin:0 auto}.sticky-in p{flex:1;margin:0;display:flex;flex-direction:column;font-size:.8rem;line-height:1.25;min-width:0}.sticky-in b{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:.9rem}.sticky-x{border:0;background:none;font-size:1.4rem;line-height:1;cursor:pointer;padding:4px}
+@media (min-width:900px){.sticky-cta{display:none!important}}

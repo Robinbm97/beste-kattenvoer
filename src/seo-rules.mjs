@@ -62,8 +62,14 @@ export const rules = [
     check: (p) => p.headingSkips.map((s) => ({ detail: s })) },
   { id: 'MED-005', name: 'Meerdere H1’s', severity: 'MEDIUM', types: '*', exceptions: [], description: 'Meer dan één H1 (waarschuwing, geen fout).', fix: 'Houd één primaire H1 aan.', source: 'Interne regel',
     check: (p) => p.h1.length > 1 ? [{ detail: p.h1.length + ' h1’s' }] : [] },
-  { id: 'MED-006', name: 'Title-lengte afwijkend', severity: 'MEDIUM', types: '*', exceptions: ['notfound', 'search', 'product'], description: 'Standaard: de title is 50 tot 60 tekens.', fix: 'Herschrijf de seo_title naar 50–60 tekens, zoekwoord vooraan.', source: 'Redactionele richtlijn',
-    check: (p) => (p.title.length < 50 || p.title.length > 60) ? [{ detail: p.title.length + ' tekens' }] : [] },
+  { id: 'MED-006', name: 'Title-lengte afwijkend', severity: 'MEDIUM', types: '*', exceptions: ['notfound', 'search', 'product'], description: 'Huisregel Robin (dec 2026): de title is maximaal 55 tekens (en minstens 40).', fix: 'Herschrijf de seo_title naar 40–55 tekens, zoekwoord vooraan.', source: 'Huisregel Robin (dec 2026)',
+    check: (p) => (p.title.length < 40 || p.title.length > 55) ? [{ detail: p.title.length + ' tekens' }] : [] },
+  { id: 'MED-011', name: 'Zoekwoord niet in title of H1', severity: 'MEDIUM', types: ['landing', 'article', 'review', 'vergelijker'], exceptions: [], description: 'Huisregel: het primaire zoekwoord staat in de title én in de H1.', fix: 'Zet het zoekwoord in de seo_title en de h1.', source: 'Huisregel Robin (dec 2026)',
+    check: (p) => { const kw = p.meta.primary_keyword; if (!kw || !p.meta.index) return []; const out = []; if (!h2HasKeyword(p.title, kw)) out.push({ detail: `title: “${p.title}”` }); if (!p.h1.some((h) => h2HasKeyword(h, kw))) out.push({ detail: `h1: “${p.h1.join(' | ')}”` }); return out; } },
+  { id: 'MED-012', name: 'Meta description begint niet met het zoekwoord', severity: 'MEDIUM', types: ['landing', 'article', 'review', 'vergelijker'], exceptions: [], description: 'Huisregel: het zoekwoord staat vooraan in de meta description (binnen de eerste 8 woorden).', fix: 'Begin de meta_description met het zoekwoord.', source: 'Huisregel Robin (dec 2026)',
+    check: (p) => { const kw = p.meta.primary_keyword; if (!kw || !p.meta.index) return []; return h2HasKeyword(words(p.description).slice(0, 8).join(' '), kw) ? [] : [{ detail: `“${p.description.slice(0, 70)}…”` }]; } },
+  { id: 'MED-013', name: 'Te weinig H2’s met het zoekwoord', severity: 'MEDIUM', types: ['landing', 'article', 'review', 'vergelijker'], exceptions: [], description: 'Huisregel: een deel van de H2’s (minstens een kwart) bevat (een deel van) het zoekwoord, zodat Google het onderwerp per sectie ziet.', fix: 'Verwerk het zoekwoord of een variant in een paar extra H2’s, natuurlijk geformuleerd.', source: 'Huisregel Robin (dec 2026)',
+    check: (p) => { const kw = p.meta.primary_keyword; const hs = p.proseH2 || []; if (!kw || !p.meta.index || hs.length < 4) return []; const n = hs.filter((h) => h2HasKeyword(h, kw)).length; return n / hs.length < 0.25 ? [{ detail: `${n} van ${hs.length} H2’s bevatten “${kw}”` }] : []; } },
   { id: 'MED-007', name: 'Description-lengte afwijkend', severity: 'MEDIUM', types: '*', exceptions: ['notfound', 'search', 'product'], description: 'Standaard: de meta description is 140 tot 160 tekens.', fix: 'Herschrijf de meta_description naar 140–160 tekens, met het zoekwoord en een reden om te klikken.', source: 'Redactionele richtlijn',
     check: (p) => (p.meta.index && (p.description.length < 140 || p.description.length > 160)) ? [{ detail: p.description.length + ' tekens' }] : [] },
   { id: 'MED-008', name: 'Weinig contextuele interne links', severity: 'MEDIUM', types: ['article', 'review', 'landing', 'vergelijker', 'home'], exceptions: [], description: 'Minder dan 3 interne links in de hoofdtekst (buiten menu en footer).', fix: 'Link naar relevante ondersteunende pagina’s.', source: 'Interne regel',
@@ -116,7 +122,7 @@ const h2HasKeyword = (h, phrase) => {
   const kw = words(phrase).filter((w) => !H2STOP.has(w));
   if (!kw.length) return true;
   const t = words(h);
-  const hit = (k) => t.some((w) => w.startsWith(k.slice(0, Math.max(3, k.length - 3))));
+  const hit = (k) => t.some((w) => w.startsWith(k.slice(0, Math.max(4, k.length - 3)))); // minstens 4 letters: 'nieren' mag niet op 'niet' matchen
   const longest = [...kw].sort((a, b) => b.length - a.length)[0];
   return hit(longest) || kw.filter(hit).length >= Math.ceil(kw.length / 2);
 };

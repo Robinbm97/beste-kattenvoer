@@ -7,7 +7,7 @@ secondary_keywords: [beste kattenvoer voor slechte tanden, beste kattenvoer voor
 search_intent: commercial
 breadcrumb: Gebitsproblemen
 h1: 'Beste kattenvoer voor gebitsproblemen'
-seo_title: 'Beste kattenvoer voor gebitsproblemen 2026: top {{top_n}} dental'
+seo_title: 'Beste kattenvoer voor gebitsproblemen: top {{top_n}}'
 meta_description: 'Beste kattenvoer voor gebitsproblemen? Mijn nummer 1 is {{top1}} voor {{top1_dag}} per dag. Plus mijn top {{top_n}} dental brokken en zacht voer bij slechte tanden.'
 image: senior
 image_alt: "Oudere kat met slechte tanden eet zacht kattenvoer uit een bakje"
@@ -42,7 +42,7 @@ keuze: |
 
 Dental voer is vooral **preventie**: minder tandplak en tandsteen bij een kat met een gezond gebit. Het lost bestaand tandsteen niet op. Dat haalt de dierenarts weg.
 
-## Zacht voer bij slechte tanden
+## Zacht kattenvoer bij gebitsproblemen
 
 Heeft je kat al tanden verloren of moeite met kauwen? Kies dan natvoer in paté of mousse. Dat eet makkelijker dan stukjes in saus.
 
@@ -65,7 +65,7 @@ Ga naar de dierenarts als je dit ziet:
 
 Dat zijn signalen van tandvleesontsteking (parodontitis) of een kapotte tand. Voer lost dat niet op. Daarna kan de dierenarts een dental dieet zoals Hill's t/d adviseren. Zie ook [kattenvoer volgens de dierenarts](/beste-kattenvoer-volgens-dierenarts/).
 
-## Natvoer of brokken voor het gebit?
+## Natvoer of brokken bij gebitsproblemen?
 
 Natvoer plakt iets meer aan de tanden dan brokken. Maar gewone kleine brokken poetsen ook niet. Alleen echte dental brokken maken verschil. Veel baasjes combineren: een handje dental brokken per dag en verder natvoer voor het vocht. Lees meer in [natvoer of droogvoer](/kennisbank/natvoer-of-droogvoer/).
 

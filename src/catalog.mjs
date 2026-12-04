@@ -84,10 +84,9 @@ export function classify(p) {
 }
 
 export function loadCatalog(root) {
-  const plein = read(`${root}/data/feed/plein-kat.json`);
   const bol = read(`${root}/data/feed/bol-kat.json`);
   const specs = read(`${root}/data/feed/bol-specs.json`) || {};
-  const raw = [...((plein && plein.products) || []), ...((bol && bol.products) || []).map((b) => ({ ...b, brand: b.brand || guessBrand(b.title) }))];
+  const raw = [...((bol && bol.products) || []).map((b) => ({ ...b, brand: b.brand || guessBrand(b.title) }))];
   // merknamen gelijktrekken (MAC's / MAC’s / Mac’s, TROVET / Trovet, PURINA®)
   const bkey = (b) => String(b || '').replace(/[®™]/g, '').replace(/[’`´]/g, "'").trim().toLowerCase();
   const BFIX = { purina: 'Purina', trovet: 'Trovet', virbac: 'Virbac', vitalstyle: 'Vitalstyle', carocroc: 'CaroCroc', "mac's": "MAC's", iams: 'IAMS', "hill's": "Hill's", 'hill s': "Hill's" };
@@ -112,7 +111,7 @@ export function loadCatalog(root) {
     items.push(it);
   }
   // groepeer varianten van hetzelfde product (los, 6x, 12x) per winkel en product
-  // groepeer op merk + naam, en voeg groepen samen die een EAN delen (zelfde product bij Plein en bol)
+  // groepeer op merk + naam, en voeg groepen samen die een EAN delen (zelfde product bij meerdere winkels)
   const groups = new Map();
   const byEan = new Map();
   for (const it of items) {
@@ -162,7 +161,7 @@ export function loadCatalog(root) {
   // volledige data: echte samenstelling én alle analytische bestanddelen van het etiket, vocht niet geschat.
   // Alleen dan kan een productpagina de kernvraag 'wat zit erin en wat kost het' echt beantwoorden.
   for (const p of products) p.complete = !!(p.nut && p.nut.sam && !p.nut.moistureEstimated && !p.nut.estimatedRest && p.nut.fiber != null && p.ppd);
-  return { products, fetched: (plein && plein.fetched) || (bol && bol.fetched) || null, rawCount: raw.length };
+  return { products, fetched: (bol && bol.fetched) || null, rawCount: raw.length };
 }
 
 const KNOWN = ['Edgard & Cooper', "Lily's Kitchen", 'Almo Nature', 'Purina ONE', 'Pro Plan', 'Royal Canin', 'Wellness Core', 'Perfect Fit', 'Hill\'s', 'Felix', 'Sheba', 'Whiskas', 'Gourmet', 'IAMS', 'Yarrah', 'Smolke', 'Renske', 'Schesir', 'Prins', 'Voskes', 'Inaba', 'GimCat', 'Acana', 'Orijen', 'Catessy', 'Kitekat', 'Animonda', 'Applaws', 'Brit', 'Dreamies', 'Vitakraft'];

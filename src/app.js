@@ -101,3 +101,13 @@
     if (window.matchMedia('(min-width: 900px)').matches) v.querySelector('.vgl-filters').open = true;
   }
 })();
+
+// Sticky knop voor het nummer 1 op mobiel: pas tonen als je voorbij de top bent, weg te klikken (onthouden per bezoek)
+(function () {
+  var el = document.querySelector('[data-sticky]'); var top = document.querySelector('.top10');
+  if (!el || !top || !('IntersectionObserver' in window)) return;
+  var dicht = false; try { dicht = sessionStorage.getItem('bkv-sticky') === '1'; } catch (e) {}
+  if (dicht) return;
+  new IntersectionObserver(function (es) { es.forEach(function (e) { el.hidden = dicht || e.isIntersecting || e.boundingClientRect.top > 0; }); }).observe(top);
+  el.querySelector('[data-sticky-x]').addEventListener('click', function () { dicht = true; el.hidden = true; try { sessionStorage.setItem('bkv-sticky', '1'); } catch (e) {} });
+})();

@@ -5,9 +5,9 @@ template: article
 primary_keyword: beste kattenvoer lijstjes
 search_intent: navigational
 breadcrumb: Alle beste-lijstjes
-h1: 'Alle beste-lijstjes: het beste kattenvoer per situatie'
+h1: 'Beste kattenvoer lijstjes: alles per situatie'
 lead: "Elke top-lijst op één plek. Kies de situatie van je kat en je ziet direct mijn nummer 1, nagerekend op eiwit en prijs per dag."
-seo_title: 'Beste kattenvoer lijstjes: alle top-lijsten per situatie'
+seo_title: 'Beste kattenvoer lijstjes: alle tops per situatie'
 meta_description: 'Beste kattenvoer lijstjes op één plek: per leeftijd, gezondheid, soort voer en budget. Kies je situatie en zie direct mijn nummer 1 met prijs per dag.'
 image: samen
 image_alt: "Twee katten liggen samen, overzicht van alle beste kattenvoer lijstjes"
@@ -27,7 +27,7 @@ related: [/beste-kattenvoer/, /kattenvoer-vergelijken/, /hoe-wij-scoren/]
 - [Beste kattenvoer uit de test](/beste-kattenvoer-uit-de-test/): wat de Consumentenbond en Test Aankoop zeggen
 - [Beste kattenvoer volgens de dierenarts](/beste-kattenvoer-volgens-dierenarts/): dieetvoer per probleem
 
-## Per leeftijd en type kat
+## Beste kattenvoer per leeftijd en type kat
 
 - [Beste kittenvoer](/beste-kittenvoer/): voor kittens tot 12 maanden
 - [Beste kattenvoer voor oudere katten](/beste-kattenvoer-oudere-katten/): senior kattenvoer vanaf 10 jaar
@@ -45,7 +45,7 @@ related: [/beste-kattenvoer/, /kattenvoer-vergelijken/, /hoe-wij-scoren/]
 
 Twijfel je over de gezondheid van je kat? Ga dan eerst naar de dierenarts. Deze lijsten helpen je daarna kiezen.
 
-## Per soort voer
+## Beste kattenvoer per soort voer
 
 - [Beste graanvrij kattenvoer](/beste-graanvrij-kattenvoer/): zonder granen, met weinig koolhydraten
 - [Beste eiwitrijk kattenvoer](/beste-eiwitrijk-kattenvoer/): het meeste eiwit voor je geld
