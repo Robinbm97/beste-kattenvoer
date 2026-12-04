@@ -2,6 +2,8 @@
 title: Senior kattenvoer
 slug: /beste-kattenvoer-oudere-katten/
 template: landing
+zooplus_titel: "Seniorvoer voor katten bij Zooplus"
+zooplus: senior_kattenvoer
 primary_keyword: senior kattenvoer
 breadcrumb: Senior kattenvoer
 h1: 'Beste kattenvoer voor oudere katten'

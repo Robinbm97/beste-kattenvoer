@@ -2,6 +2,8 @@
 title: Beste droogvoer voor katten
 slug: /beste-droogvoer-katten/
 template: landing
+zooplus_titel: "Alle droogvoer voor katten bij Zooplus"
+zooplus: kattenvoer_droog
 primary_keyword: beste droogvoer voor katten
 synonyms: [kattenbrokken, brokken, droogvoer voor je kat]
 breadcrumb: Beste droogvoer

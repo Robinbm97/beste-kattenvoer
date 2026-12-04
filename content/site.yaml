@@ -8,6 +8,10 @@ google_verification: ""
 # Daisycon: media-ID van deze site (wordt in de Plein-links gezet). Nu nog Dierenartsprijzenvergelijker.nl, tot beste-kattenvoer.nl is goedgekeurd.
 daisycon:
   media_id: "443549"
+# Awin: publisher-ID en programma-ID van Zooplus NL-BE (goedgekeurd dec 2026)
+awin:
+  publisher_id: "3140621"
+  zooplus: "8139"
 bol:
   site_id: "1561042"
 author:

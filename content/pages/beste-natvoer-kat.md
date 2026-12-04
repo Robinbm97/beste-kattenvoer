@@ -2,6 +2,8 @@
 title: Beste natvoer kat
 slug: /beste-natvoer-kat/
 template: landing
+zooplus_titel: "Alle natvoer voor katten bij Zooplus"
+zooplus: kattenvoer_blik
 primary_keyword: beste natvoer kat
 breadcrumb: Beste natvoer
 h1: 'Beste natvoer voor je kat'

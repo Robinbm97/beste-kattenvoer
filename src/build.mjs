@@ -71,6 +71,17 @@ const affUrl = (v, p) => {
 };
 const cta = (p, v = p.best, label, cls = 'btn') => `<a class="${cls}" href="${esc(affUrl(v, p))}" rel="sponsored nofollow noopener" target="_blank" data-out="${esc(p.id)}">${esc(label || `Bekijk bij ${v.shop}`)}</a>`;
 
+// Zooplus via Awin: links naar merk- en categoriepagina's op zooplus.nl (paden staan in brands.yaml en in de frontmatter)
+const AWIN_ID = String(site.awin?.publisher_id || '');
+const ZOOPLUS_MID = String(site.awin?.zooplus || '');
+const zooUrl = (pad, ref) => `https://www.awin1.com/cread.php?awinmid=${ZOOPLUS_MID}&awinaffid=${AWIN_ID}&clickref=bkv&clickref2=${encodeURIComponent(ref)}&ued=${encodeURIComponent('https://www.zooplus.nl/shop/katten/' + pad)}`;
+const zooBox = (links, titel, ref) => {
+  const xs = Object.entries(links || {}).filter(([, pad]) => pad);
+  if (!AWIN_ID || !ZOOPLUS_MID || !xs.length) return '';
+  const label = (k) => ({ droog: 'droogvoer', nat: 'natvoer' }[k] ? `${{ droog: 'Droogvoer', nat: 'Natvoer' }[k]} bij Zooplus` : 'Bekijk bij Zooplus');
+  return `<aside class="zoo"><p class="zoo-t">${esc(titel)}</p><p class="zoo-a">${xs.map(([k, pad]) => `<a class="btn btn-sm" href="${esc(zooUrl(pad, ref))}" rel="sponsored nofollow noopener" target="_blank" data-out="zooplus-${esc(ref)}">${esc(label(k))}</a>`).join('')}</p><p class="fine">Partnerlink: koop je via Zooplus, dan krijg ik een kleine vergoeding. Jij betaalt niets extra.</p></aside>`;
+};
+
 // ---------- productkaart ----------
 const shortOf = (name) => name.split(/\s+[-–|]\s+/).filter((seg, i) => i === 0 || !/kattenvoer|kattenbrok|natvoer|droogvoer|brokjes|brokken|natte voeding|\d|kat\b|multipack|voordeel/i.test(seg)).join(' - ').replace(/\s*-\s*\d.*$/, '').replace(/\s+\d+\s*x\s*\d.*$/i, '').replace(/\s+\d+([.,]\d+)?\s*(kg|gr|gram|g)\b.*$/i, '').trim();
 for (const p of ALL) p.short = shortOf(p.name) || p.name;
@@ -796,7 +807,7 @@ function brandPage(p) {
   const snacks = xs.filter((x) => x.form === 'snack' && x.inStock);
   const scored = xs.filter(HASPAGE).sort((a, c) => c.score.total - a.score.total);
   const comp = xs.filter((x) => x.flags.includes('aanvullend'));
-  return `${pageHead(p)}<div class="wrap content"><div class="prose">${verdict}${facts}${md(p.body, p)}${brandAnalysis(b)}${lists}${scored.length ? `<h2>Alle producten met score</h2><p>Van ${scored.length} producten van ${b.name} ken ik het etiket. Klik door voor de volledige analyse per product.</p>${scoreTable(scored)}` : ''}${comp.length ? `<h2>Let op: aanvullend voer</h2><p>${comp.length} producten van ${b.name} noemen zichzelf aanvullend voer. Dat is lekker als extraatje, maar niet genoeg als hoofdmaaltijd. Kijk op het etiket of er “compleet” of “volledig diervoeder” staat.</p>` : ''}${snacks.length ? `<p>Daarnaast heeft ${b.name} ${snacks.length} snacks in de feed. Die vind je bij <a href="/beste-kattensnoepjes/">kattensnoepjes</a>.</p>` : ''}${faqHtml(p)}${sourcesHtml(p)}<section class="related"><h2>Lees ook</h2><ul><li><a href="/merken/">Alle kattenvoermerken op een rij</a></li><li><a href="/beste-kattenvoer/">Het beste kattenvoer van ${vars.jaar}</a></li><li><a href="/beste-goedkope-kattenvoer/">Goedkoop kattenvoer dat wel deugt</a></li><li><a href="/kennisbank/kattenvoer-etiket-lezen/">Zo lees je een etiket</a></li></ul></section></div></div>`;
+  return `${pageHead(p)}<div class="wrap content"><div class="prose">${verdict}${facts}${md(p.body, p)}${brandAnalysis(b)}${zooBox(b.zooplus, `Het hele assortiment van ${b.name} bij Zooplus`, b.slug)}${lists}${scored.length ? `<h2>Alle producten met score</h2><p>Van ${scored.length} producten van ${b.name} ken ik het etiket. Klik door voor de volledige analyse per product.</p>${scoreTable(scored)}` : ''}${comp.length ? `<h2>Let op: aanvullend voer</h2><p>${comp.length} producten van ${b.name} noemen zichzelf aanvullend voer. Dat is lekker als extraatje, maar niet genoeg als hoofdmaaltijd. Kijk op het etiket of er “compleet” of “volledig diervoeder” staat.</p>` : ''}${snacks.length ? `<p>Daarnaast heeft ${b.name} ${snacks.length} snacks in de feed. Die vind je bij <a href="/beste-kattensnoepjes/">kattensnoepjes</a>.</p>` : ''}${faqHtml(p)}${sourcesHtml(p)}<section class="related"><h2>Lees ook</h2><ul><li><a href="/merken/">Alle kattenvoermerken op een rij</a></li><li><a href="/beste-kattenvoer/">Het beste kattenvoer van ${vars.jaar}</a></li><li><a href="/beste-goedkope-kattenvoer/">Goedkoop kattenvoer dat wel deugt</a></li><li><a href="/kennisbank/kattenvoer-etiket-lezen/">Zo lees je een etiket</a></li></ul></section></div></div>`;
 }
 
 function homePage(p) {
@@ -832,7 +843,7 @@ function vergelijkerPage(p) {
 }
 
 function articlePage(p) {
-  return `${pageHead(p)}<div class="wrap content"><div class="prose">${top10Html(p)}${md(p.body, p)}${faqHtml(p)}${p.template === 'page' || p.template === 'contact' ? '' : sourcesHtml(p)}${related(p)}</div></div>`;
+  return `${pageHead(p)}<div class="wrap content"><div class="prose">${top10Html(p)}${zooBox(p.zooplus ? { alle: p.zooplus } : null, p.zooplus_titel || `Meer ${String(p.primary_keyword || p.title).toLowerCase()} bij Zooplus`, p.slug.replace(/\//g, ''))}${md(p.body, p)}${faqHtml(p)}${p.template === 'page' || p.template === 'contact' ? '' : sourcesHtml(p)}${related(p)}</div></div>`;
 }
 function hubPage(p) {
   const kids = pages.filter((x) => x.slug !== p.slug && x.slug.startsWith(p.slug) && x.slug.split('/').length === p.slug.split('/').length + 1 && x.template !== 'review');

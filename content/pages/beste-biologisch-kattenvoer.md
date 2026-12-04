@@ -2,6 +2,8 @@
 title: Biologisch kattenvoer
 slug: /beste-biologisch-kattenvoer/
 template: landing
+zooplus_titel: "Biologisch kattenvoer bij Zooplus"
+zooplus: kattenvoer_droog/biologisch
 primary_keyword: biologisch kattenvoer
 breadcrumb: Biologisch kattenvoer
 h1: 'Beste biologisch kattenvoer'

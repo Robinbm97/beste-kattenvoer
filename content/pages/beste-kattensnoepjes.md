@@ -2,6 +2,8 @@
 title: Kattensnoepjes
 slug: /beste-kattensnoepjes/
 template: landing
+zooplus_titel: "Kattensnoepjes bij Zooplus"
+zooplus: kattensnacks
 primary_keyword: kattensnoepjes
 breadcrumb: Kattensnoepjes
 h1: 'Beste kattensnoepjes'

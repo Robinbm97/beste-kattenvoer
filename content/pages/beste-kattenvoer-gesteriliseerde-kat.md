@@ -2,6 +2,8 @@
 title: Kattenvoer gesteriliseerde kat
 slug: /beste-kattenvoer-gesteriliseerde-kat/
 template: landing
+zooplus_titel: "Voer voor gesteriliseerde katten bij Zooplus"
+zooplus: kattenvoer_droog/sterilised
 primary_keyword: beste kattenvoer gesteriliseerde kat
 breadcrumb: Gesteriliseerde kat
 h1: 'Beste kattenvoer voor een gesteriliseerde kat'
