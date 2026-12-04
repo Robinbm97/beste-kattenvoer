@@ -436,3 +436,5 @@ p{margin:0 0 1em}
 .mini li:first-child{border-top:0}
 .mini li a{font-weight:600}
 .mini li span{color:var(--ink-2);font-size:.92em;white-space:nowrap}
+
+.zoo{margin:28px 0;padding:18px 20px;border-radius:18px;background:var(--mint-soft,#EAF8F2);border:1px solid rgba(0,0,0,.06)}.zoo-t{font-weight:800;margin:0 0 10px}.zoo-a{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 8px}.zoo .fine{margin:0}

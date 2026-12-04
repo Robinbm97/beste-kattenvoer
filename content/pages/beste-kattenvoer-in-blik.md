@@ -2,6 +2,8 @@
 title: Kattenvoer in blik
 slug: /beste-kattenvoer-in-blik/
 template: landing
+zooplus_titel: "Alle kattenvoer in blik bij Zooplus"
+zooplus: kattenvoer_blik
 primary_keyword: kattenvoer blik
 breadcrumb: Kattenvoer in blik
 h1: 'Beste kattenvoer in blik'

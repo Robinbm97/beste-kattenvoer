@@ -2,6 +2,8 @@
 title: Kattenvoer gevoelige maag
 slug: /beste-kattenvoer-gevoelige-maag/
 template: landing
+zooplus_titel: "Voer voor een gevoelige maag bij Zooplus"
+zooplus: kattenvoer_droog/sensitive
 primary_keyword: kattenvoer gevoelige darmen
 breadcrumb: Gevoelige maag
 h1: 'Beste kattenvoer voor een gevoelige maag'

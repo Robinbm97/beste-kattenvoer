@@ -1,6 +1,7 @@
 # Merkreviews. Oordeel van Robin op basis van etiket, assortiment en prijs per dag uit de feed.
 # score: 1–10. match: regex op de merknaam in de feed.
 - slug: smolke
+  zooplus: { droog: kattenvoer_droog/smolke }
   name: Smolke
   match: "^Smolke"
   owner: Nederlands merk
@@ -64,6 +65,7 @@
       a: "Smolke ligt vooral bij dierenwinkels en online. De prijzen op deze pagina komen uit de feed van Plein.nl en worden dagelijks bijgewerkt."
 
 - slug: edgard-en-cooper
+  zooplus: { droog: kattenvoer_droog/edgarcooper_kat, nat: kattenvoer_blik/edgardcooper_kat_nat }
   name: Edgard & Cooper
   match: "Edgard"
   owner: Belgisch merk, opgericht in 2016
@@ -99,6 +101,7 @@
       a: "Kleine verpakkingen en een premium merk. Per dag ligt het natvoer in onze vergelijking in de duurdere helft. In grotere multipacks betaal je per kilo minder."
 
 - slug: yarrah
+  zooplus: { droog: kattenvoer_droog/yarrah }
   name: Yarrah
   match: "^Yarrah"
   owner: Nederlands biologisch merk
@@ -175,6 +178,7 @@
       a: "Renske is een Nederlands merk. Waar elk product precies geproduceerd wordt, staat op de verpakking of de website van Renske."
 
 - slug: almo-nature
+  zooplus: { droog: kattenvoer_droog/almo_nature_holistic, nat: kattenvoer_blik/katten_almonature }
   name: Almo Nature
   match: "Almo Nature"
   owner: Italiaans merk, eigendom van een stichting
@@ -210,6 +214,7 @@
       a: "Volgens de productnamen in de feed onder meer HFC Complete, Daily Menu en het droogvoer. Controleer altijd de tekst ‘compleet diervoeder’ op het etiket."
 
 - slug: wellness-core
+  zooplus: { droog: kattenvoer_droog/droogvoer_kat_wellnesscore }
   name: Wellness Core
   match: "Wellness"
   owner: Amerikaans merk (Wellness Pet Company)
@@ -314,6 +319,7 @@
       a: "Er is een kittenvariant. Kies voor een kitten altijd voer dat op het etiket voor groei of kittens bedoeld is."
 
 - slug: lilys-kitchen
+  zooplus: { droog: kattenvoer_droog/lilys_kitchen, nat: kattenvoer_blik/lilyskitchen }
   name: Lily's Kitchen
   match: "Lily"
   owner: Brits merk, sinds 2020 van Nestlé Purina
@@ -348,6 +354,7 @@
       a: "Een groot deel van de producten in de feed noemt zichzelf graanvrij."
 
 - slug: iams
+  zooplus: { droog: kattenvoer_droog/iams }
   name: IAMS
   match: "^IAMS"
   owner: Spectrum Brands (in Europa)
@@ -494,6 +501,7 @@
       a: "Ja, onder meer NatureCare Diet. Dieetvoer geef je bij voorkeur in overleg met je dierenarts."
 
 - slug: purina-one
+  zooplus: { droog: kattenvoer_droog/purina_one }
   name: Purina ONE
   match: "Purina ONE"
   owner: Nestlé Purina
@@ -528,6 +536,7 @@
       a: "Er is een Junior-variant. Kies voor een kitten voer dat voor groei bedoeld is."
 
 - slug: pro-plan
+  zooplus: { droog: kattenvoer_droog/pro_plan }
   name: Pro Plan
   match: "Pro Plan"
   owner: Nestlé Purina
@@ -562,6 +571,7 @@
       a: "Dat claimt de fabrikant. Ik kan dat niet zelf controleren. Bespreek een allergie altijd met je huisarts of allergoloog."
 
 - slug: schesir
+  zooplus: { droog: kattenvoer_droog/schesir_droogvoer }
   name: Schesir
   match: "^Schesir"
   owner: Italiaans merk
@@ -596,6 +606,7 @@
       a: "Schesir heeft kittenvoer in de feed. Controleer of er ‘compleet’ en ‘voor kittens’ op staat."
 
 - slug: whiskas
+  zooplus: { droog: kattenvoer_droog/whiskas, nat: kattenvoer_blik/whiskas }
   name: Whiskas
   match: "^Whiskas"
   owner: Mars
@@ -630,6 +641,7 @@
       a: "De gewone Whiskas-maaltijden zijn compleet. Snacks zijn dat niet; kijk op het etiket."
 
 - slug: felix
+  zooplus: { droog: kattenvoer_droog/felix, nat: kattenvoer_blik/katten_felix }
   name: Felix
   match: "^Felix"
   owner: Nestlé Purina
@@ -668,6 +680,7 @@
       a: "Nee, Felix Soup noemt zichzelf aanvullend voer. Het is bedoeld als extraatje."
 
 - slug: gourmet
+  zooplus: { nat: kattenvoer_blik/gourmet }
   name: Gourmet
   match: "^Gourmet"
   owner: Nestlé Purina
@@ -702,6 +715,7 @@
       a: "De meeste Gourmet-maaltijden zijn compleet. Snacks als Nature's Creations-puree niet."
 
 - slug: sheba
+  zooplus: { nat: kattenvoer_blik/sheba }
   name: Sheba
   match: "^Sheba"
   owner: Mars
@@ -736,6 +750,7 @@
       a: "De kleine portiebakjes maken het per kilo duurder dan blikken of grote multipacks."
 
 - slug: royal-canin
+  zooplus: { droog: kattenvoer_droog/royal_canin, nat: kattenvoer_blik/royal_canin }
   name: Royal Canin
   match: "^Royal Canin"
   owner: Mars

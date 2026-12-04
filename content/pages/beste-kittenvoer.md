@@ -2,6 +2,8 @@
 title: Kittenvoer
 slug: /beste-kittenvoer/
 template: landing
+zooplus_titel: "Kittenvoer bij Zooplus"
+zooplus: kitten
 primary_keyword: kittenvoer
 breadcrumb: Kittenvoer
 h1: 'Beste kittenvoer'

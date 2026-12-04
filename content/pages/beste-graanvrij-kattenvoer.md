@@ -2,6 +2,8 @@
 title: Graanvrij kattenvoer
 slug: /beste-graanvrij-kattenvoer/
 template: landing
+zooplus_titel: "Graanvrij kattenvoer bij Zooplus"
+zooplus: kattenvoer_droog/graanvrij
 primary_keyword: graanvrij kattenvoer
 breadcrumb: Graanvrij kattenvoer
 h1: 'Beste graanvrij kattenvoer'
