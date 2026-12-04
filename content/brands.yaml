@@ -62,7 +62,7 @@
     - q: Is Smolke kattenvoer graanvrij?
       a: "Niet standaard. In de feed staat bij Smolke geen variant die zichzelf graanvrij noemt. Graanvrij is ook niet automatisch beter; lees daarover mijn pagina over graanvrij kattenvoer."
     - q: Waar koop je Smolke kattenvoer?
-      a: "Smolke ligt vooral bij dierenwinkels en online. De prijzen op deze pagina komen uit de feed van Plein.nl en worden dagelijks bijgewerkt."
+      a: "Smolke ligt vooral bij dierenwinkels en online. De prijzen op deze pagina worden dagelijks bijgewerkt uit de productfeed van bol.com."
 
 - slug: edgard-en-cooper
   zooplus: { droog: kattenvoer_droog/edgarcooper_kat, nat: kattenvoer_blik/edgardcooper_kat_nat }
@@ -461,7 +461,7 @@
     En vergeet het water niet: ook met natvoer is een schoon, vers waterbakje op een rustige plek belangrijk. Zeker bij brokken van Voskes als basis is dat de goedkoopste gezondheidstip die er bestaat. Een fontein helpt katten die weinig drinken vaak extra.
   faq:
     - q: Waar koop je Voskes kattenvoer?
-      a: "Voskes zie je vooral online en bij dierenwinkels. De prijzen op deze pagina komen uit de feed van Plein.nl."
+      a: "Voskes zie je vooral online en bij dierenwinkels. De prijzen op deze pagina komen uit de productfeed van bol.com."
     - q: Is Voskes natvoer compleet?
       a: "Kijk per product op het etiket. In de feed noemt geen Voskes-product zichzelf aanvullend voer."
 
