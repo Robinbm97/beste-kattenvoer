@@ -103,8 +103,20 @@ export function loadCatalog(root) {
     const it = { ...r, ...w, base: baseTitle(r.title) };
     Object.assign(it, classify(it));
     it.ppk = it.grams ? r.price / (it.grams / 1000) : null; // prijs per kilo
-    // Zooplus geeft zelf de prijs per kilo: betrouwbaarder dan het gewicht uit hun lange titels lezen
-    if (r.shop === 'Zooplus' && r.unit && r.unit.base) { it.ppk = r.unit.base; it.grams = Math.round((r.price / r.unit.base) * 1000); }
+    // Zooplus: titel = productnaam + variant (verpakking of smaak). Lees het gewicht uit de variant,
+    // anders uit de productnaam; lukt dat niet, gebruik dan hun eigen prijs per kilo.
+    if (r.shop === 'Zooplus') {
+      let wv = r.size ? parseWeight(r.size) : { grams: null };
+      if (!wv.grams && r.name) wv = parseWeight(r.name);
+      const base = r.unit && r.unit.base;
+      if (wv.grams) { Object.assign(it, wv); it.ppk = r.price / (wv.grams / 1000); }
+      // spreken titel en zooplus' eigen kiloprijs elkaar flink tegen, neem dan de waarde die het dichtst bij een normale kiloprijs ligt
+      const typical = it.form === 'droog' ? 8 : 12;
+      if (base && (!it.ppk || Math.abs(Math.log(it.ppk / base)) > Math.log(1.4)) && (!it.ppk || Math.abs(Math.log(base / typical)) < Math.abs(Math.log(it.ppk / typical)))) {
+        it.ppk = base; it.grams = Math.round((r.price / base) * 1000);
+      }
+      if (it.ppk && (it.ppk > 70 || it.ppk < 0.8)) it.ppk = null;
+    }
     if (it.ppk && (it.ppk > 70 || it.ppk < 0.8)) it.ppk = null; // onwaarschijnlijk: gewicht verkeerd gelezen
     if (/\bhond(en)?\b|\bdog\b|puppy/i.test(r.title)) continue;
     it.nut = (it.form === 'droog' || it.form === 'nat') && it.ean && specs[it.ean] ? parseNutrition(specs[it.ean], it.form) : null;
