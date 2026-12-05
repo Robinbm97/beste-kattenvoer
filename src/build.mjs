@@ -64,6 +64,7 @@ const brandBySlug = Object.fromEntries(brands.map((b) => [b.slug, b]));
 const brandFor = (p) => brands.find((b) => b.match ? new RegExp(b.match, 'i').test(p.brand) : slug(p.brand) === b.slug);
 
 const affUrl = (v, p) => {
+  if (v.shop === 'Zooplus') return `https://www.awin1.com/cread.php?awinmid=${site.awin?.zooplus || ''}&awinaffid=${site.awin?.publisher_id || ''}&clickref=bkv&clickref2=${encodeURIComponent(p.id.slice(0, 40))}&ued=${encodeURIComponent(v.url)}`;
   if (v.shop === 'bol.com') return `https://partner.bol.com/click/click?p=2&t=url&s=${BOL_SITE_ID}&f=TXL&url=${encodeURIComponent(v.url)}&name=${encodeURIComponent(p.name)}&subid=bkv-${p.id.slice(0, 40)}`;
   let u = String(v.link || '');
   if (MEDIA_ID) u = u.replace(/([?&]wi=)\d+/, `$1${MEDIA_ID}`);

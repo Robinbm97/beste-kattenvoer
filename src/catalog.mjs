@@ -87,7 +87,9 @@ export function loadCatalog(root) {
   const plein = read(`${root}/data/feed/plein-kat.json`);
   const bol = read(`${root}/data/feed/bol-kat.json`);
   const specs = read(`${root}/data/feed/bol-specs.json`) || {};
-  const raw = [...((plein && plein.products) || []), ...((bol && bol.products) || []).map((b) => ({ ...b, brand: b.brand || guessBrand(b.title) }))];
+  // Zooplus: momentopname van de merkpagina's op zooplus.nl (links lopen via Awin, zie affUrl in build.mjs)
+  const zoo = read(`${root}/data/feed/zooplus-kat.json`);
+  const raw = [...((plein && plein.products) || []), ...((bol && bol.products) || []).map((b) => ({ ...b, brand: b.brand || guessBrand(b.title) })), ...((zoo && zoo.products) || [])];
   // merknamen gelijktrekken (MAC's / MAC’s / Mac’s, TROVET / Trovet, PURINA®)
   const bkey = (b) => String(b || '').replace(/[®™]/g, '').replace(/[’`´]/g, "'").trim().toLowerCase();
   const BFIX = { purina: 'Purina', trovet: 'Trovet', virbac: 'Virbac', vitalstyle: 'Vitalstyle', carocroc: 'CaroCroc', "mac's": "MAC's", iams: 'IAMS', "hill's": "Hill's", 'hill s': "Hill's" };
@@ -101,6 +103,8 @@ export function loadCatalog(root) {
     const it = { ...r, ...w, base: baseTitle(r.title) };
     Object.assign(it, classify(it));
     it.ppk = it.grams ? r.price / (it.grams / 1000) : null; // prijs per kilo
+    // Zooplus geeft zelf de prijs per kilo: betrouwbaarder dan het gewicht uit hun lange titels lezen
+    if (r.shop === 'Zooplus' && r.unit && r.unit.base) { it.ppk = r.unit.base; it.grams = Math.round((r.price / r.unit.base) * 1000); }
     if (it.ppk && (it.ppk > 70 || it.ppk < 0.8)) it.ppk = null; // onwaarschijnlijk: gewicht verkeerd gelezen
     if (/\bhond(en)?\b|\bdog\b|puppy/i.test(r.title)) continue;
     it.nut = (it.form === 'droog' || it.form === 'nat') && it.ean && specs[it.ean] ? parseNutrition(specs[it.ean], it.form) : null;
