@@ -4,11 +4,11 @@ slug: /beste-natvoer-kat/
 template: landing
 zooplus_titel: "Alle natvoer voor katten bij Zooplus"
 zooplus: kattenvoer_blik
-primary_keyword: beste natvoer kat
+primary_keyword: "beste natvoer kat"
 breadcrumb: Beste natvoer
-h1: 'Beste natvoer voor je kat'
-seo_title: 'Beste natvoer voor je kat 2026: top {{top_n}} (supermarkt wint)'
-meta_description: 'Beste natvoer voor je kat? Mijn nummer 1 is {{top1}}: score {{top1_score}} voor {{top1_dag}} per dag. Plus de rest van mijn top {{top_n}} natvoer.'
+h1: "Beste natvoer voor je kat"
+seo_title: "Beste natvoer kat | Veel eiwit voor een eerlijke prijs"
+meta_description: "Beste natvoer voor je kat? Ik rekende het water weg en vergeleek eiwit, koolhydraten en prijs per dag. Mijn nummer 1 kost nu {{top1_dag}} per dag."
 image: kom
 image_alt: "Kat eet het beste natvoer voor een kat uit een metalen bak"
 featured: yarrah
@@ -28,16 +28,16 @@ faq:
   - q: "Hoe vaak geef je natvoer per dag?"
     a: "Verdeel het over twee of drie maaltijden. Katten eten van nature vaak kleine porties."
 top10: 'form=nat stage=adult sort=score'
-top10_kw: 'beste natvoer voor katten'
+top10_kw: "natvoer voor katten"
 top_n: 7
 keuze: |
-  **Wat is het beste natvoer voor je kat?** Mijn keuze is **{{top1}}**: score {{top1_score}}, {{top1_eiwit}} eiwit en {{top1_dag}} per dag. Het beste natvoer is gewoon ook het goedkoopste van de top.
+  Natvoer vergelijken is lastig, want er zit zo'n 80% water in. Daarom reken ik het water weg en kijk ik naar wat overblijft: eiwit, koolhydraten en wat dat per dag kost.
 
-  Hieronder mijn top {{top_n}}. Daarna: het beste natvoer met weinig geld, voor een kieskeurige kat, in blik, en wat je beter kunt laten liggen.
+  **Het beste natvoer voor je kat is nu {{top1}}**, met een score van {{top1_score}}, {{top1_eiwit}} eiwit in de droge stof en {{top1_dag}} per dag.
 ---
 ## Beste natvoer met weinig geld
 
-**Goed natvoer kost minder dan een euro per dag.**
+Goed natvoer kost minder dan een euro per dag. 
 
 [[mini form=nat stage=adult minscore=7 sort=ppd n=3]]
 
@@ -45,7 +45,7 @@ Een kat van 4 kilo eet zo'n drie zakjes per dag. Wil je het goedkoper? Geef éé
 
 ## Laat je kat zijn bakje staan?
 
-**Laat je kat het staan? Probeer eerst een andere vorm, niet een duurder merk.** Veel katten kiezen óf paté, óf brokjes in saus. Deze paté's scoren goed:
+Laat je kat het staan? Probeer eerst een andere vorm, niet een duurder merk. Veel katten kiezen óf paté, óf brokjes in saus. Deze paté's scoren goed:
 
 [[mini form=nat stage=adult zoek=paté|pate|mousse sort=score n=3]]
 
@@ -65,13 +65,13 @@ Goed voer, maar per dag een veelvoud van mijn nummer 1. Je betaalt voor mooie st
 
 ## Dure zakjes die ik zou laten liggen
 
-[[mini ids=sheba-kattenvoer-nat-filets-witte-vis-in-saus-multipack-6x60-gr-17r72,royal-canin-instinctive-12x85-g-jelly-in-jelly-kattenvoer-4ehew,schesir-special-cat-mousse-skin-en-coat-zalm-en-kip-70-gr-1fa2f]]
+[[mini form=nat stage=adult maxscore=5.5 sort=duur n=3]]
 
-**Vijf tot negen keer zo duur, en toch een lagere score.** Let ook op het woord "aanvullend" op de verpakking. Dan is het een snack, geen maaltijd.
+Flink duurder per kilo, en toch een lagere score. Let ook op het woord "aanvullend" op de verpakking. Dan is het een snack, geen maaltijd.
 
 ## Hoeveel zakjes natvoer per dag?
 
-**Een kat van 4 kilo die alleen natvoer eet, heeft ongeveer drie zakjes van 85 gram per dag nodig.** Ik reken met 85 kcal per 100 gram. Er zijn ook zakjes van 50 of 100 gram, kijk dus even op de verpakking.
+Een kat van 4 kilo die alleen natvoer eet, heeft ongeveer drie zakjes van 85 gram per dag nodig. Ik reken met 85 kcal per 100 gram. Er zijn ook zakjes van 50 of 100 gram, kijk dus even op de verpakking.
 
 | Gewicht kat | Gram natvoer per dag | Zakjes van 85 gram |
 |---|---|---|
@@ -84,7 +84,7 @@ Is je kat gesteriliseerd of een rustige binnenkat? Geef dan ongeveer een half za
 
 ## Zakjes en brokken combineren: hoeveel van elk?
 
-**Een zakje natvoer vervangt ongeveer 18 gram brokken.** Voor een kat van 4 kilo:
+Een zakje natvoer vervangt ongeveer 18 gram brokken. Voor een kat van 4 kilo:
 
 | Natvoer | Brokken erbij |
 |---|---|
@@ -96,7 +96,7 @@ Dit is ook de goedkoopste manier om toch vocht te geven: één zakje per dag en 
 
 ## Hoe vaak geef je natvoer per dag?
 
-**Twee tot drie keer.** Katten eten van nature veel kleine porties. Geef je natvoer en brokken? Natvoer 's ochtends en 's avonds, brokken in een voerpuzzel voor tussendoor.
+Twee tot drie keer. Katten eten van nature veel kleine porties. Geef je natvoer en brokken? Natvoer 's ochtends en 's avonds, brokken in een voerpuzzel voor tussendoor.
 
 ## Hoe lang mag een open zakje blijven staan?
 
@@ -106,4 +106,4 @@ Dit is ook de goedkoopste manier om toch vocht te geven: één zakje per dag en 
 
 ## Is natvoer beter dan brokken?
 
-**Niet beter, wel anders.** Natvoer geeft vocht, brokken zijn goedkoper. Beide zijn prima als er "compleet" op staat. De voor- en nadelen naast elkaar staan bij [natvoer of droogvoer](/kennisbank/natvoer-of-droogvoer/).
+Niet beter, wel anders. Natvoer geeft vocht, brokken zijn goedkoper. Beide zijn prima als er "compleet" op staat. De voor- en nadelen naast elkaar staan bij [natvoer of droogvoer](/kennisbank/natvoer-of-droogvoer/).

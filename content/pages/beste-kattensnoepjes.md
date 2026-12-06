@@ -4,11 +4,11 @@ slug: /beste-kattensnoepjes/
 template: landing
 zooplus_titel: "Kattensnoepjes bij Zooplus"
 zooplus: kattensnacks
-primary_keyword: kattensnoepjes
+primary_keyword: "kattensnoepjes"
 breadcrumb: Kattensnoepjes
-h1: 'Beste kattensnoepjes'
-seo_title: 'Beste kattensnoepjes 2026: top {{top_n}} (zonder schuldgevoel)'
-meta_description: 'Beste kattensnoepjes? Mijn nummer 1 is {{top1}} voor {{top1_dag}}. Bekijk mijn top {{top_n}} met de prijs per verpakking en wat erin zit.'
+h1: "Kattensnoepjes"
+seo_title: "Kattensnoepjes | Lekker voor je kat, zonder rommel erin"
+meta_description: "Kattensnoepjes zijn een fijne beloning, zolang het bij een tiende van de dag blijft. Dit zijn de snoepjes die ik zou kopen, met prijs en wat erin zit."
 image: poot
 image_alt: "Kat likt zijn poot na kattensnoepjes"
 updated: 2026-11-28
@@ -32,9 +32,9 @@ top10: 'form=snack sort=prijs'
 top10_kw: 'kattensnoepjes'
 top_n: 7
 keuze: |
-  **Wat zijn de beste kattensnoepjes?** Mijn keuze is **{{top1}}**: voor {{top1_dag}} een fijne beloning. Mijn vuistregel: snoepjes zijn hooguit een tiende van wat je kat per dag eet.
+  Snoepjes zijn voor de meeste katten het hoogtepunt van de dag, en voor ons eigenlijk ook, want niks zo leuk als een kat die komt aanrennen bij het geritsel van een zakje. Mijn vuistregel: hooguit een tiende van wat je kat per dag eet.
 
-  Hieronder mijn top {{top_n}}. Daarna: likbare snoepjes, waar je op let en hoe je bedelen voorkomt.
+  **Mijn favoriet op dit moment is {{top1}}**, voor {{top1_dag}}. Hieronder staan er meer, met wat erin zit en wat je per verpakking betaalt.
 ---
 ## Beste likbare snoepjes om pillen in te verstoppen
 
@@ -54,7 +54,7 @@ Gebruik snoepjes als beloning, niet als troost. Een kat die bedelt, wil vaak aan
 
 ## Hoeveel snoepjes mag een kat per dag?
 
-**Houd snoepjes onder 10% van de dagelijkse energie.** Voor een kat van 4 kilo is dat ongeveer 20 kcal per dag. Hoeveel snoepjes dat zijn, staat op de verpakking: kijk naar de kcal per stuk.
+Houd snoepjes onder 10% van de dagelijkse energie. Voor een kat van 4 kilo is dat ongeveer 20 kcal per dag. Hoeveel snoepjes dat zijn, staat op de verpakking: kijk naar de kcal per stuk.
 
 Geef je meer? Haal het dan van de gewone portie af. Anders komt je kat ongemerkt aan.
 
@@ -68,7 +68,7 @@ Geef je meer? Haal het dan van de gewone portie af. Anders komt je kat ongemerkt
 
 ## Wat mogen katten niet eten?
 
-**Sommig mensenvoer is giftig voor katten.** Geef dit nooit, ook niet als snoepje:
+Sommig mensenvoer is giftig voor katten. Geef dit nooit, ook niet als snoepje:
 
 | Niet geven | Waarom |
 |---|---|
@@ -92,4 +92,4 @@ Houd het bij een paar hapjes. Ook mensenvoer telt mee in de 10% voor snacks.
 
 ## Zijn kattensnoepjes ongezond?
 
-**Niet als je ze met mate geeft.** Het probleem zit in de hoeveelheid. Veel snoepjes hebben meer calorieën dan je denkt, en een snoepje erbij voelt als niets. Mijn tip: tel de snoepjes mee in de dagportie, of gebruik een paar brokjes van het gewone voer als beloning.
+Niet als je ze met mate geeft. Het probleem zit in de hoeveelheid. Veel snoepjes hebben meer calorieën dan je denkt, en een snoepje erbij voelt als niets. Mijn tip: tel de snoepjes mee in de dagportie, of gebruik een paar brokjes van het gewone voer als beloning.

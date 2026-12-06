@@ -2,11 +2,11 @@
 title: Wat is goed kattenvoer?
 slug: /wat-is-goed-kattenvoer/
 template: landing
-primary_keyword: goed kattenvoer
+primary_keyword: "goed kattenvoer"
 breadcrumb: Wat is goed kattenvoer
-h1: 'Wat is goed kattenvoer?'
-seo_title: 'Wat is goed kattenvoer? 5 checks en mijn top {{top_n}} (2026)'
-meta_description: 'Wat is goed kattenvoer? Mijn nummer 1 is {{top1}}: score {{top1_score}} voor {{top1_dag}} per dag. Bekijk mijn hele top {{top_n}} met eiwit en prijs per dag.'
+h1: "Goed kattenvoer: zo herken je het in vijf checks"
+seo_title: "Goed kattenvoer | 5 checks om het zelf te herkennen"
+meta_description: "Goed kattenvoer is compleet, heeft veel dierlijk eiwit en weinig koolhydraten. Met deze vijf checks beoordeel je elke zak zelf, in een minuut."
 image: kom
 image_alt: "Kom met goed kattenvoer op een houten vloer"
 updated: 2026-11-28
@@ -15,20 +15,20 @@ sources: [fediaf, fediaf_label, wsava, plantinga]
 related: [/kennisbank/kattenvoer-etiket-lezen/, /beste-kattenvoer/, /hoe-wij-scoren/]
 faq:
   - q: Wat is gezond kattenvoer?
-    a: "Compleet voer met veel dierlijk eiwit, weinig vulling en een etiket waar je wijs uit wordt. Daarnaast telt de hoeveelheid: ook het beste voer is ongezond als je kat er te dik van wordt."
+    a: "Compleet voer met veel dierlijk eiwit, weinig vulling en een etiket waar je wijs uit wordt. Ook telt de hoeveelheid: ook het beste voer is ongezond als je kat er te dik van wordt."
   - q: Is duur kattenvoer beter?
     a: "Niet automatisch. Er is voordelig voer met veel eiwit en duur voer met gemiddeld eiwit. Reken naar de prijs per 100 gram eiwit om dat te zien."
 top10: 'mineiwit=40 minscore=6.5 sort=ppd'
 top10_kw: 'goed kattenvoer'
 top_n: 5
 keuze: |
-  **Wat is goed kattenvoer?** Goed kattenvoer haalt vijf checks: compleet, veel dierlijk eiwit, weinig koolhydraten, een duidelijk etiket en een eerlijke prijs per dag. Mijn keuze is **{{top1}}**: dat haalt ze allemaal, voor {{top1_dag}} per dag.
+  Goed kattenvoer haalt vijf checks: het is compleet, heeft veel dierlijk eiwit en weinig koolhydraten, het etiket vertelt eerlijk wat erin zit en de prijs per dag klopt. Met die vijf beoordeel je elke zak zelf, ook in de supermarkt.
 
-  Hieronder mijn top {{top_n}}. Daarna de vijf checks, zodat je elk voer zelf kunt beoordelen.
+  Een voer dat ze nu allemaal haalt, is **{{top1}}**, voor {{top1_dag}} per dag.
 ---
 ## Check 1: is het compleet?
 
-**Op de verpakking moet "compleet" of "volledig diervoeder" staan.** Aanvullend voer is een snack.
+Op de verpakking moet "compleet" of "volledig diervoeder" staan. Aanvullend voer is een snack.
 
 ## Check 2: genoeg dierlijk eiwit
 

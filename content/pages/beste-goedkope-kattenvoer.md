@@ -2,11 +2,11 @@
 title: Goedkoop kattenvoer
 slug: /beste-goedkope-kattenvoer/
 template: landing
-primary_keyword: goedkoop kattenvoer
+primary_keyword: "goedkoop kattenvoer"
 breadcrumb: Goedkoop kattenvoer
-h1: 'Beste goedkope kattenvoer'
-seo_title: 'Beste goedkope kattenvoer 2026: top {{top_n}} (dat wél deugt)'
-meta_description: 'Beste goedkope kattenvoer? Mijn nummer 1 is {{top1}}: score {{top1_score}} voor {{top1_dag}} per dag. Alleen voer met een voldoende score in mijn top {{top_n}}.'
+h1: "Goedkoop kattenvoer"
+seo_title: "Goedkoop kattenvoer | Voordelig voer dat wél deugt"
+meta_description: "Goedkoop kattenvoer dat toch goed is, bestaat gewoon. Mijn nummer 1 kost {{top1_dag}} per dag en haalt een voldoende. Plus waar goedkoop te goedkoop wordt."
 image: duo
 image_alt: "Twee katten eten samen goedkoop kattenvoer uit een voerbak"
 featured: iams
@@ -26,16 +26,16 @@ faq:
   - q: "Welk kattenvoer is goed en goedkoop?"
     a: "In mijn vergelijking scoren vooral natvoer uit de supermarkt en een paar brokken van grote merken goed voor weinig geld. Mijn nummer 1 staat bovenaan deze pagina en wordt elke dag bijgewerkt."
 top10: 'stage=adult minscore=5.5 sort=ppd'
-top10_kw: 'goedkope kattenvoer'
+top10_kw: "goedkoop kattenvoer"
 top_n: 9
 keuze: |
-  **Wat is het beste goedkope kattenvoer?** Mijn keuze is **{{top1}}**: {{top1_dag}} per dag en toch een score van {{top1_score}}. Goedkoop en goed gaan prima samen.
+  Goedkoop en goed gaan prima samen, als je weet waar je moet kijken. Ik laat hieronder alleen voer zien dat ook op het etiket een voldoende haalt, dus geen zakken die vooral uit granen bestaan.
 
-  Hieronder mijn top {{top_n}}. Daarna: de goedkoopste brokken die deugen, goedkoop natvoer, en waar goedkoop te goedkoop wordt.
+  **Het beste goedkope kattenvoer is nu {{top1}}**: {{top1_dag}} per dag, met een score van {{top1_score}}.
 ---
 ## De beste brokken voor weinig geld
 
-**De goedkoopste goede brokken kosten 20 tot 25 cent per dag.** Dat is zo'n €7 per maand.
+De goedkoopste goede brokken kosten 20 tot 25 cent per dag. Dat is zo'n €7 per maand.
 
 [[mini form=droog stage=adult minscore=6 sort=ppd n=3]]
 
@@ -47,7 +47,7 @@ Natvoer is per dag altijd duurder, je betaalt voor water. Mijn tip: één zakje 
 
 ## Hier wordt het te mager
 
-**Met 33% eiwit of minder in de droge stof koop je vooral vulling.** De allergoedkoopste brokken zitten precies daar:
+Met 33% eiwit of minder in de droge stof koop je vooral vulling. De allergoedkoopste brokken zitten precies daar:
 
 [[mini form=droog stage=adult score=ja maxeiwit=33 sort=ppd n=3]]
 
@@ -63,7 +63,7 @@ Een paar cent per dag besparen is het niet waard als je kat minder eiwit krijgt.
 
 ## Wat kost kattenvoer per maand?
 
-**Met goede goedkope brokken zo'n 7 euro per maand voor een kat.** Een overzicht voor een kat van 4 kilo:
+Met goede goedkope brokken zo'n 7 euro per maand voor een kat. Een overzicht voor een kat van 4 kilo:
 
 | Wat je geeft | Per dag | Per maand |
 |---|---|---|
@@ -75,11 +75,11 @@ Reken het voor je eigen kat uit bij [kosten kattenvoer per maand](/kennisbank/ko
 
 ## Is goedkoop kattenvoer slecht?
 
-**Nee, niet vanzelf.** Een deel van de best scorende voer in mijn vergelijking komt uit de supermarkt. Waar ik wel oppas: brokken met minder dan een derde eiwit in de droge stof. Dan betaal je vooral voor graan en vulling.
+Nee, niet vanzelf. Een deel van de best scorende voer in mijn vergelijking komt uit de supermarkt. Waar ik wel oppas: brokken met minder dan een derde eiwit in de droge stof. Dan betaal je vooral voor graan en vulling.
 
 ## Welk kattenvoer is goed én goedkoop?
 
-**Goed en goedkoop gaat prima samen.** In mijn lijst staat alleen voer met een voldoende score. Wat ik zie in de data:
+Goed en goedkoop gaat prima samen. In mijn lijst staat alleen voer met een voldoende score. Wat ik zie in de data:
 
 - **Supermarktnatvoer** scoort vaak verrassend goed op eiwit voor weinig geld.
 - **Brokken van grote merken** zijn per dag het goedkoopst, maar het verschil in eiwit is groot. Kies er een met minstens een derde eiwit in de droge stof.
@@ -93,4 +93,4 @@ Reken het voor je eigen kat uit bij [kosten kattenvoer per maand](/kennisbank/ko
 | Vocht | weinig, kat moet drinken | veel |
 | Eiwit | wisselend | vaak hoog |
 
-**De goedkoopste goede combinatie: brokken als basis en één zakje natvoer per dag.** Dan krijgt je kat extra vocht voor zo'n €0,30 per dag extra.
+De goedkoopste goede combinatie: brokken als basis en één zakje natvoer per dag. Dan krijgt je kat extra vocht voor zo'n €0,30 per dag extra.

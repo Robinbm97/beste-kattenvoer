@@ -2,11 +2,11 @@
 title: Kattenvoer bij nierproblemen
 slug: /beste-kattenvoer-nierproblemen/
 template: landing
-primary_keyword: kattenvoer nieren
+primary_keyword: "kattenvoer nierproblemen"
 breadcrumb: Nierproblemen
-h1: 'Beste kattenvoer bij nierproblemen'
-seo_title: 'Beste kattenvoer bij nierproblemen 2026: top {{top_n}} (op fosfor)'
-meta_description: "Beste kattenvoer bij nierproblemen? Mijn nummer 1 is {{top1}}: de minste fosfor. Plus mijn top {{top_n}} nierdiëten. Kies altijd met je dierenarts."
+h1: "Kattenvoer bij nierproblemen"
+seo_title: "Kattenvoer nierproblemen | Nierdiëten vergeleken op fosfor"
+meta_description: "Kattenvoer bij nierproblemen kies je samen met je dierenarts. Ik zet de nierdiëten naast elkaar op fosfor per 1000 kcal, zodat je weet wat je kunt vragen."
 image: senior
 image_alt: "Oudere kat met nierproblemen bij een bak renal kattenvoer"
 updated: 2026-11-28
@@ -23,18 +23,16 @@ faq:
   - q: "Wat mag een kat met nierproblemen niet eten?"
     a: "Voer en snacks met veel fosfor, zoals veel vis, orgaanvlees, kaas en de meeste gewone snoepjes. En geen extra zout. Het beste is een nierdieet als enige voer."
 top10: 'ranking=nieren'
-top10_kw: 'kattenvoer bij nierproblemen'
+top10_kw: "kattenvoer bij nierproblemen"
 top_n: 5
 keuze: |
-  **Wat is het beste kattenvoer bij nierproblemen?** Mijn keuze om mee te beginnen is **{{top1}}**: het nierdieet met de minste fosfor per 1000 kcal in mijn vergelijking.
+  Eerst het belangrijkste: **bij een kat met nierproblemen kies je het voer samen met je dierenarts.** Het stadium van de nierziekte bepaalt wat je kat nodig heeft, en een nierdieet geef je niet zomaar aan een gezonde kat.
 
-  **Kies een nierdieet altijd samen met je dierenarts.** Het stadium van de nierziekte bepaalt wat je kat nodig heeft.
-
-  Hieronder mijn top {{top_n}}. Daarna: waar je op let, het beste natte nierdieet en wat je doet als je kat het niet eet.
+  Wat ik wel kan doen, is de nierdiëten eerlijk naast elkaar zetten. Het dieet met de minste fosfor per 1000 kcal in mijn vergelijking is nu **{{top1}}**. Dat is een goed vertrekpunt voor het gesprek met je dierenarts, meer niet.
 ---
 ## Waar het om draait: fosfor
 
-**Bij zieke nieren is fosfor de belangrijkste waarde.** Minder fosfor ontlast de nieren. Ik vergelijk per 1000 kcal, want nierdieet is energierijk: je kat eet er minder van.
+Bij zieke nieren is fosfor de belangrijkste waarde. Minder fosfor ontlast de nieren. Ik vergelijk per 1000 kcal, want nierdieet is energierijk: je kat eet er minder van.
 
 Let op: nierdiëten scoren laag in mijn gewone score, omdat er weinig eiwit in zit. Hier is dat juist de bedoeling.
 
@@ -60,7 +58,7 @@ Dat gebeurt vaak. Mijn tips:
 
 ## Hoe herken je het bij een kat?
 
-**De eerste signalen zijn vaak meer drinken en meer plassen.** Andere signalen:
+De eerste signalen zijn vaak meer drinken en meer plassen. Andere signalen:
 
 - afvallen, vooral over de rug en heupen
 - minder eetlust of kieskeurig eten
@@ -72,7 +70,7 @@ Nierproblemen zie je pas laat aan de buitenkant. De dierenarts kan het eerder zi
 
 ## Hoeveel drinkt een zieke kat?
 
-**Meer dan 100 ml per kilo per dag is te veel.** Voor een kat van 4 kilo is dat 400 ml, ongeveer twee volle glazen. Een kat die natvoer eet, drinkt normaal juist heel weinig.
+Meer dan 100 ml per kilo per dag is te veel. Voor een kat van 4 kilo is dat 400 ml, ongeveer twee volle glazen. Een kat die natvoer eet, drinkt normaal juist heel weinig.
 
 Zo meet je het: vul de waterbak 's ochtends met een maatbeker, en meet 's avonds wat er over is. Doe dat een paar dagen.
 
@@ -82,8 +80,8 @@ Zo meet je het: vul de waterbak 's ochtends met een maatbeker, en meet 's avonds
 - **Extra zout:** ham, worst en ander mensenvoer
 - **Gewone snoepjes:** die hebben vaak veel fosfor. Er zijn ook snoepjes voor katten met een nierdieet.
 
-**Het nierdieet werkt het best als het het enige voer is.** Een paar gewone snoepjes per dag kan het effect al flink verkleinen.
+Het nierdieet werkt het best als het het enige voer is. Een paar gewone snoepjes per dag kan het effect al flink verkleinen.
 
 ## Hoe lang kan een kat leven met nierproblemen?
 
-**Dat hangt af van het stadium.** Een kat in een vroeg stadium kan nog jaren goed leven. In een laat stadium gaat het eerder om maanden. Een nierdieet helpt aantoonbaar: katten op een nierdieet leven gemiddeld langer en hebben minder vaak een crisis. Daarom adviseert de IRIS-richtlijn een nierdieet vanaf stadium 2.
+Dat hangt af van het stadium. Een kat in een vroeg stadium kan nog jaren goed leven. In een laat stadium gaat het eerder om maanden. Een nierdieet helpt aantoonbaar: katten op een nierdieet leven gemiddeld langer en hebben minder vaak een crisis. Daarom adviseert de IRIS-richtlijn een nierdieet vanaf stadium 2.

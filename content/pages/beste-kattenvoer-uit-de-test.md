@@ -2,13 +2,13 @@
 title: Kattenvoer test
 slug: /beste-kattenvoer-uit-de-test/
 template: landing
-primary_keyword: beste kattenvoer consumentenbond
+primary_keyword: "kattenvoer test"
 secondary_keywords: [beste kattenvoer test aankoop, best getest kattenvoer, beste kattenvoer test, beste koop kattenvoer, kattenvoer beste uit de test, nat kattenvoer beste uit de test, droog kattenvoer beste getest]
 search_intent: commercial
 breadcrumb: Kattenvoer test
-h1: 'Beste kattenvoer uit de test (Consumentenbond en Test Aankoop)'
-seo_title: 'Beste kattenvoer Consumentenbond 2026: test + mijn top {{top_n}}'
-meta_description: 'Beste kattenvoer volgens Consumentenbond en Test Aankoop? Wat de tests zeggen, en mijn nummer 1 is {{top1}}: score {{top1_score}} voor {{top1_dag}} per dag.'
+h1: "Kattenvoer test: Consumentenbond, Test Aankoop en mijn eigen cijfers"
+seo_title: "Kattenvoer test | Wat de Consumentenbond meet en mist"
+meta_description: "Kattenvoer test van de Consumentenbond achter een betaalmuur? Ik leg uit wat de tests meten en reken zelf gratis {{etiket_aantal}} etiketten door."
 image: brokken
 image_alt: "Verschillende soorten kattenvoer naast elkaar voor een test"
 updated: 2026-11-28
@@ -26,17 +26,17 @@ top10: 'form=nat stage=adult minscore=6.5 sort=ppd'
 top10_kw: 'kattenvoer volgens de Consumentenbond-criteria'
 top_n: 9
 keuze: |
-  **Wat is het beste kattenvoer uit de test?** De uitslagen van de Consumentenbond en Test Aankoop zijn betaald. Mijn eigen doorrekening is gratis: mijn keuze is **{{top1}}**, score {{top1_score}} voor {{top1_dag}} per dag.
+  De uitslagen van de Consumentenbond en Test Aankoop staan achter een betaalmuur. Wat ze meten en waar ze op letten is wel openbaar, en dat leg ik hieronder uit. Ondertussen reken ik zelf elk etiket door dat ik kan vinden, en dat is gewoon gratis te zien.
 
-  Hieronder mijn top {{top_n}}: natvoer met een goede score, goedkoopste eerst. Natvoer past het best bij wat de Consumentenbond goed voer noemt: veel vocht, veel eiwit, weinig koolhydraten. Daarna: wat de grote tests meten, wat ze missen en de beste brokken.
+  Natvoer past het best bij wat de Consumentenbond goed voer noemt: veel vocht, veel eiwit, weinig koolhydraten. **Mijn eigen nummer 1 daarbinnen is nu {{top1}}**, met een score van {{top1_score}} voor {{top1_dag}} per dag.
 ---
-## Wat de Consumentenbond test op kattenvoer zegt
+## Wat de kattenvoer test van de Consumentenbond zegt
 
-**De Consumentenbond kijkt vooral naar de samenstelling.** Hun expert noemt goed voer: veel vocht, veel eiwit en zo weinig mogelijk koolhydraten zoals zetmeel. Dat sluit aan bij onderzoek naar wat wilde katten eten: vooral eiwit en vet.
+De Consumentenbond kijkt vooral naar de samenstelling. Hun expert noemt goed voer: veel vocht, veel eiwit en zo weinig mogelijk koolhydraten zoals zetmeel. Dat sluit aan bij onderzoek naar wat wilde katten eten: vooral eiwit en vet.
 
 Een opvallende uitkomst uit eerdere tests: **goedkoop supermarktvoer deed niet onder voor duur voer.** Een paté van de Plus kreeg bijvoorbeeld een 8,5. Daarom staat er in mijn top ook supermarktvoer. Zie [supermarkt kattenvoer](/beste-kattenvoer-supermarkt/).
 
-## Test Aankoop: de Belgische kattenvoertest
+## Test Aankoop in België
 
 Test Aankoop testte 46 producten: 24 soorten brokken en 22 soorten natvoer. Ze vonden ook voer dat niet alle nodige voedingsstoffen bevat. Die noemen ze voer dat je beter niet koopt.
 
@@ -46,7 +46,7 @@ Test Aankoop testte 46 producten: 24 soorten brokken en 22 soorten natvoer. Ze v
 - **Actuele prijzen.** Een test is een momentopname. Mijn prijzen komen elke dag uit de webshops.
 - **Jouw kat.** Een testwinnaar is niet automatisch goed voor een kitten, een oudere kat of een kat met blaasgruis.
 
-## Zo test ik zelf
+## Hoe ik het zelf doe
 
 Ik reken elk voer na op het etiket. Vier dingen tellen mee: eiwit in de droge stof, prijs per 100 gram eiwit, koolhydraten en hoe eerlijk het etiket is. Alles staat uitgelegd bij [hoe ik score](/hoe-wij-scoren/).
 

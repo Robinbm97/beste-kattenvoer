@@ -2,11 +2,11 @@
 title: Vloeibaar kattenvoer
 slug: /beste-vloeibaar-kattenvoer/
 template: landing
-primary_keyword: vloeibaar kattenvoer
+primary_keyword: "vloeibaar kattenvoer"
 breadcrumb: Vloeibaar kattenvoer
-h1: 'Beste vloeibaar kattenvoer'
-seo_title: 'Beste vloeibaar kattenvoer 2026: top {{top_n}} likbare snacks'
-meta_description: 'Beste vloeibaar kattenvoer? Mijn nummer 1 is {{top1}} voor {{top1_dag}}. Bekijk mijn top {{top_n}} met de prijs per verpakking en wat erin zit.'
+h1: "Vloeibaar kattenvoer"
+seo_title: "Vloeibaar kattenvoer | Likbare snacks, geen maaltijd"
+meta_description: "Vloeibaar kattenvoer is een likbare snack waar katten gek op zijn, maar geen maaltijd. Dit zijn de beste, met de prijs per verpakking en wat erin zit."
 image: likken
 image_alt: "Kat likt aan vloeibaar kattenvoer uit een tube"
 updated: 2026-11-28
@@ -30,9 +30,9 @@ top10: 'form=snack zoek=churu|puree|lik|lick|cream|creamy|soep|soup|broth sort=p
 top10_kw: 'vloeibaar kattenvoer'
 top_n: 5
 keuze: |
-  **Wat is het beste vloeibare kattenvoer?** Mijn keuze is **{{top1}}**: voor {{top1_dag}} een likbare snack waar de meeste katten gek op zijn. Gebruik het als extraatje, niet als maaltijd.
+  Vloeibaar kattenvoer, die likbare zakjes, is voor de meeste katten zo ongeveer het lekkerste wat er bestaat. Handig om een pil in te verstoppen of om een kat die slecht drinkt wat extra vocht te geven. Een maaltijd is het alleen niet.
 
-  Hieronder mijn top {{top_n}}. Daarna: de beste likbare snacks en wanneer ze echt handig zijn.
+  **Mijn favoriet is nu {{top1}}**, voor {{top1_dag}}.
 ---
 ## Beste likbare kattensnacks
 
@@ -52,19 +52,19 @@ Eén tube per dag is prima. Meer niet: per kilo zijn ze veel duurder dan natvoer
 
 ## Is Churu gezond voor katten?
 
-**Churu is een snack, geen maaltijd.** Op de verpakking staat "aanvullend". Als traktatie, om te belonen of om een pil in te verstoppen is het prima. Als vervanging van gewoon voer niet: dan mist je kat voedingsstoffen.
+Churu is een snack, geen maaltijd. Op de verpakking staat "aanvullend". Als traktatie, om te belonen of om een pil in te verstoppen is het prima. Als vervanging van gewoon voer niet: dan mist je kat voedingsstoffen.
 
 ## Hoeveel tubes per dag?
 
-**Voor de meeste katten één tot twee tubes per dag.** Houd snacks onder 10% van wat je kat per dag eet. Dat is voor een kat van 4 kilo zo'n 20 kcal.
+Voor de meeste katten één tot twee tubes per dag. Houd snacks onder 10% van wat je kat per dag eet. Dat is voor een kat van 4 kilo zo'n 20 kcal.
 
 ## Helpt vloeibaar voer je kat om meer te drinken?
 
-**Een beetje.** Een tube bestaat grotendeels uit water, maar het is maar 10 tot 15 gram. Voor echt meer vocht helpt natvoer veel meer: één zakje geeft al zo'n 70 ml water. Zie [het beste natvoer](/beste-natvoer-kat/).
+Een beetje. Een tube bestaat grotendeels uit water, maar het is maar 10 tot 15 gram. Voor echt meer vocht helpt natvoer veel meer: één zakje geeft al zo'n 70 ml water. Zie [het beste natvoer](/beste-natvoer-kat/).
 
 ## Hoeveel moet een kat drinken?
 
-**Een kat heeft ongeveer 50 ml vocht per kilo per dag nodig.** Dat komt uit het voer én uit de drinkbak samen. Hoeveel hij echt moet drinken, hangt dus af van wat hij eet:
+Een kat heeft ongeveer 50 ml vocht per kilo per dag nodig. Dat komt uit het voer én uit de drinkbak samen. Hoeveel hij echt moet drinken, hangt dus af van wat hij eet:
 
 | Wat je kat eet (4 kg) | Vocht uit voer | Moet nog drinken |
 |---|---|---|
@@ -85,8 +85,8 @@ Een kat op brokken moet dus bijna een glas water per dag drinken. Veel katten do
 
 ## Wat drinken katten het liefst?
 
-**Vers, koel water, het liefst stromend.** Veel katten drinken liever uit een glas op tafel of de kraan dan uit hun eigen bak. Dat komt vaak door de plek of een bak die naar afwasmiddel ruikt. Ververs het water elke dag en spoel de bak met alleen water na.
+Vers, koel water, het liefst stromend. Veel katten drinken liever uit een glas op tafel of de kraan dan uit hun eigen bak. Dat komt vaak door de plek of een bak die naar afwasmiddel ruikt. Ververs het water elke dag en spoel de bak met alleen water na.
 
 ## Is kattenmelk goed voor katten?
 
-**Als traktatie wel.** Gewone koemelk niet: de meeste volwassen katten verdragen lactose slecht en krijgen er diarree van. Kattenmelk is lactosearm. Het blijft een snack met calorieën. Geef het af en toe, niet als vervanging van water. Een kitten heeft na het spenen geen melk meer nodig.
+Als traktatie wel. Gewone koemelk niet: de meeste volwassen katten verdragen lactose slecht en krijgen er diarree van. Kattenmelk is lactosearm. Het blijft een snack met calorieën. Geef het af en toe, niet als vervanging van water. Een kitten heeft na het spenen geen melk meer nodig.

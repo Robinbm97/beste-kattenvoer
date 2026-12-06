@@ -2,12 +2,12 @@
 title: Alle kattenvoer met score
 slug: /kattenvoer/
 template: hub-kennisbank
-primary_keyword: kattenvoer score
+primary_keyword: "alle kattenvoer"
 breadcrumb: Alle kattenvoer
-h1: Alle kattenvoer met onze score
+h1: "Alle kattenvoer met mijn score"
 lead: "Elk voer waarvan ik het etiket ken, met een eigen analyse: eiwit in droge stof, koolhydraten, prijs per 100 gram eiwit en een eerlijke score."
-seo_title: "Alle kattenvoer met score: etiket, eiwit en prijs per dag"
-meta_description: "Overzicht van al het kattenvoer dat ik heb beoordeeld, per merk. Met onze score op basis van eiwit in droge stof, koolhydraten en prijs per 100 gram eiwit."
+seo_title: "Alle kattenvoer | Score, eiwit en prijs per dag per product"
+meta_description: "Alle kattenvoer waarvan ik het etiket ken, per merk: score, eiwit in droge stof, koolhydraten en prijs per dag. Zoek je eigen zak op."
 image: tabbies
 image_alt: "Twee gestreepte katten, alle kattenvoer met score"
 updated: 2026-11-21

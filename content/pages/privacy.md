@@ -5,8 +5,8 @@ template: page
 breadcrumb: Privacy
 h1: Privacy en cookies
 lead: "Kort en duidelijk: wat deze site wel en niet met je gegevens doet."
-seo_title: "Privacyverklaring en cookies van Beste-kattenvoer.nl"
-meta_description: "De privacyverklaring van Beste-kattenvoer.nl: welke gegevens worden verwerkt, hoe partnerlinks werken, welke cookies webshops plaatsen en wat je rechten zijn."
+seo_title: "Privacy en cookies | Zo werkt Beste-kattenvoer.nl met data"
+meta_description: "Privacy en cookies bij Beste-kattenvoer.nl: welke gegevens worden verwerkt, hoe partnerlinks werken, welke cookies webshops plaatsen en je rechten."
 ---
 ## Wie ben ik
 
@@ -18,7 +18,7 @@ Deze site heeft geen accounts, formulieren of nieuwsbrief. Ik verzamel dus geen 
 
 ## Partnerlinks
 
-Knoppen naar webshops lopen via partnernetwerken zoals Daisycon en bol.com. Als je daarop klikt, kan het netwerk of de webshop een cookie plaatsen om te zien dat je via deze site kwam. Dat valt onder het privacybeleid van dat netwerk en die webshop.
+Knoppen naar webshops lopen via partnerprogramma's van bol.com en Awin (voor Zooplus). Als je daarop klikt, kan het netwerk of de webshop een cookie plaatsen om te zien dat je via deze site kwam. Dat valt onder het privacybeleid van dat netwerk en die webshop.
 
 ## Hosting
 

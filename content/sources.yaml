@@ -1,4 +1,4 @@
-plein_feed: { title: "Productfeed van Plein.nl via Daisycon (prijzen, verpakkingen en omschrijvingen, opgehaald {datum})", url: "/over-mij/" }
+zooplus_feed: { title: "Assortiment en prijzen van Zooplus.nl (via Awin, bijgewerkt {datum})", url: "/over-mij/" }
 fediaf: { title: "FEDIAF – Nutritional Guidelines for Complete and Complementary Pet Food for Cats and Dogs", url: "https://europeanpetfood.org/nutritional-guidelines" }
 fediaf_label: { title: "FEDIAF Code of Good Labelling Practice (samenvatting via UK Pet Food)", url: "https://www.ukpetfood.org/new-trade-zone/codes-of-practice/labelling.html" }
 claims: { title: "Wat ‘met kip’, ‘rijk aan’ en ‘menu’ op een etiket betekenen (uitleg op basis van de FEDIAF-code)", url: "https://www.purina.eu/contact-us/faq/ingredients/quantity-of-ingredient-pet-food-labels" }

@@ -6,8 +6,8 @@ primary_keyword: kattenvoer etiket lezen
 breadcrumb: Etiket lezen
 h1: Kattenvoer etiket lezen in vijf minuten
 lead: "Het etiket op de achterkant vertelt meer dan de hele voorkant. Zo lees je het, en zo trap je niet in de mooiste marketingwoorden."
-seo_title: "Kattenvoer etiket lezen: zo zie je wat er echt in zit"
-meta_description: "Leer een kattenvoer etiket lezen: compleet of aanvullend, wat ‘met kip’ echt betekent, open of gesloten samenstelling en analytische bestanddelen."
+seo_title: "Kattenvoer etiket lezen | Zo zie je wat er echt in zit"
+meta_description: "Kattenvoer etiket lezen: compleet of aanvullend, wat met kip echt betekent, open of gesloten samenstelling en de analytische bestanddelen."
 image: bak
 image_alt: "Kat zit in een voerbak terwijl het baasje het kattenvoer etiket leest"
 updated: 2026-11-21

@@ -4,11 +4,11 @@ slug: /beste-kattenvoer-gesteriliseerde-kat/
 template: landing
 zooplus_titel: "Voer voor gesteriliseerde katten bij Zooplus"
 zooplus: kattenvoer_droog/sterilised
-primary_keyword: beste kattenvoer gesteriliseerde kat
+primary_keyword: "kattenvoer gesteriliseerde kat"
 breadcrumb: Gesteriliseerde kat
-h1: 'Beste kattenvoer voor een gesteriliseerde kat'
-seo_title: 'Beste kattenvoer gesteriliseerde kat 2026: top {{top_n}} (+ tips)'
-meta_description: 'Beste kattenvoer gesteriliseerde kat? Mijn nummer 1 is {{top1}}: score {{top1_score}} voor {{top1_dag}} per dag. Plus mijn top {{top_n}} brokken en natvoer na sterilisatie.'
+h1: "Kattenvoer voor een gesteriliseerde kat"
+seo_title: "Kattenvoer gesteriliseerde kat | Minder energie, wel eiwit"
+meta_description: "Kattenvoer voor een gesteriliseerde kat: minder calorieën, wel genoeg eiwit. Ik rekende na of het sterilised-label echt minder energie geeft."
 image: duo
 image_alt: "Twee katten eten kattenvoer voor een gesteriliseerde kat"
 featured: purina-one
@@ -29,13 +29,13 @@ top10: 'ranking=steri'
 top10_kw: 'kattenvoer gesteriliseerde kat'
 top_n: 7
 keuze: |
-  **Wat is het beste kattenvoer voor een gesteriliseerde kat?** Mijn keuze is **{{top1}}**: niet te veel energie, wel veel eiwit per kcal. {{top1_dag}} per dag.
+  Na de sterilisatie verbrandt je kat minder, terwijl de eetlust vaak juist toeneemt. Dat is precies waarom veel gesteriliseerde katten zwaarder worden. Je zoekt dus voer met niet te veel energie, maar wel genoeg eiwit, zodat je kat spieren houdt en niet gaat bedelen.
 
-  Hieronder mijn top {{top_n}}. Daarna: natvoer, goedkope brokken, en of je speciaal voer nodig hebt of gewoon minder kunt geven.
+  **Mijn keuze is nu {{top1}}**: hooguit gemiddelde energie en veel eiwit per kcal, voor {{top1_dag}} per dag. Of het "sterilised"-label daar zelf iets aan bijdraagt, reken ik verderop na.
 ---
 ## Minder energie, wel eiwit
 
-**Na sterilisatie heeft een kat tot een derde minder energie nodig, maar niet minder eiwit.** Daarom kijk ik naar eiwit per kcal. Zo blijft je kat sterk zonder dik te worden.
+Na sterilisatie heeft een kat tot een derde minder energie nodig, maar niet minder eiwit. Daarom kijk ik naar eiwit per kcal. Zo blijft je kat sterk zonder dik te worden.
 
 ## Beste natvoer voor een gesteriliseerde kat
 
@@ -57,7 +57,7 @@ Katers krijgen na castratie vaker blaasproblemen. Geef ze natvoer en houd het ge
 
 ## Hoeveel mag een gesteriliseerde kat eten?
 
-**Een gesteriliseerde kat van 4 kilo heeft ongeveer 130 tot 190 kcal per dag nodig.** Dat is zo'n 35 tot 50 gram brokken. Een rustige binnenkat zit aan de onderkant, een kat die veel buiten loopt aan de bovenkant.
+Een gesteriliseerde kat van 4 kilo heeft ongeveer 130 tot 190 kcal per dag nodig. Dat is zo'n 35 tot 50 gram brokken. Een rustige binnenkat zit aan de onderkant, een kat die veel buiten loopt aan de bovenkant.
 
 | Gewicht kat | Energie per dag | Alleen brokken | Alleen natvoer |
 |---|---|---|---|
@@ -70,7 +70,7 @@ Ik reken met gemiddeld 380 kcal per 100 gram brokken en 85 kcal per 100 gram nat
 
 ## Hoeveel brokjes geef je een gecastreerde kater?
 
-**Een gecastreerde kater van 5 kilo eet ongeveer 40 tot 58 gram brokken per dag.** Katers zijn vaak wat zwaarder en worden na castratie snel gulzig. Mijn tips:
+Een gecastreerde kater van 5 kilo eet ongeveer 40 tot 58 gram brokken per dag. Katers zijn vaak wat zwaarder en worden na castratie snel gulzig. Mijn tips:
 
 - **Weeg het voer af** met een keukenweegschaal. Een maatbeker zit er snel 20% naast.
 - **Verdeel over twee of drie porties.** Dan bedelt hij minder.
@@ -78,7 +78,7 @@ Ik reken met gemiddeld 380 kcal per 100 gram brokken en 85 kcal per 100 gram nat
 
 ## Wanneer stap je over op voer voor een gesteriliseerde kat?
 
-**Direct na de operatie.** De energiebehoefte daalt binnen een paar weken, de eetlust juist niet. Je hoeft niet meteen ander voer te kopen: minder geven van het huidige voer kan ook.
+Direct na de operatie. De energiebehoefte daalt binnen een paar weken, de eetlust juist niet. Je hoeft niet meteen ander voer te kopen: minder geven van het huidige voer kan ook.
 
 Is je kat nog geen jaar? Geef dan gewoon [kittenvoer](/beste-kittenvoer/) door, maar in kleinere porties. Een kitten groeit nog, ook na sterilisatie.
 

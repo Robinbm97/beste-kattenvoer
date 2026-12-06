@@ -2,11 +2,11 @@
 title: Hypoallergeen kattenvoer
 slug: /beste-hypoallergeen-kattenvoer/
 template: landing
-primary_keyword: hypoallergeen kattenvoer
+primary_keyword: "hypoallergeen kattenvoer"
 breadcrumb: Hypoallergeen kattenvoer
-h1: 'Beste hypoallergeen kattenvoer'
-seo_title: 'Beste hypoallergeen kattenvoer 2026: top {{top_n}} (één eiwitbron)'
-meta_description: 'Beste hypoallergeen kattenvoer? Mijn nummer 1 is {{top1}}: score {{top1_score}} voor {{top1_dag}} per dag. Bekijk mijn hele top {{top_n}} met eiwit en prijs per dag.'
+h1: "Hypoallergeen kattenvoer"
+seo_title: "Hypoallergeen kattenvoer | Voer met één echte eiwitbron"
+meta_description: "Hypoallergeen kattenvoer? Op de sticker let ik niet. Ik zocht voer met één dierlijke eiwitbron op het etiket, en leg uit wanneer je dieetvoer nodig hebt."
 image: grijs
 image_alt: "Grijze kat met een gevoelige huid bij een bak hypoallergeen kattenvoer"
 updated: 2026-11-28
@@ -21,18 +21,18 @@ faq:
   - q: Is graanvrij hetzelfde als hypoallergeen?
     a: "Nee. Katten reageren veel vaker op een eiwitbron zoals kip, rund of vis dan op granen."
   - q: "Waar kan een kat allergisch voor zijn?"
-    a: "In voer meestal voor een eiwit, vaak rund, zuivel, vis of kip. Granen zijn zelden de oorzaak. Daarnaast kunnen katten allergisch zijn voor vlooien, pollen of huisstofmijt."
+    a: "In voer meestal voor een eiwit, vaak rund, zuivel, vis of kip. Granen zijn zelden de oorzaak. Ook kunnen katten allergisch zijn voor vlooien, pollen of huisstofmijt."
 top10: 'ranking=hypo'
 top10_kw: 'hypoallergeen kattenvoer'
 top_n: 5
 keuze: |
-  **Wat is het beste hypoallergene kattenvoer?** Mijn keuze is **{{top1}}**: voer met één dierlijke eiwitbron. Dat zoek ik bij een kat die ergens op reageert, niet de sticker "hypoallergeen".
+  Reageert je kat ergens op, met jeuk, kale plekken of steeds een onrustige darm? Dan zoek je voer met zo weinig mogelijk verschillende eiwitbronnen. Het woord "hypoallergeen" op de zak is geen beschermde term, dus daar let ik eigenlijk niet op.
 
-  Hieronder mijn top {{top_n}}. Daarna: voer met één eiwitbron, dieetvoer van de dierenarts en hoe je uitzoekt waar je kat op reageert.
+  **Mijn keuze is nu {{top1}}**: één benoemde dierlijke eiwitbron volgens de samenstelling. Bij echte voedselallergie werkt een eliminatiedieet van de dierenarts beter, en dat leg ik verderop uit.
 ---
 ## Tel de eiwitbronnen
 
-**"Hypoallergeen" mag iedereen op de zak zetten.** Wat wel werkt: voer met zo min mogelijk verschillende dieren erin. Dan weet je waar je kat op reageert.
+"Hypoallergeen" mag iedereen op de zak zetten. Wat wel werkt: voer met zo min mogelijk verschillende dieren erin. Dan weet je waar je kat op reageert.
 
 ## Beste voer met één eiwitbron
 
@@ -58,7 +58,7 @@ Begin niet met het duurste dieetvoer. Probeer eerst een voer met een andere eiwi
 
 ## Waar kan een kat allergisch voor zijn?
 
-**Bij voer is het bijna altijd een eiwit.** Rund, zuivel, vis en kip worden het vaakst genoemd. Dat zijn ook de eiwitten die het meest in kattenvoer zitten. Granen zijn zelden de oorzaak.
+Bij voer is het bijna altijd een eiwit. Rund, zuivel, vis en kip worden het vaakst genoemd. Dat zijn ook de eiwitten die het meest in kattenvoer zitten. Granen zijn zelden de oorzaak.
 
 Niet elke allergie komt door voer. Katten kunnen ook reageren op:
 
@@ -76,4 +76,4 @@ Niet elke allergie komt door voer. Katten kunnen ook reageren op:
 
 ## Helpt graanvrij voer bij een allergie?
 
-**Meestal niet.** Granen zijn zelden de boosdoener. Een voer met één eiwitbron dat je kat nog nooit heeft gehad, helpt vaker. Of een dieetvoer met gehydrolyseerd eiwit: daarin zijn de eiwitten zo klein gemaakt dat het lichaam ze niet herkent.
+Meestal niet. Granen zijn zelden de boosdoener. Een voer met één eiwitbron dat je kat nog nooit heeft gehad, helpt vaker. Of een dieetvoer met gehydrolyseerd eiwit: daarin zijn de eiwitten zo klein gemaakt dat het lichaam ze niet herkent.

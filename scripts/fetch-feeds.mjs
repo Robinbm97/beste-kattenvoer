@@ -1,64 +1,12 @@
-// Haalt kattenvoer en kattensnacks op uit de Plein-feed (Daisycon) en, als er
-// bol-gegevens zijn, uit de bol Marketing Catalog API. Schrijft compacte JSON
+// Haalt kattenvoer en kattensnacks op uit de bol Marketing Catalog API (Zooplus staat als
+// momentopname in data/feed/zooplus-kat.json). Schrijft compacte JSON
 // naar data/feed/. Draait dagelijks in GitHub Actions (zie .github/workflows/feeds.yml).
 import { writeFileSync, mkdirSync, readFileSync, existsSync } from 'node:fs';
 
 const OUT = new URL('../data/feed/', import.meta.url);
 mkdirSync(OUT, { recursive: true });
 
-const MEDIA_ID = process.env.DAISYCON_MEDIA_ID || '443549';
-const PLEIN_PROGRAM = 3366;
-const pleinUrl = `https://daisycon.io/datafeed/?media_id=${MEDIA_ID}&standard_id=1&language_code=nl&locale_id=1&type=JSON&program_id=${PLEIN_PROGRAM}&html_transform=none&rawdata=false&encoding=utf8&general=false`;
-
-const CAT_RE = /Benodigdheden voor katten\|(Kattenvoer|Kattenhapjes)/;
-const firstImg = (imgs) => {
-  if (!imgs) return '';
-  const a = Array.isArray(imgs) ? imgs : Object.values(imgs);
-  const x = a[0];
-  return typeof x === 'string' ? x : (x && (x.location || x.url)) || '';
-};
 const clean = (s = '', n = 600) => String(s).replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim().slice(0, n);
-
-async function plein() {
-  let d, err;
-  for (let t = 1; t <= 4 && !d; t++) {
-    try {
-      const r = await fetch(pleinUrl, { signal: AbortSignal.timeout(240000) });
-      if (!r.ok) throw new Error('HTTP ' + r.status);
-      d = JSON.parse(await r.text());
-    } catch (e) { err = e; console.log(`Plein poging ${t} mislukt: ${e.message}`); await new Promise((s) => setTimeout(s, 5000 * t)); }
-  }
-  if (!d) throw err;
-  const prods = d.datafeed.programs.flatMap((p) => p.products || []);
-  const out = [];
-  for (const p of prods) {
-    const i = p.product_info || {};
-    if (!CAT_RE.test(i.category_path || '')) continue;
-    if ((p.update_info || {}).status && p.update_info.status !== 'active') continue;
-    out.push({
-      id: (p.update_info || {}).daisycon_unique_id || i.sku,
-      shop: 'Plein',
-      title: i.title,
-      brand: i.brand || '',
-      ean: i.ean ? String(i.ean) : '',
-      sku: i.sku || '',
-      type: /Kattenhapjes/.test(i.category_path) ? 'snack' : 'voer',
-      cat: String(i.category_path || '').split('|').pop(),
-      price: Number(i.price) || null,
-      price_old: Number(i.price_old) || null,
-      shipping: Number(i.price_shipping) || 0,
-      in_stock: String(i.in_stock) === 'true' || i.in_stock === true || i.in_stock === 1,
-      size: i.size || i.size_description || '',
-      unit: { measure: Number(i.unit_price_measure) || null, unit: i.unit_price_measure_unit || '', base: Number(i.unit_price_base_measure) || null },
-      keywords: i.keywords || '',
-      desc: clean(i.description || i.description_short),
-      link: i.link,
-      image: firstImg(i.images),
-    });
-  }
-  out.sort((a, b) => (a.brand + a.title).localeCompare(b.brand + b.title, 'nl'));
-  return out;
-}
 
 async function bol() {
   const id = process.env.BOL_CLIENT_ID, secret = process.env.BOL_CLIENT_SECRET;
@@ -161,11 +109,6 @@ async function specs(api, eans) {
 }
 
 const now = new Date().toISOString();
-try {
-  const p = await plein();
-  writeFileSync(new URL('plein-kat.json', OUT), JSON.stringify({ fetched: now, count: p.length, products: p }));
-  console.log('Plein:', p.length, 'kattenproducten');
-} catch (e) { console.error('Plein mislukt (vorige versie blijft staan):', e.message); }
 try {
   const b = await bol();
   if (b) { writeFileSync(new URL('bol-kat.json', OUT), JSON.stringify({ fetched: now, count: b.length, products: b })); console.log('bol:', b.length, 'kattenproducten'); }

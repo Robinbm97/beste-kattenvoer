@@ -2,11 +2,11 @@
 title: Veel eiwit kattenvoer
 slug: /beste-eiwitrijk-kattenvoer/
 template: landing
-primary_keyword: eiwitrijk kattenvoer
+primary_keyword: "eiwitrijk kattenvoer"
 breadcrumb: Veel eiwit, eerlijke prijs
-h1: 'Beste eiwitrijk kattenvoer'
-seo_title: 'Beste eiwitrijk kattenvoer 2026: top {{top_n}} (laagste prijs)'
-meta_description: 'Beste eiwitrijk kattenvoer? Mijn nummer 1 is {{top1}}: score {{top1_score}} voor {{top1_dag}} per dag. Bekijk mijn hele top {{top_n}} met eiwit en prijs per dag.'
+h1: "Eiwitrijk kattenvoer"
+seo_title: "Eiwitrijk kattenvoer | Meeste eiwit voor de laagste prijs"
+meta_description: "Eiwitrijk kattenvoer hoeft niet duur te zijn. Ik rekende uit wat je per 100 gram eiwit betaalt, en bij mijn nummer 1 is dat het minst van alles."
 image: oranje
 image_alt: "Rode kat eet eiwitrijk kattenvoer uit een zwarte kom"
 featured: wellness-core
@@ -29,13 +29,13 @@ top10: 'form=droog,nat mineiwit=45 sort=p100'
 top10_kw: 'eiwitrijk kattenvoer'
 top_n: 9
 keuze: |
-  **Wat is het beste eiwitrijke kattenvoer?** Mijn keuze is **{{top1}}**: {{top1_eiwit}} eiwit in de droge stof, en je betaalt hier het minst per gram eiwit.
+  Eiwit is voor een kat het belangrijkste getal op het etiket, en het mooie is dat eiwitrijk voer niet duur hoeft te zijn. Ik reken daarom uit wat je per 100 gram eiwit betaalt, en dan staan er ineens heel andere zakken bovenaan dan de dure merken.
 
-  Hieronder mijn top {{top_n}}. Daarna: eiwitrijke brokken, eiwitrijk natvoer en hoe je eiwit zelf uitrekent.
+  **Mijn keuze is nu {{top1}}**: {{top1_eiwit}} eiwit in de droge stof, en je betaalt hier het minst per gram eiwit.
 ---
 ## Beste eiwitrijke brokken
 
-**Brokken met meer dan 45% eiwit in de droge stof zijn echt eiwitrijk.** Deze kosten het minst per gram eiwit:
+Brokken met meer dan 45% eiwit in de droge stof zijn echt eiwitrijk. Deze kosten het minst per gram eiwit:
 
 [[mini form=droog mineiwit=45 sort=p100 n=3]]
 
@@ -51,7 +51,7 @@ Natvoer is bijna altijd eiwitrijker dan brokken, als je het water eruit rekent.
 
 ## Kan een kat te veel eiwit krijgen?
 
-**Een gezonde kat eigenlijk niet.** Katten zijn gemaakt om vlees te eten. Alleen bij nierproblemen adviseert de dierenarts soms minder. Zie [kattenvoer bij nierproblemen](/beste-kattenvoer-nierproblemen/).
+Een gezonde kat eigenlijk niet. Katten zijn gemaakt om vlees te eten. Alleen bij nierproblemen adviseert de dierenarts soms minder. Zie [kattenvoer bij nierproblemen](/beste-kattenvoer-nierproblemen/).
 
 ## Zo reken je eiwit zelf uit
 
@@ -59,7 +59,7 @@ Deel het eiwit op de zak door (100 min het vocht) en doe dat keer 100. Natvoer m
 
 ## Hoeveel eiwit heeft een kat nodig?
 
-**Het minimum voor een volwassen kat ligt rond 25 tot 33% eiwit in de droge stof.** Dat zijn de normen van FEDIAF, de Europese koepel van voerfabrikanten. Hoe minder je kat eet, hoe hoger het percentage moet zijn.
+Het minimum voor een volwassen kat ligt rond 25 tot 33% eiwit in de droge stof. Dat zijn de normen van FEDIAF, de Europese koepel van voerfabrikanten. Hoe minder je kat eet, hoe hoger het percentage moet zijn.
 
 Ik leg de lat hoger:
 
@@ -72,11 +72,11 @@ Ik leg de lat hoger:
 
 ## Waarom heeft een kat zoveel eiwit nodig?
 
-**Een kat gebruikt eiwit niet alleen voor spieren, maar ook als brandstof.** Hij kan zijn eiwitverbruik niet goed omlaag zetten, zoals een hond of mens dat kan. Krijgt hij te weinig, dan breekt hij eigen spieren af. Daarom hebben katten veel meer eiwit nodig dan honden.
+Een kat gebruikt eiwit niet alleen voor spieren, maar ook als brandstof. Hij kan zijn eiwitverbruik niet goed omlaag zetten, zoals een hond of mens dat kan. Krijgt hij te weinig, dan breekt hij eigen spieren af. Daarom hebben katten veel meer eiwit nodig dan honden.
 
 ## Wat eten katten van nature?
 
-**Een wilde kat eet zo'n tien kleine prooien per dag, vooral muizen.** Een muis bestaat grotendeels uit water, eiwit en vet. Koolhydraten zitten er bijna niet in.
+Een wilde kat eet zo'n tien kleine prooien per dag, vooral muizen. Een muis bestaat grotendeels uit water, eiwit en vet. Koolhydraten zitten er bijna niet in.
 
 | Voedingsstof | Muis (droge stof, ongeveer) | Gemiddelde brok |
 |---|---|---|
@@ -84,11 +84,11 @@ Ik leg de lat hoger:
 | Vet | ±25% | 12–20% |
 | Koolhydraten | onder 5% | 25–40% |
 
-**Daarom kijk ik bij kattenvoer zo naar eiwit.** Hoe dichter een voer bij een prooi zit, hoe beter het past bij wat een kat nodig heeft. Natvoer komt daar vaak dichter bij dan brokken.
+Daarom kijk ik bij kattenvoer zo naar eiwit. Hoe dichter een voer bij een prooi zit, hoe beter het past bij wat een kat nodig heeft. Natvoer komt daar vaak dichter bij dan brokken.
 
 ## Is te veel eiwit slecht voor de nieren?
 
-**Bij een gezonde kat niet.** Een gezonde kat kan veel eiwit prima aan. Bij een kat met nierproblemen ligt het anders. Dan wordt vooral fosfor beperkt, en vaak ook eiwit. Dat doe je altijd in overleg met de dierenarts. Zie [kattenvoer bij nierproblemen](/beste-kattenvoer-nierproblemen/).
+Bij een gezonde kat niet. Een gezonde kat kan veel eiwit prima aan. Bij een kat met nierproblemen ligt het anders. Dan wordt vooral fosfor beperkt, en vaak ook eiwit. Dat doe je altijd in overleg met de dierenarts. Zie [kattenvoer bij nierproblemen](/beste-kattenvoer-nierproblemen/).
 
 ## Eiwitrijk voer voor elke levensfase
 

@@ -5,9 +5,9 @@ template: article
 primary_keyword: beste kattenvoer lijstjes
 search_intent: navigational
 breadcrumb: Alle beste-lijstjes
-h1: 'Alle beste-lijstjes: het beste kattenvoer per situatie'
+h1: "Beste kattenvoer lijstjes per situatie"
 lead: "Elke top-lijst op één plek. Kies de situatie van je kat en je ziet direct mijn nummer 1, nagerekend op eiwit en prijs per dag."
-seo_title: 'Beste kattenvoer lijstjes: alle top-lijsten per situatie'
+seo_title: "Beste kattenvoer lijstjes | Alle top-lijsten per situatie"
 meta_description: 'Beste kattenvoer lijstjes op één plek: per leeftijd, gezondheid, soort voer en budget. Kies je situatie en zie direct mijn nummer 1 met prijs per dag.'
 image: samen
 image_alt: "Twee katten liggen samen, overzicht van alle beste kattenvoer lijstjes"
@@ -17,7 +17,7 @@ related: [/beste-kattenvoer/, /kattenvoer-vergelijken/, /hoe-wij-scoren/]
 ---
 ## Beste kattenvoer lijstjes: zo vind je de juiste
 
-**Twijfel je? Begin bij [het beste kattenvoer](/beste-kattenvoer/).** Dat is mijn algemene top voor een gezonde volwassen kat. Heeft je kat een bepaalde leeftijd, een gezondheidsprobleem of zoek je iets goedkoops? Kies dan hieronder de lijst die past. Elke lijst wordt elke dag bijgewerkt met de prijzen uit de webshops.
+Twijfel je? Begin bij [het beste kattenvoer](/beste-kattenvoer/). Dat is mijn algemene top voor een gezonde volwassen kat. Heeft je kat een bepaalde leeftijd, een gezondheidsprobleem of zoek je iets goedkoops? Kies dan hieronder de lijst die past. Elke lijst wordt elke dag bijgewerkt met de prijzen uit de webshops.
 
 ## Algemeen
 
