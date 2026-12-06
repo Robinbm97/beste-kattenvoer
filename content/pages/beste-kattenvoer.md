@@ -5,7 +5,8 @@ template: landing
 primary_keyword: "beste kattenvoer"
 breadcrumb: Beste kattenvoer
 h1: "Beste kattenvoer"
-antwoord: "{{top1_merk}} staat nu op 1: {{top1_eiwit}} eiwit voor {{top1_dag}} per dag. || Nu op 1: {{top1_merk}}, voor {{top1_dag}} per dag. || Beste kattenvoer hoeft niet duur te zijn; kijk naar eiwit per euro."
+antwoord: "nu {{top1_merk}}, met {{top1_eiwit}} eiwit in de droge stof voor {{top1_dag}} per dag. || nu {{top1_merk}}, met {{top1_eiwit}} eiwit voor {{top1_dag}} per dag. || kijk naar eiwit per euro, niet naar het merk of de prijs."
+antwoord_kw: "Het beste kattenvoer"
 seo_title: "Beste kattenvoer 2026 | Nagerekend op etiket en prijs"
 meta_description: "Beste kattenvoer is niet per se duur. Ik rekende {{etiket_aantal}} etiketten door op eiwit en prijs per dag en zeg eerlijk welke merken tegenvallen."
 image: kom

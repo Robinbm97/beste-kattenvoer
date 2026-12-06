@@ -37,6 +37,7 @@ for (const p of ALL) { const ds = p.variants.filter((v) => v.price_old && v.pric
   }
 }
 const CHECKED = cat.fetched ? cat.fetched.slice(0, 10) : site.data_checked;
+const ZOO_DATE = (() => { try { return JSON.parse(fs.readFileSync(path.join(ROOT, 'data/feed/zooplus-kat.json'), 'utf8')).fetched.slice(0, 10); } catch { return CHECKED; } })();
 const BOL_SITE_ID = String(site.bol?.site_id || '');
 
 // ---------- helpers ----------
@@ -93,9 +94,17 @@ const perDay = (p) => p.ppd != null ? eur(p.ppd) : '–';
 const packLabel = (v) => v.grams ? (v.grams >= 1000 ? `${nf(+(v.grams / 1000).toFixed(2))} kg` : `${nf(Math.round(v.grams))} gram`) : '';
 // goedkoopste aanbod per winkel (op prijs per kilo), zodat bol.com en Zooplus naast elkaar staan
 function shopOffers(p) {
-  const by = {};
-  for (const v of p.variants) { if (v.in_stock === false || !v.price) continue; const k = v.shop; const cur = by[k]; if (!cur || (v.ppk ?? 1e9) < (cur.ppk ?? 1e9)) by[k] = v; }
-  return Object.values(by).sort((a, b) => (a.ppk ?? 1e9) - (b.ppk ?? 1e9));
+  // Eerlijk vergelijken: bij elke winkel de verpakking die qua gewicht het dichtst bij de referentie ligt
+  // (de voordeligste verpakking bij bol.com, of anders de voordeligste overall). Een dubbelpak van 24 kg naast
+  // een zak van 7 kg zetten, maakt de totaalprijs onvergelijkbaar.
+  const vs = p.variants.filter((v) => v.in_stock !== false && v.price);
+  if (!vs.length) return [];
+  const byPpk = (a, b) => (a.ppk ?? 1e9) - (b.ppk ?? 1e9);
+  const ref = vs.filter((v) => v.shop === 'bol.com').sort(byPpk)[0] || [...vs].sort(byPpk)[0];
+  const dist = (v) => (v.grams && ref.grams ? Math.abs(Math.log(v.grams / ref.grams)) : 9);
+  const by = { [ref.shop]: ref };
+  for (const v of vs) { if (v.shop === ref.shop) continue; const cur = by[v.shop]; if (!cur || dist(v) < dist(cur) - 1e-9 || (Math.abs(dist(v) - dist(cur)) < 1e-9 && byPpk(v, cur) < 0)) by[v.shop] = v; }
+  return Object.values(by).sort(byPpk);
 }
 const ppdOf = (p, v) => (v.ppk && p.gpd ? (v.ppk * p.gpd) / 1000 : v.ppk && GRAMS_PER_DAY[p.form] ? (v.ppk * GRAMS_PER_DAY[p.form]) / 1000 : null);
 function offerRows(p, cls = '') {
@@ -150,7 +159,7 @@ function select(q) {
   return xs.slice(0, Number(q.n || 6));
 }
 const parseArgs = (s) => Object.fromEntries([...s.matchAll(/(\w+)=("([^"]*)"|\S+)/g)].map((m) => [m[1], m[3] ?? m[2]]));
-const grid = (xs, opts = {}) => xs.length ? `<div class="pgrid">${xs.map((p) => card(p, opts)).join('')}</div><p class="fine">*Eiwit in droge stof, dus zonder het water; zo vergelijk je nat en droog eerlijk. Prijs per dag: schatting voor een volwassen kat van 4 kilo die alleen dit voer eet. Ken ik de voedingswaarden, dan reken ik met de energie van dat voer en ${KCAL_DAY} kcal per dag; anders met ${GRAMS_PER_DAY.droog} gram droogvoer of ${GRAMS_PER_DAY.nat} gram natvoer. Prijzen van ${nlDate(CHECKED)}, de webshop is leidend.</p>` : '<p class="fine">Op dit moment staat er niets in de feed dat aan deze filters voldoet.</p>';
+const grid = (xs, opts = {}) => xs.length ? `<div class="pgrid">${xs.map((p) => card(p, opts)).join('')}</div><p class="fine">*Eiwit in droge stof, dus zonder het water; zo vergelijk je nat en droog eerlijk. Prijs per dag: schatting voor een volwassen kat van 4 kilo die alleen dit voer eet. Ken ik de voedingswaarden, dan reken ik met de energie van dat voer en ${KCAL_DAY} kcal per dag; anders met ${GRAMS_PER_DAY.droog} gram droogvoer of ${GRAMS_PER_DAY.nat} gram natvoer. Prijzen van bol.com van ${nlDate(CHECKED)}, van Zooplus van ${nlDate(ZOO_DATE)}; de webshop is leidend.</p>` : '<p class="fine">Op dit moment staat er niets in de feed dat aan deze filters voldoet.</p>';
 
 // ---------- aanbiedingen als overzichtelijke lijst: [[deals form=nat minscore=6 n=20]] ----------
 function dealsTable(q) {
@@ -813,12 +822,19 @@ ${/data-widget=/.test(main) ? `<script src="/assets/app.js?v=${buildHash}" defer
 const heroImg = (k, alt, cls = 'hero-photo') => `<figure class="${cls}"><img src="${imgUrl(k, 1100, 1100)}" srcset="${imgUrl(k, 600, 600)} 600w, ${imgUrl(k, 1100, 1100)} 1100w" sizes="(max-width: 860px) 100vw, 46vw" alt="${esc(alt)}" width="1100" height="1100" fetchpriority="high"></figure>`;
 const byline = (p) => `<p class="byline">Door <a href="${site.author.url}">Robin</a> · ${p._top10 ? `prijzen van ${nlDate(CHECKED)}` : `bijgewerkt ${nlDate(p.updated || CHECKED)}`}</p>`;
 const faqHtml = (p) => p.faq && p.faq.length ? `<section class="faq"><h2>Vragen van andere kattenbaasjes</h2>${p.faq.map((f) => `<details><summary>${esc(f.q)}</summary><p>${esc(subst(f.a))}</p></details>`).join('')}</section>` : '';
-const sourcesHtml = (p) => { const ks = [...new Set(['bol_api', 'zooplus_feed', ...(p.sources || []).filter((k) => k !== 'plein_feed')])].filter((k) => extSources[k]); return ks.length ? `<section class="sources"><h2>Waar ik dit vandaan heb</h2><ul>${ks.map((k) => `<li><a href="${extSources[k].url}"${extSources[k].url.startsWith('http') ? ' rel="noopener" target="_blank"' : ''}>${esc(extSources[k].title.replace('{datum}', nlDate(CHECKED)))}</a></li>`).join('')}</ul></section>` : ''; };
+const sourcesHtml = (p) => { const ks = [...new Set(['bol_api', 'zooplus_feed', ...(p.sources || []).filter((k) => k !== 'plein_feed')])].filter((k) => extSources[k]); return ks.length ? `<section class="sources"><h2>Waar ik dit vandaan heb</h2><ul>${ks.map((k) => `<li><a href="${extSources[k].url}"${extSources[k].url.startsWith('http') ? ' rel="noopener" target="_blank"' : ''}>${esc(extSources[k].title.replace('{datum}', nlDate(k === 'zooplus_feed' ? ZOO_DATE : CHECKED)))}</a></li>`).join('')}</ul></section>` : ''; };
 const related = (p) => p.related && p.related.length ? `<section class="related"><h2>Lees ook</h2><ul>${p.related.map((u) => { const r = pages.find((x) => x.slug === u); return r ? `<li><a href="${u}">${esc(r.breadcrumb || r.h1 || r.title)}</a></li>` : ''; }).join('')}</ul></section>` : '';
 
+// kort antwoord onder de H1: het zoekwoord vooraan (vet), dan het antwoord zelf
+const LOWER_START = /^(Kies|Minder|Graanvrij|Speciaal|Prima|Dental|Een|Blik|Genoeg|Elk|De|Dat|Veel|Soms|Vocht|Beter|Het|Voor|Compleet|Weinig|Nu|Ik|Filter|Geen|Eiwit|Etiket|Meng|Kijk|Reken|Allebei|Mijn|Kattenvoer)\b/;
+function antwoordHtml(p) {
+  const kw = p.antwoord_kw || (/^Beste\s/.test(p.h1 || '') ? (p.h1.slice(6).charAt(0).toUpperCase() + p.h1.slice(7)) : '');
+  const a = kw && LOWER_START.test(p.antwoord) ? p.antwoord.charAt(0).toLowerCase() + p.antwoord.slice(1) : p.antwoord;
+  return `<p class="antwoord">${kw ? `<strong>${esc(kw)}:</strong> ` : ''}${esc(a)}</p>`;
+}
 function pageHead(p, opts = {}) {
   return `<section class="phead${opts.dark ? ' is-dark' : ''}${p._top10 ? ' has-top' : ''}"><div class="wrap phead-in">
-<div class="phead-text"><!--crumbs--><h1>${esc(p.h1 || p.title)}</h1>${p.antwoord ? `<p class="antwoord">${esc(p.antwoord)}</p>` : ''}${p.lead ? `<p class="lead">${esc(p.lead)}</p>` : ''}${p.template !== 'page' && p.template !== 'contact' ? byline(p) : ''}${opts.extra || ''}</div>
+<div class="phead-text"><!--crumbs--><h1>${esc(p.h1 || p.title)}</h1>${p.antwoord ? antwoordHtml(p) : ''}${p.lead ? `<p class="lead">${esc(p.lead)}</p>` : ''}${p.template !== 'page' && p.template !== 'contact' ? byline(p) : ''}${opts.extra || ''}</div>
 ${p.image ? heroImg(p.image, p.image_alt || p.h1) : ''}</div>${wave('wave-down', 'var(--creme)')}</section>`;
 }
 

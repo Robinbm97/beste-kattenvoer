@@ -126,8 +126,9 @@ const h2HasKeyword = (h, phrase) => {
 };
 // begint de tekst met het zoekwoord? Eerste woord gelijk (of 'wat is'/'hoeveel'-vraag) en alle zoekwoordwoorden in de eerste woorden.
 const startsWithKeyword = (text, phrase) => {
-  const kw = words(phrase), t = words(text);
+  const kw = words(phrase); let t = words(text);
   if (!kw.length || !t.length) return true;
+  if (t[0] === 'beste' && kw[0] !== 'beste') t = t.slice(1);
   const pre = (w) => w.slice(0, Math.max(4, w.length - 2));
   if (!t[0].startsWith(pre(kw[0]))) return false;
   const head = t.slice(0, kw.length + 3);

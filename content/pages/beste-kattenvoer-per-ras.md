@@ -6,8 +6,9 @@ primary_keyword: "kattenvoer per ras"
 secondary_keywords: [beste kattenvoer maine coon, beste kattenvoer britse korthaar, beste kattenvoer ragdoll, beste kattenvoer raskat]
 search_intent: commercial
 breadcrumb: Kattenvoer per ras
-h1: "Kattenvoer per ras: Maine Coon, Britse Korthaar en Ragdoll"
+h1: "Beste kattenvoer per ras: Maine Coon, Britse Korthaar en Ragdoll"
 antwoord: "Elk compleet kattenvoer past bij elk ras; rasvoer is een keuze."
+antwoord_kw: "Kattenvoer per ras"
 seo_title: "Kattenvoer per ras | Maine Coon, Ragdoll en Britse Korthaar"
 meta_description: "Kattenvoer per ras: wat rasvoer doet voor je Maine Coon, Ragdoll of Britse Korthaar. En eerlijk gezegd: elk compleet kattenvoer is voor elk ras geschikt."
 image: grijs

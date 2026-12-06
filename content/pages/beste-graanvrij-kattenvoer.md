@@ -6,8 +6,8 @@ zooplus_titel: "Graanvrij kattenvoer bij Zooplus"
 zooplus: kattenvoer_droog/graanvrij
 primary_keyword: "graanvrij kattenvoer"
 breadcrumb: Graanvrij kattenvoer
-h1: "Graanvrij kattenvoer"
-antwoord: "Graanvrij zegt weinig, kijk naar de koolhydraten. Nu wint {{top1_merk}}. || Graanvrij zegt weinig: kijk naar de koolhydraten op het etiket."
+h1: "Beste graanvrij kattenvoer"
+antwoord: "zegt weinig, kijk naar de koolhydraten. Nu wint {{top1_merk}}. || zegt weinig: kijk vooral naar de koolhydraten op het etiket."
 seo_title: "Graanvrij kattenvoer | Echt koolhydraatarm of marketing?"
 meta_description: "Graanvrij kattenvoer zit vaak vol aardappel en erwten. Ik rekende de koolhydraten uit en hou alleen voer over dat echt weinig zetmeel heeft."
 image: grijs

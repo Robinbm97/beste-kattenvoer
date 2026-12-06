@@ -6,7 +6,7 @@ zooplus_titel: "Kattensnoepjes bij Zooplus"
 zooplus: kattensnacks
 primary_keyword: "kattensnoepjes"
 breadcrumb: Kattensnoepjes
-h1: "Kattensnoepjes"
+h1: "Beste kattensnoepjes"
 antwoord: "Prima als beloning, zolang het onder een tiende van de dag blijft."
 seo_title: "Kattensnoepjes | Lekker voor je kat, zonder rommel erin"
 meta_description: "Kattensnoepjes zijn een fijne beloning, zolang het bij een tiende van de dag blijft. Dit zijn de snoepjes die ik zou kopen, met prijs en wat erin zit."

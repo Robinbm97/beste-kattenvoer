@@ -6,8 +6,9 @@ zooplus_titel: "Seniorvoer voor katten bij Zooplus"
 zooplus: senior_kattenvoer
 primary_keyword: "senior kattenvoer"
 breadcrumb: Senior kattenvoer
-h1: "Senior kattenvoer voor je oudere kat"
+h1: "Beste senior kattenvoer"
 antwoord: "Genoeg eiwit, niet te veel fosfor; nu wint {{top1_merk}}. || Genoeg eiwit voor de spieren en niet te veel fosfor voor de nieren."
+antwoord_kw: "Senior kattenvoer"
 seo_title: "Senior kattenvoer | Wat je oudere kat echt nodig heeft"
 meta_description: "Senior kattenvoer bespaart soms op eiwit, terwijl een oudere kat dat juist nodig heeft. Ik zocht seniorvoer met genoeg eiwit en geen hoge fosfor."
 image: senior
