@@ -133,9 +133,28 @@ export function loadCatalog(root) {
   // groepeer op merk + naam, en voeg groepen samen die een EAN delen
   const groups = new Map();
   const byEan = new Map();
+  // Zooplus deelt geen EAN. Daarom koppelen we een Zooplus-product aan hetzelfde product bij bol.com op
+  // merk, soort (nat/droog), levensfase, smaak en de overige woorden in de naam. Liever geen koppeling dan een verkeerde.
+  const bolIndex = [];
+  const match = (it) => {
+    const t = matchTokens(it.name || it.base, it.brand);
+    if (t.all.size < 1) return null;
+    let best = null, bestS = 0, tie = false;
+    for (const c of bolIndex) {
+      if (c.brand !== it.brand || c.form !== it.form || c.stage !== it.stage) continue;
+      if (!sameSet(c.t.flav, t.flav) || !sameSet(c.t.code, t.code) || !sameSet(c.t.line, t.line)) continue;
+      const inter = [...t.all].filter((x) => c.t.all.has(x)).length;
+      const sim = inter / (t.all.size + c.t.all.size - inter);
+      // gelijke stand tussen bol-groepen met precies dezelfde woorden is hetzelfde product in een andere verpakking: dan maakt het niet uit
+      if (sim > bestS + 1e-9) { best = c; bestS = sim; tie = false; } else if (Math.abs(sim - bestS) < 1e-9 && best && c.key !== best.key && !sameSet(c.t.all, best.t.all)) tie = true;
+    }
+    return best && bestS >= 0.6 && !tie ? best.key : null;
+  };
   for (const it of items) {
     let key = it.ean && byEan.get(it.ean);
+    if (!key && it.shop === 'Zooplus' && (it.form === 'droog' || it.form === 'nat')) { key = match(it); if (key) it.matched = true; }
     if (!key) key = (it.brand + '|' + sizeless(it.base)).toLowerCase();
+    if (it.shop === 'bol.com' && !groups.has(key) && (it.form === 'droog' || it.form === 'nat')) bolIndex.push({ key, brand: it.brand, form: it.form, stage: it.stage, t: matchTokens(it.base, it.brand) });
     if (!groups.has(key)) groups.set(key, []);
     groups.get(key).push(it);
     if (it.ean && !byEan.has(it.ean)) byEan.set(it.ean, key);
@@ -201,6 +220,21 @@ export function loadCatalog(root) {
   for (const p of products) p.complete = !!(p.nut && p.nut.sam && !p.nut.moistureEstimated && !p.nut.estimatedRest && p.nut.fiber != null && p.ppd);
   return { products, fetched: (bol && bol.fetched) || (zoo && zoo.fetched) || null, rawCount: raw.length };
 }
+
+// woorden voor de koppeling bol.com ↔ Zooplus
+const SYN = [[/chicken|kippen|kipfilet|kippenvlees/g, 'kip'], [/salmon/g, 'zalm'], [/turkey/g, 'kalkoen'], [/beef|runder/g, 'rund'], [/\blamb|lams/g, 'lam'], [/duck/g, 'eend'], [/tuna/g, 'tonijn'], [/ocean ?fish|sea ?fish|zeevis/g, 'zeevis'], [/rabbit/g, 'konijn'], [/poultry/g, 'gevogelte'], [/steril\w*|gesteriliseerd\w*|castrat\w*/g, 'steril'], [/grain[- ]?free|graanvrije?|zonder granen/g, 'graanvrij'], [/hairball/g, 'haarbal'], [/indoor|binnenkat/g, 'indoor'], [/\blight\b|weight ?control|gewichtscontrole/g, 'light'], [/urinary/g, 'urinary'], [/sensitive|gevoelig\w*|delicate/g, 'sensitive']];
+const FLAV = new Set(['kip', 'zalm', 'kalkoen', 'rund', 'lam', 'eend', 'tonijn', 'zeevis', 'vis', 'konijn', 'wild', 'hert', 'varken', 'garnalen', 'gevogelte', 'kabeljauw', 'haring', 'forel', 'sardine']);
+const LINE = new Set(['steril', 'graanvrij', 'haarbal', 'indoor', 'light', 'urinary', 'sensitive', 'senior', 'kitten', 'junior', 'renal', 'gastro', 'hypoallergenic', 'dental', 'mousse', 'pate', 'paté', 'gelei', 'saus', 'jelly', 'gravy', 'filets', 'loaf', 'soep', 'select', 'special', 'early', 'moderate', 'satiety', 'plus', 'fit', 'active', 'instinctive', 'exigent', 'fussy', 'savour', 'protein', 'digestive', 'dental', 'mature', 'ageing']);
+const STOPW = new Set(['zo', 'kattenvoer', 'katten', 'kat', 'cat', 'cats', 'droogvoer', 'droog', 'natvoer', 'nat', 'brokken', 'kattenbrokken', 'brokjes', 'voer', 'voeding', 'kattenvoeding', 'adult', 'volwassen', 'voor', 'met', 'in', 'en', 'de', 'het', 'van', 'the', 'and', 'with', 'x', 'pack', 'multipack', 'dubbelpak', 'voordeelpak', 'voordeelverpakking', 'gemengd', 'pakket', 'probeerpakket', 'zak', 'food', 'dry', 'wet', 'pouches', 'pouch', 'maaltijdzakjes', 'zakjes', 'blik', 'blikken', 'kuipjes', 'complete', 'compleet', 'volledig', 'selectie', 'smaak', 'mix', 'mixed', 'variatie', 'gratis', 'extra', 'nieuw', 'origineel', 'original', 'formula', 'recept', 'recipe', 'rijk', 'aan', 'all', 'breeds', 'jaar', 'plus', 'kg', 'g', 'gr']);
+function matchTokens(name, brand) {
+  let t = sizeless(String(name)).toLowerCase().replace(/[®™'’]/g, '');
+  for (const w of String(brand || '').toLowerCase().split(/\s+/)) if (w.length > 1) t = t.replace(new RegExp('\\b' + w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '\\b', 'g'), ' ');
+  for (const [re, r] of SYN) t = t.replace(re, ' ' + r + ' ');
+  const words = t.normalize('NFD').replace(/[\u0300-\u036f]/g, '').split(/[^a-z0-9+]+/).filter((w) => w && !STOPW.has(w) && !(w.length === 1 && !/\d/.test(w)));
+  const all = new Set(words);
+  return { all, flav: new Set(words.filter((w) => FLAV.has(w))), line: new Set(words.filter((w) => LINE.has(w))), code: new Set(words.filter((w) => /^\d{1,3}\+?$/.test(w) || /\d/.test(w))) };
+}
+const sameSet = (a, b) => a.size === b.size && [...a].every((x) => b.has(x));
 
 const KNOWN = ['Edgard & Cooper', "Lily's Kitchen", 'Almo Nature', 'Purina ONE', 'Pro Plan', 'Royal Canin', 'Wellness Core', 'Perfect Fit', 'Hill\'s', 'Felix', 'Sheba', 'Whiskas', 'Gourmet', 'IAMS', 'Yarrah', 'Smolke', 'Renske', 'Schesir', 'Prins', 'Voskes', 'Inaba', 'GimCat', 'Acana', 'Orijen', 'Catessy', 'Kitekat', 'Animonda', 'Applaws', 'Brit', 'Dreamies', 'Vitakraft'];
 const guessBrand = (t) => KNOWN.find((b) => new RegExp('\\b' + b.replace(/[.*+?^${}()|[\]\\']/g, '.') + '\\b', 'i').test(t)) || String(t).split(' ')[0];
