@@ -7,8 +7,8 @@ breadcrumb: Hoeveel voer per dag
 h1: Hoeveel kattenvoer per dag heeft je kat nodig?
 antwoord: "Een kat van 4 kilo eet zo'n 52 g brokken of 240 g natvoer per dag."
 lead: "Te veel voer is duur én slecht voor je kat. Zo bepaal je hoeveel gram nat- of droogvoer je kat per dag nodig heeft."
-seo_title: "Hoeveel kattenvoer per dag? | Tabel voor nat en droog"
-meta_description: "Hoeveel kattenvoer per dag heeft je kat nodig? Een tabel per gewicht voor droogvoer en natvoer, plus hoe je je kat op een gezond gewicht houdt."
+seo_title: "Hoeveel kattenvoer per dag? | Tabel per gewicht en soort"
+meta_description: "Hoeveel kattenvoer per dag? Een kat van 4 kilo eet zo'n 52 g brokken of 240 g natvoer per dag. Met een tabel per gewicht en hoe je je kat op gewicht houdt."
 image: duo
 image_alt: "Twee katten eten de juiste hoeveelheid kattenvoer per dag"
 updated: 2026-11-21

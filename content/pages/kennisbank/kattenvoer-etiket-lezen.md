@@ -7,8 +7,8 @@ breadcrumb: Etiket lezen
 h1: Kattenvoer etiket lezen in vijf minuten
 antwoord: "Kijk naar compleet, het eerste ingrediënt en eiwit in droge stof."
 lead: "Het etiket op de achterkant vertelt meer dan de hele voorkant. Zo lees je het, en zo trap je niet in de mooiste marketingwoorden."
-seo_title: "Kattenvoer etiket lezen | Zo zie je wat er echt in zit"
-meta_description: "Kattenvoer etiket lezen: compleet of aanvullend, wat met kip echt betekent, open of gesloten samenstelling en de analytische bestanddelen."
+seo_title: "Kattenvoer etiket lezen | In 5 minuten zie je wat erin zit"
+meta_description: "Kattenvoer etiket lezen: kijk of het compleet is, wat het eerste ingrediënt is en hoeveel eiwit in droge stof zit. Zo zie je snel wat er echt in zit."
 image: bak
 image_alt: "Kat zit in een voerbak terwijl het baasje het kattenvoer etiket leest"
 updated: 2026-11-21

@@ -7,8 +7,8 @@ breadcrumb: Overstappen op ander voer
 h1: "Kat overzetten op ander voer in tien dagen"
 antwoord: "Meng het nieuwe voer in tien dagen steeds verder door het oude."
 lead: "Een kat is een gewoontedier, en zijn maag ook. Zo stap je over op nieuw voer zonder diarree, braken of een kat die zijn bak negeert."
-seo_title: "Kat overzetten op ander voer | Schema van 10 dagen"
-meta_description: "Kat overzetten op ander voer zonder diarree of braken? Volg dit schema van 10 dagen, met tips voor kieskeurige katten en wat je doet als het misgaat."
+seo_title: "Kat overzetten op ander voer | 10 dagen, zonder diarree"
+meta_description: "Kat overzetten op ander voer: meng het nieuwe voer in tien dagen steeds verder door het oude. Met schema per dag en tips voor kieskeurige katten."
 image: kom
 image_alt: "Kat eet uit een bak tijdens het overzetten op ander voer"
 updated: 2026-11-21
