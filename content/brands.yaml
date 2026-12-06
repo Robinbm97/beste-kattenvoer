@@ -784,3 +784,158 @@
       a: "Royal Canin is onderdeel van Mars, dat ook Whiskas, Sheba en Perfect Fit maakt."
     - q: Is Royal Canin dieetvoer zonder dierenarts te koop?
       a: "Sommige webshops verkopen het, maar dieetvoer hoort bij een behandeling. Geef het bij voorkeur alleen in overleg met je dierenarts."
+
+- slug: hill-s
+  name: Hill's
+  match: "^Hill's"
+  owner: Colgate-Palmolive
+  price_class: Middenklasse tot duur
+  score: 6.8
+  verdict: "Hill's is voer van fabrikanten met veel voedingskennis, en voor een kat met een aandoening is dat goud waard. Voor een gezonde kat betaal je vooral voor die kennis, niet voor veel eiwit."
+  pros:
+    - Twee duidelijke lijnen: Science Plan voor gezonde katten en Prescription Diet voor katten met een aandoening
+    - Dieetvoer voor nieren, blaas en spijsvertering dat dierenartsen goed kennen
+    - Science Plan staat bij Zooplus geregeld met flinke korting
+  cons:
+    - Science Plan-brokken hebben veel koolhydraten, vaak rond de 37% van de droge stof
+    - Voor de meeste producten in de feeds ontbreken complete voedingswaarden
+    - Natvoer is per dag duur
+  seo_title: "Hill's kattenvoer | Science Plan en Prescription Diet"
+  meta_description: "Hill's kattenvoer: is Science Plan goed voor een gezonde kat, en wanneer kies je Prescription Diet? Mijn oordeel op etiket en prijs per dag, zonder dierenartspraatjes."
+  h1: "Hill's kattenvoer: mijn oordeel over Science Plan en Prescription Diet"
+  lead: "Hill's ligt bij de dierenarts op de toonbank. Ik wilde weten wat je krijgt als je het voor een gezonde kat koopt, en wanneer het echt het juiste voer is."
+  body: |
+    ## Hill's kattenvoer: Science Plan en Prescription Diet zijn twee verschillende dingen
+
+    Wie Hill's zegt, bedoelt meestal een van twee lijnen. Science Plan is gewoon voer voor gezonde katten, per levensfase en voor gesteriliseerde katten, binnenkatten of een gevoelige maag. Prescription Diet is dieetvoer. Dat is gemaakt voor één aandoening, zoals nierproblemen (k/d) of blaasproblemen (c/d), en hoort bij een behandeling door de dierenarts.
+
+    Van de 214 Hill's-producten die ik bij bol.com en Zooplus zie, valt meer dan de helft onder dieetvoer. Dat zegt veel over waar dit merk sterk in is.
+
+    ## Waarom Hill's bij mij niet hoog scoort, en waarom dat niet alles zegt
+
+    Mijn score kijkt vooral naar eiwit in de droge stof, koolhydraten en wat je per gram eiwit betaalt. Daarop doet Hill's het matig. De Science Plan-brokken die ik kan doorrekenen hebben zo'n 35% eiwit en rond de 37% koolhydraten in de droge stof. Bij merken in dezelfde prijsklasse zie ik vaak meer eiwit.
+
+    Bij Prescription Diet werkt die meetlat niet. Een nierdieet zoals k/d heeft bewust minder fosfor en vaak minder eiwit, omdat zieke nieren dat slecht verwerken. Dat het bij mij een 2,8 scoort, betekent dus niet dat het slecht voer is. Het betekent dat het voor een gezonde kat het verkeerde voer is. Voor een kat met nierproblemen kan het precies goed zijn, en die keuze maak je met je dierenarts.
+
+    > Ik zou nooit zelf beginnen of stoppen met Prescription Diet op basis van een score of een aanbieding. Dat is medicatie in voerbakvorm.
+
+    ## Voor wie is Science Plan wel een goede keuze?
+
+    Als je kat het goed doet op Science Plan en je dierenarts heeft het aangeraden, is er weinig reden om te wisselen. Het is compleet voer van een fabrikant die veel onderzoek doet. Zoek je voor een gezonde kat het meeste eiwit voor je geld, dan vind je bij andere merken vaak betere etiketten voor een vergelijkbare prijs. Kijk daarvoor bij [kattenvoer met veel eiwit](/beste-eiwitrijk-kattenvoer/).
+
+    ## Waarom ik bij veel Hill's-producten geen score geef
+
+    Voor de meeste Hill's-producten in de feeds kon ik geen volledige analytische bestanddelen vinden. Zonder die cijfers reken ik niets uit. Liever geen cijfer dan een gok. Wil je zelf kijken, pak dan de zak erbij en reken het eiwit om naar droge stof: eiwit gedeeld door (100 min vocht), keer 100.
+
+    ## Hill's goedkoper kopen
+
+    Science Plan staat geregeld met zo'n 30% korting bij Zooplus. Bij bol.com zie ik veel minder acties op dit merk. Welke kortingen er vandaag zijn, staat bij [Hill's kattenvoer aanbieding](/hills-kattenvoer-aanbieding/). Let wel op de zakgrootte: voor één kat is een zak van 3 kilo in ongeveer acht weken leeg, en langer moet een open zak niet staan.
+  faq:
+    - q: Is Hill's goed kattenvoer?
+      a: "Het is compleet voer van een fabrikant met veel voedingskennis. Voor katten met een aandoening is Prescription Diet vaak de juiste keuze. Voor een gezonde kat vind ik de verhouding tussen eiwit en prijs bij Science Plan matig."
+    - q: Wat is het verschil tussen Hill's Science Plan en Prescription Diet?
+      a: "Science Plan is voer voor gezonde katten. Prescription Diet is dieetvoer voor een specifieke aandoening, zoals nier- of blaasproblemen, en geef je in overleg met je dierenarts."
+    - q: Waar is Hill's het goedkoopst?
+      a: "Meestal bij Zooplus, waar Science Plan geregeld in de aanbieding staat. De actuele kortingen staan op mijn pagina met Hill's-aanbiedingen."
+
+- slug: perfect-fit
+  name: Perfect Fit
+  match: "^Perfect Fit"
+  owner: Mars
+  price_class: Voordelig tot middenklasse
+  score: 5.8
+  verdict: "Perfect Fit is degelijke supermarktbrok met een mooie naam. Niks mis mee, maar voor hetzelfde geld krijg je elders meer vlees en minder graan."
+  pros:
+    - Overzichtelijke lijnen voor binnenkatten, gesteriliseerde katten en senioren
+    - Per dag voordelig, vooral in de zak van 7 kilo
+    - Makkelijk te krijgen, ook in de supermarkt
+  cons:
+    - Rond de 37% eiwit en een derde koolhydraten in de droge stof
+    - Bijna alle varianten zijn afgestemd op gewicht en minder energie, ook als je kat dat niet nodig heeft
+    - Nauwelijks natvoer
+  seo_title: "Perfect Fit kattenvoer | Mijn eerlijke oordeel op etiket"
+  meta_description: "Perfect Fit kattenvoer: is het goed voor je kat? Ik rekende 13 etiketten door op eiwit, koolhydraten en prijs per dag. Wat de naam belooft en wat erin zit."
+  h1: "Perfect Fit kattenvoer: wat de naam belooft en wat erin zit"
+  lead: "Perfect Fit klinkt als voer voor een slanke, actieve kat. Ik keek of het etiket die belofte waarmaakt."
+  body: |
+    ## Perfect Fit kattenvoer: een naam die meer belooft dan de zak
+
+    "Perfect Fit" is een slimme naam. Bijna elk kattenbaasje maakt zich wel eens zorgen over het gewicht van zijn kat, en deze brokken spelen daar handig op in. Van de 13 Perfect Fit-producten die ik kan doorrekenen, zijn er 13 afgestemd op gewicht of minder energie. Er is geen gewone lijn voor een kat die gewoon op gewicht is.
+
+    Dat is niet erg, zolang je kat er niet te weinig van krijgt. Minder calorieën per brok betekent dat je kat meer gram moet eten om aan zijn energie te komen. Kijk dus goed naar de voedingstabel op de zak, en weeg af.
+
+    ## Wat ik op het etiket zie
+
+    Perfect Fit is heel consistent, en dat bedoel ik niet alleen als compliment. Bijna elke variant komt uit op zo'n 37% eiwit en 35% koolhydraten in de droge stof, of het nu Kip, Zalm of Rund heet. De smaak verandert, het recept eronder nauwelijks. De Indoor-variant scoort bij mij het hoogst, met iets meer eiwit.
+
+    > Voor een vleeseter vind ik een derde koolhydraten veel. Het is geen ramp, maar het is ook niet waarom je voor een merk met deze naam zou kiezen.
+
+    ## Prijs per dag: hier is Perfect Fit sterk
+
+    In de zak van 7 kilo betaal je voor een kat van 4 kilo zo'n 28 tot 33 cent per dag. Dat is voordelig. De kleine verpakkingen van 750 gram of 1,4 kilo zijn per dag flink duurder; de kleinste senior-zak kwam bij mij uit op 72 cent per dag. Koop je Perfect Fit, koop dan de grote zak, maar alleen als je hem binnen acht weken leeg krijgt. Met één kat is 7 kilo daarvoor eigenlijk te veel. Twee katten redden het wel.
+
+    ## Wat zou ik doen?
+
+    Als je kat Perfect Fit goed verdraagt en op gewicht blijft, hoef je niet te wisselen. Zoek je voor ongeveer hetzelfde geld een beter etiket, kijk dan bij [goedkoop kattenvoer dat wel deugt](/beste-goedkope-kattenvoer/). Gaat het je echt om het gewicht van je kat, lees dan [kattenvoer voor een gesteriliseerde kat](/beste-kattenvoer-gesteriliseerde-kat/); daar vergelijk ik voer op energie en eiwit.
+
+    Perfect Fit staat soms in de aanbieding bij bol.com, vooral de zakken van 7 kilo. Welke kortingen er nu zijn, zie je bij [kattenvoer aanbiedingen](/beste-kattenvoer-aanbiedingen/).
+  faq:
+    - q: Is Perfect Fit goed kattenvoer?
+      a: "Het is compleet voer met een voordelige prijs per dag in de grote zak. Het etiket is gemiddeld: rond de 37% eiwit en een derde koolhydraten in de droge stof. Voor hetzelfde geld vind je elders iets betere etiketten."
+    - q: Is Perfect Fit goed voor een gesteriliseerde kat?
+      a: "Het kan. Bijna alle Perfect Fit-varianten zijn afgestemd op minder energie. Weeg wel af en houd het gewicht van je kat in de gaten."
+    - q: Van wie is Perfect Fit?
+      a: "Perfect Fit is een merk van Mars, dat ook Whiskas, Sheba en Royal Canin maakt."
+
+- slug: carocroc
+  name: CaroCroc
+  match: "^CaroCroc"
+  price_class: Voordelig
+  score: 5.0
+  verdict: "CaroCroc is een van de goedkoopste brokken per dag, en dat merk je aan het etiket. Kies je het, pak dan Adult Kip of Kitten en laat de senior-varianten staan."
+  pros:
+    - Per dag een van de voordeligste brokken in mijn vergelijking
+    - Adult Kip en Kitten scoren bij mij duidelijk beter dan de rest van het merk
+    - Grote zakken van 7 en 10 kilo
+  cons:
+    - Veel koolhydraten, bij de senior-varianten rond de helft van de droge stof
+    - Weinig eiwit, vaak rond de 34% in de droge stof
+    - Geen natvoer in de feeds
+  seo_title: "CaroCroc kattenvoer | Goedkoop, maar is het ook goed?"
+  meta_description: "CaroCroc kattenvoer: een van de goedkoopste brokken per dag. Ik rekende 11 etiketten door en zeg welke CaroCroc je wel en welke je beter niet koopt."
+  h1: "CaroCroc kattenvoer: goedkoop, maar welke kies je?"
+  lead: "CaroCroc kost per dag bijna niets. Ik wilde weten waar je op inlevert, en of er binnen het merk een slimme keuze is."
+  body: |
+    ## Waarom mensen CaroCroc kattenvoer kopen
+
+    Laten we eerlijk zijn: niemand kiest CaroCroc om het mooie etiket. Je kiest het omdat het goedkoop is. In de zak van 7 of 10 kilo betaal je voor een kat van 4 kilo zo'n 21 tot 30 cent per dag. Dat is een van de laagste dagprijzen in mijn hele vergelijking. Als je meerdere katten hebt of het budget echt krap is, snap ik die keuze helemaal.
+
+    ## Binnen CaroCroc is het verschil groot
+
+    Wat me bij het doorrekenen opviel: de spreiding binnen dit merk is enorm. Van de 11 etiketten die ik ken, scoort de beste een 5,5 en de slechtste een 1,1.
+
+    | CaroCroc-variant | Score | Wat opvalt |
+    |---|---|---|
+    | Kitten | 5,5 | Meeste eiwit van het merk |
+    | Adult Kip (7 kg) | 5,4 | Beste keuze voor een volwassen kat |
+    | Vis en Sterilised | 4,9 | Redelijk |
+    | Senior en Senior Lam/Rijst | 3,0 en 1,1 | Rond de helft koolhydraten |
+
+    Voor een volwassen kat zou ik Adult Kip in de zak van 7 kilo nemen. Die kost per dag bijna hetzelfde als de goedkoopste varianten, maar heeft meer eiwit en minder zetmeel.
+
+    > De senior-varianten zou ik laten staan. Juist een oudere kat heeft baat bij goed eiwit, en daar besparen deze brokken op.
+
+    ## Wat je inlevert voor de lage prijs
+
+    Gemiddeld zit er bij CaroCroc rond de 34% eiwit in de droge stof en bijna 40% koolhydraten. Dat is compleet voer, je kat komt er niets op tekort, maar het is veel graan voor een vleeseter. De Content Adult in de zak van 10 kilo is per dag het allergoedkoopst, maar heeft ook bijna de helft koolhydraten.
+
+    ## Goedkoop, maar dan iets beter?
+
+    Wil je per dag weinig betalen maar met een beter etiket, kijk dan bij [goedkoop kattenvoer dat wel deugt](/beste-goedkope-kattenvoer/). Daar staan brokken die een paar cent per dag meer kosten en een stuk meer eiwit hebben. Geef je CaroCroc aan één kat, koop dan liever de zak van 7 kilo dan die van 10, want een open zak blijft maar zes tot acht weken vers.
+  faq:
+    - q: Is CaroCroc goed kattenvoer?
+      a: "Het is compleet voer met een heel lage prijs per dag. Het etiket is mager: weinig eiwit en veel koolhydraten. Adult Kip en Kitten zijn de beste keuzes binnen het merk."
+    - q: Welke CaroCroc is het beste?
+      a: "Bij mij scoren CaroCroc Kitten en CaroCroc Adult Kip het hoogst. De senior-varianten scoren het laagst."
+    - q: Is CaroCroc goed voor een oudere kat?
+      a: "Ik zou het niet doen. De senior-varianten van CaroCroc hebben rond de helft koolhydraten en weinig eiwit, terwijl een oudere kat juist goed eiwit nodig heeft."
