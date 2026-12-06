@@ -88,7 +88,7 @@ Acana is de iets goedkopere broer van Orijen, van dezelfde fabrikant. Er zit iet
 
 Er zit meer vlees en vis in, en dat is het duurste ingrediënt in kattenvoer. Vaak is het vers vlees in plaats van meel, wat duurder is in inkoop en verwerking. Er zit minder goedkope vulling zoals granen en aardappel in. En een deel van de prijs is gewoon de naam op de zak.
 
-Op dat laatste deel kun je besparen. Er is voer met bijna net zoveel eiwit voor de helft van de prijs. Die staan in mijn lijst onder "topkwaliteit, normale prijs".
+Op dat laatste deel bespaar je met het voer onder "topkwaliteit, normale prijs": bijna net zoveel eiwit voor de helft van de prijs.
 
 ## Is duur kattenvoer beter voor je kat?
 
