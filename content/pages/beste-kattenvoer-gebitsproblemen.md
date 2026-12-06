@@ -7,6 +7,7 @@ secondary_keywords: [beste kattenvoer voor slechte tanden, beste kattenvoer voor
 search_intent: commercial
 breadcrumb: Gebitsproblemen
 h1: "Kattenvoer bij gebitsproblemen"
+antwoord: "Dental brok tegen tandplak, zacht voer als je kat al pijn heeft."
 seo_title: "Kattenvoer gebitsproblemen | Dental brok of zacht voer?"
 meta_description: "Kattenvoer bij gebitsproblemen: een dental brok helpt tegen tandplak, maar heeft je kat al pijn, dan geef je juist zacht voer. Zo kies je wat past."
 image: senior

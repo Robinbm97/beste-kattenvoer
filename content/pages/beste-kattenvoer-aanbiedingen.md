@@ -5,6 +5,7 @@ template: landing
 primary_keyword: "kattenvoer aanbieding"
 breadcrumb: Kattenvoer aanbieding
 h1: "Kattenvoer aanbieding"
+antwoord: "De grootste deal op goed voer nu: {{top1_merk}}, {{top1_korting}} korting. || Nu tot {{top1_korting}} korting op voer dat ook zonder korting goed is."
 seo_title: "Kattenvoer aanbieding | De beste deals van deze week"
 meta_description: "Kattenvoer aanbieding gezocht? Elke week de grootste kortingen van bol.com en Zooplus, alleen op voer dat echt goed is. Nu tot {{max_korting}} korting."
 image: samen

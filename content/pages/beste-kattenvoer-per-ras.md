@@ -7,6 +7,7 @@ secondary_keywords: [beste kattenvoer maine coon, beste kattenvoer britse kortha
 search_intent: commercial
 breadcrumb: Kattenvoer per ras
 h1: "Kattenvoer per ras: Maine Coon, Britse Korthaar en Ragdoll"
+antwoord: "Elk compleet kattenvoer past bij elk ras; rasvoer is een keuze."
 seo_title: "Kattenvoer per ras | Maine Coon, Ragdoll en Britse Korthaar"
 meta_description: "Kattenvoer per ras: wat rasvoer doet voor je Maine Coon, Ragdoll of Britse Korthaar. En eerlijk gezegd: elk compleet kattenvoer is voor elk ras geschikt."
 image: grijs

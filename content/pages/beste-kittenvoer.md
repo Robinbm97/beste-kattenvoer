@@ -7,6 +7,7 @@ zooplus: kitten
 primary_keyword: "beste kittenvoer"
 breadcrumb: Kittenvoer
 h1: "Beste kittenvoer"
+antwoord: "Veel eiwit en de juiste Ca:P-verhouding; nu wint {{top1_merk}}. || Kies kittenvoer met veel eiwit en de juiste calcium-fosfor."
 seo_title: "Beste kittenvoer | Veel eiwit en de juiste Ca:P-verhouding"
 meta_description: "Beste kittenvoer heeft veel eiwit en de juiste verhouding calcium en fosfor. Ik checkte {{kit_n_ratio}} etiketten, dit zijn de kittenvoeders die het goed doen."
 image: kittens

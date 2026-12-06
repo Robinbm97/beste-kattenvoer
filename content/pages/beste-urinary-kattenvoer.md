@@ -7,6 +7,7 @@ zooplus: kattenvoer_droog/urinary
 primary_keyword: "urinary kattenvoer"
 breadcrumb: Urinary kattenvoer
 h1: "Urinary kattenvoer"
+antwoord: "Vocht helpt het meest, dus kies natvoer met weinig magnesium."
 seo_title: "Urinary kattenvoer | Wat echt helpt tegen blaasgruis"
 meta_description: "Urinary kattenvoer helpt minder dan vocht. Ik zocht voer met weinig magnesium per kcal. Plast je kat niet of nauwelijks? Bel dan direct de dierenarts."
 image: tabbies

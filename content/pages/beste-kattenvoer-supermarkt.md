@@ -5,6 +5,7 @@ template: landing
 primary_keyword: "kattenvoer supermarkt"
 breadcrumb: Supermarkt
 h1: "Kattenvoer uit de supermarkt"
+antwoord: "Felix en Gourmet scoren best goed, maar het etiket blijft erg vaag."
 seo_title: "Kattenvoer supermarkt | Felix, Whiskas en Gourmet eerlijk"
 meta_description: "Kattenvoer uit de supermarkt is goedkoop en katten lusten het. Ik reken Felix, Whiskas, Gourmet en Sheba door en zeg eerlijk wat het etiket niet vertelt."
 image: duo

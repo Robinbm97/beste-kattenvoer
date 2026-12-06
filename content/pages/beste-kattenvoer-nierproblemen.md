@@ -5,6 +5,7 @@ template: landing
 primary_keyword: "kattenvoer nierproblemen"
 breadcrumb: Nierproblemen
 h1: "Kattenvoer bij nierproblemen"
+antwoord: "Kies samen met je dierenarts een nierdieet met zo min mogelijk fosfor."
 seo_title: "Kattenvoer nierproblemen | Nierdiëten vergeleken op fosfor"
 meta_description: "Kattenvoer bij nierproblemen kies je samen met je dierenarts. Ik zet de nierdiëten naast elkaar op fosfor per 1000 kcal, zodat je weet wat je kunt vragen."
 image: senior

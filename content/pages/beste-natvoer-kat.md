@@ -7,6 +7,7 @@ zooplus: kattenvoer_blik
 primary_keyword: "beste natvoer kat"
 breadcrumb: Beste natvoer
 h1: "Beste natvoer voor je kat"
+antwoord: "{{top1_merk}} staat nu op 1: {{top1_eiwit}} eiwit voor {{top1_dag}} per dag. || Nu op 1: {{top1_merk}}, voor {{top1_dag}} per dag. || Het beste natvoer heeft veel eiwit als je het water wegrekent."
 seo_title: "Beste natvoer kat | Veel eiwit voor een eerlijke prijs"
 meta_description: "Beste natvoer voor je kat? Ik rekende het water weg en vergeleek eiwit, koolhydraten en prijs per dag. Mijn nummer 1 kost nu {{top1_dag}} per dag."
 image: kom

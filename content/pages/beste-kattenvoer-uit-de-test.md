@@ -7,6 +7,7 @@ secondary_keywords: [beste kattenvoer test aankoop, best getest kattenvoer, best
 search_intent: commercial
 breadcrumb: Kattenvoer test
 h1: "Kattenvoer test: Consumentenbond, Test Aankoop en mijn eigen cijfers"
+antwoord: "De test van de Consumentenbond is betaald, mijn doorrekening gratis."
 seo_title: "Kattenvoer test | Wat de Consumentenbond meet en mist"
 meta_description: "Kattenvoer test van de Consumentenbond achter een betaalmuur? Ik leg uit wat de tests meten en reken zelf gratis {{etiket_aantal}} etiketten door."
 image: brokken
