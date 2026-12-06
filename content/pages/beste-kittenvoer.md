@@ -35,45 +35,31 @@ top10: 'ranking=kitten'
 top10_kw: 'kittenvoer'
 top_n: 7
 keuze: |
-  Een kitten groeit in een paar maanden van een handvol naar een halve volwassen kat. Daarvoor heeft het veel eiwit en energie nodig, en de juiste verhouding tussen calcium en fosfor voor de botten. Juist dat laatste zit niet altijd goed, merkte ik toen ik de etiketten naast elkaar legde.
+  In een paar maanden gaat een kitten van een handvol pluis naar een halve volwassen kat, en dat lukt alleen met voer waar veel eiwit en energie in zit, plus calcium en fosfor in de goede verhouding voor de botten. Over dat laatste maakte ik me eerlijk gezegd nooit druk, tot ik de etiketten van al het kittenvoer naast elkaar zette en zag hoe vaak die verhouding gewoon buiten de norm valt.
 
-  **Het beste kittenvoer is nu {{top1}}**: veel eiwit én een Ca:P-verhouding binnen de groeinorm, voor {{top1_dag}} per dag.
+  Moest ik vandaag kiezen, dan werd het **{{top1}}**, omdat daar veel eiwit in zit, de calcium-fosforverhouding binnen de groeinorm valt en je er {{top1_dag}} per dag aan kwijt bent.
 ---
-## Het beste kittenvoer met weinig geld
+## Beste kittenvoer als je niet veel wilt uitgeven
 
-Een goede kittenbrok kost 20 tot 30 cent per dag. 
+Voor een goede kittenbrok betaal je ongeveer 20 tot 30 cent per dag, en dat is minder dan wat je bij de bekende merken uit de dierenwinkel kwijt bent, terwijl er minstens zoveel eiwit in zit. Dit zijn de drie die ik dan zou pakken:
 
 [[mini form=droog stage=kitten minscore=5.5 sort=ppd n=3]]
 
-Minder dan de bekende merken uit de dierenwinkel, met minstens zoveel eiwit.
-
-## Beste natvoer voor een kitten
+Liever natvoer? Dan zijn dit de drie met de hoogste score. Heel jonge kittens eten trouwens makkelijker mousse of paté dan stukjes, grover mag pas als ze wat ouder zijn.
 
 [[mini form=nat stage=kitten sort=score n=3]]
 
-Heel jonge kittens eten makkelijker mousse of paté dan stukjes. Daarna mag het grover.
-
-## Met het meeste eiwit
+En gaat het je vooral om eiwit, kijk dan hier. Een kitten groeit zo hard dat gewoon kattenvoer geen vervanging is, ook niet als het bij mij hoog scoort.
 
 [[mini stage=kitten sort=eiwit n=3]]
 
-Een kitten groeit hard. Gewoon kattenvoer is geen vervanging, ook al scoort het hoog.
-
-## Kittenvoer dat ik zou laten liggen
+Er is ook kittenvoer dat ik zelf zou laten staan. Royal Canin Kitten krijg je vaak mee van de fokker en het is prima voer, maar ergens anders krijg je meer eiwit voor minder geld.
 
 [[mini ids=royal-canin-kitten-kattenvoer-10kg-kittens-van-4-tot-12-maanden-1oflk,orijen-kitten-kattenvoer-2x-1-8-kg-1mkqf]]
 
-Royal Canin Kitten krijg je vaak mee van de fokker. Prima voer, maar je krijgt elders meer eiwit voor minder geld.
+## Hoeveel voer krijgt een kitten per dag?
 
-## Mijn tips voor de eerste maanden
-
-- **Geef kittenvoer tot ongeveer 12 maanden.** Grote rassen, zoals de Maine Coon, langer.
-- **Vaker kleine porties.** Tot zes maanden drie tot vier keer per dag.
-- **Laat proeven.** Geef verschillende smaken en vormen. Een kat die als kitten maar één merk kreeg, wordt later vaak kieskeurig.
-
-## Hoeveel voer geef je een kitten per dag?
-
-Een kitten eet per kilo lichaamsgewicht twee tot drie keer zoveel als een volwassen kat. Hoeveel gram dat is, hangt af van het voer. Volg de tabel op de verpakking en weeg je kitten elke week. Zo deel je het op:
+Per kilo lichaamsgewicht eet een kitten twee tot drie keer zoveel als een volwassen kat. Hoeveel gram dat precies is, verschilt per voer, dus ik zou gewoon de tabel op de verpakking aanhouden en je kitten elke week even op de weegschaal zetten. Over de dag verdeel je het ongeveer zo:
 
 | Leeftijd | Maaltijden per dag | Tip |
 |---|---|---|
@@ -81,18 +67,14 @@ Een kitten eet per kilo lichaamsgewicht twee tot drie keer zoveel als een volwas
 | 3–6 maanden | 3 tot 4 | Brokjes mogen altijd beschikbaar staan |
 | 6–12 maanden | 2 tot 3 | Na sterilisatie de porties iets kleiner |
 
-Groeit je kitten goed? De eerste maanden komt een gezond kitten zo'n 80 tot 120 gram per week aan. Komt hij minder aan, of krijgt hij een dikke buik? Vraag dan de dierenarts.
+Een gezond kitten komt de eerste maanden zo'n 80 tot 120 gram per week aan. Blijft het daar ver onder, of krijgt je kitten een opvallend dikke buik, ga dan even langs de dierenarts.
 
-## Hoe voed je een kitten goed op?
+## Zo begin je met een nieuw kitten
 
-- **Begin met het voer van de fokker of het asiel.** Een verhuizing is al spannend genoeg. Wissel pas na een week of twee.
-- **Combineer nat en droog.** Natvoer geeft vocht, brokjes zijn goed voor tussendoor.
-- **Zet altijd vers water neer**, een stukje bij het eten vandaan.
-- **Geen koemelk.** Daar krijgen de meeste kittens diarree van.
-- **Laat ze verschillende smaken proeven.** Dan wordt je kat later minder kieskeurig.
+Geef de eerste week of twee gewoon het voer dat je van de fokker of het asiel meekreeg, want verhuizen is voor zo'n kleintje al spannend genoeg. Pas daarna wissel je, en hoe je dat doet zonder maagklachten lees je bij [kat overzetten op ander voer](/kennisbank/kat-overzetten-op-ander-voer/). Zelf zou ik nat en droog combineren: natvoer zorgt voor vocht, brokjes zijn handig voor tussendoor. Zet altijd vers water neer, het liefst een stukje bij het eten vandaan, en geef geen koemelk, want daar krijgen de meeste kittens diarree van.
 
-## Wanneer stap je over op volwassen voer?
+Laat je kitten ook verschillende smaken en vormen proberen. Een kat die als kitten maar één merk kreeg, wordt later vaak kieskeurig, en dan zit je jaren vast aan dat ene voer.
 
-Rond 12 maanden. Grote rassen zoals de Maine Coon groeien langer door. Die krijgen kittenvoer tot 15 à 18 maanden, zie [kattenvoer per ras](/beste-kattenvoer-per-ras/).
+## Tot wanneer geef je kittenvoer?
 
-Wordt je kitten rond zes maanden gesteriliseerd? Blijf kittenvoer geven, maar iets minder. Hoe je wisselt zonder maagklachten, lees je bij [kat overzetten op ander voer](/kennisbank/kat-overzetten-op-ander-voer/).
+De meeste katten stappen rond 12 maanden over op volwassen voer. Grote rassen zoals de Maine Coon groeien langer door en krijgen kittenvoer tot 15 à 18 maanden, daar staat meer over bij [kattenvoer per ras](/beste-kattenvoer-per-ras/). Wordt je kitten rond zes maanden gesteriliseerd, dan blijf je gewoon kittenvoer geven, alleen iets minder.
