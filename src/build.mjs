@@ -690,10 +690,10 @@ for (const p of pages) {
   p._top10 = top10Of(p);
   const t = p._top10 && p._top10[0].p;
   if (!t) continue;
-  const kort = (() => { const ws = String(t.short || t.name).replace(/\s+[-–|].*$/, '').split(/\s+/); let out = ''; for (const w of ws) { if ((out + ' ' + w).trim().length > 22) break; out = (out + ' ' + w).trim(); } return out || t.brand; })();
+  const kort = (() => { const ws = String(t.short || t.name).replace(/[®™]/g, '').replace(/\s+[-–|].*$/, '').split(/\s+/); let out = ''; for (const w of ws) { if ((out + ' ' + w).trim().length > 22) break; out = (out + ' ' + w).trim(); } return out || t.brand; })();
   const tv = { top1_merk: kort, top1_korting: t.korting ? Math.round(t.korting * 100) + '%' : '', top1: t.short || t.name, top1_score: t.score ? score(t.score.total) : '', top1_dag: t.ppd ? eur(t.ppd) : eur(t.best.price), top1_eiwit: t.nut ? pct(t.nut.pDM) : '', top_n: String(p._top10.length), top1_url: purl(t) };
   p._tv = tv;
-  if (typeof p.antwoord === 'string' && p.antwoord.includes('||')) { const alts = p.antwoord.split('||').map((x) => subst(x.trim().replace(/\{\{(top1\w*|top_n)\}\}/g, (_, y) => tv[y] ?? ''))); p.antwoord = alts.find((x) => x.length >= 50 && x.length <= 70) || alts[alts.length - 1]; }
+  for (const [k, lo, hi] of [['antwoord', 50, 70], ['seo_title', 45, 60], ['meta_description', 115, 155]]) if (typeof p[k] === 'string' && p[k].includes('||')) { const alts = p[k].split('||').map((x) => subst(x.trim().replace(/\{\{(top1\w*|top_n)\}\}/g, (_, y) => tv[y] ?? ''))); p[k] = alts.find((x) => x.length >= lo && x.length <= hi) || alts.filter((x) => x.length <= hi).sort((a, b) => b.length - a.length)[0] || alts[alts.length - 1]; }
   for (const k of ['seo_title', 'meta_description', 'lead', 'h1', 'antwoord']) if (typeof p[k] === 'string') p[k] = subst(p[k].replace(/\{\{(top1\w*|top_n)\}\}/g, (_, x) => tv[x] ?? ''));
   // meta binnen 155 tekens houden: eerst de productnaam inkorten, pas als laatste de slotzin weg
   const m0 = p.meta_description || '';

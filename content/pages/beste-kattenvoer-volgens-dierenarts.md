@@ -8,8 +8,8 @@ breadcrumb: Volgens de dierenarts
 h1: "Beste kattenvoer volgens de dierenarts"
 antwoord: "dat hangt af van het probleem, zoals blaas, nieren, maag of gewicht."
 antwoord_kw: "Beste kattenvoer volgens de dierenarts"
-seo_title: "Beste kattenvoer volgens dierenarts | Per probleem uitgelegd"
-meta_description: "Beste kattenvoer volgens de dierenarts verschilt per probleem: blaas, nieren, maag of gewicht. Dit schrijven dierenartsen voor, en waarom juist die merken."
+seo_title: "Beste kattenvoer volgens dierenarts | Top {{top_n}} per probleem"
+meta_description: "Beste kattenvoer volgens de dierenarts verschilt per probleem: blaas, nieren, maag of gewicht. Bij blaasproblemen is dat nu {{top1_merk}}."
 image: kitten
 image_alt: "Kitten bij de dierenarts naast een bak met het beste kattenvoer volgens de dierenarts"
 featured: royal-canin

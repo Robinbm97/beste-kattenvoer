@@ -8,8 +8,8 @@ primary_keyword: "kattenvoer in blik"
 breadcrumb: Kattenvoer in blik
 h1: "Beste kattenvoer in blik"
 antwoord: "per kilo {{blik_verschil}} {{blik_goedkoper}} dan losse zakjes; {{top1_merk}} wint. || per kilo {{blik_verschil}} {{blik_goedkoper}} dan losse zakjes natvoer, en minder afval."
-seo_title: "Kattenvoer in blik | Het beste blik op eiwit en prijs"
-meta_description: "Kattenvoer in blik is per kilo {{blik_verschil}} {{blik_goedkoper}} dan zakjes. Dit blik scoort het best op eiwit en prijs, plus hoe je een open blik bewaart."
+seo_title: "Beste kattenvoer in blik | Top {{top_n}} op eiwit en prijs"
+meta_description: "Beste kattenvoer in blik: nu {{top1_merk}}, {{top1_eiwit}} eiwit voor {{top1_dag}} per dag. Blik is per kilo {{blik_verschil}} {{blik_goedkoper}} dan losse zakjes. || Beste kattenvoer in blik: nu {{top1_merk}}, {{top1_eiwit}} eiwit voor {{top1_dag}} per dag."
 image: kom
 image_alt: "Kom met kattenvoer uit blik op een keukenvloer"
 updated: 2026-11-28

@@ -10,8 +10,8 @@ breadcrumb: Beste droogvoer
 h1: "Beste kattenbrokken"
 antwoord: "Kies brokken met 40%+ eiwit; nu wint {{top1_merk}} voor {{top1_dag}} per dag. || Kies brokken met minstens 40% eiwit; nu wint {{top1_merk}}. || Kies brokken met minstens 40% eiwit in de droge stof."
 antwoord_kw: "De beste kattenbrokken"
-seo_title: "Beste kattenbrokken | Droogvoer nagerekend op eiwit en prijs"
-meta_description: "Beste kattenbrokken hebben minstens 40% eiwit in de droge stof. Ik rekende alle zakken door, en mijn nummer 1 kost nu {{top1_dag}} per dag."
+seo_title: "Beste kattenbrokken 2026 | Top {{top_n}} met prijs per dag"
+meta_description: "Beste kattenbrokken: nu {{top1_merk}}, met {{top1_eiwit}} eiwit voor {{top1_dag}} per dag. Alleen brokken met minstens 40% eiwit in mijn top {{top_n}}."
 image: bak
 image_alt: "Grijze kat zit in een voerbak, het beste droogvoer voor katten"
 featured: iams

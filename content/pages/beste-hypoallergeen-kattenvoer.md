@@ -6,8 +6,8 @@ primary_keyword: "hypoallergeen kattenvoer"
 breadcrumb: Hypoallergeen kattenvoer
 h1: "Beste hypoallergeen kattenvoer"
 antwoord: "Kies voer met één dierlijke eiwitbron, niet op de sticker op de zak."
-seo_title: "Hypoallergeen kattenvoer | Voer met één echte eiwitbron"
-meta_description: "Hypoallergeen kattenvoer? Op de sticker let ik niet. Ik zocht voer met één dierlijke eiwitbron op het etiket, en leg uit wanneer je dieetvoer nodig hebt."
+seo_title: "Beste hypoallergeen kattenvoer | Top {{top_n}}, één eiwitbron"
+meta_description: "Beste hypoallergeen kattenvoer: voer met één dierlijke eiwitbron, nu {{top1_merk}} voor {{top1_dag}} per dag. Plus wanneer je dieetvoer nodig hebt. || Beste hypoallergeen kattenvoer: voer met één dierlijke eiwitbron, nu {{top1_merk}} voor {{top1_dag}} per dag."
 image: grijs
 image_alt: "Grijze kat met een gevoelige huid bij een bak hypoallergeen kattenvoer"
 updated: 2026-11-28

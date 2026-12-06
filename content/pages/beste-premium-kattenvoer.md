@@ -6,8 +6,8 @@ primary_keyword: "premium kattenvoer"
 breadcrumb: Premium kattenvoer
 h1: "Beste premium kattenvoer"
 antwoord: "Soms de moeite waard, maar vaak krijg je evenveel eiwit voor minder."
-seo_title: "Premium kattenvoer | Wanneer is het de meerprijs waard?"
-meta_description: "Premium kattenvoer kost vaak het dubbele. Soms krijg je daar echt meer vlees voor, soms alleen een mooiere zak. Zo zie je het verschil op het etiket."
+seo_title: "Beste premium kattenvoer | Top {{top_n}} die het geld waard is"
+meta_description: "Beste premium kattenvoer: nu {{top1_merk}}, {{top1_dag}} per dag. Soms is premium de moeite waard, maar vaak krijg je evenveel eiwit voor minder."
 image: tabbies
 image_alt: "Twee katten bij een bak premium kattenvoer"
 updated: 2026-11-28

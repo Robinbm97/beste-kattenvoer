@@ -9,8 +9,8 @@ breadcrumb: Kattenvoer per ras
 h1: "Beste kattenvoer per ras: Maine Coon, Britse Korthaar en Ragdoll"
 antwoord: "Elk compleet kattenvoer past bij elk ras; rasvoer is een keuze."
 antwoord_kw: "Kattenvoer per ras"
-seo_title: "Kattenvoer per ras | Maine Coon, Ragdoll en Britse Korthaar"
-meta_description: "Kattenvoer per ras: wat rasvoer doet voor je Maine Coon, Ragdoll of Britse Korthaar. En eerlijk gezegd: elk compleet kattenvoer is voor elk ras geschikt."
+seo_title: "Beste kattenvoer per ras | Maine Coon, Ragdoll en Korthaar"
+meta_description: "Beste kattenvoer per ras: voor een Maine Coon nu {{top1_merk}}, {{top1_dag}} per dag. Eerlijk gezegd past elk compleet kattenvoer bij elk ras."
 image: grijs
 image_alt: "Grijze Britse Korthaar kat naast een voerbak"
 updated: 2026-11-28
