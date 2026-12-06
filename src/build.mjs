@@ -695,7 +695,7 @@ const ORDER_TXT = {
   korting: 'Bovenaan staat de grootste korting, alleen voor voer met een goede score.',
   p100: 'Bovenaan staat het voer waar je het minst betaalt per 100 gram eiwit.',
   eiwit: 'Bovenaan staat het voer met het meeste eiwit in de droge stof.',
-  ranking: 'De volgorde komt uit mijn ranglijst voor deze categorie. Hoe ik die opstel, lees je verderop.',
+  ranking: 'Ik heb ze gezet in de volgorde van mijn ranglijst voor deze categorie, en verderop leg ik uit waar die op gebaseerd is.',
   ids: 'Ik heb deze tien zelf gekozen, elk voor een eigen situatie.',
 };
 function top10Html(pg) {
@@ -709,14 +709,14 @@ function top10Html(pg) {
     `Dit is mijn top ${rows.length} ${kw}, bijgewerkt op ${nlDate(CHECKED)}.`,
     `Zo ziet mijn lijst ${kw} eruit op ${nlDate(CHECKED)}.`,
     `Op ${nlDate(CHECKED)} zou ik deze ${rows.length} kiezen.`,
-    `Mijn ${rows.length} favorieten, met de prijzen van ${nlDate(CHECKED)}.`,
+    `Dit zijn mijn ${rows.length} favorieten, met de prijzen zoals ik ze op ${nlDate(CHECKED)} zag.`,
   ], hsh(pg.slug));
   const qrow = (r, i) => { const p = r.p; const os = shopOffers(p); const list = os.length ? os : [p.best]; const o = list[0];
     const btns = list.map((v, j) => `<a class="qb${j === 0 ? ' is-cheap' : ''}" href="${esc(affUrl(v, p))}" rel="sponsored nofollow noopener" target="_blank" data-out="${esc(p.id)}"><b>${eur(v.price)}</b><span>bij ${esc(v.shop)}</span>${list.length > 1 && v.ppk ? `<small>${eur(v.ppk)}/kg</small>` : ''}</a>`).join('');
     return `<tr><td class="q-img"><span class="q-nr">${i + 1}</span><img src="${esc(p.image)}" alt="${esc(p.short || p.name)}" loading="lazy" width="64" height="64"></td><th scope="row">${r.label ? `<span class="q-lbl">${esc(r.label)}</span>` : ''}<a href="#top-${i + 1}">${esc(p.short || p.name)}</a><small>${p.score ? `<b class="q-sc">${score(p.score.total)}</b> ` : ''}${esc(p.brand)} · ${formLabel[p.form]} · ${esc(packLabel(o) || '')}</small></th><td data-l="Score">${p.score ? `<b class="sc">${score(p.score.total)}</b>` : '–'}</td><td data-l="Per dag" class="q-dag">${p.ppd ? eur(p.ppd) : '–'}</td><td data-l="Totaal">${eur(o.price)}</td><td data-l="Per kilo">${o.ppk ? eur(o.ppk) : '–'}</td><td class="q-buy">${btns}</td></tr>`; };
   const quick = `<p class="q-intro">${esc(intro)} ${esc(ORDER_TXT[rows.mode] || ORDER_TXT.score)}</p><div class="table-wrap"><table class="ttable qlist"><caption class="sr">Top ${rows.length} ${kw} met prijzen</caption><thead><tr><td></td><th scope="col">Voer</th><th scope="col">Score</th><th scope="col">Per dag</th><th scope="col">Totaal</th><th scope="col">Per kilo</th><th scope="col">Winkel</th></tr></thead><tbody>${rows.map(qrow).join('')}</tbody></table></div>`;
   const why = (r) => { const t = whyFor(r.p, pg); return t ? `<p class="why"><b>Waarom deze?</b> ${esc(t)}</p>` : ''; };
-  return `<section class="top10" aria-labelledby="top10-kop">${quick}${fine}</section>${keuze}<section class="top10 top10-detail"><h2 id="top10-kop">Top ${rows.length} ${kw}: waarom deze?</h2>
+  return `<section class="top10" aria-labelledby="top10-kop">${quick}${fine}</section>${keuze}<section class="top10 top10-detail"><h2 id="top10-kop">Mijn top ${rows.length} ${kw} en wat ik eraan goed vind</h2>
 <div class="pgrid top10-grid">${rows.map((r, i) => `<div class="top10-item" id="top-${i + 1}"><span class="top10-nr" aria-label="Plek ${i + 1}">${i + 1}</span>${card(r.p, { pick: r.label || undefined, why: why(r) })}</div>`).join('')}</div></section>`;
 }
 for (const p of pages) {
