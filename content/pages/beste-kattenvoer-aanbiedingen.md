@@ -40,6 +40,11 @@ Hieronder staat alles wat nu in de aanbieding is met minstens 10% korting, de gr
 
 [[deals n=30 titel="Kattenvoer aanbiedingen van deze week"]]
 
+
+## Kortingen per merk
+
+Blijf je bij één merk, dan heb ik per merk een aparte pagina met alle kortingen en wat ik van het voer vind: [Felix](/felix-kattenvoer-aanbieding/), [Purina ONE](/purina-one-aanbieding/), [Whiskas](/whiskas-aanbieding/), [Gourmet](/gourmet-kattenvoer-aanbieding/), [Sheba](/sheba-aanbieding/), [Royal Canin](/royal-canin-aanbieding/) en [Hill's](/hills-kattenvoer-aanbieding/). Elk merk heeft zijn eigen valkuil, van korting op brokken met veel granen tot dieetvoer dat je niet zomaar inslaat.
+
 ## Wanneer is een aanbieding echt een koopje?
 
 Eigenlijk alleen als de prijs per dag lager uitvalt dan bij voer dat je anders zou kopen. Een korting van 30% op een duur merk kan per dag nog steeds meer kosten dan een gewone zak goed voer zonder actie, en sommige winkels zetten de "van"-prijs bewust wat hoger zodat het kortingspercentage er mooier uitziet. Daarom kijk ik zelf eerst naar die prijs per dag en pas daarna naar het percentage.
