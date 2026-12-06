@@ -33,19 +33,19 @@ top10: 'ranking=senior'
 top10_kw: "senior kattenvoer"
 top_n: 7
 keuze: |
-  Een oudere kat verliest makkelijk spiermassa, dus eiwit wordt eerder belangrijker dan minder belangrijk. Tegelijk wil je de nieren niet onnodig belasten met veel fosfor. Dat zijn de twee dingen waar ik bij seniorvoer op let, niet de "7+" op de zak.
+  Een oudere kat verliest makkelijk spiermassa, dus eiwit wordt met de jaren eerder belangrijker. Tegelijk wil je de nieren niet onnodig belasten met veel fosfor. Op die twee dingen let ik bij seniorvoer. De "7+" op de zak zegt me weinig.
 
   **Mijn keuze is nu {{top1}}**: genoeg eiwit en geen bovengemiddelde fosfor, voor {{top1_dag}} per dag.
 ---
 ## Wat een oudere kat echt nodig heeft
 
-Genoeg eiwit, niet minder. Oudere katten verliezen snel spieren. Veel seniorvoer heeft juist minder eiwit. Dat is alleen nodig als de nieren slechter werken, en dat ziet de dierenarts in het bloed.
+Vooral genoeg eiwit, want oudere katten verliezen snel spieren. Toch heeft veel seniorvoer juist minder eiwit. Dat is alleen nodig als de nieren slechter werken, en dat ziet de dierenarts in het bloed.
 
 ## Beste natvoer voor een oudere kat
 
 [[mini form=nat stage=senior sort=score n=3]]
 
-Natvoer geeft vocht, goed voor de nieren. En het is makkelijker te eten met slechte tanden.
+Natvoer geeft vocht, wat goed is voor de nieren, en het is makkelijker te eten met slechte tanden.
 
 ## Beste seniorbrokken met weinig geld
 
@@ -55,17 +55,15 @@ Kijk bij goedkope seniorbrokken goed naar het eiwit. Onder de 32% vind ik het te
 
 ## Heeft je kat wel seniorvoer nodig?
 
-Eerlijk? Vaak niet. Is je kat gezond en op gewicht, dan mag hij gewoon zijn eigen voer houden. "Senior" is geen beschermd woord.
+Vaak niet. Is je kat gezond en op gewicht, dan mag hij gewoon zijn eigen voer houden. "Senior" is ook geen beschermd woord, dus iedere fabrikant mag het op de zak zetten.
 
 ## Mijn tips voor een oudere kat
 
-- **Weeg hem elke maand.** Afvallen is vaak het eerste teken dat er iets is.
-- **Drinkt hij ineens meer?** Laat het bloed nakijken.
-- **Nierproblemen?** Kijk bij [kattenvoer voor de nieren](/beste-kattenvoer-nierproblemen/).
+Weeg je kat elke maand, want afvallen is vaak het eerste teken dat er iets is. Drinkt hij ineens meer, laat dan het bloed nakijken. Heeft hij nierproblemen, kijk dan bij [kattenvoer voor de nieren](/beste-kattenvoer-nierproblemen/).
 
 ## Wanneer is een kat senior?
 
-**Vanaf ongeveer 10 jaar noemen kattendierenartsen een kat senior.** Tussen 7 en 10 jaar is hij een rijpere volwassen kat. Dat is de indeling van de AAFP, de Amerikaanse vereniging van kattendierenartsen.
+Vanaf ongeveer 10 jaar noemen kattendierenartsen een kat senior. Tussen 7 en 10 jaar is hij een rijpere volwassen kat. Dat is de indeling van de AAFP, de Amerikaanse vereniging van kattendierenartsen.
 
 | Leeftijd | Levensfase | Waar je op let |
 |---|---|---|
@@ -75,24 +73,24 @@ Eerlijk? Vaak niet. Is je kat gezond en op gewicht, dan mag hij gewoon zijn eige
 
 ## Wanneer stap je over op ander voer?
 
-Niet op een vaste leeftijd, wel als er iets verandert. Let op deze signalen:
+Er is geen vaste leeftijd voor. Je stapt over als er iets verandert, zoals:
 
 - je kat valt af zonder dat je minder geeft
 - hij eet langzamer of laat brokjes liggen (vaak de tanden)
 - hij wordt dunner over de rug en heupen
 - hij drinkt meer dan vroeger
 
-Zie je dit? Ga eerst langs de dierenarts. Daarna kies je voer dat erbij past. Voor slechte tanden is dat zacht voer, zie [kattenvoer bij gebitsproblemen](/beste-kattenvoer-gebitsproblemen/).
+Zie je dit, ga dan eerst langs de dierenarts en kies daarna voer dat erbij past. Bij slechte tanden is dat zacht voer, zie [kattenvoer bij gebitsproblemen](/beste-kattenvoer-gebitsproblemen/).
 
 ## Hoeveel eet een senior kat?
 
-Tot ongeveer 12 jaar evenveel als een volwassen kat. Daarna vaak juist meer. Oudere katten verteren vet en eiwit minder goed. Daardoor vallen ze af terwijl ze gewoon eten. Bij een oude kat die dunner wordt, geef je dus eerder méér en smakelijker voer dan minder.
+Tot ongeveer 12 jaar evenveel als een volwassen kat, daarna vaak juist meer. Oudere katten verteren vet en eiwit minder goed, waardoor ze afvallen terwijl ze gewoon eten. Bij een oude kat die dunner wordt, geef je dus eerder méér en smakelijker voer dan minder.
 
 Een kat van 4 kilo begint rond de 52 gram brokken of 240 gram natvoer per dag. Weeg hem elke maand en stuur bij.
 
 ## Hoe oud wordt een kat?
 
-De meeste katten worden 12 tot 18 jaar. Binnenkatten worden vaak ouder dan buitenkatten. Goed voer, een gezond gewicht en een jaarlijkse controle helpen daar echt bij.
+De meeste katten worden 12 tot 18 jaar. Binnenkatten worden vaak ouder dan buitenkatten. Goed voer, een gezond gewicht en een jaarlijkse controle helpen daarbij.
 
 | Leeftijd kat | In mensenjaren |
 |---|---|

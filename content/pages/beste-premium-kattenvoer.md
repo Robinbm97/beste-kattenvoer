@@ -29,13 +29,13 @@ top10: 'form=droog,nat class=premium sort=score'
 top10_kw: 'premium kattenvoer'
 top_n: 7
 keuze: |
-  Premium voer kost al snel het dubbele van een gewone zak. Soms betaal je dan voor echt meer en beter benoemd vlees, maar net zo vaak voor een mooie verpakking en een merkverhaal. Voor de helft van het geld krijg je regelmatig net zoveel eiwit.
+  Premium voer kost al snel het dubbele van een gewone zak. Soms krijg je daar echt meer en beter benoemd vlees voor. Net zo vaak betaal je voor een mooie verpakking en een merkverhaal. Voor de helft van het geld krijg je regelmatig net zoveel eiwit.
 
   **Binnen het dure segment kies ik nu {{top1}}**, met een score van {{top1_score}}.
 ---
 ## Wat krijg je voor dat geld?
 
-Vooral een korter etiket, benoemd vlees en minder granen. Dat is iets waard. Meer eiwit krijg je er niet altijd voor.
+Vooral een korter etiket, benoemd vlees en minder granen. Dat is iets waard, al krijg je er niet altijd meer eiwit voor.
 
 ## Beste dure brokken
 
@@ -47,7 +47,7 @@ Vooral een korter etiket, benoemd vlees en minder granen. Dat is iets waard. Mee
 
 ## Topkwaliteit, normale prijs
 
-Mijn favorieten: 42% eiwit of meer, voor weinig geld per gram eiwit. 
+Dit zijn mijn favorieten: 42% eiwit of meer, voor weinig geld per gram eiwit.
 
 [[mini form=droog mineiwit=42 sort=p100 n=3]]
 
@@ -55,11 +55,11 @@ Mijn favorieten: 42% eiwit of meer, voor weinig geld per gram eiwit.
 
 [[mini ids=royal-canin-indoor-27-kattenvoer-10kg-voor-de-volwassen-binnenkat-xn12c,edgard-en-cooper-kattenvoer-adult-kip-4-kg-1384y,renske-kat-senior-cmid4,yarrah-biologisch-grain-free-zeiae]]
 
-Niet slecht. Maar per gram eiwit betaal je hier vaak twee keer zoveel als bij het voer hierboven.
+Slecht is het niet, maar per gram eiwit betaal je hier vaak twee keer zoveel als bij het voer hierboven.
 
 ## Mijn mening
 
-Koop premium als je kat goed reageert op een kort etiket, of als je bewust minder granen wilt. Niet omdat duur beter klinkt.
+Koop premium als je kat goed reageert op een kort etiket, of als je bewust minder granen wilt. Dat duur beter klinkt, is geen reden.
 
 ## Wat is het verschil tussen premium en supermarktvoer?
 
@@ -70,7 +70,7 @@ Koop premium als je kat goed reageert op een kort etiket, of als je bewust minde
 | Koolhydraten | Vaak laag | Brokken vaak hoger |
 | Prijs per dag | Hoog | Laag |
 
-Het grootste verschil zit in het etiket, niet altijd in de voeding. Daarom vergelijk ik op eiwit en prijs per dag.
+Het grootste verschil zit in het etiket. In de voeding is het verschil soms klein, en daarom vergelijk ik op eiwit en prijs per dag.
 
 ## Is Orijen goed kattenvoer?
 
@@ -80,23 +80,20 @@ Ja, Orijen heeft veel dierlijk eiwit en weinig koolhydraten. Je betaalt er wel f
 
 ## Is Acana goed?
 
-Acana is de iets goedkopere broer van Orijen, van dezelfde fabrikant. Iets minder vlees, iets lagere prijs:
+Acana is de iets goedkopere broer van Orijen, van dezelfde fabrikant. Er zit iets minder vlees in en het kost iets minder:
 
 [[mini brand=acana sort=score n=1]]
 
 ## Waarom is premium kattenvoer zo duur?
 
-- **Meer vlees en vis.** Dat is het duurste ingrediënt in kattenvoer.
-- **Vers vlees in plaats van meel.** Duurder in inkoop en verwerking.
-- **Minder vulling.** Granen en aardappel zijn goedkoop. Minder vulling betekent een duurdere brok.
-- **Merk en marketing.** Een deel van de prijs is gewoon de naam op de zak.
+Er zit meer vlees en vis in, en dat is het duurste ingrediënt in kattenvoer. Vaak is het vers vlees in plaats van meel, wat duurder is in inkoop en verwerking. Er zit minder goedkope vulling zoals granen en aardappel in. En een deel van de prijs is gewoon de naam op de zak.
 
-Dat laatste deel is waar je op kunt besparen. Er is voer met bijna net zoveel eiwit voor de helft van de prijs. Die staan in mijn lijst onder "topkwaliteit, normale prijs".
+Op dat laatste deel bespaar je met het voer onder "topkwaliteit, normale prijs": bijna net zoveel eiwit voor de helft van de prijs.
 
 ## Is duur kattenvoer beter voor je kat?
 
-Vaak een beetje, niet altijd. Duur voer heeft gemiddeld meer eiwit en minder koolhydraten, en een duidelijker etiket. Maar je kat merkt het verschil tussen 45% en 50% eiwit nauwelijks. Het verschil tussen 30% en 45% wel. Mijn advies: kies het beste voer dat je elke maand kunt volhouden. Een goede middenklasser die je altijd geeft, is beter dan een duur merk dat je na twee maanden opgeeft.
+Vaak een beetje. Duur voer heeft gemiddeld meer eiwit, minder koolhydraten en een duidelijker etiket. Je kat merkt het verschil tussen 45% en 50% eiwit alleen nauwelijks, terwijl dat tussen 30% en 45% wel telt. Kies dus het beste voer dat je elke maand kunt volhouden. Een goede middenklasser die je altijd geeft, is beter dan een duur merk dat je na twee maanden opgeeft.
 
 ## Zijn Orijen en Acana van hetzelfde bedrijf?
 
-Ja, allebei van Champion Petfoods. Orijen is de topklasse met het meeste vlees. Acana is iets goedkoper, met iets minder vlees. Wil je die kwaliteit zonder de Orijen-prijs? Dan is Acana het eerste alternatief om naar te kijken.
+Ja, allebei van Champion Petfoods. Orijen is de topklasse met het meeste vlees. Acana is iets goedkoper, met iets minder vlees. Wil je die kwaliteit zonder de Orijen-prijs, kijk dan eerst naar Acana.

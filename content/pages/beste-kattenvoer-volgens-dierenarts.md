@@ -36,39 +36,39 @@ top10: 'ids=hill-s-prescription-diet-c-d-multicare-urinary-care-kattenvoer-kip-8
 top10_kw: 'kattenvoer volgens de dierenarts'
 top_n: 10
 keuze: |
-  Een dierenarts raadt geen "beste kattenvoer" aan voor elke kat. Hij kijkt naar het probleem: blaas, nieren, maag, gewicht of allergie. Daarom staat hieronder per probleem het dieet dat vaak wordt voorgeschreven, en dat geef je pas na overleg.
+  Een dierenarts heeft geen "beste kattenvoer" voor elke kat. Hij kijkt naar het probleem: blaas, nieren, maag, gewicht of allergie. Hieronder staat daarom per probleem het dieet dat vaak wordt voorgeschreven. Dat geef je pas na overleg.
 
   Dat het vaak Royal Canin of Hill's is, komt doordat die merken hun dieetvoer laten onderzoeken. Voor blaasproblemen is dat nu bijvoorbeeld **{{top1}}**.
 ---
 ## Bij blaasproblemen
 
-**Bij struvietgruis kiest de dierenarts voer dat de urine iets zuurder maakt en weinig magnesium heeft.** 
+Bij struvietgruis kiest de dierenarts voer dat de urine iets zuurder maakt en weinig magnesium heeft.
 
 [[mini brand=royal-canin,hill-s dieet=alleen flag=urinewegen sort=score n=3 permerk=nee]]
 
-Alleen geven als struviet is vastgesteld. Meer bij [urinary kattenvoer](/beste-urinary-kattenvoer/).
+Geef dit alleen als struviet is vastgesteld. Meer bij [urinary kattenvoer](/beste-urinary-kattenvoer/).
 
 ## Bij nierproblemen
 
-Hier draait het om minder fosfor. Welk dieet past, hangt af van het stadium. Ik zet ze naast elkaar bij [kattenvoer bij nierproblemen](/beste-kattenvoer-nierproblemen/).
+Hier draait het om minder fosfor, en welk dieet past, hangt af van het stadium. Ik zet ze naast elkaar bij [kattenvoer bij nierproblemen](/beste-kattenvoer-nierproblemen/).
 
 ## Waarom altijd Royal Canin en Hill's?
 
-Veel dierenartsen volgen de richtlijnen van de WSAVA. Die vragen of een merk eigen voedingsdeskundigen heeft en zijn voer laat testen. Grote merken doen dat. **Dat zegt iets over het bedrijf, niet over elk etiket.**
+Veel dierenartsen volgen de richtlijnen van de WSAVA. Die vragen of een merk eigen voedingsdeskundigen heeft en zijn voer laat testen, en grote merken doen dat. Het zegt iets over het bedrijf. Over elk afzonderlijk etiket zegt het weinig.
 
 ## Wat ik geef aan een gezonde kat
 
 [[mini brand=pro-plan,royal-canin,hill-s form=droog stage=adult sort=score n=3 permerk=ja]]
 
-Een gezonde kat heeft geen dieetvoer nodig. Gewoon compleet voer met veel eiwit is genoeg. Mijn eigen top staat bij [het beste kattenvoer](/beste-kattenvoer/).
+Een gezonde kat heeft geen dieetvoer nodig; gewoon compleet voer met veel eiwit is genoeg. Mijn eigen top staat bij [het beste kattenvoer](/beste-kattenvoer/).
 
 ## Mijn mening over het advies van de dierenarts
 
-Bij een diagnose vertrouw ik de dierenarts. Bij gewoon voer kijk ik liever zelf naar de cijfers. En dieetvoer geef je nooit zonder controle: laat na een paar weken opnieuw testen.
+Bij een diagnose vertrouw ik de dierenarts. Bij gewoon voer kijk ik liever zelf naar de cijfers. Dieetvoer geef je nooit zonder controle, dus laat na een paar weken opnieuw testen.
 
 ## Is Royal Canin goed kattenvoer?
 
-Het dieetvoer wel: goed onderzocht en het doet wat het belooft. Het gewone voer is compleet, maar heeft vaak minder eiwit dan je voor die prijs elders krijgt. De best scorende producten:
+Het dieetvoer wel, dat is goed onderzocht en doet wat het belooft. Het gewone voer is compleet, maar heeft vaak minder eiwit dan je voor die prijs elders krijgt. De best scorende producten:
 
 [[mini brand=royal-canin sort=score n=3]]
 
@@ -85,4 +85,4 @@ Ze lijken veel op elkaar. Beide maken dieetvoer voor blaas, nieren, maag en gewi
 | Natvoer | Veel smaken en vormen | Minder keuze |
 | Bij de dierenarts | Bijna overal | Bijna overal |
 
-Mijn advies: kies het dieet dat de dierenarts voorschrijft, en wissel alleen naar het andere merk als je kat het niet eet. Vraag dan wel welk dieet hetzelfde doet.
+Kies het dieet dat de dierenarts voorschrijft en wissel alleen naar het andere merk als je kat het niet eet. Vraag dan wel welk dieet hetzelfde doet.

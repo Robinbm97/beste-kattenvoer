@@ -27,7 +27,7 @@ top10: 'brand=felix,gourmet,whiskas,sheba,perfect-fit sort=score permerk=ja'
 top10_kw: "kattenvoer uit de supermarkt"
 top_n: 5
 keuze: |
-  Supermarktvoer is goedkoop, overal te koop en de meeste katten zijn er dol op. Het natvoer van Felix en Gourmet heeft als je het water wegrekent zelfs verrassend veel eiwit. Maar het etiket is open: je leest "vlees en dierlijke bijproducten" en weet dus niet welk vlees erin zit.
+  Supermarktvoer is goedkoop, overal te koop en de meeste katten zijn er dol op. Het natvoer van Felix en Gourmet heeft als je het water wegrekent zelfs verrassend veel eiwit. Het etiket is wel open: je leest "vlees en dierlijke bijproducten" en weet dus niet welk vlees erin zit.
 
   Daarom komt supermarktvoer met zo'n open etiket bij mij niet boven een 7. **Binnen de supermarkt kies ik nu {{top1}}**, voor {{top1_dag}} per dag.
 ---
@@ -41,15 +41,15 @@ Op de cijfers doet het natvoer van Felix en Gourmet het beter dan veel voer uit 
 
 [[mini brand=felix,whiskas,perfect-fit,purina-one form=droog stage=adult sort=score n=3 permerk=ja]]
 
-Bij brokken scoort de supermarkt minder goed. Felix- en Whiskas-brokken hebben weinig eiwit. Perfect Fit en Purina ONE doen het beter.
+Bij brokken scoort de supermarkt minder goed. Felix- en Whiskas-brokken hebben weinig eiwit, Perfect Fit en Purina ONE doen het beter.
 
 ## Wat er op het etiket beter kan
 
-Vaak staat er "vlees en dierlijke bijproducten" in plaats van een vleessoort. En in gelei of saus zit meestal wat suiker. Het drukt de score niet veel, maar ik zie liever een duidelijk etiket.
+Vaak staat er "vlees en dierlijke bijproducten" in plaats van een vleessoort, en in gelei of saus zit meestal wat suiker. Dat drukt de score niet veel, maar ik zie liever een duidelijk etiket.
 
 ## En de huismerken van AH, Jumbo, Lidl en Aldi?
 
-Die staan niet in mijn vergelijking, want de supermarkten delen geen productfeed. Mijn tip: draai het blikje om. Zoek naar minstens 8% eiwit bij natvoer en 30% bij brokken, en vlees of vis als eerste ingrediënt.
+Die staan niet in mijn vergelijking, want de supermarkten delen geen productfeed. Draai het blikje dus zelf om. Zoek naar minstens 8% eiwit bij natvoer en 30% bij brokken, en vlees of vis als eerste ingrediënt.
 
 ## Is Whiskas goed kattenvoer?
 
@@ -57,11 +57,11 @@ Ja, het is compleet voer. Het natvoer scoort bij mij beter dan de brokken. Het b
 
 [[mini brand=whiskas sort=score n=1]]
 
-Mijn bezwaar: het etiket is vaag. Er staat vaak "vlees en dierlijke bijproducten" zonder te zeggen welk dier. Meer bij [Whiskas](/merken/whiskas/).
+Wat me stoort is het vage etiket. Er staat vaak "vlees en dierlijke bijproducten" zonder te zeggen welk dier. Meer bij [Whiskas](/merken/whiskas/).
 
 ## Is Felix goed kattenvoer?
 
-Het natvoer wel, verrassend goed zelfs. Veel eiwit, weinig koolhydraten, lage prijs per dag:
+Het natvoer wel, en verrassend goed ook: veel eiwit, weinig koolhydraten en een lage prijs per dag.
 
 [[mini brand=felix sort=score n=1]]
 
@@ -69,11 +69,11 @@ Meer bij [Felix](/merken/felix/).
 
 ## Is Sheba goed?
 
-Compleet en smakelijk, maar duur per dag. De kleine bakjes zijn handig, je betaalt er wel voor. Het best scorende product:
+Compleet en smakelijk, maar duur per dag. Die handige kleine bakjes betaal je mee. Het best scorende product:
 
 [[mini brand=sheba sort=score n=1]]
 
-Let op: niet al het Sheba-voer is compleet. Sommige soorten zijn aanvullend, dat zijn snacks. Meer bij [Sheba](/merken/sheba/).
+Niet al het Sheba-voer is compleet. Sommige soorten zijn aanvullend, en dat zijn snacks. Meer bij [Sheba](/merken/sheba/).
 
 ## Is Perfect Fit goed?
 

@@ -31,7 +31,7 @@ top10: 'flag=bio sort=score permerk=nee'
 top10_kw: 'biologisch kattenvoer'
 top_n: 5
 keuze: |
-  Biologisch voer is vooral beter voor de dieren waar het vlees vandaan komt en voor de boer. Voor je kat zelf maakt het minder uit dan je zou denken: het eiwit en de koolhydraten bepalen hoe goed het voer is, niet het keurmerk.
+  Biologisch voer is vooral beter voor de dieren waar het vlees vandaan komt en voor de boer. Voor je kat zelf maakt het minder uit dan je zou denken. Hoe goed het voer is, hangt af van het eiwit en de koolhydraten.
 
   Wil je toch biologisch, en dat snap ik best, dan is **{{top1}}** nu de beste keuze, met een score van {{top1_score}} voor {{top1_dag}} per dag.
 ---
@@ -45,11 +45,11 @@ Biologisch natvoer scoort duidelijk beter dan biologische brokken.
 
 [[mini form=droog flag=bio sort=score n=3]]
 
-Let op het eiwit. Biologisch vlees is duur, granen zijn goedkoop. Daardoor hebben biologische brokken vaak weinig eiwit.
+Let hier op het eiwit. Biologisch vlees is duur en granen zijn goedkoop, dus biologische brokken hebben vaak weinig eiwit.
 
 ## Wat het EU-bioblad wél betekent
 
-Het vlees komt van dieren met meer ruimte, en er is geteeld zonder kunstmest of chemische bestrijdingsmiddelen. Een prima reden om het te kopen. Je kat merkt er alleen weinig van. Voor hem tellen eiwit, vocht en een compleet voer.
+Het vlees komt van dieren met meer ruimte, en er is geteeld zonder kunstmest of chemische bestrijdingsmiddelen. Dat is een prima reden om het te kopen, al merkt je kat er weinig van. Voor hem tellen eiwit, vocht en een compleet voer.
 
 ## Bio met weinig geld
 
@@ -57,11 +57,11 @@ Het vlees komt van dieren met meer ruimte, en er is geteeld zonder kunstmest of 
 
 ## Mijn mening
 
-Wil je biologisch voor je geweten? Kies dan biologisch natvoer, daar zit het meeste eiwit in. Gaat het je alleen om je kat? Dan krijg je bij [het beste kattenvoer](/beste-kattenvoer/) meer voor minder geld.
+Wil je biologisch voor je geweten, kies dan biologisch natvoer, want daar zit het meeste eiwit in. Gaat het je alleen om je kat, dan krijg je bij [het beste kattenvoer](/beste-kattenvoer/) meer voor minder geld.
 
 ## Wat is het verschil tussen biologisch en natuurlijk kattenvoer?
 
-Biologisch is een beschermd keurmerk. Natuurlijk niet. 
+Biologisch is een beschermd keurmerk, natuurlijk is dat niet.
 
 | Op de verpakking | Wat het betekent | Gecontroleerd? |
 |---|---|---|
@@ -71,11 +71,11 @@ Biologisch is een beschermd keurmerk. Natuurlijk niet.
 
 ## Is biologisch kattenvoer gezonder?
 
-Niet per se voor je kat. Biologisch zegt iets over hoe de dieren en gewassen gehouden zijn, niet over hoeveel eiwit erin zit. Er is biologisch voer met weinig vlees en veel granen. Kies je biologisch voor het dierenwelzijn of het milieu? Dan is het een goede keuze. Kijk wel naar het eiwit, net als bij ander voer.
+Niet per se voor je kat. Biologisch zegt iets over hoe de dieren en gewassen gehouden zijn. Over het eiwit zegt het niets, en er is biologisch voer met weinig vlees en veel granen. Voor dierenwelzijn of het milieu is het een goede keuze. Kijk wel naar het eiwit, net als bij ander voer.
 
 ## Vers vlees voor katten: is dat beter?
 
-Vers vlees is populair, en daar zitten goede kanten aan. Veel vocht, veel eiwit en weinig koolhydraten. Maar let op het verschil:
+Vers vlees is populair en heeft goede kanten: veel vocht, veel eiwit en weinig koolhydraten. Let wel op het verschil:
 
 | Soort | Compleet? | Geschikt als enige voer? |
 |---|---|---|
@@ -85,11 +85,11 @@ Vers vlees is populair, en daar zitten goede kanten aan. Veel vocht, veel eiwit 
 
 ## Welk rauw vlees mag een kat?
 
-- **Wel:** kip, kalkoen, rund, konijn en lam, liefst als compleet KVV
-- **Met mate:** lever. Te veel geeft te veel vitamine A.
-- **Liever niet rauw:** varkensvlees en rauwe vis zoals zalm, tenzij het diepgevroren KVV is dat daarvoor bedoeld is
+- Wel: kip, kalkoen, rund, konijn en lam, liefst als compleet KVV
+- Met mate: lever, want te veel geeft te veel vitamine A
+- Liever niet rauw: varkensvlees en rauwe vis zoals zalm, tenzij het diepgevroren KVV is dat daarvoor bedoeld is
 
-Hygiëne is het belangrijkst. Ontdooi in de koelkast, gooi restjes na een uur weg, was de bak en je handen. Rauw vlees kan salmonella of listeria bevatten, ook voor jou.
+Hygiëne is het belangrijkst. Ontdooi in de koelkast, gooi restjes na een uur weg en was de bak en je handen. Rauw vlees kan salmonella of listeria bevatten, en daar kun jij ook ziek van worden.
 
 ## Hoeveel vers vlees per dag?
 
@@ -97,4 +97,4 @@ Voor een kat van 4 kilo ongeveer 130 tot 170 gram compleet vers vlees. Vet vlees
 
 ## Kun je vers vlees en brokken combineren?
 
-Ja, dat kan. Veel baasjes geven 's ochtends brokken en 's avonds vers vlees. Reken het wel samen: geef je de helft vers vlees, geef dan ook de helft van de normale portie brokken. Wissel langzaam, in zeven tot tien dagen, zie [kat overzetten op ander voer](/kennisbank/kat-overzetten-op-ander-voer/).
+Ja. Veel baasjes geven 's ochtends brokken en 's avonds vers vlees. Reken het wel samen: geef je de helft vers vlees, geef dan ook de helft van de normale portie brokken. Wissel langzaam, in zeven tot tien dagen, zie [kat overzetten op ander voer](/kennisbank/kat-overzetten-op-ander-voer/).

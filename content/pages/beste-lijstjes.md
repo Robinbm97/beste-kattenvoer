@@ -19,7 +19,7 @@ related: [/beste-kattenvoer/, /kattenvoer-vergelijken/, /hoe-wij-scoren/]
 ---
 ## Beste kattenvoer lijstjes: zo vind je de juiste
 
-Twijfel je? Begin bij [het beste kattenvoer](/beste-kattenvoer/). Dat is mijn algemene top voor een gezonde volwassen kat. Heeft je kat een bepaalde leeftijd, een gezondheidsprobleem of zoek je iets goedkoops? Kies dan hieronder de lijst die past. Elke lijst wordt elke dag bijgewerkt met de prijzen uit de webshops.
+Twijfel je, begin dan bij [het beste kattenvoer](/beste-kattenvoer/), mijn algemene top voor een gezonde volwassen kat. Gaat het om een bepaalde leeftijd of een gezondheidsprobleem, of zoek je iets goedkoops, kies dan hieronder de lijst die past. Ik werk elke lijst dagelijks bij met de prijzen uit de webshops.
 
 ## Algemeen
 
@@ -45,7 +45,7 @@ Twijfel je? Begin bij [het beste kattenvoer](/beste-kattenvoer/). Dat is mijn al
 - [Beste hypoallergeen kattenvoer](/beste-hypoallergeen-kattenvoer/): bij een voedselallergie
 - [Beste kattenvoer voor gebitsproblemen](/beste-kattenvoer-gebitsproblemen/): dental brokken en zacht voer
 
-Twijfel je over de gezondheid van je kat? Ga dan eerst naar de dierenarts. Deze lijsten helpen je daarna kiezen.
+Twijfel je over de gezondheid van je kat, ga dan eerst naar de dierenarts. Daarna helpen deze lijsten je kiezen.
 
 ## Per soort voer
 
@@ -69,4 +69,4 @@ Twijfel je over de gezondheid van je kat? Ga dan eerst naar de dierenarts. Deze 
 
 ## Hoe ik deze lijstjes maak
 
-Ik reken elk voer na op het etiket: eiwit in de droge stof, koolhydraten, prijs per 100 gram eiwit en hoe duidelijk het etiket is. Geen betaalde plekken in de lijst. Alles staat uitgelegd bij [hoe ik score](/hoe-wij-scoren/). Zelf zoeken en filteren kan in de [vergelijker](/kattenvoer-vergelijken/).
+Ik reken elk voer na op het etiket: eiwit in de droge stof, koolhydraten, prijs per 100 gram eiwit en hoe duidelijk het etiket is. Een plek in de lijst kun je niet kopen. Alles staat uitgelegd bij [hoe ik score](/hoe-wij-scoren/). Zelf zoeken en filteren kan in de [vergelijker](/kattenvoer-vergelijken/).

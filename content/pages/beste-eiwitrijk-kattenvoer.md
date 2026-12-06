@@ -30,7 +30,7 @@ top10: 'form=droog,nat mineiwit=45 sort=p100'
 top10_kw: 'eiwitrijk kattenvoer'
 top_n: 9
 keuze: |
-  Eiwit is voor een kat het belangrijkste getal op het etiket, en het mooie is dat eiwitrijk voer niet duur hoeft te zijn. Ik reken daarom uit wat je per 100 gram eiwit betaalt, en dan staan er ineens heel andere zakken bovenaan dan de dure merken.
+  Eiwit is voor een kat het belangrijkste getal op het etiket, en eiwitrijk voer hoeft niet duur te zijn. Ik reken uit wat je per 100 gram eiwit betaalt. Dan staan er ineens heel andere zakken bovenaan dan de dure merken.
 
   **Mijn keuze is nu {{top1}}**: {{top1_eiwit}} eiwit in de droge stof, en je betaalt hier het minst per gram eiwit.
 ---
@@ -52,15 +52,15 @@ Natvoer is bijna altijd eiwitrijker dan brokken, als je het water eruit rekent.
 
 ## Kan een kat te veel eiwit krijgen?
 
-Een gezonde kat eigenlijk niet. Katten zijn gemaakt om vlees te eten. Alleen bij nierproblemen adviseert de dierenarts soms minder. Zie [kattenvoer bij nierproblemen](/beste-kattenvoer-nierproblemen/).
+Een gezonde kat niet, want katten zijn gemaakt om vlees te eten. Alleen bij nierproblemen adviseert de dierenarts soms minder. Zie [kattenvoer bij nierproblemen](/beste-kattenvoer-nierproblemen/).
 
 ## Zo reken je eiwit zelf uit
 
-Deel het eiwit op de zak door (100 min het vocht) en doe dat keer 100. Natvoer met 10% eiwit en 80% vocht heeft dus 50% eiwit in de droge stof. Zo vergelijk je eerlijk met brokken.
+Deel het eiwit op de zak door (100 min het vocht) en doe dat keer 100. Natvoer met 10% eiwit en 80% vocht heeft dus 50% eiwit in de droge stof. Nu kun je het eerlijk vergelijken met brokken.
 
 ## Hoeveel eiwit heeft een kat nodig?
 
-Het minimum voor een volwassen kat ligt rond 25 tot 33% eiwit in de droge stof. Dat zijn de normen van FEDIAF, de Europese koepel van voerfabrikanten. Hoe minder je kat eet, hoe hoger het percentage moet zijn.
+Volgens FEDIAF, de Europese koepel van voerfabrikanten, heeft een volwassen kat minimaal zo'n 25 tot 33% eiwit in de droge stof nodig. Hoe minder je kat eet, hoe hoger het percentage moet zijn.
 
 Ik leg de lat hoger:
 
@@ -73,11 +73,11 @@ Ik leg de lat hoger:
 
 ## Waarom heeft een kat zoveel eiwit nodig?
 
-Een kat gebruikt eiwit niet alleen voor spieren, maar ook als brandstof. Hij kan zijn eiwitverbruik niet goed omlaag zetten, zoals een hond of mens dat kan. Krijgt hij te weinig, dan breekt hij eigen spieren af. Daarom hebben katten veel meer eiwit nodig dan honden.
+Een kat gebruikt eiwit voor zijn spieren en ook als brandstof. Anders dan een hond of mens kan hij zijn eiwitverbruik niet goed omlaag zetten. Krijgt hij te weinig, dan breekt hij eigen spieren af. Daarom hebben katten veel meer eiwit nodig dan honden.
 
 ## Wat eten katten van nature?
 
-Een wilde kat eet zo'n tien kleine prooien per dag, vooral muizen. Een muis bestaat grotendeels uit water, eiwit en vet. Koolhydraten zitten er bijna niet in.
+Een wilde kat eet zo'n tien kleine prooien per dag, vooral muizen. Een muis bestaat grotendeels uit water, eiwit en vet, met bijna geen koolhydraten.
 
 | Voedingsstof | Muis (droge stof, ongeveer) | Gemiddelde brok |
 |---|---|---|
@@ -85,15 +85,12 @@ Een wilde kat eet zo'n tien kleine prooien per dag, vooral muizen. Een muis best
 | Vet | ±25% | 12–20% |
 | Koolhydraten | onder 5% | 25–40% |
 
-Daarom kijk ik bij kattenvoer zo naar eiwit. Hoe dichter een voer bij een prooi zit, hoe beter het past bij wat een kat nodig heeft. Natvoer komt daar vaak dichter bij dan brokken.
+Hoe dichter een voer bij een prooi zit, hoe beter het past bij wat een kat nodig heeft. Natvoer komt daar vaak dichter bij dan brokken.
 
 ## Is te veel eiwit slecht voor de nieren?
 
-Bij een gezonde kat niet. Een gezonde kat kan veel eiwit prima aan. Bij een kat met nierproblemen ligt het anders. Dan wordt vooral fosfor beperkt, en vaak ook eiwit. Dat doe je altijd in overleg met de dierenarts. Zie [kattenvoer bij nierproblemen](/beste-kattenvoer-nierproblemen/).
+Een gezonde kat kan veel eiwit prima aan. Bij een kat met nierproblemen ligt het anders: dan wordt vooral fosfor beperkt, en vaak ook eiwit. Dat doe je altijd in overleg met de dierenarts. Zie [kattenvoer bij nierproblemen](/beste-kattenvoer-nierproblemen/).
 
 ## Eiwitrijk voer voor elke levensfase
 
-- **Kitten:** heeft het meeste eiwit nodig voor de groei. Zie [kittenvoer](/beste-kittenvoer/).
-- **Volwassen:** minstens 40% in de droge stof vind ik een goede ondergrens.
-- **Gesteriliseerd:** juist veel eiwit en minder vet. Dan houdt je kat zijn spieren en wordt hij minder snel dik.
-- **Senior:** genoeg eiwit om spieren te behouden, tenzij de nieren minder werken.
+Een kitten heeft voor de groei het meeste eiwit nodig (zie [kittenvoer](/beste-kittenvoer/)). Voor een volwassen kat vind ik minstens 40% in de droge stof een goede ondergrens. Een gesteriliseerde kat krijgt juist veel eiwit en minder vet, zodat hij zijn spieren houdt en minder snel dik wordt. En een senior heeft genoeg eiwit nodig om zijn spieren te behouden, tenzij de nieren minder werken.

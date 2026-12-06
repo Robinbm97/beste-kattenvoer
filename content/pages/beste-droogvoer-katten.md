@@ -50,37 +50,33 @@ Goede brokken kosten rond de 22 tot 25 cent per dag. Deze scoren toch een 6 of h
 
 [[mini form=droog stage=adult minscore=6 sort=ppd n=3]]
 
-Mijn tip: neem een zak van 7 tot 10 kilo, dat is per dag het goedkoopst. Heb je één kat? Doe de brokken in een afsluitbare bak, anders worden ze oud.
+Een zak van 7 tot 10 kilo is per dag het goedkoopst. Heb je maar één kat, doe de brokken dan in een afsluitbare bak, anders worden ze oud voordat de zak leeg is.
 
 ## Met het meeste eiwit
 
 [[mini form=droog stage=adult sort=eiwit n=3]]
 
-Een kat is een vleeseter. Dus eiwit is het eerste waar ik naar kijk. Onder de 35% vind ik brokken mager.
+Een kat is een vleeseter, dus ik kijk eerst naar eiwit. Onder de 35% vind ik brokken mager.
 
 ## Als geld niet uitmaakt
 
 [[mini form=droog stage=adult class=premium sort=score n=3]]
 
-Mooie brokken. Maar mijn nummer 1 scoort hoger en is goedkoper. Premium hoeft dus echt niet.
+Mooie brokken, maar mijn nummer 1 scoort hoger en is goedkoper.
 
 ## Brokken die ik zou laten staan
 
 [[mini ids=royal-canin-indoor-27-kattenvoer-10kg-voor-de-volwassen-binnenkat-xn12c,edgard-en-cooper-kattenvoer-adult-kip-4-kg-1384y,whiskas-kattenbrokken-adult-ihqsu]]
 
-Bekend betekent niet beter. Weinig eiwit, en bij de eerste twee betaal je er ook nog flink voor.
+Alle drie hebben weinig eiwit, en voor de eerste twee betaal je ook nog flink.
 
 ## Is alleen droogvoer wel goed?
 
-Ja, als er "compleet" op de zak staat. Eén ding: er zit bijna geen vocht in. Dus:
-
-- Zet water op een paar plekken in huis.
-- Probeer een drinkfontein. Veel katten drinken daar meer uit.
-- Of geef één zakje natvoer per dag erbij.
+Ja, als er "compleet" op de zak staat. Er zit alleen bijna geen vocht in. Zet daarom water op een paar plekken in huis, of probeer een drinkfontein: daar drinken veel katten meer uit. Je kunt ook één zakje natvoer per dag bijgeven.
 
 ## Zo check je een zak in tien seconden
 
-Draai de zak om. Staat er een dier vooraan, zoals kip of zalm? Goed teken. Staat er "granen" of "vlees en dierlijke bijproducten"? Dan weet je minder goed wat erin zit. Meer uitleg bij [etiket lezen](/kennisbank/kattenvoer-etiket-lezen/).
+Draai de zak om. Een dier vooraan, zoals kip of zalm, is een goed teken. Staat er "granen" of "vlees en dierlijke bijproducten", dan weet je minder goed wat erin zit. Meer uitleg bij [etiket lezen](/kennisbank/kattenvoer-etiket-lezen/).
 
 ## Hoeveel gram geef je per dag?
 
@@ -93,15 +89,13 @@ Een volwassen kat van 4 kilo eet ongeveer 52 gram brokken per dag. Dat is gereke
 | 5 kg | ±60 gram |
 | 6 kg | ±68 gram |
 
-Gesteriliseerd of een rustige binnenkat? Dan is 35 tot 50 gram vaak genoeg voor een kat van 4 kilo. Zie [kattenvoer voor een gesteriliseerde kat](/beste-kattenvoer-gesteriliseerde-kat/). Geef je ook natvoer? Elk zakje vervangt ongeveer 18 gram brokken.
+Voor een gesteriliseerde of rustige binnenkat is 35 tot 50 gram vaak genoeg voor een kat van 4 kilo. Zie [kattenvoer voor een gesteriliseerde kat](/beste-kattenvoer-gesteriliseerde-kat/). Geef je ook natvoer? Elk zakje vervangt ongeveer 18 gram brokken.
 
 ## Hoe lang blijft een open zak goed?
 
-- **Dichte zak:** tot de datum op de verpakking.
-- **Open zak:** vier tot zes weken. Daarna worden de vetten ranzig en eet je kat het minder graag.
-- **In het voerbakje:** ververs het elke dag en was het bakje een paar keer per week.
+Een dichte zak blijft goed tot de datum op de verpakking. Een open zak houdt het vier tot zes weken; daarna worden de vetten ranzig en eet je kat het minder graag. Brokken in het voerbakje ververs je elke dag, en het bakje was je een paar keer per week.
 
-Mijn tip: laat de brokken in de originele zak en zet die zak in een afgesloten bak. Dan blijven ze vers en heb je de houdbaarheidsdatum nog.
+Laat de brokken in de originele zak en zet die zak in een afgesloten bak. Dan blijven ze vers en heb je de houdbaarheidsdatum nog.
 
 ## Brokken weken: wanneer en hoe?
 

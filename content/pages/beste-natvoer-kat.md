@@ -33,43 +33,43 @@ top10: 'form=nat stage=adult sort=score'
 top10_kw: "natvoer voor katten"
 top_n: 7
 keuze: |
-  Natvoer vergelijken is lastig, want er zit zo'n 80% water in. Daarom reken ik het water weg en kijk ik naar wat overblijft: eiwit, koolhydraten en wat dat per dag kost.
+  Natvoer is lastig te vergelijken, want er zit zo'n 80% water in. Ik reken dat water weg en kijk naar wat overblijft: eiwit, koolhydraten en wat dat per dag kost.
 
   **Het beste natvoer voor je kat is nu {{top1}}**, met een score van {{top1_score}}, {{top1_eiwit}} eiwit in de droge stof en {{top1_dag}} per dag.
 ---
 ## Beste natvoer met weinig geld
 
-Goed natvoer kost minder dan een euro per dag. 
+Goed natvoer kost minder dan een euro per dag.
 
 [[mini form=nat stage=adult minscore=7 sort=ppd n=3]]
 
-Een kat van 4 kilo eet zo'n drie zakjes per dag. Wil je het goedkoper? Geef één zakje en de rest brokken.
+Een kat van 4 kilo eet zo'n drie zakjes per dag. Goedkoper wordt het als je één zakje geeft en de rest brokken.
 
 ## Laat je kat zijn bakje staan?
 
-Laat je kat het staan? Probeer eerst een andere vorm, niet een duurder merk. Veel katten kiezen óf paté, óf brokjes in saus. Deze paté's scoren goed:
+Probeer dan eerst een andere vorm voordat je een duurder merk koopt. Veel katten eten óf paté, óf brokjes in saus, en zelden allebei. Deze paté's scoren goed:
 
 [[mini form=nat stage=adult zoek=paté|pate|mousse sort=score n=3]]
 
-Mijn tip: haal natvoer een kwartier van tevoren uit de koelkast. Een kat eet op geur, en koud voer ruikt naar niks.
+Haal natvoer ook een kwartier van tevoren uit de koelkast. Een kat eet op geur, en koud voer ruikt naar niks.
 
 ## Beste blikvoer
 
 [[mini form=nat stage=adult zoek=blik sort=score n=3]]
 
-Blik is per kilo vaak goedkoper en je hebt minder afval. Open blik? Deksel erop, koelkast in, binnen twee dagen op. Meer bij [kattenvoer in blik](/beste-kattenvoer-in-blik/).
+Blik is per kilo vaak goedkoper en geeft minder afval. Een open blik gaat met een deksel erop de koelkast in, en binnen twee dagen moet het op zijn. Meer bij [kattenvoer in blik](/beste-kattenvoer-in-blik/).
 
 ## Als geld niet uitmaakt
 
 [[mini form=nat stage=adult class=premium sort=score n=3]]
 
-Goed voer, maar per dag een veelvoud van mijn nummer 1. Je betaalt voor mooie stukjes, niet voor meer voeding.
+Goed voer, maar per dag kost het een veelvoud van mijn nummer 1. Dat extra geld gaat naar mooie stukjes, en er zit niet meer voeding in.
 
 ## Dure zakjes die ik zou laten liggen
 
 [[mini form=nat stage=adult maxscore=5.5 sort=duur n=3]]
 
-Flink duurder per kilo, en toch een lagere score. Let ook op het woord "aanvullend" op de verpakking. Dan is het een snack, geen maaltijd.
+Ze zijn per kilo flink duurder en scoren toch lager. Let ook op het woord "aanvullend" op de verpakking: dan is het een snack en geen maaltijd.
 
 ## Hoeveel zakjes natvoer per dag?
 
@@ -94,18 +94,16 @@ Een zakje natvoer vervangt ongeveer 18 gram brokken. Voor een kat van 4 kilo:
 | 2 zakjes | ±16 gram |
 | 3 zakjes | geen |
 
-Dit is ook de goedkoopste manier om toch vocht te geven: één zakje per dag en de rest brokken.
+Eén zakje per dag en de rest brokken is ook de goedkoopste manier om je kat toch wat vocht te geven.
 
 ## Hoe vaak geef je natvoer per dag?
 
-Twee tot drie keer. Katten eten van nature veel kleine porties. Geef je natvoer en brokken? Natvoer 's ochtends en 's avonds, brokken in een voerpuzzel voor tussendoor.
+Twee tot drie keer, want katten eten van nature veel kleine porties. Geef je natvoer en brokken, dan werkt natvoer 's ochtends en 's avonds goed, met brokken in een voerpuzzel voor tussendoor.
 
 ## Hoe lang mag een open zakje blijven staan?
 
-- **In de bak:** haal restjes na twee tot vier uur weg. In de zomer eerder.
-- **Open zakje of blik:** afgedekt in de koelkast, binnen een tot twee dagen op.
-- **Uit de koelkast:** laat het een kwartier op kamertemperatuur komen. Koud voer ruikt minder lekker.
+Restjes in de bak haal je na twee tot vier uur weg, in de zomer eerder. Een open zakje of blik bewaar je afgedekt in de koelkast en maak je binnen een tot twee dagen op. Komt het uit de koelkast, laat het dan een kwartier op kamertemperatuur komen.
 
 ## Is natvoer beter dan brokken?
 
-Niet beter, wel anders. Natvoer geeft vocht, brokken zijn goedkoper. Beide zijn prima als er "compleet" op staat. De voor- en nadelen naast elkaar staan bij [natvoer of droogvoer](/kennisbank/natvoer-of-droogvoer/).
+Natvoer geeft vocht, brokken zijn goedkoper. Allebei zijn ze prima als er "compleet" op staat. De voor- en nadelen naast elkaar staan bij [natvoer of droogvoer](/kennisbank/natvoer-of-droogvoer/).

@@ -32,7 +32,7 @@ top10: 'ids=royal-canin-maine-coon-adult-kattenvoer-2-x-10kg-volwassen-maine-coo
 top10_kw: 'kattenvoer per ras'
 top_n: 7
 keuze: |
-  Laat ik meteen eerlijk zijn: **elk compleet kattenvoer is geschikt voor elk ras.** Rasvoer is een keuze, geen noodzaak. Wat rasvoer wel anders doet, is de vorm en grootte van de brok, en soms iets meer aandacht voor gewrichten of vacht.
+  **Elk compleet kattenvoer is geschikt voor elk ras.** Rasvoer kies je omdat je dat wilt, nodig is het niet. Het verschil zit in de vorm en grootte van de brok, en soms in iets meer aandacht voor gewrichten of vacht.
 
   Voor een Maine Coon is mijn keuze **{{top1}}**, voor {{top1_dag}} per dag. Per ras lees je hieronder waar je op let, en welk gewoon voer net zo goed werkt.
 ---
@@ -40,11 +40,11 @@ keuze: |
 
 Rasvoer verschilt vooral in de vorm van de brok en de hoeveelheid energie. Een Maine Coon krijgt een grote brok, een Pers een platte brok die hij makkelijk oppakt. De voedingsstoffen zijn grotendeels gelijk aan gewoon volwassen voer.
 
-Rasvoer is er bijna alleen van Royal Canin, en dat scoort in mijn vergelijking matig: rond een derde eiwit in de droge stof. Wil je meer eiwit? Dan is gewoon compleet voer met een hogere score net zo geschikt.
+Rasvoer is er bijna alleen van Royal Canin, en dat scoort in mijn vergelijking matig: rond een derde eiwit in de droge stof. Wil je meer eiwit, dan is gewoon compleet voer met een hogere score net zo geschikt.
 
 ## Maine Coon
 
-Een Maine Coon weegt als volwassen kater vaak 7 tot 9 kilo en groeit lang door. Geef tot zijn tweede jaar gerust [kittenvoer](/beste-kittenvoer/). Let op zijn gewicht: een grote kat is niet altijd een dikke kat, maar zwaarder is wel zwaarder voor de gewrichten.
+Een Maine Coon weegt als volwassen kater vaak 7 tot 9 kilo en groeit lang door. Geef tot zijn tweede jaar gerust [kittenvoer](/beste-kittenvoer/). Houd zijn gewicht in de gaten. Een grote kat is niet altijd een dikke kat, maar elke kilo extra drukt op de gewrichten.
 
 ## Britse Korthaar
 
@@ -56,7 +56,7 @@ Een Ragdoll is groot, rustig en heeft een lange vacht. Hij heeft baat bij voer m
 
 ## Alternatief zonder raslabel
 
-Liever geen rasvoer? Dit is gewoon volwassen voer met veel eiwit en een goede score. Geschikt voor elk ras:
+Liever geen rasvoer? Dit is gewoon volwassen voer met veel eiwit en een goede score, geschikt voor elk ras:
 
 [[mini form=droog stage=adult minscore=7 sort=score n=3]]
 
@@ -68,7 +68,7 @@ Een Maine Coon-kater weegt meestal 6 tot 9 kilo, een poes 4 tot 6 kilo. Ze groei
 
 ## Hoe oud wordt een Maine Coon?
 
-Gemiddeld 12 tot 15 jaar. Maine Coons hebben wat vaker last van hun hart en heupen. Een gezond gewicht helpt de heupen. Te dik worden is bij zo'n grote kat extra zwaar voor de gewrichten.
+Gemiddeld 12 tot 15 jaar. Maine Coons hebben wat vaker last van hun hart en heupen, en een gezond gewicht helpt die heupen.
 
 ## Hoeveel eet een Maine Coon?
 

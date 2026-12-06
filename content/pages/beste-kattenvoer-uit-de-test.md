@@ -28,25 +28,23 @@ top10: 'form=nat stage=adult minscore=6.5 sort=ppd'
 top10_kw: 'kattenvoer volgens de Consumentenbond-criteria'
 top_n: 9
 keuze: |
-  De uitslagen van de Consumentenbond en Test Aankoop staan achter een betaalmuur. Wat ze meten en waar ze op letten is wel openbaar, en dat leg ik hieronder uit. Ondertussen reken ik zelf elk etiket door dat ik kan vinden, en dat is gewoon gratis te zien.
+  De uitslagen van de Consumentenbond en Test Aankoop staan achter een betaalmuur. Wat ze meten en waar ze op letten, is wel openbaar, en dat leg ik hieronder uit. Zelf reken ik elk etiket door dat ik kan vinden, en dat kun je hier gratis zien.
 
   Natvoer past het best bij wat de Consumentenbond goed voer noemt: veel vocht, veel eiwit, weinig koolhydraten. **Mijn eigen nummer 1 daarbinnen is nu {{top1}}**, met een score van {{top1_score}} voor {{top1_dag}} per dag.
 ---
 ## Wat de kattenvoer test van de Consumentenbond zegt
 
-De Consumentenbond kijkt vooral naar de samenstelling. Hun expert noemt goed voer: veel vocht, veel eiwit en zo weinig mogelijk koolhydraten zoals zetmeel. Dat sluit aan bij onderzoek naar wat wilde katten eten: vooral eiwit en vet.
+De Consumentenbond kijkt vooral naar de samenstelling. Volgens hun expert heeft goed voer veel vocht, veel eiwit en zo weinig mogelijk koolhydraten zoals zetmeel. Dat sluit aan bij onderzoek naar wat wilde katten eten: vooral eiwit en vet.
 
-Een opvallende uitkomst uit eerdere tests: **goedkoop supermarktvoer deed niet onder voor duur voer.** Een paté van de Plus kreeg bijvoorbeeld een 8,5. Daarom staat er in mijn top ook supermarktvoer. Zie [supermarkt kattenvoer](/beste-kattenvoer-supermarkt/).
+In eerdere tests deed goedkoop supermarktvoer niet onder voor duur voer. Een paté van de Plus kreeg bijvoorbeeld een 8,5. Ook in mijn top staat daarom supermarktvoer. Zie [supermarkt kattenvoer](/beste-kattenvoer-supermarkt/).
 
 ## Test Aankoop in België
 
-Test Aankoop testte 46 producten: 24 soorten brokken en 22 soorten natvoer. Ze vonden ook voer dat niet alle nodige voedingsstoffen bevat. Die noemen ze voer dat je beter niet koopt.
+Test Aankoop testte 46 producten: 24 soorten brokken en 22 soorten natvoer. Ze vonden ook voer waar niet alle nodige voedingsstoffen in zitten, en dat raden ze af.
 
 ## Wat een test vaak níet laat zien
 
-- **Prijs per dag.** Een zak brokken lijkt duur, maar is per dag vaak goedkoper dan natvoer. Ik reken alles om naar wat je per dag betaalt.
-- **Actuele prijzen.** Een test is een momentopname. Mijn prijzen komen elke dag uit de webshops.
-- **Jouw kat.** Een testwinnaar is niet automatisch goed voor een kitten, een oudere kat of een kat met blaasgruis.
+Een test laat zelden de prijs per dag zien. Een zak brokken lijkt duur, maar is per dag vaak goedkoper dan natvoer, dus ik reken alles om naar wat je per dag betaalt. Een test is ook een momentopname, terwijl mijn prijzen elke dag uit de webshops komen. En een testwinnaar is niet automatisch goed voor een kitten, een oudere kat of een kat met blaasgruis.
 
 ## Hoe ik het zelf doe
 
@@ -54,10 +52,10 @@ Ik reken elk voer na op het etiket. Vier dingen tellen mee: eiwit in de droge st
 
 ## Beste brokken volgens dezelfde criteria
 
-Liever brokken? Dit zijn de brokken die het dichtst bij de criteria komen: veel eiwit en weinig koolhydraten.
+Geef je liever brokken? Deze komen het dichtst bij de criteria: veel eiwit en weinig koolhydraten.
 
 [[mini form=droog stage=adult mineiwit=40 minscore=6.5 sort=ppd n=3]]
 
-Geef je brokken, zet dan altijd een bak water neer. Brokken bevatten maar zo'n 8% vocht.
+Zet bij brokken altijd een bak water neer, want er zit maar zo'n 8% vocht in.
 
 Meer keuze? Bekijk [het beste kattenvoer](/beste-kattenvoer/) of zoek zelf in de [vergelijker](/kattenvoer-vergelijken/).

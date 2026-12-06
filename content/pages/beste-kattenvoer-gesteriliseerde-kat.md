@@ -30,31 +30,31 @@ top10: 'ranking=steri'
 top10_kw: 'kattenvoer gesteriliseerde kat'
 top_n: 7
 keuze: |
-  Na de sterilisatie verbrandt je kat minder, terwijl de eetlust vaak juist toeneemt. Dat is precies waarom veel gesteriliseerde katten zwaarder worden. Je zoekt dus voer met niet te veel energie, maar wel genoeg eiwit, zodat je kat spieren houdt en niet gaat bedelen.
+  Na de sterilisatie verbrandt je kat minder, terwijl de eetlust vaak toeneemt. Daardoor worden veel gesteriliseerde katten zwaarder. Je zoekt dus voer met niet te veel energie en wel genoeg eiwit, zodat je kat zijn spieren houdt en niet gaat bedelen.
 
-  **Mijn keuze is nu {{top1}}**: hooguit gemiddelde energie en veel eiwit per kcal, voor {{top1_dag}} per dag. Of het "sterilised"-label daar zelf iets aan bijdraagt, reken ik verderop na.
+  **Mijn keuze is nu {{top1}}**: hooguit gemiddelde energie en veel eiwit per kcal, voor {{top1_dag}} per dag. Of het "sterilised"-label zelf iets uitmaakt, reken ik verderop na.
 ---
 ## Kattenvoer voor een gesteriliseerde kat: wat er eigenlijk verandert
 
-Na de sterilisatie of castratie heeft je kat flink minder energie nodig, tot zo'n derde minder, terwijl de behoefte aan eiwit gewoon hetzelfde blijft en de eetlust vaak juist toeneemt. Geef je daarna precies evenveel als ervoor, dan komt bijna elke kat aan. Daarom kijk ik bij deze lijst niet alleen naar eiwit in de droge stof, maar vooral naar hoeveel eiwit je kat binnenkrijgt per 100 kcal, want dan zie je of een voer je kat sterk houdt zonder dat er ongemerkt te veel energie in zit.
+Na sterilisatie of castratie heeft je kat flink minder energie nodig, tot zo'n derde minder. De behoefte aan eiwit blijft gelijk en de eetlust neemt vaak toe. Geef je daarna precies evenveel als ervoor, dan komt bijna elke kat aan. Voor deze lijst kijk ik daarom vooral naar hoeveel eiwit je kat per 100 kcal binnenkrijgt, en niet alleen naar eiwit in de droge stof. Zo zie je of een voer je kat sterk houdt zonder dat er ongemerkt te veel energie in zit.
 
-Dan de vraag of dat "sterilised"-label op de zak er echt toe doet. Ik heb het nagerekend: van de {{steri_n_label}} droogvoeders met zo'n label die ik ken, ligt de middelste waarde op {{steri_kcal_label}} kcal per 100 gram, tegen {{steri_kcal_rest}} kcal bij gewone brokken voor volwassen katten. {{steri_conclusie}} Toch hoef je het niet per se te kopen, want gewoon goed voer in een iets kleinere portie werkt net zo goed. Het voordeel van speciaal voer is eigenlijk vooral dat je de portie minder hoeft te verkleinen, waardoor je kat minder honger heeft en minder bedelt.
+Doet dat "sterilised"-label op de zak er dan toe? Ik heb het nagerekend. Van de {{steri_n_label}} droogvoeders met zo'n label die ik ken, ligt de middelste waarde op {{steri_kcal_label}} kcal per 100 gram, tegen {{steri_kcal_rest}} kcal bij gewone brokken voor volwassen katten. {{steri_conclusie}} Je hoeft het niet per se te kopen: gewoon goed voer in een iets kleinere portie werkt net zo goed. Speciaal voer heeft vooral als voordeel dat je de portie minder hoeft te verkleinen. Je kat heeft dan minder honger en bedelt minder.
 
 ## Natvoer en voordelige brokken
 
-Natvoer is voor een gesteriliseerde kat trouwens een slimme keuze, omdat het de maag vult met water in plaats van calorieën. Dit is het natvoer dat nu het best uit de verf komt:
+Natvoer is voor een gesteriliseerde kat een slimme keuze, omdat het de maag vult met water in plaats van calorieën. Dit natvoer komt er nu het best uit:
 
 [[mini ranking=steri_nat n=3]]
 
-En wil je vooral brokken met het sterilised-label die weinig kosten maar toch een voldoende halen, dan kom je bij deze drie uit:
+Zoek je brokken met het sterilised-label die weinig kosten en toch een voldoende halen, dan kom je bij deze drie uit:
 
 [[mini form=droog flag=gesteriliseerd minscore=5.5 sort=ppd n=3]]
 
-Heb je een kater, let dan extra op. Gecastreerde katers krijgen vaker blaasproblemen, en dan helpt het om een deel natvoer te geven en het gewicht goed in de gaten te houden. Meer daarover lees je bij [urinary kattenvoer](/beste-urinary-kattenvoer/).
+Met een kater let je extra op. Gecastreerde katers krijgen vaker blaasproblemen. Een deel natvoer helpt dan, net als het gewicht goed in de gaten houden. Meer daarover lees je bij [urinary kattenvoer](/beste-urinary-kattenvoer/).
 
 ## Hoeveel je een gesteriliseerde kat per dag geeft
 
-Een gesteriliseerde kat van 4 kilo heeft volgens de richtlijn van FEDIAF ongeveer 130 tot 190 kcal per dag nodig, wat neerkomt op zo'n 35 tot 50 gram brokken. Een rustige binnenkat zit aan de onderkant, een kat die veel buiten rondstruint aan de bovenkant. Een gecastreerde kater van 5 kilo zit op ongeveer 40 tot 58 gram brokken per dag.
+Een gesteriliseerde kat van 4 kilo heeft volgens de richtlijn van FEDIAF ongeveer 130 tot 190 kcal per dag nodig. Dat is zo'n 35 tot 50 gram brokken. Een rustige binnenkat zit aan de onderkant, een kat die veel buiten rondstruint aan de bovenkant. Een gecastreerde kater van 5 kilo eet ongeveer 40 tot 58 gram brokken per dag.
 
 | Gewicht kat | Energie per dag | Alleen brokken | Alleen natvoer |
 |---|---|---|---|
@@ -63,10 +63,10 @@ Een gesteriliseerde kat van 4 kilo heeft volgens de richtlijn van FEDIAF ongevee
 | 5 kg | 155–220 kcal | 40–58 gram | 180–260 gram |
 | 6 kg | 175–250 kcal | 45–66 gram | 205–295 gram |
 
-Ik reken hier met gemiddeld 380 kcal per 100 gram brokken en 85 kcal per 100 gram natvoer, dus staat er op jouw zak een ander getal, dan schuiven de grammen een beetje mee. Weeg het voer echt af met een keukenweegschaal, want met een maatbeker zit je er al snel flink naast. Verdeel het over twee of drie porties, dan bedelt je kat minder, en haal snoepjes uit de dagportie in plaats van ze erbovenop te geven.
+Ik reken met gemiddeld 380 kcal per 100 gram brokken en 85 kcal per 100 gram natvoer. Staat er op jouw zak een ander getal, dan schuiven de grammen wat mee. Weeg het voer af met een keukenweegschaal; met een maatbeker zit je er al snel flink naast. Verdeel het over twee of drie porties, dan bedelt je kat minder. Snoepjes haal je uit de dagportie in plaats van ze erbovenop te geven.
 
-Overstappen kan meteen na de operatie, al hoef je dus niet per se ander voer te kopen. Is je kat nog geen jaar oud, geef dan gewoon [kittenvoer](/beste-kittenvoer/) door in iets kleinere porties, want een kitten groeit ook na de sterilisatie nog door. En wissel je toch van voer, doe dat dan rustig in zeven tot tien dagen; het schema staat bij [kat overzetten op ander voer](/kennisbank/kat-overzetten-op-ander-voer/).
+Overstappen kan meteen na de operatie, al is ander voer niet verplicht. Is je kat nog geen jaar, geef dan gewoon [kittenvoer](/beste-kittenvoer/) door in iets kleinere porties, want een kitten groeit na de sterilisatie nog door. Wissel je toch van voer, doe dat dan rustig in zeven tot tien dagen. Het schema staat bij [kat overzetten op ander voer](/kennisbank/kat-overzetten-op-ander-voer/).
 
 ## Zo houd je het gewicht in de gaten
 
-Leg eens een vlakke hand op de flank van je kat. De ribben moet je kunnen voelen zonder te drukken, van bovenaf zie je een lichte taille achter de ribben, en een klein hangbuikje is normaal, een ronde buik niet. Merk je dat je kat toch aankomt, haal dan zo'n 10% van de dagportie af en weeg hem na vier weken opnieuw.
+Leg een vlakke hand op de flank van je kat. De ribben voel je zonder te drukken, en van bovenaf zie je een lichte taille achter de ribben. Een klein hangbuikje is normaal, een ronde buik niet. Komt je kat toch aan, haal dan zo'n 10% van de dagportie af en weeg hem na vier weken opnieuw.

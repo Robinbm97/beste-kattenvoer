@@ -14,7 +14,7 @@ image_alt: "Twee gestreepte katten, kattenvoer merken vergeleken"
 updated: 2026-11-21
 published: 2026-11-18
 ---
-Elk merk krijgt van mij een score van 1 tot 10. Die score is mijn eigen oordeel en gebaseerd op drie dingen: hoe duidelijk het etiket is, hoe compleet en logisch het assortiment is, en wat het per dag kost. Een duur merk scoort dus niet automatisch hoger.
+Elk merk krijgt van mij een score van 1 tot 10. Die score is mijn eigen oordeel, gebaseerd op drie dingen: hoe duidelijk het etiket is, hoe compleet en logisch het assortiment is, en wat het per dag kost. Een duur merk scoort dus niet automatisch hoger.
 
 [[merken]]
 

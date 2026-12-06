@@ -14,4 +14,4 @@ image_alt: "Twee kittens op een krabpaal, kennisbank kattenvoer"
 updated: 2026-11-18
 published: 2026-11-18
 ---
-Hier vind je de uitleg achter mijn keuzes. Geen ingewikkelde voedingsleer, gewoon wat je als kattenbaasje moet weten om zelf goed voer te kiezen.
+Hier vind je de uitleg achter mijn keuzes: wat je als kattenbaasje moet weten om zelf goed voer te kiezen, zonder ingewikkelde voedingsleer.
