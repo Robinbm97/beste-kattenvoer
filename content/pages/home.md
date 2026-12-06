@@ -4,6 +4,7 @@ slug: /
 template: home
 primary_keyword: kattenvoer
 h1: "Kattenvoer eerlijk vergeleken"
+antwoord: "Ik reken elk etiket door op eiwit en op wat het je per dag kost."
 lead: "Ik vergelijk kattenvoer op wat het écht kost per dag en wat er écht op het etiket staat. Voor als je het beste wilt voor je kat, ook als je portemonnee wat kleiner is."
 seo_title: "Kattenvoer eerlijk vergeleken | Prijs per dag en etiket"
 meta_description: "Kattenvoer eerlijk vergeleken op prijs per dag en wat er echt op het etiket staat. Ook als je op de kosten let, en ook als je vaste merk tegenvalt."

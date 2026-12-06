@@ -7,6 +7,7 @@ zooplus: kattenvoer_droog/sensitive
 primary_keyword: "kattenvoer gevoelige maag"
 breadcrumb: Gevoelige maag
 h1: "Kattenvoer voor een gevoelige maag"
+antwoord: "Weinig vet en weinig ruwe celstof; nu wint {{top1_merk}}. || Kies voer met weinig vet en weinig ruwe celstof op het etiket."
 seo_title: "Kattenvoer gevoelige maag | Rustig voer dat blijft zitten"
 meta_description: "Kattenvoer voor een gevoelige maag: niet te vet, weinig ruwe celstof en goed verteerbaar. Mijn top {{top_n}}, plus wanneer je beter eerst naar de dierenarts gaat."
 image: bak

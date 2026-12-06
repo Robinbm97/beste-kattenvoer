@@ -5,6 +5,7 @@ template: hub-merken
 primary_keyword: kattenvoer merken
 breadcrumb: Merken
 h1: "Kattenvoer merken eerlijk beoordeeld"
+antwoord: "Geen merk wint op alles: binnen elk merk zit goed en minder goed voer."
 lead: "Van Whiskas tot Orijen: per merk mijn oordeel, wat het per dag kost en waar je op moet letten."
 seo_title: "Kattenvoer merken | Mijn eerlijke oordeel per merk"
 meta_description: "Kattenvoer merken van Whiskas tot Orijen, eerlijk beoordeeld op etiket en prijs per dag. Ook de bekende merken die ik zelf zou laten staan."
