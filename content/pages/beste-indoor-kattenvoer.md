@@ -4,7 +4,7 @@ slug: /beste-indoor-kattenvoer/
 template: landing
 primary_keyword: "indoor kattenvoer"
 breadcrumb: Indoor kattenvoer
-h1: "Indoor kattenvoer"
+h1: "Beste indoor kattenvoer"
 antwoord: "Speciaal voer is niet nodig; wat minder geven werkt net zo goed."
 seo_title: "Indoor kattenvoer | Nodig voor je binnenkat, of niet?"
 meta_description: "Indoor kattenvoer heeft je binnenkat meestal niet nodig, minder geven werkt ook. Toch op zoek? Dit zijn de indoorbrokken met de beste score en prijs."

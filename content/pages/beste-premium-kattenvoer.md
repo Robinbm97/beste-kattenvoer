@@ -4,7 +4,7 @@ slug: /beste-premium-kattenvoer/
 template: landing
 primary_keyword: "premium kattenvoer"
 breadcrumb: Premium kattenvoer
-h1: "Premium kattenvoer"
+h1: "Beste premium kattenvoer"
 antwoord: "Soms de moeite waard, maar vaak krijg je evenveel eiwit voor minder."
 seo_title: "Premium kattenvoer | Wanneer is het de meerprijs waard?"
 meta_description: "Premium kattenvoer kost vaak het dubbele. Soms krijg je daar echt meer vlees voor, soms alleen een mooiere zak. Zo zie je het verschil op het etiket."

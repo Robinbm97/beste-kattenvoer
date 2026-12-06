@@ -4,8 +4,9 @@ slug: /beste-kattenvoer-grootverpakking/
 template: landing
 primary_keyword: "kattenvoer grootverpakking"
 breadcrumb: Grootverpakking
-h1: "Kattenvoer grootverpakking"
+h1: "Beste kattenvoer in grootverpakking"
 antwoord: "Een grote zak is per kilo gemiddeld {{groot_besparing}} goedkoper dan een kleine."
+antwoord_kw: "Kattenvoer in grootverpakking"
 seo_title: "Kattenvoer grootverpakking | Grote zakken die echt deugen"
 meta_description: "Kattenvoer grootverpakking is per kilo gemiddeld {{groot_besparing}} goedkoper. Dit zijn de grote zakken met goed voer erin, en wanneer groot juist onhandig is."
 image: brokken
