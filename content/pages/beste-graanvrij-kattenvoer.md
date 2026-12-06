@@ -8,8 +8,8 @@ primary_keyword: "graanvrij kattenvoer"
 breadcrumb: Graanvrij kattenvoer
 h1: "Beste graanvrij kattenvoer"
 antwoord: "zegt weinig, kijk naar de koolhydraten. Nu wint {{top1_merk}}. || zegt weinig: kijk vooral naar de koolhydraten op het etiket."
-seo_title: "Graanvrij kattenvoer | Echt koolhydraatarm of marketing?"
-meta_description: "Graanvrij kattenvoer zit vaak vol aardappel en erwten. Ik rekende de koolhydraten uit en hou alleen voer over dat echt weinig zetmeel heeft."
+seo_title: "Beste graanvrij kattenvoer | Top {{top_n}} met weinig zetmeel"
+meta_description: "Beste graanvrij kattenvoer: nu {{top1_merk}}, graanvrij én weinig koolhydraten, voor {{top1_dag}} per dag. Want graanvrij alleen zegt weinig. || Beste graanvrij kattenvoer: nu {{top1_merk}}, met weinig koolhydraten voor {{top1_dag}} per dag."
 image: grijs
 image_alt: "Kat eet graanvrij kattenvoer uit een metalen voerbak"
 featured: wellness-core

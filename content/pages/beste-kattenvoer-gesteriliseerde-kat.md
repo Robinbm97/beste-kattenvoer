@@ -8,8 +8,8 @@ primary_keyword: "kattenvoer gesteriliseerde kat"
 breadcrumb: Gesteriliseerde kat
 h1: "Beste kattenvoer voor een gesteriliseerde kat"
 antwoord: "Minder kcal, wel veel eiwit; nu wint {{top1_merk}}. || Kies voer met minder kcal maar wel veel eiwit per kcal."
-seo_title: "Kattenvoer gesteriliseerde kat | Minder energie, wel eiwit"
-meta_description: "Kattenvoer voor een gesteriliseerde kat: minder calorieën, wel genoeg eiwit. Ik rekende na of het sterilised-label echt minder energie geeft."
+seo_title: "Beste kattenvoer gesteriliseerde kat | Top {{top_n}} met prijzen"
+meta_description: "Beste kattenvoer voor een gesteriliseerde kat: nu {{top1_merk}}, minder kcal en veel eiwit voor {{top1_dag}} per dag. Bekijk de top {{top_n}} met prijzen. || Beste kattenvoer voor een gesteriliseerde kat: nu {{top1_merk}}, minder kcal en veel eiwit voor {{top1_dag}} per dag."
 image: duo
 image_alt: "Twee katten eten kattenvoer voor een gesteriliseerde kat"
 featured: purina-one

@@ -7,8 +7,8 @@ breadcrumb: Alle kattenvoer
 h1: "Alle kattenvoer met mijn score"
 antwoord: "Elk voer waarvan ik het etiket ken, met score en prijs per dag."
 lead: "Elk voer waarvan ik het etiket ken, met een eigen analyse: eiwit in droge stof, koolhydraten, prijs per 100 gram eiwit en een eerlijke score."
-seo_title: "Alle kattenvoer | Score, eiwit en prijs per dag per product"
-meta_description: "Alle kattenvoer waarvan ik het etiket ken, per merk: score, eiwit in droge stof, koolhydraten en prijs per dag. Zoek je eigen zak op."
+seo_title: "Alle kattenvoer | {{etiket_aantal}} soorten met score en prijs per dag || Alle kattenvoer | Score, eiwit en prijs per dag"
+meta_description: "Alle kattenvoer met mijn score: {{etiket_aantal}} soorten waarvan ik het etiket ken, met eiwit, koolhydraten en prijs per dag. Zoek je eigen zak op."
 image: tabbies
 image_alt: "Twee gestreepte katten, alle kattenvoer met score"
 updated: 2026-11-21

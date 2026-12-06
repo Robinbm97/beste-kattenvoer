@@ -9,8 +9,8 @@ breadcrumb: Beste natvoer
 h1: "Beste natvoer voor je kat"
 antwoord: "nu {{top1_merk}}, met {{top1_eiwit}} eiwit voor {{top1_dag}} per dag. || nu {{top1_merk}}, voor {{top1_dag}} per dag. || veel eiwit als je het water wegrekent, voor een eerlijke prijs."
 antwoord_kw: "Het beste natvoer"
-seo_title: "Beste natvoer kat | Veel eiwit voor een eerlijke prijs"
-meta_description: "Beste natvoer voor je kat? Ik rekende het water weg en vergeleek eiwit, koolhydraten en prijs per dag. Mijn nummer 1 kost nu {{top1_dag}} per dag."
+seo_title: "Beste natvoer kat 2026 | Top {{top_n}} nagerekend, met prijs per dag"
+meta_description: "Beste natvoer voor je kat: nu {{top1_merk}}, met {{top1_eiwit}} eiwit voor {{top1_dag}} per dag. Bekijk de top {{top_n}} met prijzen van bol.com en Zooplus. || Beste natvoer voor je kat: nu {{top1_merk}}, {{top1_eiwit}} eiwit voor {{top1_dag}} per dag. Bekijk de top {{top_n}}."
 image: kom
 image_alt: "Kat eet het beste natvoer voor een kat uit een metalen bak"
 featured: yarrah

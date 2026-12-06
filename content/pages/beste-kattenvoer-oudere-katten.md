@@ -9,8 +9,8 @@ breadcrumb: Senior kattenvoer
 h1: "Beste senior kattenvoer"
 antwoord: "Genoeg eiwit, niet te veel fosfor; nu wint {{top1_merk}}. || Genoeg eiwit voor de spieren en niet te veel fosfor voor de nieren."
 antwoord_kw: "Senior kattenvoer"
-seo_title: "Senior kattenvoer | Wat je oudere kat echt nodig heeft"
-meta_description: "Senior kattenvoer bespaart soms op eiwit, terwijl een oudere kat dat juist nodig heeft. Ik zocht seniorvoer met genoeg eiwit en geen hoge fosfor."
+seo_title: "Beste senior kattenvoer | Top {{top_n}} voor je oudere kat"
+meta_description: "Beste senior kattenvoer: nu {{top1_merk}}, genoeg eiwit en weinig fosfor voor {{top1_dag}} per dag. Plus wanneer je seniorvoer niet nodig hebt. || Beste senior kattenvoer: nu {{top1_merk}}, genoeg eiwit en weinig fosfor voor {{top1_dag}} per dag."
 image: senior
 image_alt: "Oudere grijze kat rust bij zijn voerbak met senior kattenvoer"
 featured: iams

@@ -6,8 +6,8 @@ primary_keyword: "vloeibaar kattenvoer"
 breadcrumb: Vloeibaar kattenvoer
 h1: "Beste vloeibaar kattenvoer"
 antwoord: "Een likbare snack waar katten gek op zijn, maar geen echte maaltijd."
-seo_title: "Vloeibaar kattenvoer | Likbare snacks, geen maaltijd"
-meta_description: "Vloeibaar kattenvoer is een likbare snack waar katten gek op zijn, maar geen maaltijd. Dit zijn de beste, met de prijs per verpakking en wat erin zit."
+seo_title: "Beste vloeibaar kattenvoer | Top {{top_n}} likbare snacks met prijs"
+meta_description: "Beste vloeibaar kattenvoer: een likbare snack waar katten gek op zijn, maar geen echte maaltijd. Bekijk de top {{top_n}} met prijs per verpakking."
 image: likken
 image_alt: "Kat likt aan vloeibaar kattenvoer uit een tube"
 updated: 2026-11-28

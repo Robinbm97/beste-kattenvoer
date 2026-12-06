@@ -6,8 +6,8 @@ primary_keyword: "kattenvoer supermarkt"
 breadcrumb: Supermarkt
 h1: "Beste kattenvoer uit de supermarkt"
 antwoord: "Felix en Gourmet scoren best goed, maar het etiket blijft erg vaag."
-seo_title: "Kattenvoer supermarkt | Felix, Whiskas en Gourmet eerlijk"
-meta_description: "Kattenvoer uit de supermarkt is goedkoop en katten lusten het. Ik reken Felix, Whiskas, Gourmet en Sheba door en zeg eerlijk wat het etiket niet vertelt."
+seo_title: "Beste kattenvoer supermarkt | Felix, Whiskas en Gourmet"
+meta_description: "Beste kattenvoer uit de supermarkt: nu {{top1_merk}}, voor {{top1_dag}} per dag. Felix en Gourmet scoren redelijk, maar het etiket blijft vaag."
 image: duo
 image_alt: "Twee katten eten kattenvoer uit de supermarkt"
 updated: 2026-11-28

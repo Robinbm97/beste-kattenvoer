@@ -6,8 +6,8 @@ primary_keyword: "indoor kattenvoer"
 breadcrumb: Indoor kattenvoer
 h1: "Beste indoor kattenvoer"
 antwoord: "Speciaal voer is niet nodig; wat minder geven werkt net zo goed."
-seo_title: "Indoor kattenvoer | Nodig voor je binnenkat, of niet?"
-meta_description: "Indoor kattenvoer heeft je binnenkat meestal niet nodig, minder geven werkt ook. Toch op zoek? Dit zijn de indoorbrokken met de beste score en prijs."
+seo_title: "Beste indoor kattenvoer | Top {{top_n}}, en of het nodig is"
+meta_description: "Beste indoor kattenvoer: nu {{top1_merk}}, voor {{top1_dag}} per dag. Maar eerlijk: minder geven van gewoon goed voer werkt vaak net zo goed. || Beste indoor kattenvoer: nu {{top1_merk}}, {{top1_dag}} per dag. Al werkt minder geven vaak net zo goed."
 image: senior
 image_alt: "Binnenkat op de bank naast een bak indoor kattenvoer"
 updated: 2026-11-28

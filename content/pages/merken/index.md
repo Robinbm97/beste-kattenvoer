@@ -7,8 +7,8 @@ breadcrumb: Merken
 h1: "Kattenvoer merken eerlijk beoordeeld"
 antwoord: "Geen merk wint op alles: binnen elk merk zit goed en minder goed voer."
 lead: "Van Whiskas tot Orijen: per merk mijn oordeel, wat het per dag kost en waar je op moet letten."
-seo_title: "Kattenvoer merken | Mijn eerlijke oordeel per merk"
-meta_description: "Kattenvoer merken van Whiskas tot Orijen, eerlijk beoordeeld op etiket en prijs per dag. Ook de bekende merken die ik zelf zou laten staan."
+seo_title: "Kattenvoer merken | Eerlijk oordeel, van Whiskas tot Orijen"
+meta_description: "Kattenvoer merken: geen merk wint op alles, binnen elk merk zit goed en minder goed voer. Mijn cijfer per merk op etiket en prijs, van Whiskas tot Orijen."
 image: tabbies
 image_alt: "Twee gestreepte katten, kattenvoer merken vergeleken"
 updated: 2026-11-21
