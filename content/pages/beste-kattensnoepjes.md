@@ -33,7 +33,7 @@ top10: 'form=snack sort=prijs'
 top10_kw: 'kattensnoepjes'
 top_n: 7
 keuze: |
-  Snoepjes zijn voor de meeste katten het hoogtepunt van de dag, en voor ons eigenlijk ook, want niks zo leuk als een kat die komt aanrennen bij het geritsel van een zakje. Mijn vuistregel: hooguit een tiende van wat je kat per dag eet.
+  Snoepjes zijn voor de meeste katten het hoogtepunt van de dag. Voor mij ook wel: niks zo leuk als een kat die komt aanrennen bij het geritsel van een zakje. Ik houd het bij hooguit een tiende van wat je kat per dag eet.
 
   **Mijn favoriet op dit moment is {{top1}}**, voor {{top1_dag}}. Hieronder staan er meer, met wat erin zit en wat je per verpakking betaalt.
 ---
@@ -41,31 +41,29 @@ keuze: |
 
 [[mini form=snack zoek=churu|puree|lick|cream|creamy sort=prijs n=3]]
 
-Mijn tip: smeer een pil in een likbare snack. De meeste katten merken er niks van. Meer bij [vloeibaar kattenvoer](/beste-vloeibaar-kattenvoer/).
+Smeer een pil in een likbare snack, dan merken de meeste katten er niks van. Meer bij [vloeibaar kattenvoer](/beste-vloeibaar-kattenvoer/).
 
 ## Waar let je op bij snoepjes?
 
-- **Het is geen maaltijd.** Bijna alle snoepjes zijn aanvullend voer.
-- **Vlees vooraan.** Liever vlees of vis als eerste ingrediënt dan granen of suiker.
-- **Tel mee.** Tien snoepjes per dag is voor een binnenkat al snel te veel.
+Bijna alle snoepjes zijn aanvullend voer, dus het is geen maaltijd. Ik zie liever vlees of vis als eerste ingrediënt dan granen of suiker. En tel ze mee: tien snoepjes per dag is voor een binnenkat al snel te veel.
 
 ## Mijn mening over kattensnoepjes
 
-Gebruik snoepjes als beloning, niet als troost. Een kat die bedelt, wil vaak aandacht. Speel vijf minuten met hem en kijk of het bedelen minder wordt.
+Gebruik snoepjes als beloning en niet om een bedelende kat stil te krijgen. Een kat die bedelt, wil vaak aandacht. Speel vijf minuten met hem en kijk of het bedelen minder wordt.
 
 ## Hoeveel snoepjes mag een kat per dag?
 
 Houd snoepjes onder 10% van de dagelijkse energie. Voor een kat van 4 kilo is dat ongeveer 20 kcal per dag. Hoeveel snoepjes dat zijn, staat op de verpakking: kijk naar de kcal per stuk.
 
-Geef je meer? Haal het dan van de gewone portie af. Anders komt je kat ongemerkt aan.
+Geef je meer, haal het dan van de gewone portie af, anders komt je kat ongemerkt aan.
 
 ## Wanneer mogen kittens snoepjes?
 
-**Vanaf ongeveer 8 tot 12 weken**, als je kitten goed vast voer eet. Kies kleine snoepjes die voor kittens gemaakt zijn, en geef er maar een paar. Een kittenmaag is nog gevoelig.
+Vanaf ongeveer 8 tot 12 weken, als je kitten goed vast voer eet. Kies kleine snoepjes die voor kittens gemaakt zijn, en geef er maar een paar. Een kittenmaag is nog gevoelig.
 
 ## Waarom zit er taurine in kattensnoepjes?
 
-**Taurine is een stof die katten niet zelf genoeg kunnen maken.** Ze moeten het uit hun voer halen. Zonder taurine krijgen katten problemen met hun ogen en hart. In compleet kattenvoer zit het altijd. In snoepjes is het een extraatje: handig, maar niet nodig als je kat compleet voer eet.
+Katten kunnen zelf niet genoeg taurine maken en moeten het uit hun voer halen. Zonder taurine krijgen ze problemen met hun ogen en hart. In compleet kattenvoer zit het altijd. In snoepjes is het een extraatje, en dat is niet nodig als je kat compleet voer eet.
 
 ## Wat mogen katten niet eten?
 
@@ -80,17 +78,17 @@ Sommig mensenvoer is giftig voor katten. Geef dit nooit, ook niet als snoepje:
 | Xylitol (in suikervrije snoep en kauwgom) | Gevaarlijk voor dieren |
 | Gekookte botjes | Splinteren en kunnen de darm beschadigen |
 
-Heeft je kat iets hiervan gegeten? Bel de dierenarts, ook als hij nog niets merkt.
+Heeft je kat iets hiervan gegeten, bel dan de dierenarts, ook als hij nog niets merkt.
 
 ## Welk mensenvoer mag wel als snoepje?
 
-- **Gekookte kip of kalkoen**, zonder vel en zonder kruiden
-- **Gekookte vis zonder graten**, zoals kabeljauw of zalm
-- **Een beetje gekookt ei**
-- **Een likje yoghurt** kan bij sommige katten, maar niet bij een gevoelige maag
+- Gekookte kip of kalkoen, zonder vel en zonder kruiden
+- Gekookte vis zonder graten, zoals kabeljauw of zalm
+- Een beetje gekookt ei
+- Een likje yoghurt kan bij sommige katten, maar niet bij een gevoelige maag
 
 Houd het bij een paar hapjes. Ook mensenvoer telt mee in de 10% voor snacks.
 
 ## Zijn kattensnoepjes ongezond?
 
-Niet als je ze met mate geeft. Het probleem zit in de hoeveelheid. Veel snoepjes hebben meer calorieën dan je denkt, en een snoepje erbij voelt als niets. Mijn tip: tel de snoepjes mee in de dagportie, of gebruik een paar brokjes van het gewone voer als beloning.
+Niet als je ze met mate geeft. Veel snoepjes hebben meer calorieën dan je denkt, en een snoepje erbij voelt als niets. Tel ze daarom mee in de dagportie, of gebruik een paar brokjes van het gewone voer als beloning.

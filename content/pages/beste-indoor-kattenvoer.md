@@ -29,13 +29,13 @@ top10: 'flag=binnenkat sort=score'
 top10_kw: 'indoor kattenvoer'
 top_n: 7
 keuze: |
-  Eerlijk gezegd vind ik dat een binnenkat geen speciaal voer nodig heeft. Een kat die weinig beweegt heeft minder energie nodig, en dat los je net zo goed op door wat minder te geven.
+  Ik vind dat een binnenkat geen speciaal voer nodig heeft. Een kat die weinig beweegt, heeft minder energie nodig, en dat los je net zo goed op door wat minder te geven.
 
   Wil je toch indoorvoer, dan is **{{top1}}** nu de beste keuze, met een score van {{top1_score}} voor {{top1_dag}} per dag.
 ---
 ## Wat is er anders aan voer voor binnen?
 
-Iets minder energie en meer vezels. Een binnenkat beweegt minder en wordt sneller dik. De vezels helpen tegen haarballen.
+Er zit iets minder energie in, want een binnenkat beweegt minder en wordt sneller dik. En er zitten meer vezels in, tegen haarballen.
 
 ## Beste keuze met weinig geld
 
@@ -45,19 +45,15 @@ Iets minder energie en meer vezels. Een binnenkat beweegt minder en wordt snelle
 
 [[mini flag=binnenkat form=droog sort=eiwit n=3]]
 
-Minder energie mag nooit minder eiwit betekenen. Indoorbrokken onder de 30% zou ik laten liggen.
+Minder energie mag nooit ten koste gaan van het eiwit. Indoorbrokken onder de 30% zou ik laten liggen.
 
 ## Wat een binnenkat echt nodig heeft
 
-Geen speciaal voer, wel aandacht. Gewoon goed voer, afgewogen, werkt prima. Belangrijker:
-
-- Elke dag spelen, liefst twee korte rondjes.
-- Een krabpaal en een plek om hoog te zitten.
-- Water op een paar plekken in huis.
+Vooral aandacht. Gewoon goed voer, afgewogen, werkt prima. Belangrijker is dat je elke dag met je kat speelt, liefst in twee korte rondjes. Zorg voor een krabpaal, een plek om hoog te zitten en water op een paar plekken in huis.
 
 ## Hoeveel eet een binnenkat?
 
-Een binnenkat beweegt minder en heeft dus minder energie nodig. Een binnenkat van 4 kilo heeft ongeveer 130 tot 190 kcal per dag nodig:
+Een binnenkat beweegt minder en heeft dus minder energie nodig. Bij 4 kilo is dat ongeveer 130 tot 190 kcal per dag:
 
 | Gewicht kat | Brokken per dag | Natvoer per dag |
 |---|---|---|
@@ -69,15 +65,15 @@ Weeg je kat elke maand. Komt hij aan, geef dan 10% minder.
 
 ## Hoe oud wordt een binnenkat?
 
-Een binnenkat wordt gemiddeld ouder dan een buitenkat, vaak 15 jaar of meer. Geen verkeer, minder ruzies en minder ziektes. Het grootste risico voor een binnenkat is overgewicht. Daarom is de portie belangrijker dan het label "indoor" op de zak.
+Een binnenkat wordt gemiddeld ouder dan een buitenkat, vaak 15 jaar of meer. Hij heeft geen last van verkeer, krijgt minder ruzies en minder ziektes. Het grootste risico is overgewicht, en daarom is de portie belangrijker dan het label "indoor" op de zak.
 
 ## Helpt indoorvoer tegen haarballen?
 
-Een beetje. Indoorvoer heeft vaak meer vezels. Die helpen haren door de darmen te laten gaan in plaats van ze uit te braken. Wat meer helpt: je kat regelmatig borstelen, zeker in de verharingstijd in het voorjaar en najaar.
+Een beetje. Indoorvoer heeft vaak meer vezels, waardoor haren via de darmen naar buiten gaan in plaats van dat je kat ze uitbraakt. Meer helpt het om je kat regelmatig te borstelen, zeker in de verharingstijd in het voorjaar en najaar.
 
 ## Is mijn kat te dik?
 
-Binnenkatten worden het snelst te dik. Zo check je het in een halve minuut:
+Binnenkatten worden het snelst te dik. In een halve minuut check je het zo:
 
 | Check | Goed gewicht | Te zwaar |
 |---|---|---|
@@ -85,7 +81,7 @@ Binnenkatten worden het snelst te dik. Zo check je het in een halve minuut:
 | Taille van bovenaf | lichte deuk achter de ribben | recht of bol |
 | Zijkant | buik loopt iets omhoog | buik hangt of is rond |
 
-Te zwaar? Haal 10% van de dagportie af en weeg hem over vier weken opnieuw. Meer tips bij [kattenvoer voor een gesteriliseerde kat](/beste-kattenvoer-gesteriliseerde-kat/).
+Is hij te zwaar, haal dan 10% van de dagportie af en weeg hem over vier weken opnieuw. Meer tips bij [kattenvoer voor een gesteriliseerde kat](/beste-kattenvoer-gesteriliseerde-kat/).
 
 ## Hoe vaak heeft een kat een haarbal?
 
@@ -100,4 +96,4 @@ Ga naar de dierenarts als:
 
 ## Is een binnenkat zielig?
 
-Niet als hij genoeg te doen heeft. Een binnenkat leeft vaak langer en veiliger. Wat hij wel nodig heeft: spelen, klimmen, krabben en uit het raam kijken. Voer kan daarbij helpen. Verstop brokjes in een voerpuzzel of snuffelmat, dan moet hij zijn eten "vangen".
+Niet als hij genoeg te doen heeft. Een binnenkat leeft vaak langer en veiliger, zolang hij kan spelen, klimmen, krabben en uit het raam kijken. Voer kan daarbij helpen: verstop brokjes in een voerpuzzel of snuffelmat, dan moet hij zijn eten "vangen".

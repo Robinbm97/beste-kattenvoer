@@ -31,7 +31,7 @@ top10: 'stage=adult minscore=5.5 sort=ppd'
 top10_kw: "goedkoop kattenvoer"
 top_n: 9
 keuze: |
-  Goedkoop en goed gaan prima samen, als je weet waar je moet kijken. Ik laat hieronder alleen voer zien dat ook op het etiket een voldoende haalt, dus geen zakken die vooral uit granen bestaan.
+  Goedkoop en goed gaan prima samen, als je weet waar je moet kijken. Hieronder staat alleen voer dat ook op het etiket een voldoende haalt. Zakken die vooral uit granen bestaan, laat ik weg.
 
   **Het beste goedkope kattenvoer is nu {{top1}}**: {{top1_dag}} per dag, met een score van {{top1_score}}.
 ---
@@ -45,7 +45,7 @@ De goedkoopste goede brokken kosten 20 tot 25 cent per dag. Dat is zo'n €7 per
 
 [[mini form=nat stage=adult minscore=6.5 sort=ppd n=3]]
 
-Natvoer is per dag altijd duurder, je betaalt voor water. Mijn tip: één zakje per dag, de rest brokken.
+Natvoer is per dag altijd duurder, want je betaalt voor water. Geef één zakje per dag en de rest brokken.
 
 ## Hier wordt het te mager
 
@@ -53,19 +53,17 @@ Met 33% eiwit of minder in de droge stof koop je vooral vulling. De allergoedkoo
 
 [[mini form=droog stage=adult score=ja maxeiwit=33 sort=ppd n=3]]
 
-Een paar cent per dag besparen is het niet waard als je kat minder eiwit krijgt.
+Die paar cent per dag zijn het niet waard als je kat er minder eiwit door krijgt.
 
 ## Zo bespaar ik zonder slechter voer
 
-- **Koop groot.** Een zak van 10 kilo is per kilo flink goedkoper.
-- **Weeg af.** Bijna iedereen geeft te veel.
-- **Sla in bij aanbiedingen** van voer dat je kat al kent. Zie [kattenvoer aanbieding](/beste-kattenvoer-aanbiedingen/).
+Ik koop groot, want een zak van 10 kilo is per kilo flink goedkoper. Ik weeg af, omdat bijna iedereen te veel geeft. En ik sla in als voer dat mijn katten al kennen in de aanbieding is. Zie [kattenvoer aanbieding](/beste-kattenvoer-aanbiedingen/).
 
 [[budgettabel]]
 
 ## Wat kost kattenvoer per maand?
 
-Met goede goedkope brokken zo'n 7 euro per maand voor een kat. Een overzicht voor een kat van 4 kilo:
+Met goede goedkope brokken ben je zo'n 7 euro per maand kwijt. Zo ziet het eruit voor een kat van 4 kilo:
 
 | Wat je geeft | Per dag | Per maand |
 |---|---|---|
@@ -77,15 +75,11 @@ Reken het voor je eigen kat uit bij [kosten kattenvoer per maand](/kennisbank/ko
 
 ## Is goedkoop kattenvoer slecht?
 
-Nee, niet vanzelf. Een deel van de best scorende voer in mijn vergelijking komt uit de supermarkt. Waar ik wel oppas: brokken met minder dan een derde eiwit in de droge stof. Dan betaal je vooral voor graan en vulling.
+Niet vanzelf. Een deel van het best scorende voer in mijn vergelijking komt uit de supermarkt. Ik pas wel op met brokken die minder dan een derde eiwit in de droge stof hebben. Dan betaal je vooral voor graan en vulling.
 
 ## Welk kattenvoer is goed én goedkoop?
 
-Goed en goedkoop gaat prima samen. In mijn lijst staat alleen voer met een voldoende score. Wat ik zie in de data:
-
-- **Supermarktnatvoer** scoort vaak verrassend goed op eiwit voor weinig geld.
-- **Brokken van grote merken** zijn per dag het goedkoopst, maar het verschil in eiwit is groot. Kies er een met minstens een derde eiwit in de droge stof.
-- **Huismerken** zijn soms prima en soms mager. Kijk naar het etiket, niet naar het logo.
+In mijn lijst staat alleen voer met een voldoende score. In de data zie ik drie dingen terugkomen. Natvoer uit de supermarkt scoort vaak verrassend goed op eiwit voor weinig geld. Brokken van grote merken zijn per dag het goedkoopst, maar het eiwit loopt sterk uiteen; kies er een met minstens een derde eiwit in de droge stof. En huismerken zijn soms prima en soms mager, dus daar zegt alleen het etiket iets.
 
 ## Natvoer of brokken: wat is voordeliger?
 
@@ -95,4 +89,4 @@ Goed en goedkoop gaat prima samen. In mijn lijst staat alleen voer met een voldo
 | Vocht | weinig, kat moet drinken | veel |
 | Eiwit | wisselend | vaak hoog |
 
-De goedkoopste goede combinatie: brokken als basis en één zakje natvoer per dag. Dan krijgt je kat extra vocht voor zo'n €0,30 per dag extra.
+De goedkoopste goede combinatie is brokken als basis met één zakje natvoer per dag. Je kat krijgt dan extra vocht voor zo'n €0,30 per dag meer.

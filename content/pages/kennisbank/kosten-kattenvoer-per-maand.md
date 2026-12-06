@@ -29,62 +29,53 @@ Kies het gewicht van je kat, wat hij eet en hoeveel katten je hebt. De calculato
 
 ## Waar de kosten van kattenvoer per maand vandaan komen
 
-Het grootste verschil zit niet in het merk, maar in nat of droog. Een kat die alleen natvoer eet, kost per maand al snel {{nat_mid_maand}}. Alleen droogvoer kost gemiddeld {{droog_mid_maand}}. Met één natvoermaaltijd per dag zit je daar mooi tussenin.
+Het grootste verschil zit niet in het merk, maar in nat of droog. Een kat die alleen natvoer eet, kost per maand al snel {{nat_mid_maand}}, alleen droogvoer gemiddeld {{droog_mid_maand}}. Met één natvoermaaltijd per dag zit je daartussenin.
 
-> Toen ik dit voor het eerst uitrekende, schrok ik echt van het verschil. Niet omdat natvoer slecht is, maar omdat ik nooit had stilgestaan bij wat al die kleine bakjes samen kosten.
+> Toen ik dit voor het eerst uitrekende, schrok ik van het verschil. Ik had nooit stilgestaan bij wat al die kleine bakjes samen kosten.
 
 [[foto tabbies "Twee katten op een houten vloer, kosten kattenvoer per maand"]]
 
 ## Zo verlaag je de kosten van kattenvoer per maand
 
-- Koop grote zakken en multipacks.
-- Combineer natvoer met brokken.
-- Weeg het voer af in plaats van te scheppen.
-- Blijf bij één merk dat je kat goed verdraagt.
+Koop grote zakken en multipacks, en combineer natvoer met brokken. Weeg het voer af in plaats van te scheppen. En blijf bij één merk dat je kat goed verdraagt.
 
 Meer tips en voordelige keuzes staan bij [goedkoop kattenvoer](/beste-goedkope-kattenvoer/).
 
 ## Zo rekent de calculator de kosten van kattenvoer per maand
 
-Ik neem de prijs per kilo van elk compleet voer en reken met de hoeveelheid die een volwassen kat van 4 kilo gemiddeld per dag eet: 52 gram droogvoer of 240 gram natvoer. Voor een zwaardere of lichtere kat schaal ik dat mee met de energiebehoefte. Het blijft een schatting; de voertabel op de verpakking gaat altijd voor.
+Ik neem de prijs per kilo van elk compleet voer en reken met de hoeveelheid die een volwassen kat van 4 kilo gemiddeld per dag eet: 52 gram droogvoer of 240 gram natvoer. Voor een zwaardere of lichtere kat schaal ik dat mee met de energiebehoefte. Het blijft een schatting, en de voertabel op de verpakking gaat altijd voor.
 
 ## Drie voorbeelden
 
-Om het concreet te maken, drie katten van 4 kilo met elk een ander menu. De bedragen komen uit de prijzen van vandaag.
+Neem drie katten van 4 kilo, elk met een ander menu. De bedragen komen uit de prijzen van vandaag.
 
-- **Alleen droogvoer, voordelig:** rond de {{droog_goedkoop_dag}} per dag. Dat is per maand een paar euro. Een goed, middenklasse droogvoer kost {{droog_mid_dag}} per dag, ongeveer {{droog_mid_maand}} per maand.
-- **Half nat, half droog:** de helft van de calorieën uit natvoer maakt het flink duurder. Reken met een middenklasse natvoer al snel op twee tot drie keer de prijs van alleen brokken.
-- **Alleen natvoer:** gemiddeld {{nat_mid_dag}} per dag, dus rond de {{nat_mid_maand}} per maand. Bij natvoer betaal je voor het water, en dat merk je.
+- Alleen voordelig droogvoer kost rond de {{droog_goedkoop_dag}} per dag, een paar euro per maand. Een goed droogvoer uit de middenklasse kost {{droog_mid_dag}} per dag, ongeveer {{droog_mid_maand}} per maand.
+- Half nat, half droog wordt flink duurder als de helft van de calorieën uit natvoer komt. Met natvoer uit de middenklasse zit je al snel op twee tot drie keer de prijs van alleen brokken.
+- Alleen natvoer kost gemiddeld {{nat_mid_dag}} per dag, dus rond de {{nat_mid_maand}} per maand. Je betaalt voor het water, en dat merk je.
 
-Het verschil tussen alleen brokken en alleen natvoer is gemiddeld een factor {{verschil_nat_droog}}. Dat is geen reden om natvoer te laten staan, maar het helpt wel om bewust te kiezen.
+Alleen natvoer is gemiddeld {{verschil_nat_droog}} keer zo duur als alleen brokken. Natvoer kan nog steeds een goede keuze zijn, maar dan weet je wat je kiest.
 
 ## Kosten kattenvoer per maand met meer katten
 
-Met twee of drie katten tellen kleine verschillen hard op. Tien cent per dag per kat scheelt met drie katten al ruim honderd euro per jaar. Daar zitten ook kansen:
+Met twee of drie katten tellen kleine verschillen hard op. Tien cent per dag per kat scheelt met drie katten al ruim honderd euro per jaar. Je kunt dan wel groter kopen, want een grote zak brokken is snel genoeg leeg om vers te blijven. Een zak vanaf 7 kilo is per kilo gemiddeld {{groot_besparing}} goedkoper; zie [kattenvoer in grootverpakking](/beste-kattenvoer-grootverpakking/).
 
-- **Koop groter.** Met meerdere katten heb je een grote zak brokken snel genoeg leeg om hem vers te houden. Een zak vanaf 7 kilo is per kilo gemiddeld {{groot_besparing}} goedkoper; zie [kattenvoer in grootverpakking](/beste-kattenvoer-grootverpakking/).
-- **Natvoer in grote blikken.** Een blik van 400 gram is per kilo vaak goedkoper dan losse zakjes, en met meer katten is het in één maaltijd op.
-- **Eén voer voor iedereen.** Tenzij een van je katten een dieet nodig heeft, maakt het het een stuk makkelijker als iedereen hetzelfde eet.
+Natvoer in blikken van 400 gram is per kilo vaak goedkoper dan losse zakjes, en met meer katten is zo'n blik in één maaltijd op. En tenzij een van je katten een dieet nodig heeft, is het een stuk makkelijker als iedereen hetzelfde eet.
 
 ## Waar je niet op moet besparen
 
-Besparen is prima, maar er zijn een paar dingen waar ik het niet zou doen:
+Op een paar dingen zou ik niet besparen. Aanvullend voer lijkt soms goedkoop, maar het is geen maaltijd, en op de lange termijn mist je kat dan voedingsstoffen. Dieetvoer van de dierenarts is bij een nier- of blaasprobleem een behandeling; vraag je dierenarts naar een betaalbaarder alternatief in plaats van zelf te wisselen. En geef je kat niet minder dan hij nodig heeft om geld te besparen. Kies dan een voordeliger voer.
 
-- **Op complete voeding.** Aanvullend voer lijkt soms goedkoop, maar is geen maaltijd. Op de lange termijn mist je kat dan voedingsstoffen.
-- **Op dieetvoer van de dierenarts.** Heeft je kat een nier- of blaasprobleem, dan is het dieet een behandeling. Vraag je dierenarts liever naar een betaalbaarder alternatief dan zelf te wisselen.
-- **Op de portiegrootte.** Minder geven dan je kat nodig heeft om geld te besparen, is geen goed idee. Kies dan liever een voordeliger voer.
-
-> Het goedkoopste voer is niet altijd de beste deal. Kijk naar de prijs per 100 gram eiwit: soms betaal je voor een paar cent per dag meer een heel ander voer.
+> Kijk ook naar de prijs per 100 gram eiwit. Soms krijg je voor een paar cent per dag meer een heel ander voer.
 
 ## Kosten kattenvoer per maand vergeleken met andere kosten
 
-Voer is meestal de grootste vaste kostenpost, maar niet de enige. Kattenbakkorrels, vaccinaties, ontwormen en vlooienmiddel komen er elk jaar bij. En dan zijn er de onverwachte rekeningen bij de dierenarts. Juist daarom is het fijn als je het voer goed op orde hebt: een gezonde kat op een goed gewicht kost je op de lange termijn minder.
+Voer is meestal de grootste vaste kostenpost, maar niet de enige. Kattenbakkorrels, vaccinaties, ontwormen en vlooienmiddel komen er elk jaar bij, plus de onverwachte rekeningen bij de dierenarts. Een gezonde kat op een goed gewicht kost je op de lange termijn minder.
 
 Wil je per voer zien wat het per maand kost, kijk dan bij elke productanalyse: daar staat de prijs per dag en per maand voor katten van 3 tot 6 kilo. Of gebruik de [vergelijker](/kattenvoer-vergelijken/) en sorteer op prijs per dag.
 
 ## Kosten kattenvoer per maand bijhouden
 
-Wil je echt weten wat je kat kost, schrijf dan een maand lang op wat je koopt en hoe lang het meegaat. Veel mensen schrikken van de snoepjes en de losse zakjes die ze tussendoor halen. Een vast lijstje met één droogvoer en één natvoer, gekocht in grote verpakkingen, maakt het voorspelbaar. En voorspelbaar is meestal ook goedkoper.
+Wil je echt weten wat je kat kost, schrijf dan een maand lang op wat je koopt en hoe lang het meegaat. Veel mensen schrikken van de snoepjes en de losse zakjes die ze tussendoor halen. Een vast lijstje met één droogvoer en één natvoer, gekocht in grote verpakkingen, maakt het voorspelbaar en meestal ook goedkoper.
 
 ## Kosten kattenvoer per maand bij een kitten
 

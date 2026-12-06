@@ -31,13 +31,13 @@ top10: 'form=nat zoek=blik|\bcan\b|dose sort=score'
 top10_kw: 'kattenvoer in blik'
 top_n: 5
 keuze: |
-  Ik ben eigenlijk best fan van blik. Een groot blik is per kilo vaak voordeliger dan losse zakjes, je hebt minder afval en met een plastic deksel bewaar je de rest prima een dag in de koelkast.
+  Ik ben best fan van blik. Een groot blik is per kilo vaak voordeliger dan losse zakjes, je hebt minder afval en met een plastic deksel bewaar je de rest prima een dag in de koelkast.
 
   **Het beste kattenvoer in blik is nu {{top1}}**, met een score van {{top1_score}} voor {{top1_dag}} per dag.
 ---
 ## Waarom kiezen voor deze verpakking?
 
-Natvoer in blik kost gemiddeld {{blik_kg}} per kilo, in zakjes {{zak_kg}}. Ook gooi je minder plastic weg.
+Natvoer in blik kost gemiddeld {{blik_kg}} per kilo, in zakjes {{zak_kg}}. Je gooit ook minder plastic weg.
 
 ## Goedkoopste goede keuze
 
@@ -49,17 +49,15 @@ Natvoer in blik kost gemiddeld {{blik_kg}} per kilo, in zakjes {{zak_kg}}. Ook g
 
 ## Zo bewaar je een open verpakking
 
-- Deksel erop en de koelkast in.
-- Binnen twee dagen opmaken.
-- Een kwartier van tevoren eruit halen. Koud voer ruikt naar niks, en dan eten veel katten het slechter.
+Doe er een deksel op, zet het in de koelkast en maak het binnen twee dagen op. Haal het een kwartier van tevoren eruit. Koud voer ruikt naar niks, en dan eten veel katten het slechter.
 
 ## Mijn mening
 
-Eén kat? Neem kleine blikjes van 200 gram. Iets duurder per kilo, maar je gooit minder weg.
+Heb je één kat, neem dan kleine blikjes van 200 gram. Die zijn iets duurder per kilo, maar je gooit minder weg.
 
 ## Hoeveel blikvoer geef je per dag?
 
-Een kat van 4 kilo eet ongeveer 240 gram natvoer per dag als hij niets anders krijgt. 
+Een kat van 4 kilo eet ongeveer 240 gram natvoer per dag als hij niets anders krijgt.
 
 | Gewicht kat | Gram per dag | Blik van 400 gram | Blik van 200 gram |
 |---|---|---|---|
@@ -67,23 +65,20 @@ Een kat van 4 kilo eet ongeveer 240 gram natvoer per dag als hij niets anders kr
 | 4 kg | ±240 gram | ruim half blik | 1,2 blik |
 | 5 kg | ±280 gram | 0,7 blik | 1,4 blik |
 
-Eén kat en een groot blik? Dan blijft er elke keer de helft over. Die moet binnen twee dagen op. Bij één kat zijn blikken van 200 gram of minder vaak handiger.
+Met één kat blijft er van een groot blik elke keer de helft over, en die moet binnen twee dagen op. Blikken van 200 gram of minder zijn dan vaak handiger.
 
 ## Blik of zakjes: wat is beter?
 
-Voor je kat maakt het niet uit, voor je portemonnee wel. Blik is per kilo meestal goedkoper en geeft minder afval. Zakjes zijn handig als je kat elke maaltijd iets anders wil, of als je maar één kat hebt.
+Voor je kat maakt het niet uit. Voor je portemonnee wel. Blik is per kilo meestal goedkoper en geeft minder afval. Zakjes zijn handig als je kat elke maaltijd iets anders wil, of als je maar één kat hebt.
 
 ## Hoe lang blijft een dichte verpakking goed?
 
-Meestal een tot drie jaar. Kijk op de datum. Gebruik geen blik met een bolle bovenkant, een flinke deuk in de naad of roest. Dan kan er lucht bij zijn gekomen.
+Meestal een tot drie jaar; kijk op de datum. Gebruik geen blik met een bolle bovenkant, een flinke deuk in de naad of roest, want dan kan er lucht bij zijn gekomen.
 
 ## Is blikvoer gezond voor katten?
 
-Ja, compleet blikvoer is net zo gezond als zakjes. Het heeft dezelfde voordelen: veel vocht en vaak veel eiwit. Let op twee dingen:
-
-- **Compleet of aanvullend?** Veel blikjes met "filets" of "in bouillon" zijn aanvullend. Dat is een snack.
-- **Paté of brokjes in saus?** Paté heeft vaak meer vlees. Saus en gelei zijn lekker, maar je betaalt voor water en bindmiddel.
+Ja, compleet blikvoer is net zo gezond als zakjes. Het heeft dezelfde voordelen: veel vocht en vaak veel eiwit. Kijk wel of het compleet is. Veel blikjes met "filets" of "in bouillon" zijn aanvullend, en dat is een snack. Paté heeft vaak meer vlees dan brokjes in saus. Saus en gelei zijn lekker, maar daarin betaal je voor water en bindmiddel.
 
 ## Hoe serveer je een restje uit de koelkast?
 
-**Laat het een kwartier op kamertemperatuur komen,** of roer er een scheutje warm water door. Koud voer ruikt minder, en een kat eet op zijn neus. Doe het blik nooit in de magnetron: zet een portie op een schoteltje en verwarm dat kort.
+Laat het een kwartier op kamertemperatuur komen, of roer er een scheutje warm water door. Koud voer ruikt minder, en een kat eet op zijn neus. Doe het blik nooit in de magnetron: zet een portie op een schoteltje en verwarm dat kort.

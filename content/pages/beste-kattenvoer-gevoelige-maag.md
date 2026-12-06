@@ -30,31 +30,31 @@ top10: 'ranking=gevoelig'
 top10_kw: "kattenvoer voor een gevoelige maag"
 top_n: 7
 keuze: |
-  Een kat die regelmatig spuugt of dunne ontlasting heeft, wil je zo snel mogelijk helpen. Voer voor een gevoelige maag is dan vaak de eerste stap, maar het label "sensitive" zegt eerlijk gezegd weinig. Ik kijk naar wat er echt op het etiket staat: niet te veel vet en niet te veel ruwe celstof.
+  Een kat die regelmatig spuugt of dunne ontlasting heeft, wil je zo snel mogelijk helpen. Voer voor een gevoelige maag is dan vaak de eerste stap. Het label "sensitive" zegt alleen weinig, dus ik kijk naar het etiket: niet te veel vet en niet te veel ruwe celstof.
 
-  **Voor een gevoelige maag kies ik nu {{top1}}**, voor {{top1_dag}} per dag. Blijven de klachten na een paar weken, of zit er bloed bij? Dan ligt het waarschijnlijk niet aan het voer en ga je naar de dierenarts.
+  **Voor een gevoelige maag kies ik nu {{top1}}**, voor {{top1_dag}} per dag. Blijven de klachten na een paar weken, of zit er bloed bij, dan ligt het waarschijnlijk niet aan het voer en ga je naar de dierenarts.
 ---
 ## Waar ik op let bij kattenvoer voor een gevoelige maag
 
-Voer dat niet te vet is en niet te veel ruwe celstof bevat, en liefst zo min mogelijk verschillende ingrediënten. Veel vet en veel vezels kunnen een gevoelige darm flink van streek maken, en hoe korter de samenstelling, hoe makkelijker je later uitzoekt waar je kat op reageert. Het woord "sensitive" op de zak zegt daar weinig over; daarom kijk ik naar het etiket zelf.
+Ik zoek voer dat niet te vet is, niet te veel ruwe celstof bevat en liefst zo min mogelijk verschillende ingrediënten heeft. Veel vet en veel vezels kunnen een gevoelige darm flink van streek maken. En hoe korter de samenstelling, hoe makkelijker je later uitzoekt waar je kat op reageert.
 
 ## Brokken en natvoer voor gevoelige darmen
 
-Dit zijn de brokken die op dit moment het best scoren binnen het voer voor een gevoelige maag:
+Binnen het voer voor een gevoelige maag scoren deze brokken nu het best:
 
 [[mini form=droog flag=gevoelig sort=score n=3]]
 
-En als je liever natvoer geeft, wat bij darmklachten vaak prettig is door het extra vocht:
+Bij darmklachten is natvoer vaak prettig door het extra vocht. Dit zijn de beste:
 
 [[mini form=nat flag=gevoelig sort=score n=3]]
 
-Heeft je kat net een periode met diarree achter de rug, dan kan de dierenarts tijdelijk een gastro-dieet adviseren. Dat is licht verteerbaar en vetarm, maar geef het alleen op advies:
+Heeft je kat net een periode met diarree achter de rug, dan kan de dierenarts tijdelijk een gastro-dieet adviseren. Dat is licht verteerbaar en vetarm. Geef het alleen op advies:
 
 [[mini dieet=alleen zoek=^(?!.*honden).*(gastro|intestinal) sort=ppd n=3]]
 
 ## Ligt het wel aan het voer?
 
-Lang niet altijd. Af en toe een haarbal uitspugen is gewoon normaal, en een kat die schrokt heeft vaak meer aan een anti-schrokbak of voerpuzzel dan aan ander voer. Diarree komt ook vaak door iets anders: te snel van voer gewisseld (neem altijd zeven tot tien dagen), een slokje koemelk of wat van je bord, wormen, of stress door een verhuizing, een nieuwe kat of de vakantie. En soms is het een voedselallergie; daarover lees je meer bij [hypoallergeen kattenvoer](/beste-hypoallergeen-kattenvoer/).
+Lang niet altijd. Af en toe een haarbal uitspugen is normaal. Een kat die schrokt, heeft vaak meer aan een anti-schrokbak of voerpuzzel dan aan ander voer. Diarree heeft ook vaak een andere oorzaak: te snel van voer gewisseld (neem altijd zeven tot tien dagen), een slokje koemelk of wat van je bord, wormen, of stress door een verhuizing, een nieuwe kat of de vakantie. Soms is het een voedselallergie. Daarover lees je meer bij [hypoallergeen kattenvoer](/beste-hypoallergeen-kattenvoer/).
 
 Ga wel naar de dierenarts als je kat:
 
@@ -66,4 +66,4 @@ Ga wel naar de dierenarts als je kat:
 
 ## Wat geef je een kat met diarree?
 
-Licht verteerbaar voer in kleine porties, vier tot vijf keer per dag. Laat je kat niet vasten, want katten kunnen slecht tegen lang niets eten. Kies tijdelijk voer met één eiwitbron of het gastro-dieet van de dierenarts, en zet extra water neer, omdat je kat bij diarree veel vocht verliest. Gaat het beter, bouw dan in een week rustig op naar het gewone voer. Een dag of twee dunne ontlasting bij een kat die verder vrolijk is en gewoon eet, is meestal geen reden tot paniek.
+Licht verteerbaar voer in kleine porties, vier tot vijf keer per dag. Laat je kat niet vasten, want katten kunnen slecht tegen lang niets eten. Kies tijdelijk voer met één eiwitbron of het gastro-dieet van de dierenarts. Zet ook extra water neer, want bij diarree verliest je kat veel vocht. Gaat het beter, bouw dan in een week rustig op naar het gewone voer. Een dag of twee dunne ontlasting bij een kat die verder vrolijk is en gewoon eet, is meestal geen reden tot paniek.

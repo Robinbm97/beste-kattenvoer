@@ -26,15 +26,15 @@ top10: 'form=droog stage=adult mingram=7000 minscore=6 sort=p100'
 top10_kw: 'kattenvoer in grootverpakking'
 top_n: 7
 keuze: |
-  Een grote zak brokken scheelt gewoon geld. In mijn vergelijking is een zak vanaf 7 kilo per kilo gemiddeld {{groot_besparing}} goedkoper dan een kleine zak van hetzelfde voer, en dat tikt aan als je meerdere katten hebt.
+  Een grote zak brokken scheelt geld. In mijn vergelijking is een zak vanaf 7 kilo per kilo gemiddeld {{groot_besparing}} goedkoper dan een kleine zak van hetzelfde voer. Met meerdere katten tikt dat aan.
 
-  **In grootverpakking kies ik nu voor {{top1}}**: daar betaal je het minst per gram eiwit, met een score van {{top1_score}} en {{top1_dag}} per dag. Heb je maar één kat, lees dan eerst even verder, want een open zak van 10 kilo is bij één kat niet op voordat hij oud wordt.
+  **In grootverpakking kies ik nu voor {{top1}}**: daar betaal je het minst per gram eiwit, met een score van {{top1_score}} en {{top1_dag}} per dag. Heb je maar één kat, lees dan eerst verder. Een open zak van 10 kilo is bij één kat niet op voordat hij oud wordt.
 ---
 ## Kattenvoer grootverpakking: hoeveel bespaar je echt?
 
-Gemiddeld {{groot_besparing}} per kilo, als je een zak vanaf 7 kilo vergelijkt met een zak tot 2,5 kilo van precies hetzelfde voer. Dat heb ik bij {{groot_aantal}} droogvoeders kunnen narekenen, dus het is geen schatting van de fabrikant. Met twee katten, die samen zo'n 3 kilo brokken per maand eten, scheelt dat over een jaar al snel een paar tientjes.
+Gemiddeld {{groot_besparing}} per kilo, als je een zak vanaf 7 kilo vergelijkt met een zak tot 2,5 kilo van precies hetzelfde voer. Ik kon dat bij {{groot_aantal}} droogvoeders narekenen, dus het is geen schatting van de fabrikant. Twee katten eten samen zo'n 3 kilo brokken per maand, en dan scheelt het over een jaar al snel een paar tientjes.
 
-Er zit wel een maar aan. Een open zak blijft ongeveer vier tot zes weken echt vers, daarna worden de vetten langzaam ranzig en gaat de geur eraf. Hoe groot je kunt kopen, hangt dus vooral af van hoeveel katten er meeeten.
+Een open zak blijft wel maar vier tot zes weken echt vers. Daarna worden de vetten langzaam ranzig en gaat de geur eraf. Hoe groot je kunt kopen, hangt dus vooral af van hoeveel katten er meeeten.
 
 | Aantal katten | Brokken per maand | Zak die in 6 weken op is |
 |---|---|---|
@@ -47,24 +47,24 @@ Ik reken hier met ongeveer 52 gram brokken per kat per dag. Heb je toch één ka
 
 ## Grote zakken die nu in de aanbieding zijn
 
-Komt een grote zak in de aanbieding, dan wordt het pas echt interessant. Deze lijst laat alleen grote verpakkingen met minstens 10% korting zien, en alleen voer met een fatsoenlijke score.
+Interessant wordt het als een grote zak in de aanbieding is. In deze lijst staan alleen grote verpakkingen met minstens 10% korting, en alleen voer met een fatsoenlijke score.
 
 [[deals form=droog mingram=7000 n=12 minscore=5.5 titel="Kattenbrokken in grootverpakking met korting"]]
 
-Staat er hierboven weinig, dan is er op dit moment gewoon niet veel in de aanbieding. Alle andere deals vind je bij [kattenvoer aanbieding](/beste-kattenvoer-aanbiedingen/).
+Staat er hierboven weinig, dan is er op dit moment niet veel in de aanbieding. Alle andere deals vind je bij [kattenvoer aanbieding](/beste-kattenvoer-aanbiedingen/).
 
 ## Voordelige grote zakken die wél deugen
 
-Wil je vooral weinig betalen, dan zijn dit de grote zakken met de laagste prijs per dag die toch een voldoende halen op het etiket:
+Dit zijn de grote zakken met de laagste prijs per dag die toch een voldoende halen op het etiket:
 
 [[mini form=droog stage=adult mingram=7000 minscore=5.5 sort=ppd n=3]]
 
-En gaat het je meer om eiwit, dan kijk je naar deze drie:
+Gaat het je meer om eiwit, kijk dan naar deze drie:
 
 [[mini form=droog stage=adult mingram=7000 sort=eiwit n=3]]
 
 ## Zo bewaar je een grote zak brokken
 
-Laat de brokken gewoon in de originele zak zitten, want die heeft een binnenlaag tegen vet en lucht, en de houdbaarheidsdatum staat erop. Zet de zak in een afsluitbare bak op een koele, droge plek, dus niet in de zon of naast de verwarming. Een veelgemaakte fout is de bak steeds bijvullen terwijl er nog oude brokken onderin liggen: maak hem eerst leeg, anders blijven de oudste brokken eeuwig liggen.
+Laat de brokken in de originele zak zitten. Die heeft een binnenlaag tegen vet en lucht, en de houdbaarheidsdatum staat erop. Zet de zak in een afsluitbare bak op een koele, droge plek, niet in de zon of naast de verwarming. Vul de bak niet steeds bij terwijl er nog oude brokken onderin liggen. Maak hem eerst leeg, anders blijven de oudste brokken eeuwig liggen.
 
-Koop trouwens pas groot als je zeker weet dat je kat het voer lust. Een kleine zak eerst proberen kost iets meer per kilo, maar scheelt je een halve zak die je weg moet gooien.
+Koop pas groot als je zeker weet dat je kat het voer lust. Een kleine zak eerst proberen kost iets meer per kilo, maar scheelt je een halve zak die je weg moet gooien.

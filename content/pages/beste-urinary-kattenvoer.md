@@ -35,27 +35,23 @@ top_n: 5
 keuze: |
   **Plast je kat niet of bijna niet, bel dan vandaag nog je dierenarts.** Een verstopte plasbuis is levensgevaarlijk, vooral bij katers.
 
-  Voor het voorkomen van blaasgruis helpt vocht eigenlijk meer dan welke urinary-brok ook. Daarom kies ik voor preventie natvoer met weinig magnesium per kcal: **{{top1}}** is daar nu de beste keuze.
+  Om blaasgruis te voorkomen helpt vocht meer dan welke urinary-brok ook. Voor preventie kies ik daarom natvoer met weinig magnesium per kcal, en dan is **{{top1}}** nu de beste keuze.
 ---
 ## Wat echt helpt bij blaasgruis: vocht
 
-Hoe meer je kat drinkt, hoe dunner de urine, hoe minder kans op gruis. Natvoer is voor 80% water. Daarom staat natvoer bij mij bovenaan.
+Hoe meer je kat drinkt, hoe dunner de urine en hoe minder kans op gruis. Natvoer is voor 80% water, en daarom staat het bij mij bovenaan.
 
-Mijn tips voor meer vocht:
-
-- Geef elke dag natvoer, ook als je ook brokken geeft.
-- Zet een drinkfontein neer.
-- Zet water op een paar plekken, niet naast het eten.
+Geef elke dag natvoer, ook als je daarnaast brokken geeft. Een drinkfontein helpt, en zet water op een paar plekken in huis, niet naast het eten.
 
 ## Beste brokken met weinig magnesium
 
 [[mini ranking=urinary_droog n=3]]
 
-Niet elke brok hier heet "urinary", maar ze hebben allemaal weinig magnesium per kcal. Daar gaat het om. Geef er altijd vocht bij.
+Niet elke brok hier heet "urinary", maar ze hebben allemaal weinig magnesium per kcal, en dat telt. Geef er altijd vocht bij.
 
 ## Beste dieetvoer bij struviet
 
-Struviet kan oplossen met dieetvoer. Calciumoxalaat niet. Welk gruis je kat heeft, ziet alleen de dierenarts.
+Struviet kan oplossen met dieetvoer, calciumoxalaat niet. Welk gruis je kat heeft, ziet alleen de dierenarts.
 
 [[mini brand=royal-canin,hill-s dieet=alleen flag=urinewegen sort=score n=3 permerk=nee]]
 
@@ -63,7 +59,7 @@ Geef dit alleen op advies, en laat na een paar weken de urine opnieuw nakijken.
 
 ## Waar ik niet voor zou kiezen
 
-Een zak met "blaasgruis" erop zegt niets over de kwaliteit. Sommige hebben minder dan 30% eiwit. Voor een gezonde kat helpt water meer dan een duurdere brok.
+Een zak met "blaasgruis" erop zegt niets over de kwaliteit; sommige hebben minder dan 30% eiwit. Voor een gezonde kat helpt water meer dan een duurdere brok.
 
 ## Stress telt ook mee
 
@@ -73,8 +69,8 @@ Veel blaasontstekingen bij katten komen door stress: verhuizen, een nieuwe kat, 
 
 Blaasgruis zijn kleine kristallen in de urine. Ze schuren in de blaas en kunnen samenklonteren tot een prop. Bij katers kan zo'n prop de dunne plasbuis afsluiten. Er zijn twee hoofdsoorten:
 
-- **Struviet:** ontstaat in te weinig zure urine. Kan oplossen met dieetvoer.
-- **Calciumoxalaat:** ontstaat in te zure urine. Lost niet op, soms is een operatie nodig.
+- Struviet ontstaat in te weinig zure urine en kan oplossen met dieetvoer.
+- Calciumoxalaat ontstaat in te zure urine. Het lost niet op, en soms is een operatie nodig.
 
 ## Hoe weet je of je kat blaasgruis heeft?
 
@@ -86,31 +82,27 @@ Let op deze signalen:
 - plassen buiten de kattenbak, bijvoorbeeld op de badmat
 - veel likken bij de geslachtsdelen
 
-Zit een kater in de bak en komt er niets? Dat is spoed. Bel meteen de dierenarts, ook 's nachts.
+Zit een kater in de bak en komt er niets, dan is dat spoed. Bel meteen de dierenarts, ook 's nachts.
 
 ## Hoe ontstaat blaasgruis bij katten?
 
-- **Te weinig vocht.** Geconcentreerde urine maakt sneller kristallen.
-- **Overgewicht en weinig beweging.** Daardoor plast een kat minder vaak.
-- **Castratie bij katers.** Ze worden zwaarder en hebben een smalle plasbuis.
-- **Stress.** Een verhuizing of een nieuwe kat in huis.
-- **Voer.** Veel magnesium en fosfor, of voer dat de urine te zuur of juist niet zuur genoeg maakt.
+De belangrijkste oorzaak is te weinig vocht, want in geconcentreerde urine ontstaan sneller kristallen. Overgewicht en weinig beweging tellen ook mee, omdat een kat dan minder vaak plast. Gecastreerde katers lopen meer risico: ze worden zwaarder en hebben een smalle plasbuis. Verder spelen stress mee, zoals een verhuizing of een nieuwe kat in huis, en het voer: veel magnesium en fosfor, of voer dat de urine te zuur of juist niet zuur genoeg maakt.
 
 ## Wat mag een kat met blaasgruis wel en niet eten?
 
-**Wel:**
+Wel:
 
 - natvoer, liefst elke dag
 - dieetvoer als de dierenarts dat voorschrijft
 - extra water, bijvoorbeeld een scheutje door het natvoer
 
-**Niet:**
+Niet:
 
 - snoepjes of gewoon voer naast een oplossend dieet. Dan werkt het dieet niet.
 - alleen brokken zonder extra vocht
 - zelf een urinary-dieet kiezen zonder dat je weet welk gruis het is
 
-Vers vlees kan, het geeft veel vocht. Het moet dan wel compleet zijn, en niet naast een dieet dat struviet moet oplossen.
+Vers vlees kan, want het geeft veel vocht. Het moet dan wel compleet zijn, en je geeft het niet naast een dieet dat struviet moet oplossen.
 
 ## Hoe lang duurt het voordat blaasgruis weg is?
 

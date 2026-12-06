@@ -29,7 +29,7 @@ keuze: |
 ---
 ## Check 1: is het compleet?
 
-Op de verpakking moet "compleet" of "volledig diervoeder" staan. Aanvullend voer is een snack.
+Op de verpakking moet "compleet" of "volledig diervoeder" staan. Staat er "aanvullend", dan is het een snack.
 
 ## Check 2: genoeg dierlijk eiwit
 
@@ -37,15 +37,15 @@ Reken het eiwit om naar droge stof. Bij brokken wil ik minstens 35%, liever 40% 
 
 ## Check 3: weinig koolhydraten
 
-Ze staan niet op de zak. Reken ze uit: 100 min eiwit, vet, as, vezel en vocht. Bij goede brokken blijft er minder dan 30% over in de droge stof.
+Die staan niet op de zak, dus je rekent ze uit: 100 min eiwit, vet, as, vezel en vocht. Bij goede brokken blijft er minder dan 30% over in de droge stof.
 
 ## Check 4: een duidelijk etiket
 
-Een dier met naam vooraan, zoals kip of zalm. Geen "vlees en dierlijke bijproducten" of "granen" als eerste ingrediënt.
+Vooraan hoort een dier met naam te staan, zoals kip of zalm. "Vlees en dierlijke bijproducten" of "granen" als eerste ingrediënt zegt te weinig.
 
 ## Check 5: een eerlijke prijs per dag
 
-Kijk wat het per dag kost, niet wat er op de zak staat. Gemiddeld droogvoer kost {{droog_mid_dag}} per dag, gemiddeld natvoer {{nat_mid_dag}}.
+Kijk wat het per dag kost. De prijs op de zak zegt weinig. Gemiddeld droogvoer kost {{droog_mid_dag}} per dag, gemiddeld natvoer {{nat_mid_dag}}.
 
 ## Goede brokken die alle vijf checks halen
 

@@ -30,13 +30,13 @@ top10: 'ranking=graanvrij'
 top10_kw: 'graanvrij kattenvoer'
 top_n: 7
 keuze: |
-  Graanvrij klinkt gezond, maar in veel zakken zijn de granen gewoon vervangen door aardappel, erwten of tapioca. Voor je kat maakt dat weinig uit: het blijft zetmeel. Daarom kijk ik bij graanvrij voer naar de koolhydraten die overblijven als je het etiket omrekent.
+  Graanvrij klinkt gezond, maar in veel zakken zijn de granen gewoon vervangen door aardappel, erwten of tapioca. Voor je kat blijft dat zetmeel. Daarom kijk ik bij graanvrij voer naar de koolhydraten die overblijven als je het etiket omrekent.
 
   **Het beste graanvrije kattenvoer is nu {{top1}}**: graanvrij én echt weinig koolhydraten, voor {{top1_dag}} per dag.
 ---
 ## Let hierop
 
-Graanvrij betekent niet weinig koolhydraten. Veel graanvrije brokken gebruiken aardappel, erwten of tapioca. Daarom zet ik alleen voer in mijn lijst met hooguit 25% koolhydraten in de droge stof.
+Veel graanvrije brokken zitten vol aardappel, erwten of tapioca, en hebben dus toch veel koolhydraten. In mijn lijst staat daarom alleen voer met hooguit 25% koolhydraten in de droge stof.
 
 ## Beste brokken zonder graan
 
@@ -46,7 +46,7 @@ Graanvrij betekent niet weinig koolhydraten. Veel graanvrije brokken gebruiken a
 
 [[mini form=nat flag=graanvrij sort=score n=3]]
 
-Natvoer heeft bijna altijd weinig koolhydraten. Op natvoer zegt "graanvrij" dus nog minder.
+Natvoer heeft bijna altijd weinig koolhydraten, dus op natvoer zegt "graanvrij" nog minder.
 
 ## Zonder graan en met weinig geld
 
@@ -54,36 +54,36 @@ Natvoer heeft bijna altijd weinig koolhydraten. Op natvoer zegt "graanvrij" dus 
 
 ## Heeft je kat graanvrij nodig?
 
-Meestal niet. Een allergie voor graan is zeldzaam bij katten. Vaker reageert een kat op kip of vis. Denk je aan een allergie? Kijk bij [hypoallergeen kattenvoer](/beste-hypoallergeen-kattenvoer/).
+Meestal niet. Een allergie voor graan is zeldzaam bij katten; vaker reageert een kat op kip of vis. Denk je aan een allergie, kijk dan bij [hypoallergeen kattenvoer](/beste-hypoallergeen-kattenvoer/).
 
 ## Waarom kiezen mensen graanvrij kattenvoer?
 
-Omdat een kat een vleeseter is. In het wild eet een kat bijna geen koolhydraten. Graanvrij voer voelt daarom natuurlijker. Andere redenen die ik vaak hoor: een gevoelige maag, een allergie, of minder poep in de bak.
+Een kat is een vleeseter en eet in het wild bijna geen koolhydraten, dus graanvrij voer voelt natuurlijker. Andere redenen die ik vaak hoor: een gevoelige maag, een allergie, of minder poep in de bak.
 
 ## Is graanvrij kattenvoer beter?
 
-Niet vanzelf. In veel graanvrije brokken zit aardappel, erwt of tapioca in plaats van granen. Dat zijn ook koolhydraten. Een graanvrije brok kan dus evenveel koolhydraten hebben als een gewone.
+Niet vanzelf. Aardappel, erwt en tapioca zijn ook koolhydraten, dus een graanvrije brok kan er evenveel van hebben als een gewone.
 
-Waar ik naar kijk: veel dierlijk eiwit en weinig koolhydraten. Of die koolhydraten uit maïs of uit erwten komen, maakt voor je kat weinig uit.
+Ik kijk naar veel dierlijk eiwit en weinig koolhydraten. Of die koolhydraten uit maïs of uit erwten komen, maakt voor je kat weinig uit.
 
 ## Wat zit er in plaats van granen in?
 
-- **aardappel en zoete aardappel**
-- **erwten, linzen en kikkererwten**
-- **tapioca**
+- aardappel en zoete aardappel
+- erwten, linzen en kikkererwten
+- tapioca
 
-Erwten en linzen geven ook plantaardig eiwit. Daardoor lijkt het eiwitgehalte hoger dan het vleesgehalte. Kijk dus of er een dier vooraan in de samenstelling staat.
+Erwten en linzen leveren plantaardig eiwit, waardoor het eiwitgehalte hoger lijkt dan het vleesgehalte. Kijk dus of er een dier vooraan in de samenstelling staat.
 
 ## Hebben katten groente en vezels nodig?
 
-Een kat heeft geen groente nodig, wel een beetje vezel. Vezels helpen de darmen en haarballen. In goed kattenvoer zit daar genoeg van, ook in graanvrij voer. Groente op het etiket is vooral voor het mooie plaatje.
+Een kat heeft geen groente nodig, wel een beetje vezel. Vezels helpen de darmen en tegen haarballen, en in goed kattenvoer zit daar genoeg van, ook in graanvrij voer. Groente op het etiket staat er vooral voor het mooie plaatje.
 
 ## Waarom eten katten gras?
 
-Waarschijnlijk om haarballen en resten makkelijker kwijt te raken. Na het gras eten braken veel katten. Dat is normaal. Het zegt niet dat je kat iets mist in zijn voer.
+Waarschijnlijk om haarballen en resten makkelijker kwijt te raken. Veel katten braken na het gras eten. Dat is normaal en betekent niet dat je kat iets mist in zijn voer.
 
 Zet voor een binnenkat een bakje kattengras neer. **Let op: veel kamerplanten zijn giftig voor katten**, zoals lelies. Daar kan een kat ernstig ziek van worden.
 
 ## Is graanvrij voer geschikt voor kittens en oudere katten?
 
-**Ja, als er "compleet" en de juiste levensfase op staat.** Graanvrij zegt niets over de leeftijd. Voor een kitten kies je graanvrij kittenvoer, voor een oudere kat let je op fosfor en smakelijkheid. Zie [kittenvoer](/beste-kittenvoer/) en [senior kattenvoer](/beste-kattenvoer-oudere-katten/).
+Ja, als er "compleet" en de juiste levensfase op staat. Graanvrij zegt niets over de leeftijd. Voor een kitten kies je graanvrij kittenvoer, voor een oudere kat let je op fosfor en smakelijkheid. Zie [kittenvoer](/beste-kittenvoer/) en [senior kattenvoer](/beste-kattenvoer-oudere-katten/).

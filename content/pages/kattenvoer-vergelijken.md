@@ -25,38 +25,34 @@ faq:
 
 De vergelijker laat {{aantal_voer}} complete voeders zien: {{aantal_droog}} soorten droogvoer en {{aantal_nat}} soorten natvoer. Bij elk product zie je drie dingen: de prijs per dag, de prijs per kilo en de verpakking waarmee je het voordeligst uit bent. Heeft een webshop hetzelfde voer los en in een multipack, dan toon ik de voordeligste verpakking.
 
-De prijs per dag is een schatting. Ik reken met een volwassen kat van 4 kilo die alleen dit voer eet. Is je kat zwaarder, actiever of eet hij nat en droog door elkaar, dan verschuift het bedrag. Maar de onderlinge verhouding blijft kloppen, en daar gaat het om bij vergelijken.
+De prijs per dag is een schatting. Ik reken met een volwassen kat van 4 kilo die alleen dit voer eet. Is je kat zwaarder of actiever, of eet hij nat en droog door elkaar, dan verschuift het bedrag. De onderlinge verhouding blijft wel kloppen, en om die verhouding gaat het bij vergelijken.
 
 ## Waarom kattenvoer vergelijken op prijs per kilo niet genoeg is
 
-Natvoer bestaat voor ongeveer 80 procent uit water. Daardoor lijkt het per kilo misschien nog redelijk, maar een kat heeft er veel meer van nodig dan van brokken. Daarom kijk ik naar de prijs per dag. Pas dan zie je dat gemiddeld natvoer ({{nat_mid_dag}} per dag) ongeveer {{verschil_nat_droog}} keer zoveel kost als gemiddeld droogvoer ({{droog_mid_dag}} per dag).
+Natvoer bestaat voor ongeveer 80 procent uit water. Per kilo lijkt het daardoor nog redelijk, maar een kat heeft er veel meer van nodig dan van brokken. Pas als je naar de prijs per dag kijkt, zie je dat gemiddeld natvoer ({{nat_mid_dag}} per dag) ongeveer {{verschil_nat_droog}} keer zoveel kost als gemiddeld droogvoer ({{droog_mid_dag}} per dag).
 
-> Ik heb zelf jarenlang gekeken naar de prijs op de zak. Pas toen ik ging rekenen per dag, zag ik hoe groot de verschillen echt zijn. Dat wilde ik iedereen besparen.
+> Ik heb zelf jarenlang gekeken naar de prijs op de zak. Pas toen ik per dag ging rekenen, zag ik hoe groot de verschillen zijn. Dat rekenwerk wilde ik anderen besparen.
 
 [[foto grijs "Grijze kat eet uit een voerbak, kattenvoer vergelijken"]]
 
 ## Waar ik nog meer op let
 
-De filters helpen je de juiste groep te vinden, maar kijk daarna altijd even naar het etiket:
-
-- Staat er **compleet diervoeder**? Dan kun je het als hoofdmaaltijd geven.
-- Staat er een **benoemde vleessoort** vooraan? Dat zegt meer dan “vlees en dierlijke bijproducten”.
-- Past het bij de **levensfase**? Een kitten hoort kittenvoer te krijgen.
+De filters helpen je de juiste groep te vinden. Kijk daarna altijd even naar het etiket. Staat er "compleet diervoeder", dan kun je het als hoofdmaaltijd geven. Een benoemde vleessoort vooraan zegt meer dan "vlees en dierlijke bijproducten". En het moet passen bij de levensfase: een kitten hoort kittenvoer te krijgen.
 
 Hoe je een etiket leest, leg ik stap voor stap uit in [kattenvoer etiket lezen](/kennisbank/kattenvoer-etiket-lezen/). En mijn oordeel per merk staat bij [alle merken](/merken/).
 
 ## De filters gebruiken
 
-De vergelijker hierboven heeft een paar filters die je misschien niet meteen ziet. Even kort wat ze doen:
+De vergelijker hierboven heeft een paar filters die je misschien niet meteen ziet:
 
-- **Soort:** droogvoer, natvoer of alles. Begin hier, want nat en droog vergelijk je eerlijker apart.
-- **Leeftijd:** kitten, volwassen of senior. Kittenvoer heeft meer energie, seniorvoer is soms lichter.
-- **Prijsklasse:** voordelig, midden of premium, op basis van de prijs per dag binnen de soort.
-- **Maximaal per dag:** handig als je een vast budget hebt. Schuif tot het bedrag dat je per dag wilt uitgeven.
-- **Speciale wensen:** graanvrij, gesteriliseerd, gevoelige maag, gewicht, binnenkat of biologisch.
-- **Alleen met score, veel eiwit:** laat alleen voer zien waarvan ik het etiket ken, of alleen voer met veel eiwit.
+- Soort: droogvoer, natvoer of alles. Begin hier, want nat en droog vergelijk je eerlijker apart.
+- Leeftijd: kitten, volwassen of senior. Kittenvoer heeft meer energie, seniorvoer is soms lichter.
+- Prijsklasse: voordelig, midden of premium, op basis van de prijs per dag binnen de soort.
+- Maximaal per dag: handig als je een vast budget hebt. Schuif tot het bedrag dat je per dag wilt uitgeven.
+- Speciale wensen: graanvrij, gesteriliseerd, gevoelige maag, gewicht, binnenkat of biologisch.
+- Alleen met score, veel eiwit: laat alleen voer zien waarvan ik het etiket ken, of alleen voer met veel eiwit.
 
-En dan het sorteren. Ik zou beginnen met **hoogste score** of **goedkoopste eiwit**. Dat laatste is mijn favoriet: je ziet dan bovenaan het voer waar je per euro het meeste eiwit krijgt.
+Bij het sorteren zou ik beginnen met hoogste score of goedkoopste eiwit. Dat laatste is mijn favoriet: bovenaan staat dan het voer waar je per euro het meeste eiwit voor krijgt.
 
 ## Drie manieren die ik zelf vaak gebruik
 
@@ -74,14 +70,14 @@ Alle prijzen komen van bol.com en Zooplus en worden elke dag bijgewerkt. De etik
 
 ## De beperkingen
 
-Een paar dingen die je moet weten. De prijs per dag is een schatting voor een volwassen kat van 4 kilo die alleen dat voer eet. Is je kat zwaarder, lichter of heel actief, dan schuift dat. De webshop blijft leidend voor de prijs, want aanbiedingen kunnen per uur veranderen. En ik vergelijk het etiket, niet de smaak: of jouw kat het lust, merk je pas als je het probeert. Hoe de score precies werkt, staat bij [hoe ik kattenvoer score](/hoe-wij-scoren/).
+De prijs per dag is een schatting voor een volwassen kat van 4 kilo die alleen dat voer eet. Is je kat zwaarder, lichter of heel actief, dan schuift dat. Voor de prijs blijft de webshop leidend, want aanbiedingen kunnen per uur veranderen. En ik vergelijk het etiket. Of jouw kat het lust, merk je pas als je het probeert. Hoe de score precies werkt, staat bij [hoe ik kattenvoer score](/hoe-wij-scoren/).
 
 ## Op je telefoon
 
-De vergelijker werkt ook op je telefoon. De filters zitten daar achter de knop "Filters", zodat je meer ruimte hebt voor de resultaten. Tik de filters aan die je wilt en sluit het menu weer; het aantal resultaten past zich direct aan. Wil je opnieuw beginnen, gebruik dan "Wis filters". Handig in de winkel: zoek op de naam van het voer dat voor je in het schap staat, en je ziet meteen de score en de prijs per dag online.
+De vergelijker werkt ook op je telefoon. De filters zitten daar achter de knop "Filters", zodat je meer ruimte hebt voor de resultaten. Tik de filters aan die je wilt en sluit het menu weer; het aantal resultaten past zich direct aan. Met "Wis filters" begin je opnieuw. In de winkel kun je zoeken op de naam van het voer dat voor je in het schap staat. Je ziet dan meteen de score en de prijs per dag.
 
 ## Met meer katten in huis
 
-Heb je meerdere katten, reken de prijs per dag dan keer het aantal katten. De calculator op de pagina over [kosten kattenvoer per maand](/kennisbank/kosten-kattenvoer-per-maand/) doet dat voor je. Een verschil van tien cent per dag per kat lijkt weinig, maar met drie katten is dat ruim honderd euro per jaar.
+Heb je meerdere katten, reken de prijs per dag dan keer het aantal katten. De calculator op de pagina over [kosten kattenvoer per maand](/kennisbank/kosten-kattenvoer-per-maand/) doet dat voor je. Tien cent per dag per kat lijkt weinig, maar met drie katten is dat ruim honderd euro per jaar.
 
-Kom je er niet uit met de filters? Begin dan gewoon bij [het beste kattenvoer](/beste-kattenvoer/) of [goedkoop kattenvoer dat wel deugt](/beste-goedkope-kattenvoer/). Daar heb ik de keuze al voor je ingeperkt, met uitleg waarom.
+Kom je er niet uit met de filters, begin dan bij [het beste kattenvoer](/beste-kattenvoer/) of [goedkoop kattenvoer dat wel deugt](/beste-goedkope-kattenvoer/). Daar heb ik de keuze al voor je ingeperkt, met uitleg waarom.
