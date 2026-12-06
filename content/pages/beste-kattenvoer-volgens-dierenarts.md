@@ -2,12 +2,12 @@
 title: Beste kattenvoer volgens de dierenarts
 slug: /beste-kattenvoer-volgens-dierenarts/
 template: landing
-primary_keyword: beste kattenvoer volgens dierenarts
+primary_keyword: "beste kattenvoer volgens dierenarts"
 synonyms: [dierenartsvoer, dieetvoer, voer van de dierenarts, speciaal kattenvoer, advies van de dierenarts, dierenartsen aanraden, veterinary diet, prescription diet]
 breadcrumb: Volgens de dierenarts
-h1: 'Beste kattenvoer volgens de dierenarts'
-seo_title: 'Beste kattenvoer volgens dierenarts: top {{top_n}} (per probleem)'
-meta_description: "Beste kattenvoer volgens dierenarts? Bij blaasproblemen is mijn nummer 1 {{top1}}. Plus mijn top {{top_n}} per probleem: nieren, maag, gewicht en allergie."
+h1: "Beste kattenvoer volgens de dierenarts"
+seo_title: "Beste kattenvoer volgens dierenarts | Per probleem uitgelegd"
+meta_description: "Beste kattenvoer volgens de dierenarts verschilt per probleem: blaas, nieren, maag of gewicht. Dit schrijven dierenartsen voor, en waarom juist die merken."
 image: kitten
 image_alt: "Kitten bij de dierenarts naast een bak met het beste kattenvoer volgens de dierenarts"
 featured: royal-canin
@@ -30,17 +30,17 @@ faq:
     a: "Ze lijken veel op elkaar. Beide maken goed onderbouwd dieetvoer voor blaas, nieren en maag. Royal Canin heeft meer keuze in rasvoer en natvoer, Hill's heeft vaak iets meer studies per dieet. Kies het voer dat je kat eet en dat de dierenarts adviseert."
   - q: "Is Royal Canin goed kattenvoer?"
     a: "Het dieetvoer van Royal Canin is goed onderbouwd. Het gewone voer is compleet, maar heeft vaak minder eiwit dan je voor die prijs elders krijgt."
-top10: 'ids=hill-s-prescription-diet-c-d-multicare-urinary-care-kattenvoer-kip-8-k-4a7g3:Blaasproblemen (droog)|royal-canin-veterinary-diet-urinary-s-o-natvoer-12x85-g-1odrk:Blaasproblemen (nat)|royal-canin-urinary-s-o-moderate-calorie-kattenvoer-9-kg-ij79k:Blaas en te zwaar|hill-s-prescription-diet-k-d-kidney-care-kattenvoer-kip-3-kg-ondersteu-1i1r6:Nierproblemen|royal-canin-gastro-intestinal-moderate-calorie-4-kg-kattenvoer-1gxuw:Maag en darmen|royal-canin-veterinary-diet-diabetic-3-5-kg-kattenvoer-1p1q4:Diabetes|royal-canin-satiety-weight-management-kattenvoer-6-kg-6tjt9:Overgewicht|royal-canin-veterinary-diet-cat-skin-en-coat-3-5-kg-kattenvoer-upybl:Huid en vacht|pro-plan-veterinary-diets-feline-ha-hypoallergenic-kattenvoer-3-5-kg-1tm6r:Voedselallergie|royal-canin-fussy-exigent-kattenvoer-10-kg-1gp5x:Gezonde kat'
+top10: 'ids=hill-s-prescription-diet-c-d-multicare-urinary-care-kattenvoer-kip-8-k-4a7g3:Blaasproblemen (droog)|royal-canin-veterinary-diet-urinary-s-o-natvoer-12x85-g-1odrk:Blaasproblemen (nat)|royal-canin-urinary-s-o-moderate-calorie-kattenvoer-9-kg-ij79k:Blaas en te zwaar|hill-s-prescription-diet-k-d-kidney-care-kattenvoer-kip-3-kg-ondersteu-1i1r6:Nierproblemen|royal-canin-gastro-intestinal-moderate-calorie-4-kg-kattenvoer-1gxuw:Maag en darmen|royal-canin-veterinary-diet-diabetic-3-5-kg-kattenvoer-1p1q4:Diabetes|royal-canin-satiety-weight-management-kattenvoer-6-kg-6tjt9:Overgewicht|royal-canin-veterinary-diet-skin-en-coat-3ccuw:Huid en vacht|pro-plan-veterinary-diets-feline-ha-hypoallergenic-kattenvoer-3-5-kg-1tm6r:Voedselallergie|royal-canin-fussy-exigent-kattenvoer-10-kg-1gp5x:Gezonde kat'
 top10_kw: 'kattenvoer volgens de dierenarts'
 top_n: 10
 keuze: |
-  **Wat is het beste kattenvoer volgens de dierenarts?** Mijn keuze is per probleem een ander dieet, altijd na overleg. Dierenartsen schrijven vooral Royal Canin en Hill's voor. Dat komt doordat die merken hun voer laten onderzoeken.
+  Een dierenarts raadt geen "beste kattenvoer" aan voor elke kat. Hij kijkt naar het probleem: blaas, nieren, maag, gewicht of allergie. Daarom staat hieronder per probleem het dieet dat vaak wordt voorgeschreven, en dat geef je pas na overleg.
 
-  Hieronder de top {{top_n}} per probleem. Daarna: blaas, nieren, waarom juist die merken, en wat ik geef aan een gezonde kat.
+  Dat het vaak Royal Canin of Hill's is, komt doordat die merken hun dieetvoer laten onderzoeken. Voor blaasproblemen is dat nu bijvoorbeeld **{{top1}}**.
 ---
 ## Bij blaasproblemen
 
-**Bij struvietgruis kiest de dierenarts voer dat de urine iets zuurder maakt en weinig magnesium heeft.**
+**Bij struvietgruis kiest de dierenarts voer dat de urine iets zuurder maakt en weinig magnesium heeft.** 
 
 [[mini brand=royal-canin,hill-s dieet=alleen flag=urinewegen sort=score n=3 permerk=nee]]
 
@@ -58,7 +58,7 @@ Veel dierenartsen volgen de richtlijnen van de WSAVA. Die vragen of een merk eig
 
 [[mini brand=pro-plan,royal-canin,hill-s form=droog stage=adult sort=score n=3 permerk=ja]]
 
-**Een gezonde kat heeft geen dieetvoer nodig.** Gewoon compleet voer met veel eiwit is genoeg. Mijn eigen top staat bij [het beste kattenvoer](/beste-kattenvoer/).
+Een gezonde kat heeft geen dieetvoer nodig. Gewoon compleet voer met veel eiwit is genoeg. Mijn eigen top staat bij [het beste kattenvoer](/beste-kattenvoer/).
 
 ## Mijn mening over het advies van de dierenarts
 
@@ -66,7 +66,7 @@ Bij een diagnose vertrouw ik de dierenarts. Bij gewoon voer kijk ik liever zelf 
 
 ## Is Royal Canin goed kattenvoer?
 
-**Het dieetvoer wel: goed onderzocht en het doet wat het belooft.** Het gewone voer is compleet, maar heeft vaak minder eiwit dan je voor die prijs elders krijgt. De best scorende producten:
+Het dieetvoer wel: goed onderzocht en het doet wat het belooft. Het gewone voer is compleet, maar heeft vaak minder eiwit dan je voor die prijs elders krijgt. De best scorende producten:
 
 [[mini brand=royal-canin sort=score n=3]]
 
@@ -74,7 +74,7 @@ Mijn oordeel over alle producten staat bij [Royal Canin](/merken/royal-canin/).
 
 ## Royal Canin of Hill's: wat is beter?
 
-**Ze lijken veel op elkaar.** Beide maken dieetvoer voor blaas, nieren, maag en gewicht, en beide werken nauw samen met dierenartsen.
+Ze lijken veel op elkaar. Beide maken dieetvoer voor blaas, nieren, maag en gewicht, en beide werken nauw samen met dierenartsen.
 
 | | Royal Canin | Hill's |
 |---|---|---|

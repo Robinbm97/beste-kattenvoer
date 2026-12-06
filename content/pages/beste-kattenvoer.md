@@ -2,15 +2,15 @@
 title: Beste kattenvoer
 slug: /beste-kattenvoer/
 template: landing
-primary_keyword: beste kattenvoer
+primary_keyword: "beste kattenvoer"
 breadcrumb: Beste kattenvoer
-h1: 'Beste kattenvoer'
-seo_title: 'Beste kattenvoer 2026: top {{top_n}} (duur is vaak niet beter)'
-meta_description: 'Beste kattenvoer? Mijn nummer 1 is {{top1}}: score {{top1_score}} voor {{top1_dag}} per dag. Bekijk mijn top {{top_n}} natvoer en brokken met eiwit en prijs.'
+h1: "Beste kattenvoer"
+seo_title: "Beste kattenvoer 2026 | Nagerekend op etiket en prijs"
+meta_description: "Beste kattenvoer is niet per se duur. Ik rekende {{etiket_aantal}} etiketten door op eiwit en prijs per dag en zeg eerlijk welke merken tegenvallen."
 image: kom
 image_alt: "Kat eet het beste kattenvoer uit een metalen voerbak"
 featured: smolke
-updated: 2026-11-28
+updated: 2026-12-06
 published: 2026-11-18
 sources: [fediaf, claims, wsava]
 related: [/beste-goedkope-kattenvoer/, /kattenvoer-vergelijken/, /kennisbank/kattenvoer-etiket-lezen/, /merken/]
@@ -31,71 +31,53 @@ top10: 'form=droog,nat stage=adult sort=score'
 top10_kw: 'beste kattenvoer'
 top_n: 9
 keuze: |
-  **Wat is het beste kattenvoer?** Mijn keuze is **{{top1}}**: score {{top1_score}}, {{top1_eiwit}} eiwit, {{top1_dag}} per dag. Ja, gewoon uit de supermarkt.
+  **Het beste kattenvoer is op dit moment {{top1}}**, met een score van {{top1_score}}, {{top1_eiwit}} eiwit in de droge stof en {{top1_dag}} per dag. Dat het geen dure zak is, verbaast me eigenlijk niet meer: als je het etiket omrekent, wint de prijs het vaak niet van de inhoud.
 
-  Hieronder mijn top {{top_n}}, en daarna wat ik een vriend zou aanraden: natvoer of brokken, wat te kopen met weinig geld, en welke bekende merken ik zou laten liggen.
+  Supermarktvoer met een open samenstelling, waarbij je niet weet welk vlees erin zit, laat ik bewust niet boven een 7 uitkomen. Ook als de eiwitcijfers er mooi uitzien.
 ---
 ## Beste kattenvoer: natvoer of brokken?
 
-**Kort antwoord: allebei.** Natvoer geeft vocht, en katten drinken van zichzelf weinig. Brokken zijn goedkoop. Ik zou 's ochtends een zakje geven en de rest brokken. Dan betaal je de helft van alleen natvoer.
+Eerlijk gezegd allebei. Natvoer geeft vocht, en katten drinken van zichzelf weinig, terwijl brokken gewoon een stuk goedkoper zijn. Wat ik zelf zou doen: 's ochtends een zakje natvoer en de rest van de dag brokken. Dan betaal je ongeveer de helft van alleen natvoer, want gemiddeld natvoer kost {{nat_mid_dag}} per dag en gemiddelde brokken {{droog_mid_dag}}.
 
-Ter vergelijking: gemiddeld natvoer kost {{nat_mid_dag}} per dag, gemiddelde brokken {{droog_mid_dag}}.
-
-## Beste natte kattenvoer
+## Het beste natte kattenvoer
 
 [[mini form=nat stage=adult sort=score n=3]]
 
-Felix en Gourmet bovenaan, ik weet het. Het etiket is niet mooi, maar de cijfers wel: veel eiwit, weinig koolhydraten. Meer keuze? Kijk bij [het beste natvoer](/beste-natvoer-kat/).
+Als je het water wegrekent, heeft natvoer vaak meer eiwit dan je zou denken. Supermarktmerken als Felix en Gourmet doen het op de cijfers zelfs verrassend goed, maar hun etiket is open: je weet niet welk vlees erin zit. Daarom komen ze bij mij niet boven een 7 en zie je ze hier niet bovenaan. Meer keuze vind je bij [het beste natvoer](/beste-natvoer-kat/).
 
-## Beste kattenbrokken
+## De beste kattenbrokken
 
 [[mini form=droog stage=adult sort=score n=3]]
 
-Mijn regel bij brokken: minstens 40% eiwit in de droge stof. Daaronder koop je vooral vulling. Alles op een rij bij [het beste droogvoer](/beste-droogvoer-katten/).
+Bij brokken hou ik één grens aan: minstens 40% eiwit in de droge stof, want daaronder koop je vooral vulling. Alles op een rij staat bij [de beste kattenbrokken](/beste-droogvoer-katten/).
 
 ## Goed én goedkoop
 
-**Goed voer hoeft niet duur te zijn.** Deze brokken scoren een 6 of hoger en kosten het minst:
+Goed voer hoeft niet duur te zijn. Deze brokken halen een 6 of hoger en kosten per dag het minst:
 
 [[mini form=droog stage=adult minscore=6 sort=ppd n=3]]
 
-Mijn tip: koop een grote zak en weeg het voer af. De meeste katten krijgen te veel, en dat kost je geld én je kat gewicht.
+Mijn tip om nog meer te besparen is misschien wat saai, maar het werkt: koop een grote zak en weeg het voer af. De meeste katten krijgen meer dan ze nodig hebben, en dat kost je geld en je kat uiteindelijk gewicht.
 
 ## Als geld niet uitmaakt
 
 [[mini form=droog stage=adult class=premium sort=score n=3]]
 
-Goed voer, maar eerlijk: het verschil met de goedkope top is klein. Je betaalt vooral voor een korter etiket.
+Prima voer, maar het verschil met de goedkope top is kleiner dan de prijs doet vermoeden. Je betaalt vooral voor een korter, duidelijker etiket.
 
 ## Bekende merken die ik zou laten liggen
 
-[[mini ids=royal-canin-indoor-27-kattenvoer-10kg-voor-de-volwassen-binnenkat-xn12c,edgard-en-cooper-kattenvoer-adult-kip-4-kg-1384y,renske-super-premium-senior-kattenvoer-kip-en-eend-6-kg-1by4h]]
+[[mini ids=royal-canin-indoor-27-kattenvoer-10kg-voor-de-volwassen-binnenkat-xn12c,edgard-en-cooper-kattenvoer-adult-kip-4-kg-1384y,renske-kat-senior-cmid4]]
 
-Niet slecht voor je kat. Maar je betaalt meer voor minder eiwit. Voor hetzelfde geld koop je beter voer.
-
-## Wat ik je nog wil meegeven
-
-- **Wissel rustig.** Meng een week lang steeds meer nieuw voer door het oude.
-- **Water niet naast het eten.** Katten drinken liever een stukje verderop.
-- **Laat je kat beslissen.** Een voer met een 8 dat hij laat staan, is voor hem geen goed voer.
-
-Hoe mijn score werkt, lees je bij [hoe ik score](/hoe-wij-scoren/).
+Slecht voor je kat is het niet, het is allemaal compleet voer. Maar je betaalt meer voor minder eiwit, en voor hetzelfde geld koop je gewoon beter voer. Dat zeg ik liever eerlijk dan dat ik doe alsof een bekende naam automatisch goed is.
 
 ## Wat is goed kattenvoer?
 
-**Goed kattenvoer is compleet, heeft veel dierlijk eiwit en weinig koolhydraten.** Dat zijn mijn vijf checks:
-
-1. **Er staat "compleet" op.** Staat er "aanvullend", dan is het een snack.
-2. **Een dier staat vooraan** in de samenstelling, zoals kip of zalm.
-3. **Minstens 40% eiwit** in de droge stof bij brokken. Dat reken ik voor je uit.
-4. **Weinig koolhydraten.** Een kat heeft geen granen nodig, wel eiwit en vet.
-5. **Je kat eet het graag** en blijft op gewicht.
-
-Uitgebreider bij [wat is goed kattenvoer](/wat-is-goed-kattenvoer/).
+Goed kattenvoer is compleet, heeft veel dierlijk eiwit en weinig koolhydraten. Kijk op de zak of er "compleet" staat en niet "aanvullend", want dan is het een snack. Kijk of er een dier vooraan in de samenstelling staat, zoals kip of zalm, en of het eiwit bij brokken boven de 40% in de droge stof uitkomt; dat reken ik bij elk product voor je uit. En de laatste check doe je thuis: eet je kat het graag en blijft hij op gewicht? Een voer met een 8 dat hij laat staan, is voor hem geen goed voer. Uitgebreider lees je het bij [wat is goed kattenvoer](/wat-is-goed-kattenvoer/).
 
 ## Is Purina One, IAMS, Royal Canin of Whiskas goed?
 
-Dit zijn de merken waar het vaakst naar gezocht wordt. Allemaal compleet voer, maar met grote verschillen in eiwit en prijs. Per merk het beste product uit mijn vergelijking:
+Dit zijn de merken waar het vaakst naar gezocht wordt. Het is allemaal compleet voer, maar met grote verschillen in eiwit en prijs. Per merk zie je hieronder het product dat in mijn vergelijking het best scoort.
 
 **Purina One:**
 
@@ -117,11 +99,7 @@ Dit zijn de merken waar het vaakst naar gezocht wordt. Allemaal compleet voer, m
 
 [[mini brand=felix sort=score n=1]]
 
-Mijn oordeel per merk, met alle producten, staat bij [kattenvoer merken](/merken/).
-
-## Welk merk is het beste?
-
-**Er is geen merk dat op alles wint.** Royal Canin heeft voer dat ik goed vind en voer dat ik zou laten liggen. Hetzelfde geldt voor Felix of IAMS. Daarom kijk ik per product naar eiwit, koolhydraten en prijs per dag, niet naar de naam op de zak.
+Er is trouwens geen merk dat op alles wint. Royal Canin heeft voer dat ik goed vind en voer dat ik zou laten liggen, en bij Felix of IAMS is dat net zo. Daarom kijk ik per product, niet naar de naam op de zak. Mijn oordeel per merk staat bij [kattenvoer merken](/merken/).
 
 ## Hoeveel voer geef je per dag?
 
@@ -132,8 +110,8 @@ Mijn oordeel per merk, met alle producten, staat bij [kattenvoer merken](/merken
 | 5 kg | ±60 gram | ±280 gram |
 | 6 kg | ±68 gram | ±315 gram |
 
-Dit geldt voor een gemiddelde volwassen kat. Is je kat gesteriliseerd? Geef dan minder, zie [kattenvoer voor een gesteriliseerde kat](/beste-kattenvoer-gesteriliseerde-kat/). Meer uitleg bij [hoeveel kattenvoer per dag](/kennisbank/hoeveel-kattenvoer-per-dag/).
+Dit geldt voor een gemiddelde volwassen kat. Is je kat gesteriliseerd of een rustige binnenkat, geef dan wat minder; meer daarover bij [kattenvoer voor een gesteriliseerde kat](/beste-kattenvoer-gesteriliseerde-kat/) en [hoeveel kattenvoer per dag](/kennisbank/hoeveel-kattenvoer-per-dag/). Wissel je van voer, meng het nieuwe dan een week lang langzaam door het oude, en zet het water niet pal naast de voerbak, want de meeste katten drinken liever een stukje verderop.
 
 ## Is vers voer beter?
 
-**Niet per se.** Vers of rauw voer (KVV) heeft veel vocht en eiwit, dat is mooi. Maar het moet wel compleet zijn, anders mist je kat vitamines en mineralen zoals taurine en calcium. En rauw vlees vraagt goede hygiëne: koel bewaren, snel opmaken en handen wassen. Goed blik- of zakjesvoer haalt dezelfde voordelen met minder gedoe.
+Niet per se. Vers of rauw voer heeft veel vocht en eiwit, en dat is mooi, maar het moet wel compleet zijn, anders mist je kat vitamines en mineralen zoals taurine en calcium. Rauw vlees vraagt ook goede hygiëne: koel bewaren, snel opmaken en handen wassen. Goed blik- of zakjesvoer geeft je dezelfde voordelen met een stuk minder gedoe. Hoe mijn score werkt, lees je bij [hoe ik score](/hoe-wij-scoren/).

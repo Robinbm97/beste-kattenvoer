@@ -64,8 +64,10 @@ export const rules = [
     check: (p) => p.h1.length > 1 ? [{ detail: p.h1.length + ' h1’s' }] : [] },
   { id: 'MED-006', name: 'Title-lengte afwijkend', severity: 'MEDIUM', types: '*', exceptions: ['notfound', 'search', 'product'], description: 'Standaard: de title is 50 tot 60 tekens.', fix: 'Herschrijf de seo_title naar 50–60 tekens, zoekwoord vooraan.', source: 'Redactionele richtlijn',
     check: (p) => (p.title.length < 50 || p.title.length > 60) ? [{ detail: p.title.length + ' tekens' }] : [] },
-  { id: 'MED-007', name: 'Description-lengte afwijkend', severity: 'MEDIUM', types: '*', exceptions: ['notfound', 'search', 'product'], description: 'Standaard: de meta description is 140 tot 160 tekens.', fix: 'Herschrijf de meta_description naar 140–160 tekens, met het zoekwoord en een reden om te klikken.', source: 'Redactionele richtlijn',
-    check: (p) => (p.meta.index && (p.description.length < 140 || p.description.length > 160)) ? [{ detail: p.description.length + ' tekens' }] : [] },
+  { id: 'MED-007', name: 'Description-lengte afwijkend', severity: 'MEDIUM', types: '*', exceptions: ['notfound', 'search', 'product'], description: 'Huisregel (dec 2026): de meta description is 120 tot 155 tekens, met het zoekwoord vooraan.', fix: 'Herschrijf de meta_description naar 120–155 tekens: zoekwoord vooraan, daarna een reden om te klikken.', source: 'Huisregel Robin (dec 2026)',
+    check: (p) => (p.meta.index && (p.description.length < 120 || p.description.length > 155)) ? [{ detail: p.description.length + ' tekens' }] : [] },
+  { id: 'MED-011', name: 'Zoekwoord niet vooraan', severity: 'MEDIUM', types: ['landing', 'article', 'review', 'vergelijker', 'home'], exceptions: [], description: 'Huisregel (dec 2026): title, H1 en meta description beginnen met het primaire zoekwoord. De title heeft de vorm “Zoekwoord | reden om te klikken”.', fix: 'Zet het zoekwoord vooraan in seo_title, h1 en meta_description.', source: 'Huisregel Robin (dec 2026)',
+    check: (p) => { const kw = p.meta.primary_keyword; if (!kw) return []; const out = []; for (const [k, t] of [['title', p.title], ['h1', p.h1[0] || ''], ['description', p.description]]) if (!startsWithKeyword(t, kw)) out.push({ detail: `${k}: “${t.slice(0, 60)}”` }); return out; } },
   { id: 'MED-008', name: 'Weinig contextuele interne links', severity: 'MEDIUM', types: ['article', 'review', 'landing', 'vergelijker', 'home'], exceptions: [], description: 'Minder dan 3 interne links in de hoofdtekst (buiten menu en footer).', fix: 'Link naar relevante ondersteunende pagina’s.', source: 'Interne regel',
     check: (p) => p.contextLinks < 3 ? [{ detail: p.contextLinks + ' links' }] : [] },
 
@@ -120,4 +122,13 @@ const h2HasKeyword = (h, phrase) => {
   const longest = [...kw].sort((a, b) => b.length - a.length)[0];
   return hit(longest) || kw.filter(hit).length >= Math.ceil(kw.length / 2);
 };
-export { words, countPhrase, nearCount, h2HasKeyword };
+// begint de tekst met het zoekwoord? Eerste woord gelijk (of 'wat is'/'hoeveel'-vraag) en alle zoekwoordwoorden in de eerste woorden.
+const startsWithKeyword = (text, phrase) => {
+  const kw = words(phrase), t = words(text);
+  if (!kw.length || !t.length) return true;
+  const pre = (w) => w.slice(0, Math.max(4, w.length - 2));
+  if (!t[0].startsWith(pre(kw[0]))) return false;
+  const head = t.slice(0, kw.length + 3);
+  return kw.filter((k) => !STOP.has(k)).every((k) => head.some((w) => w.startsWith(pre(k))));
+};
+export { words, countPhrase, nearCount, h2HasKeyword, startsWithKeyword };

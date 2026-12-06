@@ -37,7 +37,6 @@ for (const p of ALL) { const ds = p.variants.filter((v) => v.price_old && v.pric
   }
 }
 const CHECKED = cat.fetched ? cat.fetched.slice(0, 10) : site.data_checked;
-const MEDIA_ID = String(site.daisycon?.media_id || '').trim();
 const BOL_SITE_ID = String(site.bol?.site_id || '');
 
 // ---------- helpers ----------
@@ -66,9 +65,7 @@ const brandFor = (p) => brands.find((b) => b.match ? new RegExp(b.match, 'i').te
 const affUrl = (v, p) => {
   if (v.shop === 'Zooplus') return `https://www.awin1.com/cread.php?awinmid=${site.awin?.zooplus || ''}&awinaffid=${site.awin?.publisher_id || ''}&clickref=bkv&clickref2=${encodeURIComponent(p.id.slice(0, 40))}&ued=${encodeURIComponent(v.url)}`;
   if (v.shop === 'bol.com') return `https://partner.bol.com/click/click?p=2&t=url&s=${BOL_SITE_ID}&f=TXL&url=${encodeURIComponent(v.url)}&name=${encodeURIComponent(p.name)}&subid=bkv-${p.id.slice(0, 40)}`;
-  let u = String(v.link || '');
-  if (MEDIA_ID) u = u.replace(/([?&]wi=)\d+/, `$1${MEDIA_ID}`);
-  return u.replace(/([?&]ws=)[^&]*/, `$1${encodeURIComponent(p.id.slice(0, 40))}`);
+  return String(v.link || v.url || '');
 };
 const cta = (p, v = p.best, label, cls = 'btn') => `<a class="${cls}" href="${esc(affUrl(v, p))}" rel="sponsored nofollow noopener" target="_blank" data-out="${esc(p.id)}">${esc(label || `Bekijk bij ${v.shop}`)}</a>`;
 
@@ -126,6 +123,7 @@ function select(q) {
   if (q.korting) xs = xs.filter((p) => p.korting >= Number(q.korting) / 100);
   if (q.mingram) xs = xs.filter((p) => p.variants.some((v) => v.grams >= Number(q.mingram)));
   if (q.minscore) xs = xs.filter((p) => p.score && p.score.total >= Number(q.minscore));
+  if (q.maxscore) xs = xs.filter((p) => p.score && p.score.total <= Number(q.maxscore));
   if (q.mineiwit) xs = xs.filter((p) => p.nut && p.nut.pDM >= Number(q.mineiwit));
   if (q.maxeiwit) xs = xs.filter((p) => p.nut && p.nut.pDM <= Number(q.maxeiwit));
   if (q.score || ['score', 'eiwit', 'weinigeiwit', 'kh', 'p100', 'p100duur', 'populair'].includes(q.sort)) xs = xs.filter((p) => p.score);
@@ -139,6 +137,20 @@ function select(q) {
 }
 const parseArgs = (s) => Object.fromEntries([...s.matchAll(/(\w+)=("([^"]*)"|\S+)/g)].map((m) => [m[1], m[3] ?? m[2]]));
 const grid = (xs, opts = {}) => xs.length ? `<div class="pgrid">${xs.map((p) => card(p, opts)).join('')}</div><p class="fine">*Eiwit in droge stof, dus zonder het water; zo vergelijk je nat en droog eerlijk. Prijs per dag: schatting voor een volwassen kat van 4 kilo die alleen dit voer eet. Ken ik de voedingswaarden, dan reken ik met de energie van dat voer en ${KCAL_DAY} kcal per dag; anders met ${GRAMS_PER_DAY.droog} gram droogvoer of ${GRAMS_PER_DAY.nat} gram natvoer. Prijzen van ${nlDate(CHECKED)}, de webshop is leidend.</p>` : '<p class="fine">Op dit moment staat er niets in de feed dat aan deze filters voldoet.</p>';
+
+// ---------- aanbiedingen als overzichtelijke lijst: [[deals form=nat minscore=6 n=20]] ----------
+function dealsTable(q) {
+  let xs = FOOD.filter((p) => p.korting >= Number(q.korting || 10) / 100 && p.kortingV && p.score && p.score.total >= Number(q.minscore || 6) && !p.flags.includes('aanvullend') && !p.flags.includes('dieet'));
+  if (q.form) xs = xs.filter((p) => q.form.split(',').includes(p.form));
+  if (q.shop) xs = xs.filter((p) => p.kortingV.shop === q.shop);
+  if (q.mingram) xs = xs.filter((p) => p.kortingV.grams >= Number(q.mingram));
+  xs.sort((a, b) => b.korting - a.korting || b.score.total - a.score.total);
+  const seen = new Set();
+  xs = xs.filter((p) => { const k = (p.brand + ' ' + (p.short || p.name)).toLowerCase(); return !seen.has(k) && seen.add(k); }).slice(0, Number(q.n || 20));
+  if (!xs.length) return '<p class="fine">Er staan op dit moment geen kortingen van 10% of meer op voer met een goede score. Kom over een paar dagen terug, of kijk bij <a href="/beste-goedkope-kattenvoer/">goedkoop kattenvoer</a>.</p>';
+  const rows = xs.map((p) => { const v = p.kortingV; const name = HASPAGE(p) ? `<a href="${purl(p)}">${esc(p.short || p.name)}</a>` : esc(p.short || p.name); return `<tr><td class="deal-img"><img src="${esc(p.image)}" alt="${esc(p.short || p.name)}" loading="lazy" width="56" height="56"></td><th scope="row">${name}<small>${esc(p.brand)} · ${formLabel[p.form]} · ${esc(packLabel(v) || 'verpakking')} · ${esc(v.shop)}</small></th><td data-l="Prijs"><s>${eur(v.price_old)}</s><b>${eur(v.price)}</b></td><td data-l="Korting"><b class="deal-pct">-${Math.round(p.korting * 100)}%</b></td><td data-l="Per dag">${v.ppk && p.gpd ? eur((v.ppk * p.gpd) / 1000) : p.ppd ? eur(p.ppd) : '–'}</td><td data-l="Score"><b class="sc">${score(p.score.total)}</b></td><td class="deal-cta">${cta(p, v, 'Naar deal', 'btn btn-buy')}</td></tr>`; }).join('');
+  return `<div class="table-wrap"><table class="ttable deals"><caption>${esc(q.titel || 'Kattenvoer in de aanbieding')}, grootste korting eerst</caption><thead><tr><td class="deal-img"></td><th scope="col">Voer</th><th scope="col">Prijs</th><th scope="col">Korting</th><th scope="col">Per dag</th><th scope="col">Score</th><th scope="col"><span class="sr">Winkel</span></th></tr></thead><tbody>${rows}</tbody></table></div><p class="fine">Korting ten opzichte van de doorgestreepte prijs bij de winkel. Alleen complete voeding met een score van ${String(q.minscore || 6).replace('.', ',')} of hoger. Prijzen van ${nlDate(CHECKED)}; de webshop is leidend, want aanbiedingen kunnen op zijn.</p>`;
+}
 
 // ---------- budgettabel ----------
 function budgetTable() {
@@ -356,6 +368,7 @@ const uitlegBlock = (xs, n, seed) => { const ps = xs.filter((p) => HASPAGE(p)).s
 function md(src, page) {
   src = src.replace(/\[\[lijst ([^\]]+)\]\]/g, (_, a) => { const q = parseArgs(a); const xs = select(q); const nU = q.uitleg != null ? Number(q.uitleg) : (q.form === 'snack' ? 0 : 3); return '\n\n' + grid(xs, { pick: q.label }) + (nU ? '\n\n' + uitlegBlock(xs, nU, hsh(page && page.slug)) : '') + '\n\n'; });
   src = src.replace(/\[\[ranking (\w+)\]\]/g, (_, k) => '\n\n' + (RANK.tables[k] ?? `<!-- onbekende ranglijst ${k} -->`) + '\n\n');
+  src = src.replace(/\[\[deals ?([^\]]*)\]\]/g, (_, a) => '\n\n' + dealsTable(parseArgs(a)) + '\n\n');
   src = src.replace(/\[\[calc\]\]/g, () => '\n\n' + calc() + '\n\n');
   src = src.replace(/\[\[budgettabel\]\]/g, () => '\n\n' + budgetTable() + '\n\n');
   src = src.replace(/\[\[merken\]\]/g, () => '\n\n' + brandGrid() + '\n\n');
@@ -413,6 +426,7 @@ for (const form of ['droog', 'nat']) {
     weinig_eiwit: nf(sc.filter((p) => p.nut.pDM < 32).length), weinig_eiwit_pct: pct(sc.filter((p) => p.nut.pDM < 32).length / sc.length * 100),
     kh_hoog: nf(sc.filter((p) => p.nut.nfeDM > 35).length), kh_hoog_droog_pct: pct(sc.filter((p) => p.form === 'droog' && p.nut.nfeDM > 35).length / Math.max(1, SC.droog.n) * 100),
     eiwit_mid_droog: pct(SC.droog.pDM), eiwit_mid_nat: pct(SC.nat.pDM), kh_mid_droog: pct(SC.droog.nfe), kh_mid_nat: pct(SC.nat.nfe), p100_mid_droog: eur(SC.droog.p100), p100_mid_nat: eur(SC.nat.p100),
+    max_korting: pct(Math.max(0, ...FOOD.filter((p) => p.score && p.score.total >= 6).map((p) => p.korting)) * 100),
     korting_aantal: nf(FOOD.filter((p) => p.korting >= 0.1).length), korting_goed: nf(FOOD.filter((p) => p.korting >= 0.1 && p.score && p.score.total >= 6).length),
     blik_kg: blik ? eur(blik) : '–', zak_kg: zak ? eur(zak) : '–', blik_verschil: blik && zak ? pct(Math.abs(1 - blik / zak) * 100) : '–', blik_goedkoper: blik && zak && blik < zak ? 'goedkoper' : 'duurder',
     groot_besparing: r ? pct((1 - r) * 100) : '–', groot_aantal: nf(ratios.length),
@@ -422,7 +436,11 @@ for (const form of ['droog', 'nat']) {
 const pctRank = (form, key, v) => { const xs = ALL.filter((p) => p.form === form && p.score).map((p) => key(p)).sort((a, b) => a - b); let i = 0; while (i < xs.length && xs[i] < v) i++; return xs.length ? i / xs.length : 0.5; };
 if (process.env.VARS) console.log(vars);
 // productwaarden in teksten, altijd actueel uit de feed: {{p:product-id:veld}}
-const BYID = Object.fromEntries(ALL.map((p) => [p.id, p]));
+const BYID0 = Object.fromEntries(ALL.map((p) => [p.id, p]));
+// oude verwijzingen blijven werken: de laatste 4-5 tekens van een product-id zijn een vaste hash van het product
+const BYHASH = {};
+for (const p of ALL) { const h = p.id.split('-').pop(); if (!BYHASH[h]) BYHASH[h] = p; }
+const BYID = new Proxy(BYID0, { get: (t, id) => (typeof id === 'string' ? t[id] || BYHASH[id.split('-').pop()] : undefined) });
 const PFIELD = { score: (p) => score(p.score.total), eiwit: (p) => pct(p.nut.pDM), eiwit1: (p) => pct1(p.nut.pDM), kh: (p) => pct(p.nut.nfeDM), dag: (p) => eur(p.ppd), maand: (p) => eur0(p.ppd * 30.4), kg: (p) => eur(p.ppk), naam: (p) => p.short || p.name, url: (p) => purl(p) };
 const ptok = (t) => String(t).replace(/\{\{p:([\w-]+):(\w+)\}\}/g, (m, id, f) => { const p = BYID[id]; if (!p || !PFIELD[f]) { console.warn('onbekende producttoken', m); return m; } try { return PFIELD[f](p); } catch { console.warn('geen waarde voor', m); return m; } });
 const subst = (t) => ptok(t).replace(/\{\{(\w+)\}\}/g, (_, k) => vars[k] ?? `{{${k}}}`);
@@ -476,14 +494,14 @@ function fillAuto(b) {
   if (!b.pros.length) b.pros.push('Compleet voer met bekende etiketgegevens');
   if (!b.cons.length) b.cons.push('Geen grote uitschieters op het etiket');
   const best = sc[0], cheap = [...sc].filter((p) => p.score.total >= 5).sort((a, c) => a.ppd - c.ppd)[0];
-  b.seo_title = `${b.name} kattenvoer: etiketten, eiwit en prijs per dag`.slice(0, 60);
+  b.seo_title = [`${b.name} kattenvoer | Is het goed? Etiket en prijs per dag`, `${b.name} kattenvoer | Eerlijk oordeel op etiket en prijs`, `${b.name} kattenvoer | Etiket en prijs per dag`, `${b.name} kattenvoer | Eerlijk oordeel`].find((x) => x.length <= 60) || `${b.name} kattenvoer`.slice(0, 60);
   const md0 = [
-    `Is ${b.name} kattenvoer goed? Ik las ${sc.length} etiketten: eiwit in droge stof, granen, koolhydraten en prijs per dag. Met een eerlijke score per product.`,
-    `Is ${b.name} kattenvoer goed? Ik las ${sc.length} etiketten: eiwit in droge stof, granen, koolhydraten en prijs per dag. Met score per product.`,
+    `${b.name} kattenvoer: is het goed? Ik las ${sc.length} etiketten op eiwit in droge stof, granen, koolhydraten en prijs per dag, met een eerlijke score per product.`,
+    `${b.name} kattenvoer: is het goed? Ik las ${sc.length} etiketten op eiwit, granen, koolhydraten en prijs per dag. Met score per product.`,
     `${b.name} kattenvoer: ${sc.length} etiketten gelezen op eiwit in droge stof, granen, koolhydraten en prijs per dag. Eerlijke score per product.`,
     `${b.name} kattenvoer: ${sc.length} etiketten doorgerekend op eiwit, granen en prijs per dag. Score per product.`,
   ];
-  b.meta_description = md0.find((x) => x.length >= 140 && x.length <= 160) || md0.sort((x, y) => Math.abs(150 - x.length) - Math.abs(150 - y.length))[0];
+  b.meta_description = md0.find((x) => x.length >= 120 && x.length <= 155) || md0.filter((x) => x.length <= 155).sort((x, y) => y.length - x.length)[0] || md0[3].slice(0, 152).replace(/\s\S*$/, '') + '…';
   b.lead = `${sc.length} etiketten van ${b.name}, automatisch naast de rest van de markt gelegd. Geen merkpraatjes, alleen wat erin zit en wat het kost.`;
   const lines = [];
   lines.push(`## Is ${b.name} kattenvoer goed?`, '');
@@ -503,7 +521,7 @@ function fillAuto(b) {
   b.body = lines.join('\n');
   b.faq = [
     { q: `Is ${b.name} kattenvoer goed?`, a: `${b.verdict} Ik baseer dat op ${sc.length} etiketten: eiwit in droge stof, koolhydraten, de samenstelling en de prijs per 100 gram eiwit.` },
-    { q: `Wat kost ${b.name} kattenvoer per maand?`, a: `Gemiddeld ${ppdAll ? eur0(ppdAll * 30.4) : 'een onbekend bedrag'} per maand voor een kat van 4 kilo die alleen dit merk eet. De prijzen komen uit de feeds van Plein.nl en bol.com en worden dagelijks bijgewerkt.` },
+    { q: `Wat kost ${b.name} kattenvoer per maand?`, a: `Gemiddeld ${ppdAll ? eur0(ppdAll * 30.4) : 'een onbekend bedrag'} per maand voor een kat van 4 kilo die alleen dit merk eet. De prijzen komen van bol.com en Zooplus en worden dagelijks bijgewerkt.` },
   ];
   return b;
 }
@@ -528,12 +546,12 @@ for (const pr of ALL.filter(HASPAGE)) {
   const kind = pr.form === 'nat' ? 'natvoer' : 'droogvoer';
   const shortName = pr.name.split(/\s+[-–|]\s+/).filter((seg, i) => i === 0 || !/kattenvoer|kattenbrok|natvoer|droogvoer|brokjes|brokken|natte voeding|\d|kat\b|multipack|voordeel/i.test(seg)).join(' - ').replace(/\s*-\s*\d.*$/, '').replace(/\s+\d+\s*x\s*\d.*$/i, '').replace(/\s+\d+([.,]\d+)?\s*(kg|gr|gram|g)\b.*$/i, '').trim();
   const kw = shortName.length > 8 ? shortName : pr.name;
-  let t = `${kw}: eiwit, prijs per dag en score`;
-  if (t.length > 60) t = `${kw.slice(0, 40).trim()}…: eiwit en prijs`;
+  let t = `${kw} | Eiwit, prijs per dag en score`;
+  if (t.length > 60) t = `${kw.slice(0, 40).trim()}… | Eiwit en prijs`;
   if (usedTitles.has(t)) t = `${kw.slice(0, 36).trim()} ${kind} (${pr.id.slice(-5)})`;
   usedTitles.add(t);
   const d = `${pr.name}: ${pct1(pr.nut.pDM)} eiwit in droge stof, ${pr.p100 ? eur(pr.p100) + ' per 100 g eiwit en ' : ''}${eur(pr.ppd)} per dag. Score ${score(pr.score.total)}, berekend uit etiket en prijs.`;
-  pages.push({ title: kw, slug: purl(pr), template: 'product', prod: pr, primary_keyword: kw, seo_title: t, meta_description: d.length > 160 ? d.slice(0, 157).replace(/\s\S*$/, '') + '…' : d, h1: `${kw}: ${kind} doorgerekend`, index: INDEX_PRODUCT(pr), breadcrumb: kw.length > 40 ? kw.slice(0, 38) + '…' : kw, updated: CHECKED, published: CHECKED, sources: ['fediaf', 'fediaf_label'], body: '', source: 'data/feed' });
+  pages.push({ title: kw, slug: purl(pr), template: 'product', prod: pr, primary_keyword: kw, seo_title: t, meta_description: d.length > 155 ? d.slice(0, 152).replace(/\s\S*$/, '') + '…' : d, h1: `${kw}: ${kind} doorgerekend`, index: INDEX_PRODUCT(pr), breadcrumb: kw.length > 40 ? kw.slice(0, 38) + '…' : kw, updated: CHECKED, published: CHECKED, sources: ['fediaf', 'fediaf_label'], body: '', source: 'data/feed' });
 }
 
 // ---------- vaste opbouw: H1, top 10 in platte tekst, top 10 als kaarten, daarna de verdieping ----------
@@ -591,7 +609,13 @@ function top10Html(pg) {
   const line = (r, i) => { const p = r.p; const bits = []; if (p.score) bits.push(`score ${score(p.score.total)}`); if (p.score && p.nut) bits.push(`${pct(p.nut.pDM)} eiwit`); bits.push(p.ppd ? `${eur(p.ppd)} per dag` : eur(p.best.price)); return `<li><a href="#top-${i + 1}">${esc(p.short || p.name)}</a>${r.label && i > 0 ? ` (${esc(r.label.charAt(0).toLowerCase() + r.label.slice(1))})` : ''}: ${bits.join(', ')}.</li>`; };
   const fine = (grid([rows[0].p]).match(/<p class="fine">[\s\S]*<\/p>$/) || [''])[0];
   const keuze = pg.keuze ? `<div class="keuze"><p class="keuze-kop">Mijn keuze</p>${marked.parse(subst(pg.keuze.replace(/\{\{(top1\w*|top_n)\}\}/g, (_, x) => pg._tv[x] ?? '')))}</div>` : '';
-  return `${keuze}<section class="top10" aria-labelledby="top10-kop"><p class="top10-intro">Dit is mijn top ${rows.length} ${kw}, bijgewerkt op ${nlDate(CHECKED)}. ${ORDER_TXT[rows.mode] || ORDER_TXT.score}</p>
+  const intro = pickV([
+    `Dit is mijn top ${rows.length} ${kw}, bijgewerkt op ${nlDate(CHECKED)}.`,
+    `Zo ziet mijn lijst ${kw} eruit op ${nlDate(CHECKED)}.`,
+    `Op ${nlDate(CHECKED)} zou ik deze ${rows.length} kiezen.`,
+    `Mijn ${rows.length} favorieten, met de prijzen van ${nlDate(CHECKED)}.`,
+  ], hsh(pg.slug));
+  return `${keuze}<section class="top10" aria-labelledby="top10-kop"><p class="top10-intro">${intro} ${ORDER_TXT[rows.mode] || ORDER_TXT.score}</p>
 <ol class="top10-tekst">${rows.map(line).join('')}</ol>
 <h2 id="top10-kop">Top ${rows.length} ${kw}</h2>
 <div class="pgrid top10-grid">${rows.map((r, i) => `<div class="top10-item" id="top-${i + 1}"><span class="top10-nr" aria-label="Plek ${i + 1}">${i + 1}</span>${card(r.p, { pick: r.label || undefined })}</div>`).join('')}</div>${fine}</section>`;
@@ -603,14 +627,14 @@ for (const p of pages) {
   if (!t) continue;
   const tv = { top1: t.short || t.name, top1_score: t.score ? score(t.score.total) : '', top1_dag: t.ppd ? eur(t.ppd) : eur(t.best.price), top1_eiwit: t.nut ? pct(t.nut.pDM) : '', top_n: String(p._top10.length), top1_url: purl(t) };
   p._tv = tv;
-  for (const k of ['seo_title', 'meta_description', 'lead', 'h1']) if (typeof p[k] === 'string') p[k] = p[k].replace(/\{\{(top1\w*|top_n)\}\}/g, (_, x) => tv[x] ?? '');
-  // meta binnen 160 tekens houden: eerst de productnaam inkorten, pas als laatste de slotzin weg
+  for (const k of ['seo_title', 'meta_description', 'lead', 'h1']) if (typeof p[k] === 'string') p[k] = subst(p[k].replace(/\{\{(top1\w*|top_n)\}\}/g, (_, x) => tv[x] ?? ''));
+  // meta binnen 155 tekens houden: eerst de productnaam inkorten, pas als laatste de slotzin weg
   const m0 = p.meta_description || '';
-  if (m0.length > 160) {
+  if (m0.length > 155) {
     const words = tv.top1.split(/\s+/);
     let m = m0;
-    for (let n = words.length - 1; n >= 2 && m.length > 160; n--) m = m0.replace(tv.top1, words.slice(0, n).join(' ').replace(/[\s\-–&,(]+$/, ''));
-    if (m.length > 160) m = m.replace(/\s+[^.?!]*[.?!]$/, '');
+    for (let n = words.length - 1; n >= 2 && m.length > 155; n--) m = m0.replace(tv.top1, words.slice(0, n).join(' ').replace(/[\s\-–&,(]+$/, ''));
+    if (m.length > 155) m = m.replace(/\s+[^.?!]*[.?!]$/, '');
     p.meta_description = m;
   }
 }
@@ -702,7 +726,7 @@ ${site.google_verification ? `<meta name="google-site-verification" content="${s
 <link rel="preload" href="/fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/work-sans.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preconnect" href="https://images.unsplash.com">
-<link rel="preconnect" href="https://prod.cdn.plein.nl">
+<link rel="preconnect" href="https://media.zooplus.com">
 <style>${css}</style>
 <script type="application/ld+json">${schemaFor(p, bc)}</script>
 </head>
@@ -731,7 +755,7 @@ ${/data-widget=/.test(main) ? `<script src="/assets/app.js?v=${buildHash}" defer
 const heroImg = (k, alt, cls = 'hero-photo') => `<figure class="${cls}"><img src="${imgUrl(k, 1100, 1100)}" srcset="${imgUrl(k, 600, 600)} 600w, ${imgUrl(k, 1100, 1100)} 1100w" sizes="(max-width: 860px) 100vw, 46vw" alt="${esc(alt)}" width="1100" height="1100" fetchpriority="high"></figure>`;
 const byline = (p) => `<p class="byline">Door <a href="${site.author.url}">Robin</a> · bijgewerkt ${nlDate(p.updated || CHECKED)}</p>`;
 const faqHtml = (p) => p.faq && p.faq.length ? `<section class="faq"><h2>Vragen van andere kattenbaasjes</h2>${p.faq.map((f) => `<details><summary>${esc(f.q)}</summary><p>${esc(subst(f.a))}</p></details>`).join('')}</section>` : '';
-const sourcesHtml = (p) => { const ks = [...new Set(['plein_feed', 'bol_api', ...(p.sources || [])])].filter((k) => extSources[k]); return ks.length ? `<section class="sources"><h2>Waar ik dit vandaan heb</h2><ul>${ks.map((k) => `<li><a href="${extSources[k].url}"${extSources[k].url.startsWith('http') ? ' rel="noopener" target="_blank"' : ''}>${esc(extSources[k].title.replace('{datum}', nlDate(CHECKED)))}</a></li>`).join('')}</ul></section>` : ''; };
+const sourcesHtml = (p) => { const ks = [...new Set(['bol_api', 'zooplus_feed', ...(p.sources || []).filter((k) => k !== 'plein_feed')])].filter((k) => extSources[k]); return ks.length ? `<section class="sources"><h2>Waar ik dit vandaan heb</h2><ul>${ks.map((k) => `<li><a href="${extSources[k].url}"${extSources[k].url.startsWith('http') ? ' rel="noopener" target="_blank"' : ''}>${esc(extSources[k].title.replace('{datum}', nlDate(CHECKED)))}</a></li>`).join('')}</ul></section>` : ''; };
 const related = (p) => p.related && p.related.length ? `<section class="related"><h2>Lees ook</h2><ul>${p.related.map((u) => { const r = pages.find((x) => x.slug === u); return r ? `<li><a href="${u}">${esc(r.breadcrumb || r.h1 || r.title)}</a></li>` : ''; }).join('')}</ul></section>` : '';
 
 function pageHead(p, opts = {}) {
@@ -789,7 +813,7 @@ function brandAnalysis(b) {
     const snacks = xs.filter((p) => p.form === 'snack').length, aanv = xs.filter((p) => p.flags.includes('aanvullend')).length;
     if (vs.length) {
       const small = vs.reduce((a, o) => (o.v.grams < a.v.grams ? o : a)), big = vs.reduce((a, o) => (o.v.grams > a.v.grams ? o : a)), cheap = vs.reduce((a, o) => (o.v.ppk < a.v.ppk ? o : a));
-      out.push(`<h2>Waar koop je het, en in welke verpakking?</h2><p>In mijn vergelijking zie ik ${esc(b.name)} bij ${shops.join(' en ')}, in ${vs.length} verschillende verpakkingen. De kleinste is ${packLabel(small.v)} (${esc(small.p.short)}) voor ${eur(small.v.price)}, de grootste ${packLabel(big.v)} voor ${eur(big.v.price)}. Per kilo is ${esc(cheap.p.short)} in ${packLabel(cheap.v)} het voordeligst: ${eur(cheap.v.ppk)} per kilo. Wil je het merk eerst proberen, begin dan klein; weet je dat je kat het lust, dan bespaar je met de grote verpakking.${snacks ? ` Daarnaast heeft ${esc(b.name)} ${snacks} snacks in de feed. Leuk als beloning, maar houd ze onder de tien procent van wat je kat per dag eet.` : ''}${aanv ? ` Let op: ${aanv} producten zijn aanvullend voer. Die lijken op een maaltijd, maar zijn het niet.` : ''}</p>`);
+      out.push(`<h2>Waar koop je het, en in welke verpakking?</h2><p>In mijn vergelijking zie ik ${esc(b.name)} bij ${shops.join(' en ')}, in ${vs.length} verschillende verpakkingen. De kleinste is ${packLabel(small.v)} (${esc(small.p.short)}) voor ${eur(small.v.price)}, de grootste ${packLabel(big.v)} voor ${eur(big.v.price)}. Per kilo is ${esc(cheap.p.short)} in ${packLabel(cheap.v)} het voordeligst: ${eur(cheap.v.ppk)} per kilo. Wil je het merk eerst proberen, begin dan klein; weet je dat je kat het lust, dan bespaar je met de grote verpakking.${snacks ? ` Verder staan er van ${esc(b.name)} ${snacks} snacks in de feed. Leuk als beloning, maar houd ze onder de tien procent van wat je kat per dag eet.` : ''}${aanv ? ` Let op: ${aanv} producten zijn aanvullend voer. Die lijken op een maaltijd, maar zijn het niet.` : ''}</p>`);
     }
   }
   out.push(`<h2>Mijn advies bij het kopen</h2><p>Kies binnen het merk op het etiket, niet op de verpakking: dezelfde naam kan van een 4 tot een 8 scoren. Koop droogvoer in een zak die je in zes tot acht weken leeg hebt, en houd de aanbiedingen in de gaten als je toch al bij dit merk blijft. Twijfel je tussen twee soorten, kies dan die met de meeste eiwit per euro; die staat bij elke productanalyse. En als je overstapt van een ander merk: doe het rustig, verdeeld over een week, zoals ik uitleg in <a href="/kennisbank/kat-overzetten-op-ander-voer/">overstappen op ander voer</a>.</p>`);
@@ -808,7 +832,7 @@ function brandPage(p) {
   const snacks = xs.filter((x) => x.form === 'snack' && x.inStock);
   const scored = xs.filter(HASPAGE).sort((a, c) => c.score.total - a.score.total);
   const comp = xs.filter((x) => x.flags.includes('aanvullend'));
-  return `${pageHead(p)}<div class="wrap content"><div class="prose">${verdict}${facts}${md(p.body, p)}${brandAnalysis(b)}${zooBox(b.zooplus, `Het hele assortiment van ${b.name} bij Zooplus`, b.slug)}${lists}${scored.length ? `<h2>Alle producten met score</h2><p>Van ${scored.length} producten van ${b.name} ken ik het etiket. Klik door voor de volledige analyse per product.</p>${scoreTable(scored)}` : ''}${comp.length ? `<h2>Let op: aanvullend voer</h2><p>${comp.length} producten van ${b.name} noemen zichzelf aanvullend voer. Dat is lekker als extraatje, maar niet genoeg als hoofdmaaltijd. Kijk op het etiket of er “compleet” of “volledig diervoeder” staat.</p>` : ''}${snacks.length ? `<p>Daarnaast heeft ${b.name} ${snacks.length} snacks in de feed. Die vind je bij <a href="/beste-kattensnoepjes/">kattensnoepjes</a>.</p>` : ''}${faqHtml(p)}${sourcesHtml(p)}<section class="related"><h2>Lees ook</h2><ul><li><a href="/merken/">Alle kattenvoermerken op een rij</a></li><li><a href="/beste-kattenvoer/">Het beste kattenvoer van ${vars.jaar}</a></li><li><a href="/beste-goedkope-kattenvoer/">Goedkoop kattenvoer dat wel deugt</a></li><li><a href="/kennisbank/kattenvoer-etiket-lezen/">Zo lees je een etiket</a></li></ul></section></div></div>`;
+  return `${pageHead(p)}<div class="wrap content"><div class="prose">${verdict}${facts}${md(p.body, p)}${brandAnalysis(b)}${zooBox(b.zooplus, `Het hele assortiment van ${b.name} bij Zooplus`, b.slug)}${lists}${scored.length ? `<h2>Alle producten met score</h2><p>Van ${scored.length} producten van ${b.name} ken ik het etiket. Klik door voor de volledige analyse per product.</p>${scoreTable(scored)}` : ''}${comp.length ? `<h2>Let op: aanvullend voer</h2><p>${comp.length} producten van ${b.name} noemen zichzelf aanvullend voer. Dat is lekker als extraatje, maar niet genoeg als hoofdmaaltijd. Kijk op het etiket of er “compleet” of “volledig diervoeder” staat.</p>` : ''}${snacks.length ? `<p>Van ${b.name} staan er ook ${snacks.length} snacks in de feed. Die vind je bij <a href="/beste-kattensnoepjes/">kattensnoepjes</a>.</p>` : ''}${faqHtml(p)}${sourcesHtml(p)}<section class="related"><h2>Lees ook</h2><ul><li><a href="/merken/">Alle kattenvoermerken op een rij</a></li><li><a href="/beste-kattenvoer/">Het beste kattenvoer van ${vars.jaar}</a></li><li><a href="/beste-goedkope-kattenvoer/">Goedkoop kattenvoer dat wel deugt</a></li><li><a href="/kennisbank/kattenvoer-etiket-lezen/">Zo lees je een etiket</a></li></ul></section></div></div>`;
 }
 
 function homePage(p) {
@@ -860,6 +884,14 @@ fs.mkdirSync(DIST, { recursive: true });
 fs.cpSync(path.join(ROOT, 'static'), DIST, { recursive: true });
 fs.mkdirSync(path.join(DIST, 'assets'), { recursive: true });
 fs.copyFileSync(path.join(ROOT, 'src/app.js'), path.join(DIST, 'assets/app.js'));
+// Productpagina's hadden tot dec 2026 een URL op basis van de goedkoopste variant van die dag. Die oude vorm
+// sturen we door naar de vaste URL, zodat links en Search Console-vermeldingen blijven werken.
+{
+  const oldStyle = new Map();
+  for (const p of ALL.filter(HASPAGE)) { const old = slug(p.best.base).slice(0, 70) + '-' + p.id.split('-').pop(); if (old !== p.id && !oldStyle.has(old)) oldStyle.set(old, p.id); }
+  const lines = [...oldStyle].slice(0, 1800).map(([o, n]) => `/kattenvoer/${o}/ /kattenvoer/${n}/ 301`);
+  fs.appendFileSync(path.join(DIST, '_redirects'), '\n# oude product-URL\'s (variant-gebaseerd) naar vaste URL\n' + lines.join('\n') + '\n');
+}
 const manifest = [];
 for (const p of pages) {
   if (p.status === 'draft') continue;

@@ -5,8 +5,8 @@ template: contact
 breadcrumb: Contact
 h1: Contact
 lead: "Een vraag, een tip of een fout gezien? Ik hoor het graag."
-seo_title: "Contact met Beste-kattenvoer.nl: vraag, tip of correctie"
-meta_description: "Neem contact op met Beste-kattenvoer.nl. Een vraag over kattenvoer, een tip voor een merk of een fout in een prijs of tekst gezien? Stuur me gerust een bericht."
+seo_title: "Contact | Vraag, tip of correctie voor Beste-kattenvoer.nl"
+meta_description: "Contact met Beste-kattenvoer.nl: een vraag over kattenvoer, een tip voor een merk of een fout in een prijs gezien? Stuur me gerust een bericht."
 ---
 Mail me op **redactie@beste-kattenvoer.nl**. Ik lees alles zelf en probeer binnen een paar dagen te reageren.
 

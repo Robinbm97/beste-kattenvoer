@@ -4,11 +4,11 @@ slug: /beste-urinary-kattenvoer/
 template: landing
 zooplus_titel: "Urinary kattenvoer bij Zooplus"
 zooplus: kattenvoer_droog/urinary
-primary_keyword: urinary kattenvoer
+primary_keyword: "urinary kattenvoer"
 breadcrumb: Urinary kattenvoer
-h1: 'Beste urinary kattenvoer'
-seo_title: 'Beste urinary kattenvoer 2026: top {{top_n}} bij blaasgruis'
-meta_description: 'Beste urinary kattenvoer? Mijn nummer 1 is {{top1}}: score {{top1_score}} voor {{top1_dag}} per dag. Plus mijn top {{top_n}} bij blaasgruis en wat écht helpt.'
+h1: "Urinary kattenvoer"
+seo_title: "Urinary kattenvoer | Wat echt helpt tegen blaasgruis"
+meta_description: "Urinary kattenvoer helpt minder dan vocht. Ik zocht voer met weinig magnesium per kcal. Plast je kat niet of nauwelijks? Bel dan direct de dierenarts."
 image: tabbies
 image_alt: "Twee katten drinken water naast een bak urinary kattenvoer"
 updated: 2026-11-28
@@ -17,7 +17,7 @@ sources: [icatcare_flutd, buckley2011, summers2020, wsava]
 related: [/beste-natvoer-kat/, /beste-kattenvoer-gesteriliseerde-kat/, /beste-kattenvoer-volgens-dierenarts/, /beste-kattenvoer-nierproblemen/]
 faq:
   - q: Welk kattenvoer is goed bij blaasgruis?
-    a: "Dat hangt af van het soort gruis. Struviet kan met speciaal dieetvoer oplossen, calciumoxalaat niet. Je dierenarts stelt vast wat het is en kiest het voer. Daarnaast helpt alles wat je kat meer laat drinken, zoals natvoer."
+    a: "Dat hangt af van het soort gruis. Struviet kan met speciaal dieetvoer oplossen, calciumoxalaat niet. Je dierenarts stelt vast wat het is en kiest het voer. Ook helpt alles wat je kat meer laat drinken, zoals natvoer."
   - q: Kan ik urinary-voer geven zonder dat mijn kat klachten heeft?
     a: "Gewoon urinary-voer uit de winkel kan geen kwaad voor de meeste katten, maar is ook niet nodig. Echt dieetvoer zoals 'Urinary S/O' geef je alleen op advies van de dierenarts."
   - q: Wanneer moet ik met spoed naar de dierenarts?
@@ -32,15 +32,13 @@ top10: 'ranking=urinary_nat+urinary_droog'
 top10_kw: 'urinary kattenvoer'
 top_n: 5
 keuze: |
-  **Wat is het beste urinary kattenvoer?** Mijn keuze voor preventie is **{{top1}}**, natvoer met weinig magnesium per kcal. Want eerlijk: vocht helpt de blaas meer dan welke urinary-brok ook.
+  **Plast je kat niet of bijna niet, bel dan vandaag nog je dierenarts.** Een verstopte plasbuis is levensgevaarlijk, vooral bij katers.
 
-  **Plast je kat niet of bijna niet? Bel vandaag nog je dierenarts.** Een verstopte plasbuis is levensgevaarlijk, vooral bij katers.
-
-  Hieronder mijn top {{top_n}}. Daarna: wat echt helpt, brokken met weinig magnesium en wanneer je dieetvoer nodig hebt.
+  Voor het voorkomen van blaasgruis helpt vocht eigenlijk meer dan welke urinary-brok ook. Daarom kies ik voor preventie natvoer met weinig magnesium per kcal: **{{top1}}** is daar nu de beste keuze.
 ---
 ## Wat echt helpt bij blaasgruis: vocht
 
-**Hoe meer je kat drinkt, hoe dunner de urine, hoe minder kans op gruis.** Natvoer is voor 80% water. Daarom staat natvoer bij mij bovenaan.
+Hoe meer je kat drinkt, hoe dunner de urine, hoe minder kans op gruis. Natvoer is voor 80% water. Daarom staat natvoer bij mij bovenaan.
 
 Mijn tips voor meer vocht:
 
@@ -56,7 +54,7 @@ Niet elke brok hier heet "urinary", maar ze hebben allemaal weinig magnesium per
 
 ## Beste dieetvoer bij struviet
 
-**Struviet kan oplossen met dieetvoer. Calciumoxalaat niet.** Welk gruis je kat heeft, ziet alleen de dierenarts.
+Struviet kan oplossen met dieetvoer. Calciumoxalaat niet. Welk gruis je kat heeft, ziet alleen de dierenarts.
 
 [[mini brand=royal-canin,hill-s dieet=alleen flag=urinewegen sort=score n=3 permerk=nee]]
 
@@ -72,7 +70,7 @@ Veel blaasontstekingen bij katten komen door stress: verhuizen, een nieuwe kat, 
 
 ## Wat is blaasgruis bij katten?
 
-**Blaasgruis zijn kleine kristallen in de urine.** Ze schuren in de blaas en kunnen samenklonteren tot een prop. Bij katers kan zo'n prop de dunne plasbuis afsluiten. Er zijn twee hoofdsoorten:
+Blaasgruis zijn kleine kristallen in de urine. Ze schuren in de blaas en kunnen samenklonteren tot een prop. Bij katers kan zo'n prop de dunne plasbuis afsluiten. Er zijn twee hoofdsoorten:
 
 - **Struviet:** ontstaat in te weinig zure urine. Kan oplossen met dieetvoer.
 - **Calciumoxalaat:** ontstaat in te zure urine. Lost niet op, soms is een operatie nodig.
@@ -87,7 +85,7 @@ Let op deze signalen:
 - plassen buiten de kattenbak, bijvoorbeeld op de badmat
 - veel likken bij de geslachtsdelen
 
-**Zit een kater in de bak en komt er niets? Dat is spoed.** Bel meteen de dierenarts, ook 's nachts.
+Zit een kater in de bak en komt er niets? Dat is spoed. Bel meteen de dierenarts, ook 's nachts.
 
 ## Hoe ontstaat blaasgruis bij katten?
 
@@ -115,4 +113,4 @@ Vers vlees kan, het geeft veel vocht. Het moet dan wel compleet zijn, en niet na
 
 ## Hoe lang duurt het voordat blaasgruis weg is?
 
-**Struviet lost met dieetvoer vaak binnen een paar weken op.** De dierenarts controleert meestal na twee tot vier weken de urine. Daarna blijft preventie belangrijk: veel vocht, een gezond gewicht en weinig stress. Calciumoxalaat lost niet op met voer.
+Struviet lost met dieetvoer vaak binnen een paar weken op. De dierenarts controleert meestal na twee tot vier weken de urine. Daarna blijft preventie belangrijk: veel vocht, een gezond gewicht en weinig stress. Calciumoxalaat lost niet op met voer.

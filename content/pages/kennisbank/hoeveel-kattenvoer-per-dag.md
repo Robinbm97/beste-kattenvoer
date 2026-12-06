@@ -6,8 +6,8 @@ primary_keyword: hoeveel kattenvoer per dag
 breadcrumb: Hoeveel voer per dag
 h1: Hoeveel kattenvoer per dag heeft je kat nodig?
 lead: "Te veel voer is duur én slecht voor je kat. Zo bepaal je hoeveel gram nat- of droogvoer je kat per dag nodig heeft."
-seo_title: "Hoeveel kattenvoer per dag? Tabel voor nat en droog voer"
-meta_description: "Hoeveel kattenvoer per dag heeft een kat nodig? Een duidelijke tabel voor droogvoer en natvoer per gewicht, plus tips om je kat op een gezond gewicht te houden."
+seo_title: "Hoeveel kattenvoer per dag? | Tabel voor nat en droog"
+meta_description: "Hoeveel kattenvoer per dag heeft je kat nodig? Een tabel per gewicht voor droogvoer en natvoer, plus hoe je je kat op een gezond gewicht houdt."
 image: duo
 image_alt: "Twee katten eten de juiste hoeveelheid kattenvoer per dag"
 updated: 2026-11-21

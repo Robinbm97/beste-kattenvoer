@@ -4,11 +4,11 @@ slug: /beste-kittenvoer/
 template: landing
 zooplus_titel: "Kittenvoer bij Zooplus"
 zooplus: kitten
-primary_keyword: kittenvoer
+primary_keyword: "beste kittenvoer"
 breadcrumb: Kittenvoer
-h1: 'Beste kittenvoer'
-seo_title: 'Beste kittenvoer 2026: top {{top_n}} (goedkoper dan je denkt)'
-meta_description: 'Beste kittenvoer? Mijn nummer 1 is {{top1}}: score {{top1_score}} voor {{top1_dag}} per dag. Bekijk mijn hele top {{top_n}} met eiwit en prijs per dag.'
+h1: "Beste kittenvoer"
+seo_title: "Beste kittenvoer | Veel eiwit en de juiste Ca:P-verhouding"
+meta_description: "Beste kittenvoer heeft veel eiwit en de juiste verhouding calcium en fosfor. Ik checkte {{kit_n_ratio}} etiketten, dit zijn de kittenvoeders die het goed doen."
 image: kittens
 image_alt: "Twee kittens op een krabpaal wachten op kittenvoer"
 featured: edgard-en-cooper
@@ -33,13 +33,13 @@ top10: 'ranking=kitten'
 top10_kw: 'kittenvoer'
 top_n: 7
 keuze: |
-  **Wat is het beste kittenvoer?** Mijn keuze is **{{top1}}**, bovenaan mijn ranglijst voor kittenvoer met veel eiwit én de juiste verhouding calcium en fosfor. {{top1_dag}} per dag.
+  Een kitten groeit in een paar maanden van een handvol naar een halve volwassen kat. Daarvoor heeft het veel eiwit en energie nodig, en de juiste verhouding tussen calcium en fosfor voor de botten. Juist dat laatste zit niet altijd goed, merkte ik toen ik de etiketten naast elkaar legde.
 
-  Hieronder mijn top {{top_n}}. Daarna: de beste kittenbrok voor weinig geld, het beste natvoer voor een kitten en wat ik zou laten liggen.
+  **Het beste kittenvoer is nu {{top1}}**: veel eiwit én een Ca:P-verhouding binnen de groeinorm, voor {{top1_dag}} per dag.
 ---
-## Beste kittenvoer met weinig geld
+## Het beste kittenvoer met weinig geld
 
-**Een goede kittenbrok kost 20 tot 30 cent per dag.**
+Een goede kittenbrok kost 20 tot 30 cent per dag. 
 
 [[mini form=droog stage=kitten minscore=5.5 sort=ppd n=3]]
 
@@ -51,7 +51,7 @@ Minder dan de bekende merken uit de dierenwinkel, met minstens zoveel eiwit.
 
 Heel jonge kittens eten makkelijker mousse of paté dan stukjes. Daarna mag het grover.
 
-## Beste kittenvoer met het meeste eiwit
+## Met het meeste eiwit
 
 [[mini stage=kitten sort=eiwit n=3]]
 
@@ -71,7 +71,7 @@ Royal Canin Kitten krijg je vaak mee van de fokker. Prima voer, maar je krijgt e
 
 ## Hoeveel voer geef je een kitten per dag?
 
-**Een kitten eet per kilo lichaamsgewicht twee tot drie keer zoveel als een volwassen kat.** Hoeveel gram dat is, hangt af van het voer. Volg de tabel op de verpakking en weeg je kitten elke week. Zo deel je het op:
+Een kitten eet per kilo lichaamsgewicht twee tot drie keer zoveel als een volwassen kat. Hoeveel gram dat is, hangt af van het voer. Volg de tabel op de verpakking en weeg je kitten elke week. Zo deel je het op:
 
 | Leeftijd | Maaltijden per dag | Tip |
 |---|---|---|
@@ -79,7 +79,7 @@ Royal Canin Kitten krijg je vaak mee van de fokker. Prima voer, maar je krijgt e
 | 3–6 maanden | 3 tot 4 | Brokjes mogen altijd beschikbaar staan |
 | 6–12 maanden | 2 tot 3 | Na sterilisatie de porties iets kleiner |
 
-**Groeit je kitten goed?** De eerste maanden komt een gezond kitten zo'n 80 tot 120 gram per week aan. Komt hij minder aan, of krijgt hij een dikke buik? Vraag dan de dierenarts.
+Groeit je kitten goed? De eerste maanden komt een gezond kitten zo'n 80 tot 120 gram per week aan. Komt hij minder aan, of krijgt hij een dikke buik? Vraag dan de dierenarts.
 
 ## Hoe voed je een kitten goed op?
 
@@ -91,6 +91,6 @@ Royal Canin Kitten krijg je vaak mee van de fokker. Prima voer, maar je krijgt e
 
 ## Wanneer stap je over op volwassen voer?
 
-**Rond 12 maanden.** Grote rassen zoals de Maine Coon groeien langer door. Die krijgen kittenvoer tot 15 à 18 maanden, zie [kattenvoer per ras](/beste-kattenvoer-per-ras/).
+Rond 12 maanden. Grote rassen zoals de Maine Coon groeien langer door. Die krijgen kittenvoer tot 15 à 18 maanden, zie [kattenvoer per ras](/beste-kattenvoer-per-ras/).
 
 Wordt je kitten rond zes maanden gesteriliseerd? Blijf kittenvoer geven, maar iets minder. Hoe je wisselt zonder maagklachten, lees je bij [kat overzetten op ander voer](/kennisbank/kat-overzetten-op-ander-voer/).

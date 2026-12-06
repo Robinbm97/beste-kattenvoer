@@ -27,6 +27,9 @@ export function parseWeight(title, size = '') {
   // drievoudig: '4 x 12x85 g' of '4x12x85g'
   const triple = src.match(/(\d+)\s*x\s*(\d+)\s*x\s*(\d+(?:[.,]\d+)?)\s*(kg|gr|gram|g)\b/i);
   if (triple) { const u = num(triple[1]) * num(triple[2]); return { grams: mult * u * toG(num(triple[3]), triple[4]), units: mult * u, unitG: toG(num(triple[3]), triple[4]) }; }
+  // '12x80 gram per 4 verpakkingen': het aantal verpakkingen staat achteraan
+  const perPack = src.match(/(\d+)\s*x\s*(\d+(?:[.,]\d+)?)\s*(kg|gr|gram|g)\b[^0-9]{0,12}per\s+(\d+)\s*(?:verpakkingen|dozen|stuks)/i);
+  if (perPack) { const u = num(perPack[1]) * num(perPack[4]); return { grams: mult * u * toG(num(perPack[2]), perPack[3]), units: mult * u, unitG: toG(num(perPack[2]), perPack[3]) }; }
   const inner = src.match(/(\d+)\s*(?:blikken|blikjes|zakjes|pouches|stuks|st\.?)?\s*x\s*(\d+(?:[.,]\d+)?)\s*(kg|gr|gram|g)\b/i);
   if (inner) {
     // buitenste aantal midden in de titel: 'Tender Cuts - 4 x Kip 6x85 g' = 4 doosjes van 6 × 85 g
@@ -84,12 +87,11 @@ export function classify(p) {
 }
 
 export function loadCatalog(root) {
-  const plein = read(`${root}/data/feed/plein-kat.json`);
   const bol = read(`${root}/data/feed/bol-kat.json`);
   const specs = read(`${root}/data/feed/bol-specs.json`) || {};
   // Zooplus: momentopname van de merkpagina's op zooplus.nl (links lopen via Awin, zie affUrl in build.mjs)
   const zoo = read(`${root}/data/feed/zooplus-kat.json`);
-  const raw = [...((plein && plein.products) || []), ...((bol && bol.products) || []).map((b) => ({ ...b, brand: b.brand || guessBrand(b.title) })), ...((zoo && zoo.products) || [])];
+  const raw = [...((bol && bol.products) || []).map((b) => ({ ...b, brand: b.brand || guessBrand(b.title) })), ...((zoo && zoo.products) || [])];
   // merknamen gelijktrekken (MAC's / MAC’s / Mac’s, TROVET / Trovet, PURINA®)
   const bkey = (b) => String(b || '').replace(/[®™]/g, '').replace(/[’`´]/g, "'").trim().toLowerCase();
   const BFIX = { purina: 'Purina', trovet: 'Trovet', virbac: 'Virbac', vitalstyle: 'Vitalstyle', carocroc: 'CaroCroc', "mac's": "MAC's", iams: 'IAMS', "hill's": "Hill's", 'hill s': "Hill's" };
@@ -128,7 +130,7 @@ export function loadCatalog(root) {
     items.push(it);
   }
   // groepeer varianten van hetzelfde product (los, 6x, 12x) per winkel en product
-  // groepeer op merk + naam, en voeg groepen samen die een EAN delen (zelfde product bij Plein en bol)
+  // groepeer op merk + naam, en voeg groepen samen die een EAN delen
   const groups = new Map();
   const byEan = new Map();
   for (const it of items) {
@@ -149,7 +151,8 @@ export function loadCatalog(root) {
       nut: nv ? nv.nut : null, gpd: best.gpd || (nv && nv.gpd) || null,
       rating: bolv.length ? Math.max(...bolv.map((v) => v.rating || 0)) || null : null,
       bolRank: bolv.length ? Math.min(...bolv.map((v) => v.rank || 9999)) : null,
-      key, id: slug(best.base).slice(0, 70) + '-' + hash(key),
+      // stabiele URL: op basis van de groepssleutel (merk + productnaam zonder verpakking), niet van de goedkoopste variant van vandaag
+      key, id: slug(key.split('|').slice(1).join(' ') || key).slice(0, 70).replace(/-$/, '') + '-' + hash(key),
       name: best.base, brand: best.brand, brandSlug: best.brandSlug,
       // het etiket weet het beter dan de titel: droog vocht <14% is brokken, ook als de feed 'nat' zegt
       form: nv ? nv.nut.form : best.form, stage: best.stage, flags: best.flags,
@@ -158,11 +161,29 @@ export function loadCatalog(root) {
       shops: [...new Set(vs.map((v) => v.shop))],
     });
   }
+  // Etiketcontrole: een eiwitwaarde die ver boven de rest van hetzelfde merk en dezelfde soort ligt,
+  // is bijna altijd een fout in de productinformatie van de winkel (bijv. Whiskas-zakjes met 12,5% eiwit
+  // in de feed, terwijl de verpakking 7,8% zegt). Zulke etiketten rekenen we niet mee: liever geen score dan een verkeerde.
+  {
+    const line = {};
+    for (const p of products) if (p.nut && !p.flags.includes('aanvullend')) (line[p.brand + '|' + p.form] ??= []).push(p.nut.pDM);
+    const med = (a) => { const s = [...a].sort((x, y) => x - y); return s[Math.floor(s.length / 2)]; };
+    for (const p of products) {
+      if (!p.nut || p.flags.includes('aanvullend')) continue;
+      const xs = line[p.brand + '|' + p.form];
+      const m = xs && xs.length >= 4 ? med(xs) : null;
+      const max = p.form === 'nat' ? 72 : 60;
+      if ((m != null && p.nut.pDM - m > 15 && p.nut.pDM > (p.form === 'nat' ? 62 : 52)) || p.nut.pDM > max) {
+        if (p.form === 'nat' && /filet|fillet|broth|bouill?on|boullion|\bhfc\b|flakes|in (?:eigen )?nat\b/i.test(p.name)) { p.flags = [...p.flags, 'aanvullend']; continue; }
+        p.nutSuspect = true; p.nut = null;
+      }
+    }
+  }
   // ppd herberekenen met energie van het voer als de beste variant zelf geen etiketdata had
   for (const p of products) {
     // onwaarschijnlijke energie voor compleet voer: etiket waarschijnlijk verkeerd gelezen, niet mee laten rekenen
     // natvoer met meer dan 80% eiwit in droge stof is vrijwel altijd pure vis of vlees in bouillon: aanvullend, geen maaltijd
-    if (p.nut && p.form === 'nat' && p.nut.pDM > 80 && !p.flags.includes('aanvullend')) {
+    if (p.nut && p.form === 'nat' && p.nut.pDM > 72 && !p.flags.includes('aanvullend')) {
       if (/filet|fillet|broth|bouill?on|boullion|\bhfc\b|flakes|in (?:eigen )?nat\b/i.test(p.name)) p.flags = [...p.flags, 'aanvullend'];
       else { p.nutSuspect = true; p.nut = null; } // waarschijnlijk etiket verkeerd uitgelezen: niet meerekenen, niets beweren
     }
@@ -178,7 +199,7 @@ export function loadCatalog(root) {
   // volledige data: echte samenstelling én alle analytische bestanddelen van het etiket, vocht niet geschat.
   // Alleen dan kan een productpagina de kernvraag 'wat zit erin en wat kost het' echt beantwoorden.
   for (const p of products) p.complete = !!(p.nut && p.nut.sam && !p.nut.moistureEstimated && !p.nut.estimatedRest && p.nut.fiber != null && p.ppd);
-  return { products, fetched: (plein && plein.fetched) || (bol && bol.fetched) || null, rawCount: raw.length };
+  return { products, fetched: (bol && bol.fetched) || (zoo && zoo.fetched) || null, rawCount: raw.length };
 }
 
 const KNOWN = ['Edgard & Cooper', "Lily's Kitchen", 'Almo Nature', 'Purina ONE', 'Pro Plan', 'Royal Canin', 'Wellness Core', 'Perfect Fit', 'Hill\'s', 'Felix', 'Sheba', 'Whiskas', 'Gourmet', 'IAMS', 'Yarrah', 'Smolke', 'Renske', 'Schesir', 'Prins', 'Voskes', 'Inaba', 'GimCat', 'Acana', 'Orijen', 'Catessy', 'Kitekat', 'Animonda', 'Applaws', 'Brit', 'Dreamies', 'Vitakraft'];

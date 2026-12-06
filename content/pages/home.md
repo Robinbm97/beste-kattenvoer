@@ -3,10 +3,10 @@ title: Home
 slug: /
 template: home
 primary_keyword: kattenvoer
-h1: Het beste kattenvoer zonder poespas
+h1: "Kattenvoer eerlijk vergeleken"
 lead: "Ik vergelijk kattenvoer op wat het écht kost per dag en wat er écht op het etiket staat. Voor als je het beste wilt voor je kat, ook als je portemonnee wat kleiner is."
-seo_title: "Kattenvoer vergelijken op prijs per dag | Beste-kattenvoer"
-meta_description: "Kattenvoer eerlijk vergeleken: prijs per dag, prijs per kilo en een kritische blik op het etiket. Vind goed voer voor je kat, ook als je op de kosten let."
+seo_title: "Kattenvoer eerlijk vergeleken | Prijs per dag en etiket"
+meta_description: "Kattenvoer eerlijk vergeleken op prijs per dag en wat er echt op het etiket staat. Ook als je op de kosten let, en ook als je vaste merk tegenvalt."
 image: hero
 image_alt: "Rode kat kijkt omhoog naar zijn baasje, wachtend op kattenvoer"
 featured: smolke
@@ -25,9 +25,11 @@ faq:
 
 Een zak brokken van €12 lijkt goedkoper dan een zak van €30. Tot je ziet dat de ene 2 kilo is en de andere 7. En natvoer in bakjes van 85 gram voelt goedkoop per stuk, maar kost per maand soms zes keer zoveel als brokken. Daarom reken ik alles om naar **prijs per dag**: wat kost het om één volwassen kat van 4 kilo een dag te voeden met dit voer?
 
-Op dit moment vergelijk ik **{{aantal}} kattenproducten** van **{{aantal_merken}} merken**, waarvan {{aantal_voer}} complete maaltijden. De prijzen komen elke dag vers uit de productfeeds van Plein en bol.com.
+Op dit moment vergelijk ik **{{aantal}} kattenproducten** van **{{aantal_merken}} merken**, waarvan {{aantal_voer}} complete maaltijden. De prijzen komen elke dag vers van bol.com en Zooplus.
 
 > Bij mij thuis lopen twee katten rond, Mila en Nala. Ik weet dus hoe snel een zak voer leeg is en hoe vaak je jezelf afvraagt of het niet goedkoper kan. Daar is deze site voor: eerlijk zeggen wat goed is, en wat gewoon goede marketing is.
+
+Wil je meteen weten wat ik zelf zou kopen, kijk dan bij [het beste kattenvoer](/beste-kattenvoer/). En wil je vooral besparen, dan staan de [kattenvoer aanbiedingen van deze week](/beste-kattenvoer-aanbiedingen/) voor je klaar.
 
 ## Kattenvoer kiezen voor jouw kat
 
@@ -47,9 +49,9 @@ Het grootste verschil zit niet tussen merken, maar tussen **nat en droog**. Gemi
 
 ## Goedkoop kattenvoer dat wel deugt
 
-Je hoeft niet het duurste voer te kopen om goed voor je kat te zorgen. Dit zijn de voordeligste complete brokken per dag, één per merk:
+Je hoeft niet het duurste voer te kopen om goed voor je kat te zorgen. Dit zijn de voordeligste complete brokken per dag die toch een voldoende halen, één per merk:
 
-[[lijst form=droog sort=ppd n=4]]
+[[lijst form=droog sort=ppd minscore=5.5 n=4]]
 
 Wil je meer weten over wat je voor weinig geld kunt kopen? Kijk bij [goedkoop kattenvoer](/beste-goedkope-kattenvoer/). Daar zet ik ook op een rij wanneer goedkoop juist duurkoop is.
 
@@ -68,13 +70,13 @@ Het volledige overzicht staat bij [het beste kattenvoer van {{jaar}}](/beste-kat
 
 ## Hier let ik op
 
-**Compleet of aanvullend.** Aanvullend voer is een traktatie, geen maaltijd. Op dit moment noemen {{aanvullend_aantal}} producten in de feed zichzelf aanvullend. Die markeer ik apart.
+Compleet of aanvullend. Aanvullend voer is een traktatie, geen maaltijd. Op dit moment noemen {{aanvullend_aantal}} producten in de feed zichzelf aanvullend. Die markeer ik apart.
 
-**Een benoemde vleessoort.** “Kip” zegt meer dan “vlees en dierlijke bijproducten”. En “met kip” betekent volgens de etiketregels minimaal 4 procent kip. Hoe je een etiket leest, leg ik uit in [kattenvoer etiket lezen](/kennisbank/kattenvoer-etiket-lezen/).
+Een benoemde vleessoort. “Kip” zegt meer dan “vlees en dierlijke bijproducten”. En “met kip” betekent volgens de etiketregels minimaal 4 procent kip. Hoe je een etiket leest, leg ik uit in [kattenvoer etiket lezen](/kennisbank/kattenvoer-etiket-lezen/).
 
 **De juiste levensfase.** Een kitten heeft ander voer nodig dan een kat van twaalf. Zie [kittenvoer](/beste-kittenvoer/) en [senior kattenvoer](/beste-kattenvoer-oudere-katten/).
 
-**Iets wat je kunt volhouden.** Het beste voer is voer dat je kat goed verdraagt en dat jij elke maand kunt betalen. Wisselen kost je kat elke keer gewenning.
+Iets wat je kunt volhouden. Het beste voer is voer dat je kat goed verdraagt en dat jij elke maand kunt betalen. Wisselen kost je kat elke keer gewenning.
 
 ## Kattenvoer vergelijken op jouw manier
 

@@ -4,16 +4,16 @@ slug: /beste-kattenvoer-in-blik/
 template: landing
 zooplus_titel: "Alle kattenvoer in blik bij Zooplus"
 zooplus: kattenvoer_blik
-primary_keyword: kattenvoer blik
+primary_keyword: "kattenvoer in blik"
 breadcrumb: Kattenvoer in blik
-h1: 'Beste kattenvoer in blik'
-seo_title: 'Beste kattenvoer in blik 2026: top {{top_n}} (+ bewaartips)'
-meta_description: 'Beste kattenvoer in blik? Mijn nummer 1 is {{top1}}: score {{top1_score}} voor {{top1_dag}} per dag. Bekijk mijn hele top {{top_n}} met eiwit en prijs per dag.'
+h1: "Kattenvoer in blik"
+seo_title: "Kattenvoer in blik | Het beste blik op eiwit en prijs"
+meta_description: "Kattenvoer in blik is per kilo {{blik_verschil}} {{blik_goedkoper}} dan zakjes. Dit blik scoort het best op eiwit en prijs, plus hoe je een open blik bewaart."
 image: kom
 image_alt: "Kom met kattenvoer uit blik op een keukenvloer"
 updated: 2026-11-28
 published: 2026-11-18
-sources: [plein_feed, bol_api]
+sources: [zooplus_feed, bol_api]
 related: [/beste-natvoer-kat/, /beste-goedkope-kattenvoer/, /beste-kattenvoer-aanbiedingen/, /kennisbank/kosten-kattenvoer-per-maand/]
 faq:
   - q: Is kattenvoer in blik goedkoper dan zakjes?
@@ -30,13 +30,13 @@ top10: 'form=nat zoek=blik|\bcan\b|dose sort=score'
 top10_kw: 'kattenvoer in blik'
 top_n: 5
 keuze: |
-  **Wat is het beste kattenvoer in blik?** Mijn keuze is **{{top1}}**: score {{top1_score}}, {{top1_dag}} per dag. Blik is per kilo {{blik_goedkoper}} dan zakjes, en je hebt minder afval.
+  Ik ben eigenlijk best fan van blik. Een groot blik is per kilo vaak voordeliger dan losse zakjes, je hebt minder afval en met een plastic deksel bewaar je de rest prima een dag in de koelkast.
 
-  Hieronder mijn top {{top_n}}. Daarna: waarom blik, het goedkoopste goede blik en hoe je een open blik bewaart.
+  **Het beste kattenvoer in blik is nu {{top1}}**, met een score van {{top1_score}} voor {{top1_dag}} per dag.
 ---
 ## Waarom kiezen voor deze verpakking?
 
-**Natvoer in blik kost gemiddeld {{blik_kg}} per kilo, in zakjes {{zak_kg}}.** Ook gooi je minder plastic weg.
+Natvoer in blik kost gemiddeld {{blik_kg}} per kilo, in zakjes {{zak_kg}}. Ook gooi je minder plastic weg.
 
 ## Goedkoopste goede keuze
 
@@ -58,7 +58,7 @@ Eén kat? Neem kleine blikjes van 200 gram. Iets duurder per kilo, maar je gooit
 
 ## Hoeveel blikvoer geef je per dag?
 
-**Een kat van 4 kilo eet ongeveer 240 gram natvoer per dag als hij niets anders krijgt.**
+Een kat van 4 kilo eet ongeveer 240 gram natvoer per dag als hij niets anders krijgt. 
 
 | Gewicht kat | Gram per dag | Blik van 400 gram | Blik van 200 gram |
 |---|---|---|---|
@@ -70,15 +70,15 @@ Eén kat en een groot blik? Dan blijft er elke keer de helft over. Die moet binn
 
 ## Blik of zakjes: wat is beter?
 
-**Voor je kat maakt het niet uit, voor je portemonnee wel.** Blik is per kilo meestal goedkoper en geeft minder afval. Zakjes zijn handig als je kat elke maaltijd iets anders wil, of als je maar één kat hebt.
+Voor je kat maakt het niet uit, voor je portemonnee wel. Blik is per kilo meestal goedkoper en geeft minder afval. Zakjes zijn handig als je kat elke maaltijd iets anders wil, of als je maar één kat hebt.
 
 ## Hoe lang blijft een dichte verpakking goed?
 
-**Meestal een tot drie jaar.** Kijk op de datum. Gebruik geen blik met een bolle bovenkant, een flinke deuk in de naad of roest. Dan kan er lucht bij zijn gekomen.
+Meestal een tot drie jaar. Kijk op de datum. Gebruik geen blik met een bolle bovenkant, een flinke deuk in de naad of roest. Dan kan er lucht bij zijn gekomen.
 
 ## Is blikvoer gezond voor katten?
 
-**Ja, compleet blikvoer is net zo gezond als zakjes.** Het heeft dezelfde voordelen: veel vocht en vaak veel eiwit. Let op twee dingen:
+Ja, compleet blikvoer is net zo gezond als zakjes. Het heeft dezelfde voordelen: veel vocht en vaak veel eiwit. Let op twee dingen:
 
 - **Compleet of aanvullend?** Veel blikjes met "filets" of "in bouillon" zijn aanvullend. Dat is een snack.
 - **Paté of brokjes in saus?** Paté heeft vaak meer vlees. Saus en gelei zijn lekker, maar je betaalt voor water en bindmiddel.

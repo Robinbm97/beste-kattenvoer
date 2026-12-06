@@ -4,19 +4,19 @@ slug: /hoe-wij-scoren/
 template: article
 primary_keyword: kattenvoer score
 breadcrumb: Hoe ik score
-h1: Zo komt mijn kattenvoer score tot stand
+h1: "Kattenvoer score: zo reken ik het uit"
 lead: "Geen gevoel, geen sponsoring: elke score is berekend uit het etiket en de prijs. Hier lees je precies hoe."
-seo_title: "Hoe ik kattenvoer score: eiwit, koolhydraten en prijs"
-meta_description: "Uitleg van onze kattenvoer score: eiwit in droge stof (40%), prijs per 100 gram eiwit (25%), koolhydraten (20%) en het etiket (15%). Eerlijk en controleerbaar."
+seo_title: "Kattenvoer score | Zo reken ik elk etiket eerlijk door"
+meta_description: "Kattenvoer score uitgelegd: eiwit 40%, prijs per eiwit 25%, koolhydraten 20% en etiket 15%. Plus waarom een open etiket bij mij niet boven een 7 komt."
 image: brokken
 image_alt: "Brokken in een kom, de basis van onze kattenvoer score"
-updated: 2026-11-21
+updated: 2026-12-06
 published: 2026-11-18
 sources: [fediaf, fediaf_label, nrc_energie, fediaf_energie, wsava]
 related: [/beste-eiwitrijk-kattenvoer/, /kattenvoer/, /kennisbank/kattenvoer-etiket-lezen/]
 faq:
   - q: Waar komen de etiketgegevens vandaan?
-    a: "Uit de productinformatie die bol.com per artikel deelt, de analytische bestanddelen van het etiket. Is hetzelfde product ook bij Plein te koop, dan koppel ik het via de EAN-code."
+    a: "Uit de productinformatie die bol.com per artikel deelt, de analytische bestanddelen van het etiket. Zooplus deelt geen etiketgegevens, dus daar koppel ik het product aan dezelfde naam bij bol.com."
   - q: Waarom heeft niet elk voer een score?
     a: "Zonder analytische bestanddelen kan ik niet eerlijk rekenen. Die producten staan wel in de vergelijker, maar zonder score."
 ---
@@ -24,10 +24,16 @@ faq:
 
 | Onderdeel | Weging | Wat ik meet |
 |---|---|---|
-| Eiwit | 40% | Eiwit in de droge stof. 25% geeft 0 punten, 55% of meer geeft 10 |
+| Eiwit | 40% | Eiwit in de droge stof. Brokken: 25% geeft 0 punten, 50% of meer een 10. Natvoer: 30% geeft 0, 60% of meer een 10 |
 | Prijs per eiwit | 25% | Prijs per 100 gram eiwit, vergeleken met ander voer van dezelfde soort |
 | Koolhydraten | 20% | Berekende koolhydraten in de droge stof. 45% geeft 0 punten, 5% geeft 10 |
 | Etiket | 15% | Een benoemd dierlijk ingrediënt vooraan, geen vage vleesomschrijving |
+
+## Twee regels die ik in december 2026 heb toegevoegd
+
+De eerste gaat over open etiketten. Staat er op de zak "vlees en dierlijke bijproducten", of geeft een merk dat altijd zo etiketteert helemaal geen samenstelling, dan weet je eigenlijk niet welk vlees je kat eet. Zulk voer kan op de cijfers prima scoren, omdat natvoer van Felix of Gourmet bijvoorbeeld veel eiwit heeft als je het water wegrekent. Toch vond ik het niet eerlijk dat het daardoor bovenaan mijn lijstjes belandde terwijl ik er op de merkpagina kritisch over ben. Daarom geldt nu: **met een open samenstelling kom je bij mij niet boven een 7.**
+
+De tweede gaat over fouten in de productinformatie. De etiketgegevens komen van bol.com, en daar staat soms een getal dat niet kan kloppen. Zo stond Whiskas-natvoer in de feed met 12,5% eiwit, terwijl op de verpakking 7,8% staat. Omgerekend leek het daardoor een van de eiwitrijkste natvoeders van Nederland. Ligt het eiwit van een product veel hoger dan bij de rest van hetzelfde merk en dezelfde soort, of boven wat bij compleet voer realistisch is (72% in de droge stof bij natvoer, 60% bij brokken), dan reken ik dat etiket niet meer mee. Liever geen score dan een score die op een tikfout rust.
 
 ## Waarom eiwit het zwaarst telt
 
@@ -67,7 +73,7 @@ Ontbreekt de samenstelling helemaal, dan kan ik het etiketdeel niet goed beoorde
 
 ## Waarom dit geen smaaktest is
 
-Ik krijg vaak de vraag waarom ik niet gewoon kijk wat katten lekker vinden. Het eerlijke antwoord: smaak is per kat zo verschillend dat een test met een paar katten weinig zegt. Daarnaast vinden katten vaak juist het voer met veel vet en smaakversterkers het lekkerst. Dat is niet hetzelfde als het beste voer.
+Ik krijg vaak de vraag waarom ik niet gewoon kijk wat katten lekker vinden. Het eerlijke antwoord: smaak is per kat zo verschillend dat een test met een paar katten weinig zegt. Ook vinden katten vaak juist het voer met veel vet en smaakversterkers het lekkerst. Dat is niet hetzelfde als het beste voer.
 
 Wat ik wel meeneem: hoe populair een voer is bij bol.com en hoe kopers het beoordelen. Dat staat in de reviews, maar het telt niet mee in de score.
 

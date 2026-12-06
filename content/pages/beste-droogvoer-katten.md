@@ -4,12 +4,12 @@ slug: /beste-droogvoer-katten/
 template: landing
 zooplus_titel: "Alle droogvoer voor katten bij Zooplus"
 zooplus: kattenvoer_droog
-primary_keyword: beste droogvoer voor katten
-synonyms: [kattenbrokken, brokken, droogvoer voor je kat]
+primary_keyword: "beste kattenbrokken"
+synonyms: ["droogvoer", "brokken", "droogvoer voor katten", "droogvoer voor je kat"]
 breadcrumb: Beste droogvoer
-h1: 'Beste droogvoer voor katten'
-seo_title: 'Beste droogvoer voor katten 2026: top {{top_n}} (nagerekend)'
-meta_description: 'Beste droogvoer voor katten? Mijn nummer 1 is {{top1}}: score {{top1_score}} voor {{top1_dag}} per dag. Plus de rest van mijn top {{top_n}} kattenbrokken.'
+h1: "Beste kattenbrokken"
+seo_title: "Beste kattenbrokken | Droogvoer nagerekend op eiwit en prijs"
+meta_description: "Beste kattenbrokken hebben minstens 40% eiwit in de droge stof. Ik rekende alle zakken door, en mijn nummer 1 kost nu {{top1_dag}} per dag."
 image: bak
 image_alt: "Grijze kat zit in een voerbak, het beste droogvoer voor katten"
 featured: iams
@@ -35,28 +35,28 @@ faq:
   - q: "Hoeveel gram kattenbrokken per dag?"
     a: "Een volwassen kat van 4 kilo eet ongeveer 52 gram brokken per dag. Een kat van 3 kilo zo'n 43 gram, een kat van 6 kilo ongeveer 68 gram."
 top10: 'form=droog stage=adult sort=score'
-top10_kw: 'beste droogvoer voor katten'
+top10_kw: "kattenbrokken"
 top_n: 9
 keuze: |
-  **Wat is het beste droogvoer voor katten?** Mijn keuze is **{{top1}}**: {{top1_eiwit}} eiwit in de droge stof voor {{top1_dag}} per dag. Geen bekend merk, wel de beste brok die ik vond.
+  Bij brokken hanteer ik één harde grens: minstens 40% eiwit in de droge stof. Daaronder koop je vooral vulling, meestal granen of aardappel. Verrassend veel bekende zakken halen dat niet.
 
-  Hieronder mijn top {{top_n}}. Daarna: de beste brokken voor weinig geld, met het meeste eiwit, en welke bekende zakken ik zou laten staan.
+  **De beste kattenbrokken zijn nu {{top1}}**: {{top1_eiwit}} eiwit in de droge stof voor {{top1_dag}} per dag.
 ---
-## Beste droogvoer voor katten met weinig geld
+## De beste kattenbrokken met weinig geld
 
-**Goede brokken kosten rond de 22 tot 25 cent per dag.** Deze scoren toch een 6 of hoger:
+Goede brokken kosten rond de 22 tot 25 cent per dag. Deze scoren toch een 6 of hoger:
 
 [[mini form=droog stage=adult minscore=6 sort=ppd n=3]]
 
 Mijn tip: neem een zak van 7 tot 10 kilo, dat is per dag het goedkoopst. Heb je één kat? Doe de brokken in een afsluitbare bak, anders worden ze oud.
 
-## Beste kattenbrokken met het meeste eiwit
+## Met het meeste eiwit
 
 [[mini form=droog stage=adult sort=eiwit n=3]]
 
 Een kat is een vleeseter. Dus eiwit is het eerste waar ik naar kijk. Onder de 35% vind ik brokken mager.
 
-## Beste droogvoer als geld niet uitmaakt
+## Als geld niet uitmaakt
 
 [[mini form=droog stage=adult class=premium sort=score n=3]]
 
@@ -64,9 +64,9 @@ Mooie brokken. Maar mijn nummer 1 scoort hoger en is goedkoper. Premium hoeft du
 
 ## Brokken die ik zou laten staan
 
-[[mini ids=royal-canin-indoor-27-kattenvoer-10kg-voor-de-volwassen-binnenkat-xn12c,edgard-en-cooper-kattenvoer-adult-kip-4-kg-1384y,whiskas-1-kattenbrokken-kip-7-kg-1u4cr]]
+[[mini ids=royal-canin-indoor-27-kattenvoer-10kg-voor-de-volwassen-binnenkat-xn12c,edgard-en-cooper-kattenvoer-adult-kip-4-kg-1384y,whiskas-kattenbrokken-adult-ihqsu]]
 
-**Bekend betekent niet beter.** Weinig eiwit, en bij de eerste twee betaal je er ook nog flink voor.
+Bekend betekent niet beter. Weinig eiwit, en bij de eerste twee betaal je er ook nog flink voor.
 
 ## Is alleen droogvoer wel goed?
 
@@ -76,13 +76,13 @@ Ja, als er "compleet" op de zak staat. Eén ding: er zit bijna geen vocht in. Du
 - Probeer een drinkfontein. Veel katten drinken daar meer uit.
 - Of geef één zakje natvoer per dag erbij.
 
-## Wat zijn goede kattenbrokken? Zo check je een zak in 10 seconden
+## Zo check je een zak in tien seconden
 
 Draai de zak om. Staat er een dier vooraan, zoals kip of zalm? Goed teken. Staat er "granen" of "vlees en dierlijke bijproducten"? Dan weet je minder goed wat erin zit. Meer uitleg bij [etiket lezen](/kennisbank/kattenvoer-etiket-lezen/).
 
-## Hoeveel gram kattenbrokken per dag?
+## Hoeveel gram geef je per dag?
 
-**Een volwassen kat van 4 kilo eet ongeveer 52 gram brokken per dag.** Dat is gerekend met een gemiddelde brok van 380 kcal per 100 gram.
+Een volwassen kat van 4 kilo eet ongeveer 52 gram brokken per dag. Dat is gerekend met een gemiddelde brok van 380 kcal per 100 gram.
 
 | Gewicht kat | Gram brokken per dag |
 |---|---|
@@ -93,7 +93,7 @@ Draai de zak om. Staat er een dier vooraan, zoals kip of zalm? Goed teken. Staat
 
 Gesteriliseerd of een rustige binnenkat? Dan is 35 tot 50 gram vaak genoeg voor een kat van 4 kilo. Zie [kattenvoer voor een gesteriliseerde kat](/beste-kattenvoer-gesteriliseerde-kat/). Geef je ook natvoer? Elk zakje vervangt ongeveer 18 gram brokken.
 
-## Hoe lang blijven kattenbrokken goed?
+## Hoe lang blijft een open zak goed?
 
 - **Dichte zak:** tot de datum op de verpakking.
 - **Open zak:** vier tot zes weken. Daarna worden de vetten ranzig en eet je kat het minder graag.
@@ -101,8 +101,8 @@ Gesteriliseerd of een rustige binnenkat? Dan is 35 tot 50 gram vaak genoeg voor 
 
 Mijn tip: laat de brokken in de originele zak en zet die zak in een afgesloten bak. Dan blijven ze vers en heb je de houdbaarheidsdatum nog.
 
-## Kattenbrokken weken: wanneer en hoe?
+## Brokken weken: wanneer en hoe?
 
-**Weken is handig voor kittens, oude katten en katten met slechte tanden.** Zet de brokken tien tot vijftien minuten in lauw water. Geweekte brokken bederven net zo snel als natvoer: haal ze na een paar uur weg.
+Weken is handig voor kittens, oude katten en katten met slechte tanden. Zet de brokken tien tot vijftien minuten in lauw water. Geweekte brokken bederven net zo snel als natvoer: haal ze na een paar uur weg.
 
 Heeft je kat gebitsproblemen? Kijk bij [kattenvoer bij gebitsproblemen](/beste-kattenvoer-gebitsproblemen/).

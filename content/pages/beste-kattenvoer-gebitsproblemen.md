@@ -2,13 +2,13 @@
 title: Kattenvoer bij gebitsproblemen
 slug: /beste-kattenvoer-gebitsproblemen/
 template: landing
-primary_keyword: beste kattenvoer voor gebitsproblemen
+primary_keyword: "kattenvoer gebitsproblemen"
 secondary_keywords: [beste kattenvoer voor slechte tanden, beste kattenvoer voor tanden, beste kattenvoer voor paradontitis, beste kattenvoer gebit, beste kattenvoer voor oudere katten met slechte tanden]
 search_intent: commercial
 breadcrumb: Gebitsproblemen
-h1: 'Beste kattenvoer voor gebitsproblemen'
-seo_title: 'Beste kattenvoer voor gebitsproblemen 2026: top {{top_n}} dental'
-meta_description: 'Beste kattenvoer voor gebitsproblemen? Mijn nummer 1 is {{top1}} voor {{top1_dag}} per dag. Plus mijn top {{top_n}} dental brokken en zacht voer bij slechte tanden.'
+h1: "Kattenvoer bij gebitsproblemen"
+seo_title: "Kattenvoer gebitsproblemen | Dental brok of zacht voer?"
+meta_description: "Kattenvoer bij gebitsproblemen: een dental brok helpt tegen tandplak, maar heeft je kat al pijn, dan geef je juist zacht voer. Zo kies je wat past."
 image: senior
 image_alt: "Oudere kat met slechte tanden eet zacht kattenvoer uit een bakje"
 updated: 2026-11-28
@@ -27,18 +27,18 @@ faq:
   - q: "Hoe poets je de tanden van een kat?"
     a: "Met speciale kattentandpasta en een kleine tandenborstel of vingerborstel. Begin rustig met alleen de tandpasta laten proeven en bouw het op. Gebruik nooit tandpasta voor mensen."
 top10: 'form=droog zoek=dental|oral care|t/d dieet=ja permerk=nee sort=ppd'
-top10_kw: 'kattenvoer voor gebitsproblemen'
+top10_kw: "kattenvoer bij gebitsproblemen"
 top_n: 5
 keuze: |
-  **Wat is het beste kattenvoer voor gebitsproblemen?** Mijn keuze is **{{top1}}**: een dental brok die tandplak wegschuurt, voor {{top1_dag}} per dag. Hij scoort laag op eiwit, dus geef hem naast natvoer.
+  Bij gebitsproblemen hangt het goede voer af van hoe ver het al is. Gaat het om tandplak voorkomen, dan helpt een dental brok die bij het kauwen langs de tanden schuurt. **Heeft je kat al pijn, losse tanden of ontstoken tandvlees, dan helpt een harde brok niet en geef je juist zacht voer.**
 
-  **Heeft je kat al pijn, losse tanden of ontstoken tandvlees? Dan helpt een harde brok niet en geef je juist zacht voer.** Hieronder mijn top {{top_n}}. Daarna: zacht voer bij slechte tanden en wanneer je naar de dierenarts gaat.
+  Voor het voorkomen kies ik nu **{{top1}}**, voor {{top1_dag}} per dag. Hij scoort niet hoog op eiwit, dus ik zou hem naast natvoer geven.
 ---
 ## Zo werkt kattenvoer voor gebitsproblemen
 
-**Een dental brok werkt als een tandenborstel: de tand zakt erin voordat de brok breekt.** Daarvoor is de brok groot en vezelig. Gewone brokken zijn klein en hard. Die breken meteen of gaan heel naar binnen.
+Een dental brok werkt als een tandenborstel: de tand zakt erin voordat de brok breekt. Daarvoor is de brok groot en vezelig. Gewone brokken zijn klein en hard. Die breken meteen of gaan heel naar binnen.
 
-**Eerlijk: dental brokken scoren laag in mijn gewone score.** Ze bevatten zo'n 32% eiwit in de droge stof, en wat koolhydraten nodig zijn voor de stevige brok. Je ruilt dus wat eiwit in voor een schoner gebit. Daarom geef ik ze liefst als deel van het menu, niet als enige voer.
+Eerlijk: dental brokken scoren laag in mijn gewone score. Ze bevatten zo'n 32% eiwit in de droge stof, en wat koolhydraten nodig zijn voor de stevige brok. Je ruilt dus wat eiwit in voor een schoner gebit. Daarom geef ik ze liefst als deel van het menu, niet als enige voer.
 
 Dental voer is vooral **preventie**: minder tandplak en tandsteen bij een kat met een gezond gebit. Het lost bestaand tandsteen niet op. Dat haalt de dierenarts weg.
 
@@ -52,7 +52,7 @@ Liever brokken? Laat ze tien minuten weken in lauw water. Dan worden ze zacht.
 
 ## Oudere kat met slechte tanden
 
-**Bij oudere katten zie je gebitsproblemen het vaakst.** Ze eten dan opeens langzamer, laten brokjes vallen of eten alleen nog natvoer. Zacht en smakelijk voer helpt ze op gewicht te blijven. Meer over voer voor oudere katten lees je bij [senior kattenvoer](/beste-kattenvoer-oudere-katten/).
+Bij oudere katten zie je gebitsproblemen het vaakst. Ze eten dan opeens langzamer, laten brokjes vallen of eten alleen nog natvoer. Zacht en smakelijk voer helpt ze op gewicht te blijven. Meer over voer voor oudere katten lees je bij [senior kattenvoer](/beste-kattenvoer-oudere-katten/).
 
 ## Wanneer naar de dierenarts?
 
@@ -71,11 +71,11 @@ Natvoer plakt iets meer aan de tanden dan brokken. Maar gewone kleine brokken po
 
 ## Hoeveel tanden heeft een kat?
 
-**Een volwassen kat heeft 30 tanden, een kitten 26 melktanden.** Tussen ongeveer 3 en 6 maanden wisselt een kitten van tanden. Je vindt dan soms een klein tandje op de grond of in het voerbakje. Dat is normaal.
+Een volwassen kat heeft 30 tanden, een kitten 26 melktanden. Tussen ongeveer 3 en 6 maanden wisselt een kitten van tanden. Je vindt dan soms een klein tandje op de grond of in het voerbakje. Dat is normaal.
 
 ## Hoe poets je de tanden van een kat?
 
-**Poetsen helpt meer tegen tandplak dan welk voer ook.** Zo bouw je het op:
+Poetsen helpt meer tegen tandplak dan welk voer ook. Zo bouw je het op:
 
 1. **Week 1:** laat je kat kattentandpasta van je vinger likken. Gebruik nooit tandpasta voor mensen.
 2. **Week 2:** wrijf met je vinger over de tanden en het tandvlees.

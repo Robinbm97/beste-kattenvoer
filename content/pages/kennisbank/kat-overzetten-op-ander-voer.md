@@ -4,10 +4,10 @@ slug: /kennisbank/kat-overzetten-op-ander-voer/
 template: article
 primary_keyword: kat overzetten op ander voer
 breadcrumb: Overstappen op ander voer
-h1: Je kat overzetten op ander voer, stap voor stap
+h1: "Kat overzetten op ander voer in tien dagen"
 lead: "Een kat is een gewoontedier, en zijn maag ook. Zo stap je over op nieuw voer zonder diarree, braken of een kat die zijn bak negeert."
-seo_title: "Kat overzetten op ander voer: een schema van 10 dagen"
-meta_description: "Je kat overzetten op ander voer zonder maagklachten? Volg dit schema van 10 dagen, met tips voor kieskeurige katten en wat je doet als het misgaat."
+seo_title: "Kat overzetten op ander voer | Schema van 10 dagen"
+meta_description: "Kat overzetten op ander voer zonder diarree of braken? Volg dit schema van 10 dagen, met tips voor kieskeurige katten en wat je doet als het misgaat."
 image: kom
 image_alt: "Kat eet uit een bak tijdens het overzetten op ander voer"
 updated: 2026-11-21
@@ -37,13 +37,13 @@ Heeft je kat een gevoelige maag, neem dan twee weken in plaats van tien dagen.
 
 ## Kat overzetten op ander voer: tips voor kieskeurige katten
 
-**Meng goed.** Bij brokken: schud oud en nieuw door elkaar, zodat je kat niet alleen de oude eruit vist.
+Meng goed. Bij brokken: schud oud en nieuw door elkaar, zodat je kat niet alleen de oude eruit vist.
 
-**Maak natvoer lauw.** Even op kamertemperatuur laten komen maakt het geuriger en lekkerder.
+Maak natvoer lauw. Even op kamertemperatuur laten komen maakt het geuriger en lekkerder.
 
-**Blijf rustig.** Katten voelen het als je staat te wachten tot ze eten. Zet de bak neer en loop weg.
+Blijf rustig. Katten voelen het als je staat te wachten tot ze eten. Zet de bak neer en loop weg.
 
-**Geen snoepjes.** Tijdens het overstappen geen snacks, anders wacht je kat op iets beters.
+Geen snoepjes. Tijdens het overstappen geen snacks, anders wacht je kat op iets beters.
 
 ## Wanneer stop je met je kat overzetten op ander voer?
 
@@ -53,7 +53,7 @@ Krijgt je kat diarree, gaat hij braken of eet hij een dag niet, ga dan terug naa
 
 Je zou denken dat een kat gewoon eet wat er in de bak ligt. Maar de darmen van een kat zijn gewend aan zijn vaste voer. De bacteriën in de darm hebben zich daarop ingesteld. Krijgt hij van de ene op de andere dag iets heel anders, dan kunnen die bacteriën het niet bijbenen. Het gevolg zie je in de kattenbak: dunne ontlasting, soms braken, of een kat die opeens niet meer wil eten.
 
-Daarnaast zijn katten gewoontedieren. Geur, vorm en structuur van het voer doen er voor ze veel toe. Een kat die jaren stukjes in saus heeft gegeten, vindt een droge brok vaak maar raar. Door langzaam te mengen, went hij aan de nieuwe geur terwijl het vertrouwde voer er nog bij zit.
+Ook zijn katten gewoontedieren. Geur, vorm en structuur van het voer doen er voor ze veel toe. Een kat die jaren stukjes in saus heeft gegeten, vindt een droge brok vaak maar raar. Door langzaam te mengen, went hij aan de nieuwe geur terwijl het vertrouwde voer er nog bij zit.
 
 ## Van natvoer naar droogvoer en andersom
 

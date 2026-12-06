@@ -94,7 +94,7 @@ export function cleanSam(spec) {
   c = c.replace(/\bbr\s*\/\s*/gi, ' ').replace(/^\s*(samenstelling|ingredi[eë]nten)\s*:?\s*/i, '').replace(/<[^>]+>/g, ' ').trim();
   if ((c.match(/,/g) || []).length < 3) return '';
   c = c.replace(/^[\s.,;:]+/, '');
-  if (/(je kat|jouw kat|deze |dragen bij|heerlijk|lekker|weerstaan|kwaliteit|boordevol|waarom|smakelijk)/i.test(c.slice(0, 120))) return '';
+  if (/(je kat|jouw kat|uw kat|deze |dragen bij|heerlijk|lekker|weerstaan|kwaliteit|boordevol|waarom|smakelijk|smaakt|gecre[eë]erd|aroma|sensationeel|daarom|geselecteer|ontdek|verwen)/i.test(c.slice(0, 160))) return '';
   c = c.replace(/,?\s*De ingredi[eë]nten.*$/i, '');
   const cut = c.slice(40).search(/\.\s+(?=[A-Z][a-z]+\s+[a-z])/);
   if (cut >= 0) c = c.slice(0, cut + 41);
@@ -112,6 +112,8 @@ export const meatFirst = (sam) => { const f = firstIngredient(sam); return f ? M
 export const OPEN_LABEL = /^(felix|whiskas|gourmet|sheba|kitekat|perfect fit|friskies|purina gourmet|cat chow)/i;
 export const vagueMeat = (sam) => /vlees en dierlijke bijproducten|dierlijke bijproducten/i.test(sam || '');
 
+// Maximale score bij een open samenstelling
+export const OPEN_CAP = 7;
 // Score 0–10 met uitleg per onderdeel
 export function scoreProduct(p, ctx) {
   const n = p.nut;
@@ -136,8 +138,13 @@ export function scoreProduct(p, ctx) {
   if (lc && lc.plant.length) sEtiket -= 1; // eiwit opgekrikt met plantaardig eiwit
   if (lc && lc.firstGrain && lc.firstGrain <= 2) sEtiket -= 1; // granen bovenaan
   sEtiket = clamp(sEtiket);
-  const total = 0.4 * sEiwit + 0.2 * sKh + 0.25 * sPrijs + 0.15 * sEtiket;
-  return { total: +Math.max(1, total).toFixed(1), eiwit: +sEiwit.toFixed(1), kh: +sKh.toFixed(1), prijs: +sPrijs.toFixed(1), etiket: +sEtiket.toFixed(1) };
+  let total = 0.4 * sEiwit + 0.2 * sKh + 0.25 * sPrijs + 0.15 * sEtiket;
+  // Open samenstelling ('vlees en dierlijke bijproducten', of geen samenstelling bij een merk dat altijd open
+  // etiketteert): dan weet je niet welk vlees erin zit. Daarmee kom je bij mij niet boven een 7, hoe goed de cijfers ook zijn.
+  const open = vagueMeat(n.sam) || (OPEN_LABEL.test(p.brand || '') && !labelCheck(n.sam));
+  const capped = open && total > OPEN_CAP;
+  if (capped) total = OPEN_CAP;
+  return { total: +Math.max(1, total).toFixed(1), eiwit: +sEiwit.toFixed(1), kh: +sKh.toFixed(1), prijs: +sPrijs.toFixed(1), etiket: +sEtiket.toFixed(1), open, capped };
 }
 
 // ---------- etiket-check: granen, plantaardig eiwit, zetmeelvervangers en percentages ----------

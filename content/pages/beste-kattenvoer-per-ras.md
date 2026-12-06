@@ -2,13 +2,13 @@
 title: Kattenvoer per ras
 slug: /beste-kattenvoer-per-ras/
 template: landing
-primary_keyword: beste kattenvoer per ras
+primary_keyword: "kattenvoer per ras"
 secondary_keywords: [beste kattenvoer maine coon, beste kattenvoer britse korthaar, beste kattenvoer ragdoll, beste kattenvoer raskat]
 search_intent: commercial
 breadcrumb: Kattenvoer per ras
-h1: 'Beste kattenvoer per ras: Maine Coon, Britse Korthaar en Ragdoll'
-seo_title: 'Beste kattenvoer per ras 2026: top {{top_n}} (Maine Coon & meer)'
-meta_description: 'Beste kattenvoer per ras? Voor een Maine Coon is mijn nummer 1 {{top1}} voor {{top1_dag}} per dag. Plus Britse Korthaar, Ragdoll en meer.'
+h1: "Kattenvoer per ras: Maine Coon, Britse Korthaar en Ragdoll"
+seo_title: "Kattenvoer per ras | Maine Coon, Ragdoll en Britse Korthaar"
+meta_description: "Kattenvoer per ras: wat rasvoer doet voor je Maine Coon, Ragdoll of Britse Korthaar. En eerlijk gezegd: elk compleet kattenvoer is voor elk ras geschikt."
 image: grijs
 image_alt: "Grijze Britse Korthaar kat naast een voerbak"
 updated: 2026-11-28
@@ -30,13 +30,13 @@ top10: 'ids=royal-canin-maine-coon-adult-kattenvoer-2-x-10kg-volwassen-maine-coo
 top10_kw: 'kattenvoer per ras'
 top_n: 7
 keuze: |
-  **Wat is het beste kattenvoer per ras?** Voor de Maine Coon is mijn keuze **{{top1}}**, voor {{top1_dag}} per dag. Voor elk ander ras staat er hieronder één. Maar eerlijk: **elk compleet kattenvoer is geschikt voor elk ras.** Rasvoer is een keuze, geen must.
+  Laat ik meteen eerlijk zijn: **elk compleet kattenvoer is geschikt voor elk ras.** Rasvoer is een keuze, geen noodzaak. Wat rasvoer wel anders doet, is de vorm en grootte van de brok, en soms iets meer aandacht voor gewrichten of vacht.
 
-  Hieronder per ras het rasvoer, {{top_n}} in totaal. Daarna per ras waar je op let, en een goed alternatief zonder raslabel.
+  Voor een Maine Coon is mijn keuze **{{top1}}**, voor {{top1_dag}} per dag. Per ras lees je hieronder waar je op let, en welk gewoon voer net zo goed werkt.
 ---
 ## Heb je rasvoer nodig? Beste kattenvoer per ras uitgelegd
 
-**Rasvoer verschilt vooral in de vorm van de brok en de hoeveelheid energie.** Een Maine Coon krijgt een grote brok, een Pers een platte brok die hij makkelijk oppakt. De voedingsstoffen zijn grotendeels gelijk aan gewoon volwassen voer.
+Rasvoer verschilt vooral in de vorm van de brok en de hoeveelheid energie. Een Maine Coon krijgt een grote brok, een Pers een platte brok die hij makkelijk oppakt. De voedingsstoffen zijn grotendeels gelijk aan gewoon volwassen voer.
 
 Rasvoer is er bijna alleen van Royal Canin, en dat scoort in mijn vergelijking matig: rond een derde eiwit in de droge stof. Wil je meer eiwit? Dan is gewoon compleet voer met een hogere score net zo geschikt.
 
@@ -46,7 +46,7 @@ Een Maine Coon weegt als volwassen kater vaak 7 tot 9 kilo en groeit lang door. 
 
 ## Britse Korthaar
 
-**De Britse Korthaar is een bankhanger en wordt snel te zwaar.** Kies voer met niet te veel kcal en weeg af. Hoeveel je geeft, lees je in [hoeveel kattenvoer per dag](/kennisbank/hoeveel-kattenvoer-per-dag/).
+De Britse Korthaar is een bankhanger en wordt snel te zwaar. Kies voer met niet te veel kcal en weeg af. Hoeveel je geeft, lees je in [hoeveel kattenvoer per dag](/kennisbank/hoeveel-kattenvoer-per-dag/).
 
 ## Ragdoll
 
@@ -62,12 +62,12 @@ Meer bij [beste droogvoer voor katten](/beste-droogvoer-katten/) en de [Royal Ca
 
 ## Hoe groot wordt een Maine Coon?
 
-**Een Maine Coon-kater weegt meestal 6 tot 9 kilo, een poes 4 tot 6 kilo.** Ze groeien heel lang door, tot ze 3 à 4 jaar zijn. Daarom geef je ze langer kittenvoer, tot 15 à 18 maanden. Meer bij [kittenvoer](/beste-kittenvoer/).
+Een Maine Coon-kater weegt meestal 6 tot 9 kilo, een poes 4 tot 6 kilo. Ze groeien heel lang door, tot ze 3 à 4 jaar zijn. Daarom geef je ze langer kittenvoer, tot 15 à 18 maanden. Meer bij [kittenvoer](/beste-kittenvoer/).
 
 ## Hoe oud wordt een Maine Coon?
 
-**Gemiddeld 12 tot 15 jaar.** Maine Coons hebben wat vaker last van hun hart en heupen. Een gezond gewicht helpt de heupen. Te dik worden is bij zo'n grote kat extra zwaar voor de gewrichten.
+Gemiddeld 12 tot 15 jaar. Maine Coons hebben wat vaker last van hun hart en heupen. Een gezond gewicht helpt de heupen. Te dik worden is bij zo'n grote kat extra zwaar voor de gewrichten.
 
 ## Hoeveel eet een Maine Coon?
 
-**Meer dan een gewone kat, maar minder dan je denkt.** Een volwassen kater van 7 kilo eet ongeveer 75 tot 85 gram brokken per dag. Weeg hem elke maand en kijk of je zijn ribben nog voelt.
+Meer dan een gewone kat, maar minder dan je denkt. Een volwassen kater van 7 kilo eet ongeveer 75 tot 85 gram brokken per dag. Weeg hem elke maand en kijk of je zijn ribben nog voelt.

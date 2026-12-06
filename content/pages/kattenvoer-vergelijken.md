@@ -6,8 +6,8 @@ primary_keyword: kattenvoer vergelijken
 breadcrumb: Vergelijken
 h1: Kattenvoer vergelijken op prijs per dag
 lead: "Alle complete brokken en natvoer uit de feed, met per product wat het per dag kost. Filter op leeftijd, graanvrij, gesteriliseerd of een gevoelige maag."
-seo_title: "Kattenvoer vergelijken: alle merken op prijs per dag"
-meta_description: "Kattenvoer vergelijken op prijs per dag en per kilo. Filter op droog of nat, kitten of senior, graanvrij en gevoelige maag. Prijzen dagelijks bijgewerkt."
+seo_title: "Kattenvoer vergelijken | Alle merken op prijs per dag"
+meta_description: "Kattenvoer vergelijken op prijs per dag en per kilo. Filter op droog of nat, kitten of senior, graanvrij of gevoelige maag. Prijzen elke dag bijgewerkt."
 image: oranje
 image_alt: "Rode kat eet uit een zwarte kom, kattenvoer vergelijken"
 updated: 2026-11-21
@@ -59,15 +59,15 @@ En dan het sorteren. Ik zou beginnen met **hoogste score** of **goedkoopste eiwi
 
 ## Drie manieren die ik zelf vaak gebruik
 
-**1. Ik heb een vast budget.** Kies de soort, zet het maximum per dag op je budget en sorteer op hoogste score. Alles wat je ziet, past in je budget, met het beste voer bovenaan.
+1. Ik heb een vast budget. Kies de soort, zet het maximum per dag op je budget en sorteer op hoogste score. Alles wat je ziet, past in je budget, met het beste voer bovenaan.
 
-**2. Ik wil zoveel mogelijk eiwit.** Zet "veel eiwit" aan en sorteer op goedkoopste eiwit. Zo vind je eiwitrijk voer zonder de premiumprijs. Meer daarover lees je bij [veel eiwit voor weinig geld](/beste-eiwitrijk-kattenvoer/).
+2. Ik wil zoveel mogelijk eiwit. Zet "veel eiwit" aan en sorteer op goedkoopste eiwit. Zo vind je eiwitrijk voer zonder de premiumprijs. Meer daarover lees je bij [veel eiwit voor weinig geld](/beste-eiwitrijk-kattenvoer/).
 
-**3. Mijn kat eet nu merk X, is er iets beters?** Zoek op de naam van je huidige voer, open de analyse en kijk onderaan bij "Beter voor ongeveer hetzelfde geld". Daar staan voeders die hoger scoren en per dag niet meer dan 15% duurder zijn.
+3. Mijn kat eet nu merk X, is er iets beters? Zoek op de naam van je huidige voer, open de analyse en kijk onderaan bij "Beter voor ongeveer hetzelfde geld". Daar staan voeders die hoger scoren en per dag niet meer dan 15% duurder zijn.
 
 ## Waar de gegevens vandaan komen
 
-Alle prijzen komen uit de productfeeds van Plein.nl en bol.com en worden elke dag bijgewerkt. De etiketgegevens haal ik uit de productinformatie van bol.com. Van {{etiket_aantal}} soorten voer ken ik de analytische bestanddelen; die hebben een score. Van de rest zie je wel de prijs, maar geen score.
+Alle prijzen komen van bol.com en Zooplus en worden elke dag bijgewerkt. De etiketgegevens haal ik uit de productinformatie van bol.com. Van {{etiket_aantal}} soorten voer ken ik de analytische bestanddelen; die hebben een score. Van de rest zie je wel de prijs, maar geen score.
 
 > Mis je een voer, of zie je een fout in een etiket? Laat het me weten via de contactpagina. Ik pas het graag aan.
 

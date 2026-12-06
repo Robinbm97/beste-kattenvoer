@@ -4,10 +4,10 @@ slug: /kennisbank/kosten-kattenvoer-per-maand/
 template: article
 primary_keyword: kosten kattenvoer per maand
 breadcrumb: Kosten per maand
-h1: Wat kost kattenvoer per maand?
+h1: "Kosten kattenvoer per maand: reken het uit"
 lead: "Reken uit wat jouw kat per maand aan voer kost: voordelig, gemiddeld en duur. Met echte prijzen van vandaag."
-seo_title: "Kosten kattenvoer per maand: reken het uit voor je kat"
-meta_description: "Wat kost kattenvoer per maand? Reken het uit voor jouw kat met de calculator: gewicht, nat of droog en het aantal katten. Met actuele prijzen van webshops."
+seo_title: "Kosten kattenvoer per maand | Reken het uit voor je kat"
+meta_description: "Kosten kattenvoer per maand voor jouw kat: kies het gewicht, nat of droog en het aantal katten. Met echte prijzen van vandaag, van voordelig tot duur."
 image: duo
 image_alt: "Twee katten bij een voerbak, kosten kattenvoer per maand"
 updated: 2026-11-21
