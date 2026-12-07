@@ -30,8 +30,8 @@ for (const p of ALL) { const ds = p.variants.filter((v) => v.price_old && v.pric
   const byBrand = {};
   for (const p of ALL) (byBrand[p.brand] ??= []).push(p);
   for (const [name, xs] of Object.entries(byBrand)) {
-    const sc = xs.filter((p) => p.score && (p.form === 'droog' || p.form === 'nat'));
-    if (sc.length < 3 || brands.some((b) => has(b, name)) || /^(kattenvoer|natural|veterinary|pets|2x|bf)$/i.test(name)) continue;
+    const sc = xs.filter((p) => p.score && p.ppd && (p.form === 'droog' || p.form === 'nat'));
+    if (sc.length < 3 || brands.some((b) => has(b, name)) || /^(kattenvoer|natural|veterinary|pets|2x|bf|biologisch)$/i.test(name)) continue;
     const avg = sc.reduce((a, p) => a + p.score.total, 0) / sc.length;
     brands.push({ slug: slug(name), name, match: '^' + name.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '$', auto: true, score: +avg.toFixed(1) });
   }
@@ -593,8 +593,8 @@ for (const [bi, b] of brands.entries()) {
     title: `${b.name} kattenvoer`, slug: `/merken/${b.slug}/`, template: 'review', brand: b.slug, primary_keyword: `${b.name} kattenvoer`,
     antwoord: b.antwoord || [`${b.name} krijgt van mij een ${score(b.score || 0)} op etiket, eiwit en prijs per dag.`, `${b.name} krijgt een ${score(b.score || 0)} op etiket, eiwit en prijs.`, `Mijn cijfer voor ${b.name}: een ${score(b.score || 0)}.`].find((x) => x.length <= 70),
     seo_title: b.seo_title, meta_description: brandMeta(b), h1: b.h1 || (b.auto ? `${b.name} kattenvoer: alle etiketten doorgerekend` : `${b.name} kattenvoer: mijn eerlijke oordeel`), lead: b.lead,
-    // automatische merkpagina's blijven uit de index tot er een eigen oordeel in brands.yaml staat
-    index: !b.auto,
+    // ook automatische merkpagina's gaan de index en de sitemap in
+    index: true,
     image: b.image || BIMG[bi % BIMG.length], image_alt: `Kat eet uit een voerbak, ter illustratie bij ${b.name} kattenvoer`, updated: CHECKED, published: '2026-11-18',
     breadcrumb: b.name, faq: b.faq, sources: ['fediaf'], body: b.body, source: 'content/brands.yaml',
   });
