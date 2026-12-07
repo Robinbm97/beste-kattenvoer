@@ -61,7 +61,7 @@ Wil je biologisch voor je geweten? Kies dan biologisch natvoer, daar zit het mee
 
 ## Wat is het verschil tussen biologisch en natuurlijk kattenvoer?
 
-Biologisch is een beschermd keurmerk. Natuurlijk niet. 
+Biologisch is een beschermd keurmerk. Natuurlijk niet. Wat er wel over natuurlijk is afgesproken en welk voer een kort etiket heeft, lees je bij [natuurlijk kattenvoer](/beste-natuurlijke-kattenvoer/).
 
 | Op de verpakking | Wat het betekent | Gecontroleerd? |
 |---|---|---|

@@ -53,7 +53,7 @@ Met 33% eiwit of minder in de droge stof koop je vooral vulling. De allergoedkoo
 
 [[mini form=droog stage=adult score=ja maxeiwit=33 sort=ppd n=3]]
 
-Een paar cent per dag besparen is het niet waard als je kat minder eiwit krijgt.
+Een paar cent per dag besparen is het niet waard als je kat minder eiwit krijgt. Wil je liever iets meer betalen voor beter voer, kijk dan bij [kattenvoer met de beste prijs-kwaliteit](/beste-kattenvoer-prijs-kwaliteit/).
 
 ## Zo bespaar ik zonder slechter voer
 

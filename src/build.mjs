@@ -562,6 +562,8 @@ function fillAuto(b) {
   ];
   return b;
 }
+// automatische merken zonder één product met eigen pagina overslaan (anders crasht fillAuto op een lege lijst)
+for (let i = brands.length - 1; i >= 0; i--) { const b = brands[i]; if (b.auto && !ALL.some((p) => new RegExp(b.match, 'i').test(p.brand) && HASPAGE(p))) { console.warn('automatisch merk overgeslagen, geen productpagina’s:', b.name); brands.splice(i, 1); delete brandBySlug[b.slug]; } }
 for (const b of brands) if (b.auto) fillAuto(b);
 // zoekwoord voor een productpagina: productnaam zonder gewicht, aantallen en losse woorden aan het eind
 function prodKw(pr) {

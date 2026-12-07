@@ -5,6 +5,7 @@ template: landing
 zooplus_titel: "Voer voor gesteriliseerde katten bij Zooplus"
 zooplus: kattenvoer_droog/sterilised
 primary_keyword: "kattenvoer gesteriliseerde kat"
+secondary_keywords: [beste kattenvoer gesteriliseerde kat, beste kattenvoer voor gesteriliseerde katten, beste kattenvoer gecastreerde katten, beste kattenvoer sterilised, beste natte kattenvoer gecastreerde katten]
 breadcrumb: Gesteriliseerde kat
 h1: "Beste kattenvoer voor een gesteriliseerde kat"
 antwoord: "Minder kcal, wel veel eiwit; nu wint {{top1_merk}}. || Kies voer met minder kcal maar wel veel eiwit per kcal."
@@ -69,4 +70,4 @@ Overstappen kan meteen na de operatie, al hoef je dus niet per se ander voer te 
 
 ## Zo houd je het gewicht in de gaten
 
-Leg eens een vlakke hand op de flank van je kat. De ribben moet je kunnen voelen zonder te drukken, van bovenaf zie je een lichte taille achter de ribben, en een klein hangbuikje is normaal, een ronde buik niet. Merk je dat je kat toch aankomt, haal dan zo'n 10% van de dagportie af en weeg hem na vier weken opnieuw.
+Leg eens een vlakke hand op de flank van je kat. De ribben moet je kunnen voelen zonder te drukken, van bovenaf zie je een lichte taille achter de ribben, en een klein hangbuikje is normaal, een ronde buik niet. Merk je dat je kat toch aankomt, haal dan zo'n 10% van de dagportie af en weeg hem na vier weken opnieuw. Is hij al echt te zwaar, kijk dan bij [kattenvoer bij overgewicht](/beste-kattenvoer-overgewicht/) hoe je hem rustig en veilig laat afvallen.

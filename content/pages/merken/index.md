@@ -16,6 +16,8 @@ published: 2026-11-18
 ---
 Elk merk krijgt van mij een score van 1 tot 10. Die score is mijn eigen oordeel en gebaseerd op drie dingen: hoe duidelijk het etiket is, hoe compleet en logisch het assortiment is, en wat het per dag kost. Een duur merk scoort dus niet automatisch hoger.
 
+Wil je alleen weten welk merk bovenaan staat en welk voer ik per merk zou kiezen? Kijk dan bij [de beste kattenvoer merken](/beste-kattenvoer-merken/).
+
 [[merken]]
 
 > Een lage score betekent niet dat je kat ongezond eet. Het betekent dat je voor ongeveer hetzelfde geld een merk kunt vinden met een duidelijker etiket.
