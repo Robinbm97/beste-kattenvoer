@@ -24,7 +24,8 @@ Twijfel je? Begin bij [het beste kattenvoer](/beste-kattenvoer/). Dat is mijn al
 ## Algemeen
 
 - [Beste kattenvoer](/beste-kattenvoer/): mijn top voor een gezonde volwassen kat
-- [Beste droogvoer voor katten](/beste-droogvoer-katten/): de beste brokken op eiwit en prijs
+- [Beste droog kattenvoer](/beste-droogvoer-katten/): de beste brokken op eiwit en prijs
+- [Beste kattenvoer merken](/beste-kattenvoer-merken/): mijn ranglijst van merken, van Smolke tot Whiskas
 - [Beste natvoer voor je kat](/beste-natvoer-kat/): zakjes en blikjes met veel eiwit
 - [Beste kattenvoer uit de test](/beste-kattenvoer-uit-de-test/): wat de Consumentenbond en Test Aankoop zeggen
 - [Beste kattenvoer volgens de dierenarts](/beste-kattenvoer-volgens-dierenarts/): dieetvoer per probleem
@@ -34,7 +35,8 @@ Twijfel je? Begin bij [het beste kattenvoer](/beste-kattenvoer/). Dat is mijn al
 - [Beste kittenvoer](/beste-kittenvoer/): voor kittens tot 12 maanden
 - [Beste kattenvoer voor oudere katten](/beste-kattenvoer-oudere-katten/): senior kattenvoer vanaf 10 jaar
 - [Beste kattenvoer voor een gesteriliseerde kat](/beste-kattenvoer-gesteriliseerde-kat/): minder energie, wel eiwit
-- [Beste indoor kattenvoer](/beste-indoor-kattenvoer/): voor binnenkatten
+- [Beste kattenvoer voor een binnenkat](/beste-indoor-kattenvoer/): indoorvoer, en of het nodig is
+- [Beste kattenvoer bij overgewicht](/beste-kattenvoer-overgewicht/): light voer dat wel genoeg eiwit heeft
 - [Beste kattenvoer per ras](/beste-kattenvoer-per-ras/): Maine Coon, Britse Korthaar, Ragdoll en meer
 
 ## Bij gezondheidsproblemen
@@ -52,12 +54,14 @@ Twijfel je over de gezondheid van je kat? Ga dan eerst naar de dierenarts. Deze 
 - [Beste graanvrij kattenvoer](/beste-graanvrij-kattenvoer/): zonder granen, met weinig koolhydraten
 - [Beste eiwitrijk kattenvoer](/beste-eiwitrijk-kattenvoer/): het meeste eiwit voor je geld
 - [Beste biologisch kattenvoer](/beste-biologisch-kattenvoer/): met het EU-bioblad
+- [Beste natuurlijke kattenvoer](/beste-natuurlijke-kattenvoer/): wat het woord betekent en welk voer een kort etiket heeft
 - [Beste premium kattenvoer](/beste-premium-kattenvoer/): dure merken die hun geld waard zijn
 - [Beste kattenvoer in blik](/beste-kattenvoer-in-blik/): goedkoper per kilo en minder afval
 
 ## Op prijs
 
 - [Beste goedkope kattenvoer](/beste-goedkope-kattenvoer/): goed voer voor weinig geld
+- [Beste kattenvoer prijs-kwaliteit](/beste-kattenvoer-prijs-kwaliteit/): het meeste eiwit per euro, alleen voer met een 7 of hoger
 - [Beste kattenvoer uit de supermarkt](/beste-kattenvoer-supermarkt/): Felix, Whiskas, Sheba en meer
 - [Beste kattenvoer in grootverpakking](/beste-kattenvoer-grootverpakking/): grote zakken, lage prijs per kilo
 - [Beste kattenvoer aanbiedingen](/beste-kattenvoer-aanbiedingen/): de beste deals van vandaag

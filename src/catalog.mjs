@@ -72,7 +72,8 @@ export function classify(p) {
   const flags = [];
   if (has(/graanvrij|grain[- ]?free|zonder granen|graanloos/i, s)) flags.push('graanvrij');
   if (has(/steril|castr|gesteriliseerd/i, t)) flags.push('gesteriliseerd');
-  if (has(/light|overweight|weight|gewicht|fit\b|slim/i, t)) flags.push('gewicht');
+  // light/afslankvoer; geen 'fit' los (Perfect Fit is een merknaam, Royal Canin Fit 32 is juist voor actieve katten) en geen 'delight'
+  if (has(/\blight\b|overweight|weight ?(control|management|care|loss)|gewichtsbeheersing|\bgewicht|fit ?(&|en|and) ?trim|\bslim\b|satiety|obesity/i, t)) flags.push('gewicht');
   if (has(/hypoallergeen|hypoallergenic|sensitive|gevoelig|delicate|digest/i, s)) flags.push('gevoelig');
   if (has(/urinary|urine|blaas/i, t)) flags.push('urinewegen');
   if (has(/hairball|haarbal/i, t)) flags.push('haarballen');

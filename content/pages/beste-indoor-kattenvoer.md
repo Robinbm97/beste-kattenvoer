@@ -2,12 +2,14 @@
 title: Indoor kattenvoer
 slug: /beste-indoor-kattenvoer/
 template: landing
-primary_keyword: "indoor kattenvoer"
-breadcrumb: Indoor kattenvoer
-h1: "Beste indoor kattenvoer"
+primary_keyword: "kattenvoer binnenkat"
+synonyms: ["indoor kattenvoer", "indoorvoer", "indoor", "binnenkatten", "binnen"]
+secondary_keywords: [beste kattenvoer binnenkat, beste kattenvoer binnen katten, beste kattenvoer binnen kat, beste indoor kattenvoer]
+breadcrumb: Binnenkat
+h1: "Beste kattenvoer voor een binnenkat"
 antwoord: "Speciaal voer is niet nodig; wat minder geven werkt net zo goed."
-seo_title: "Beste indoor kattenvoer | Top {{top_n}}, en of het nodig is"
-meta_description: "Beste indoor kattenvoer: nu {{top1_merk}}, voor {{top1_dag}} per dag. Maar eerlijk: minder geven van gewoon goed voer werkt vaak net zo goed. || Beste indoor kattenvoer: nu {{top1_merk}}, {{top1_dag}} per dag. Al werkt minder geven vaak net zo goed."
+seo_title: "Beste kattenvoer voor een binnenkat | Top {{top_n}} indoorvoer"
+meta_description: "Beste kattenvoer voor een binnenkat: nu {{top1_merk}}, {{top1_dag}} per dag. Maar eerlijk: minder geven van gewoon goed voer werkt vaak net zo goed. || Beste kattenvoer voor een binnenkat: nu {{top1_merk}}, {{top1_dag}} per dag. Al werkt minder geven vaak net zo goed."
 image: senior
 image_alt: "Binnenkat op de bank naast een bak indoor kattenvoer"
 updated: 2026-11-28
@@ -26,14 +28,14 @@ faq:
   - q: "Hoe vaak heeft een kat een haarbal?"
     a: "Af en toe een haarbal is normaal, bij langharige katten vaker. Braakt je kat vaker dan eens per week, of kokhalst hij zonder dat er iets komt? Ga dan naar de dierenarts."
 top10: 'flag=binnenkat sort=score'
-top10_kw: 'indoor kattenvoer'
+top10_kw: 'kattenvoer voor een binnenkat'
 top_n: 7
 keuze: |
   Eerlijk gezegd vind ik dat een binnenkat geen speciaal voer nodig heeft. Een kat die weinig beweegt heeft minder energie nodig, en dat los je net zo goed op door wat minder te geven.
 
   Wil je toch indoorvoer, dan is **{{top1}}** nu de beste keuze, met een score van {{top1_score}} voor {{top1_dag}} per dag.
 ---
-## Wat is er anders aan voer voor binnen?
+## Kattenvoer voor een binnenkat: wat is er anders?
 
 Iets minder energie en meer vezels. Een binnenkat beweegt minder en wordt sneller dik. De vezels helpen tegen haarballen.
 
@@ -55,7 +57,7 @@ Geen speciaal voer, wel aandacht. Gewoon goed voer, afgewogen, werkt prima. Bela
 - Een krabpaal en een plek om hoog te zitten.
 - Water op een paar plekken in huis.
 
-## Hoeveel eet een binnenkat?
+## Hoeveel eet een kat die nooit naar buiten gaat?
 
 Een binnenkat beweegt minder en heeft dus minder energie nodig. Een binnenkat van 4 kilo heeft ongeveer 130 tot 190 kcal per dag nodig:
 
@@ -85,7 +87,7 @@ Binnenkatten worden het snelst te dik. Zo check je het in een halve minuut:
 | Taille van bovenaf | lichte deuk achter de ribben | recht of bol |
 | Zijkant | buik loopt iets omhoog | buik hangt of is rond |
 
-Te zwaar? Haal 10% van de dagportie af en weeg hem over vier weken opnieuw. Meer tips bij [kattenvoer voor een gesteriliseerde kat](/beste-kattenvoer-gesteriliseerde-kat/).
+Te zwaar? Haal 10% van de dagportie af en weeg hem over vier weken opnieuw. Meer tips bij [kattenvoer voor een gesteriliseerde kat](/beste-kattenvoer-gesteriliseerde-kat/), en welk light voer wel deugt lees je bij [kattenvoer bij overgewicht](/beste-kattenvoer-overgewicht/).
 
 ## Hoe vaak heeft een kat een haarbal?
 
@@ -98,6 +100,6 @@ Ga naar de dierenarts als:
 - hij niet eet of niet poept
 - hij sloom is
 
-## Is een binnenkat zielig?
+## Is het zielig als je kat nooit naar buiten gaat?
 
 Niet als hij genoeg te doen heeft. Een binnenkat leeft vaak langer en veiliger. Wat hij wel nodig heeft: spelen, klimmen, krabben en uit het raam kijken. Voer kan daarbij helpen. Verstop brokjes in een voerpuzzel of snuffelmat, dan moet hij zijn eten "vangen".

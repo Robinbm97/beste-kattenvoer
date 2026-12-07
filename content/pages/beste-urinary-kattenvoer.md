@@ -5,6 +5,7 @@ template: landing
 zooplus_titel: "Urinary kattenvoer bij Zooplus"
 zooplus: kattenvoer_droog/urinary
 primary_keyword: "urinary kattenvoer"
+secondary_keywords: [beste urinary kattenvoer, beste kattenvoer blaasgruis, beste kattenvoer tegen blaasgruis]
 breadcrumb: Urinary kattenvoer
 h1: "Beste urinary kattenvoer"
 antwoord: "Vocht helpt het meest, dus kies natvoer met weinig magnesium."

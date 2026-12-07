@@ -4,14 +4,15 @@ slug: /beste-droogvoer-katten/
 template: landing
 zooplus_titel: "Alle droogvoer voor katten bij Zooplus"
 zooplus: kattenvoer_droog
-primary_keyword: "beste kattenbrokken"
-synonyms: ["droogvoer", "brokken", "droogvoer voor katten", "droogvoer voor je kat"]
+primary_keyword: "droog kattenvoer"
+synonyms: ["droogvoer", "brokken", "kattenbrokken", "droge kattenvoer", "droogvoer voor katten", "droogvoer voor je kat"]
+secondary_keywords: [beste kattenvoer droog, beste droge kattenvoer, beste droog kattenvoer, beste kattenbrokken, beste kattenvoer brokken, wat is het beste kattenvoer droog]
 breadcrumb: Beste droogvoer
-h1: "Beste kattenbrokken"
+h1: "Beste droog kattenvoer"
 antwoord: "Kies brokken met 40%+ eiwit; nu wint {{top1_merk}} voor {{top1_dag}} per dag. || Kies brokken met minstens 40% eiwit; nu wint {{top1_merk}}. || Kies brokken met minstens 40% eiwit in de droge stof."
-antwoord_kw: "De beste kattenbrokken"
-seo_title: "Beste kattenbrokken 2026 | Top {{top_n}} met prijs per dag"
-meta_description: "Beste kattenbrokken: nu {{top1_merk}}, met {{top1_eiwit}} eiwit voor {{top1_dag}} per dag. Alleen brokken met minstens 40% eiwit in mijn top {{top_n}}."
+antwoord_kw: "Het beste droge kattenvoer"
+seo_title: "Beste droog kattenvoer 2026 | Top {{top_n}} brokken per dag"
+meta_description: "Beste droog kattenvoer: nu {{top1_merk}}, met {{top1_eiwit}} eiwit voor {{top1_dag}} per dag. Alleen brokken met minstens 40% eiwit in mijn top {{top_n}}."
 image: bak
 image_alt: "Grijze kat zit in een voerbak, het beste droogvoer voor katten"
 featured: iams
@@ -37,14 +38,14 @@ faq:
   - q: "Hoeveel gram kattenbrokken per dag?"
     a: "Een volwassen kat van 4 kilo eet ongeveer 52 gram brokken per dag. Een kat van 3 kilo zo'n 43 gram, een kat van 6 kilo ongeveer 68 gram."
 top10: 'form=droog stage=adult sort=score'
-top10_kw: "kattenbrokken"
+top10_kw: "droog kattenvoer"
 top_n: 9
 keuze: |
   Bij brokken hanteer ik één harde grens: minstens 40% eiwit in de droge stof. Daaronder koop je vooral vulling, meestal granen of aardappel. Verrassend veel bekende zakken halen dat niet.
 
-  **De beste kattenbrokken zijn nu {{top1}}**: {{top1_eiwit}} eiwit in de droge stof voor {{top1_dag}} per dag.
+  **Het beste droge kattenvoer is nu {{top1}}**: {{top1_eiwit}} eiwit in de droge stof voor {{top1_dag}} per dag.
 ---
-## De beste kattenbrokken met weinig geld
+## Het beste droge kattenvoer voor weinig geld
 
 Goede brokken kosten rond de 22 tot 25 cent per dag. Deze scoren toch een 6 of hoger:
 
