@@ -17,3 +17,6 @@ fediaf_energie: { title: "FEDIAF (2021) energiebehoefte volwassen katten: gecast
 consumentenbond: { title: "Consumentenbond – Het beste kattenvoer: waar moet je op letten?", url: "https://www.consumentenbond.nl/test/voeding-gezondheid/het-beste-kattenvoer" }
 test_aankoop: { title: "Test Aankoop – Wat is het beste kattenvoer? (test van 24 soorten brokken en 22 soorten natvoer)", url: "https://www.test-aankoop.be/woning-energie/kattenvoer/nieuws/beste-kattenvoer" }
 aafp_lifestage: { title: "AAFP/AAHA Feline Life Stage Guidelines (2021): levensfasen van de kat", url: "https://catvets.com/guidelines/practice-guidelines/life-stage-guidelines/" }
+egelbescherming: { title: "Egelbescherming Nederland – Egels in de tuin (bijvoeren, water, voerhuisje)", url: "https://www.egelbescherming.nl/de-egel/egels-in-uw-tuin/" }
+egelbescherming_nood: { title: "Egelbescherming Nederland – Wanneer heeft een egel hulp nodig?", url: "https://www.egelbescherming.nl/dier-in-nood/wanneer-is-hulp-nodig/" }
+petmd_hond: { title: "PetMD (J. Coates, DVM) – Can Dogs Eat Cat Food?", url: "https://www.petmd.com/dog/nutrition/can-dogs-eat-cat-food" }

@@ -24,7 +24,7 @@ Twijfel je? Begin bij [het beste kattenvoer](/beste-kattenvoer/). Dat is mijn al
 ## Algemeen
 
 - [Beste kattenvoer](/beste-kattenvoer/): mijn top voor een gezonde volwassen kat
-- [Beste droogvoer voor katten](/beste-droogvoer-katten/): de beste brokken op eiwit en prijs
+- [Beste droogvoer voor katten](/beste-kattenbrokken/): de beste brokken op eiwit en prijs
 - [Beste natvoer voor je kat](/beste-natvoer-kat/): zakjes en blikjes met veel eiwit
 - [Beste kattenvoer uit de test](/beste-kattenvoer-uit-de-test/): wat de Consumentenbond en Test Aankoop zeggen
 - [Beste kattenvoer volgens de dierenarts](/beste-kattenvoer-volgens-dierenarts/): dieetvoer per probleem

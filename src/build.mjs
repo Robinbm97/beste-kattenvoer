@@ -210,7 +210,7 @@ const brandGrid = () => `<div class="bgrid">${brands.map((b) => { const n = ALL.
 // ---------- beeld ----------
 const photo = (k, alt) => `<figure class="foto"><img src="${imgUrl(k, 1200, 760)}" srcset="${imgUrl(k, 700, 440)} 700w, ${imgUrl(k, 1200, 760)} 1200w" sizes="(max-width: 800px) 100vw, 760px" alt="${esc(alt)}" loading="lazy" width="1200" height="760"><figcaption>Foto: ${esc(images[k].credit)}</figcaption></figure>`;
 const TILES = [
-  ['/beste-droogvoer-katten/', 'Droogvoer', 'brokken', 'Kom met brokken kattenvoer'],
+  ['/beste-kattenbrokken/', 'Droogvoer', 'brokken', 'Kom met brokken kattenvoer'],
   ['/beste-natvoer-kat/', 'Natvoer', 'oranje', 'Rode kat eet natvoer uit een zwarte kom'],
   ['/beste-kittenvoer/', 'Kitten', 'kitten', 'Britse korthaar kitten eet uit een bakje'],
   ['/beste-kattenvoer-oudere-katten/', 'Senior', 'senior', 'Oudere gestreepte kat kijkt rustig opzij'],
