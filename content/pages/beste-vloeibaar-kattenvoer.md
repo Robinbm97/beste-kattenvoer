@@ -27,7 +27,7 @@ faq:
     a: "Een kat heeft ongeveer 50 ml vocht per kilo per dag nodig, uit voer en drinkbak samen. Voor een kat van 4 kilo is dat zo'n 200 ml. Een kat die alleen natvoer eet, haalt bijna alles uit zijn voer."
   - q: "Is kattenmelk goed voor katten?"
     a: "Kattenmelk is lactosearm, dus de meeste katten krijgen er geen diarree van. Het is wel een snack met calorieën, geen vervanging van water. Af en toe een bakje is prima."
-top10: 'form=snack zoek=churu|puree|lik|lick|cream|creamy|soep|soup|broth sort=prijs'
+top10: 'form=snack zoek=churu|puree|lik|lick|cream|creamy|soep|soup|broth uitsluit=probeer|proefpakket|droogvoer|blikjes|brokjes|deksel sort=prijs'
 top10_kw: 'vloeibaar kattenvoer'
 top_n: 5
 keuze: |

@@ -8,7 +8,7 @@ breadcrumb: Felix kattenbrokken
 h1: "Felix kattenbrokken: lekker, goedkoop, maar mager"
 antwoord: "Felix kattenbrokken zijn lekker en goedkoop, maar er zit weinig eiwit in. De beste soort is nu {{top1}}."
 seo_title: "Felix kattenbrokken | Is het goed? Score en prijs per dag"
-meta_description: "Felix kattenbrokken nagerekend: lekker en goedkoop, maar met weinig eiwit. Nu scoort {{top1_merk}} het best, voor {{top1_dag}} per dag. Plus betere brokken."
+meta_description: "Felix kattenbrokken zijn lekker en goedkoop, maar er zit weinig eiwit in. De beste soort is nu {{top1_merk}}, voor {{top1_dag}} per dag."
 image: brokken
 image_alt: "Kat eet Felix kattenbrokken uit een voerbak"
 featured: felix

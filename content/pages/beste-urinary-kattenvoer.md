@@ -9,7 +9,7 @@ breadcrumb: Urinary kattenvoer
 h1: "Beste urinary kattenvoer"
 antwoord: "Het beste urinary kattenvoer is nu {{top1_merk}}. Vocht helpt het meest, dus natvoer met weinig magnesium is een goede keuze."
 seo_title: "Beste urinary kattenvoer | Top {{top_n}} bij blaasgruis, nagerekend"
-meta_description: "Beste urinary kattenvoer: natvoer met weinig magnesium, nu {{top1_merk}}. Vocht helpt het meest. Plast je kat niet? Bel dan direct je dierenarts."
+meta_description: "Beste urinary kattenvoer? Dat is nu {{top1_merk}}. Vocht helpt het meest, dus kies natvoer met weinig magnesium. Plast je kat niet? Bel direct de dierenarts."
 image: tabbies
 image_alt: "Twee katten drinken water naast een bak urinary kattenvoer"
 updated: 2026-11-28

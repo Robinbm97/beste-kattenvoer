@@ -7,7 +7,7 @@ breadcrumb: Indoor kattenvoer
 h1: "Beste indoor kattenvoer"
 antwoord: "Het beste indoor kattenvoer is nu {{top1_merk}}, voor {{top1_dag}} per dag. Eerlijk gezegd werkt gewoon wat minder geven ook prima."
 seo_title: "Beste indoor kattenvoer | Top {{top_n}}, en of het nodig is"
-meta_description: "Beste indoor kattenvoer: nu {{top1_merk}}, voor {{top1_dag}} per dag. Maar eerlijk: minder geven van gewoon goed voer werkt vaak net zo goed. || Beste indoor kattenvoer: nu {{top1_merk}}, {{top1_dag}} per dag. Al werkt minder geven vaak net zo goed."
+meta_description: "Beste indoor kattenvoer? Dat is nu {{top1_merk}}, voor {{top1_dag}} per dag. Eerlijk gezegd werkt gewoon wat minder goed voer geven vaak net zo goed."
 image: senior
 image_alt: "Binnenkat op de bank naast een bak indoor kattenvoer"
 updated: 2026-11-28
