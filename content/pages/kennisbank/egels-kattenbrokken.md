@@ -6,7 +6,7 @@ primary_keyword: mogen egels kattenbrokken
 synonyms: [egels kattenbrokken, kattenbrokken voor egels, egel kattenbrokken, mag een egel kattenbrokken, eten egels kattenbrokken, egels kattenbrokken geven]
 breadcrumb: Egels en kattenbrokken
 h1: "Mogen egels kattenbrokken? Ja, zo voer je ze goed bij"
-antwoord: "Ja, met een bakje vers water erbij. Geef een egel nooit melk."
+antwoord: "Ja, egels mogen kattenbrokken, met een bakje vers water erbij. Geef een egel nooit melk."
 lead: "Veel kattenbaasjes vragen het zich in de herfst af: mag de egel in de tuin wat brokjes van de kat? Het antwoord is ja. Maar niet elke brok is even geschikt, en er zijn een paar dingen die je echt niet moet doen."
 seo_title: "Mogen egels kattenbrokken? | Zo voer je egels goed bij"
 meta_description: "Mogen egels kattenbrokken? Ja, Egelbescherming Nederland raadt kattenbrokjes en vers water aan. Welke brokken het best zijn, hoeveel, en waarom nooit melk."

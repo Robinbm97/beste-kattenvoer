@@ -5,7 +5,7 @@ template: landing
 primary_keyword: "eiwitrijk kattenvoer"
 breadcrumb: Veel eiwit, eerlijke prijs
 h1: "Beste eiwitrijk kattenvoer"
-antwoord: "Het meeste eiwit voor je geld krijg je nu bij {{top1_merk}}. || Eiwitrijk voer hoeft niet duur te zijn; reken per 100 g eiwit."
+antwoord: "Eiwitrijk kattenvoer hoeft niet duur te zijn. Het meeste eiwit voor je geld krijg je nu bij {{top1_merk}}."
 seo_title: "Beste eiwitrijk kattenvoer | Top {{top_n}}: meeste eiwit per euro"
 meta_description: "Beste eiwitrijk kattenvoer: nu {{top1_merk}}, {{top1_eiwit}} eiwit en het minst betalen per gram eiwit. Bekijk de top {{top_n}} met prijzen van bol.com en Zooplus. || Beste eiwitrijk kattenvoer: nu {{top1_merk}}, {{top1_eiwit}} eiwit en het minst betalen per gram eiwit. Bekijk de top {{top_n}} met prijzen."
 image: oranje

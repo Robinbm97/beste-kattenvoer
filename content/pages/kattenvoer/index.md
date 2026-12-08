@@ -5,7 +5,7 @@ template: hub-kennisbank
 primary_keyword: "alle kattenvoer"
 breadcrumb: Alle kattenvoer
 h1: "Alle kattenvoer met mijn score"
-antwoord: "Elk voer waarvan ik het etiket ken, met score en prijs per dag."
+antwoord: "Hier staat al het kattenvoer waarvan ik het etiket ken, met mijn score en de prijs per dag."
 lead: "Elk voer waarvan ik het etiket ken, met een eigen analyse: eiwit in droge stof, koolhydraten, prijs per 100 gram eiwit en een eerlijke score."
 seo_title: "Alle kattenvoer | {{etiket_aantal}} soorten met score en prijs per dag || Alle kattenvoer | Score, eiwit en prijs per dag"
 meta_description: "Alle kattenvoer met mijn score: {{etiket_aantal}} soorten waarvan ik het etiket ken, met eiwit, koolhydraten en prijs per dag. Zoek je eigen zak op."

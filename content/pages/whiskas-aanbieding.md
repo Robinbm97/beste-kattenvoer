@@ -6,7 +6,7 @@ primary_keyword: whiskas aanbieding
 synonyms: [whiskas kattenvoer aanbieding, whiskas natvoer aanbieding, whiskas brokken aanbieding]
 breadcrumb: Whiskas aanbieding
 h1: "Whiskas aanbieding: goedkoop per dag, maar wat koop je?"
-antwoord: "Whiskas-brokken zijn goedkoop, maar het natvoer is beter voer."
+antwoord: "Bij een Whiskas aanbieding zijn de brokken goedkoop, maar het natvoer is eigenlijk beter voer."
 lead: "Alle Whiskas-kortingen van bol.com en Zooplus, elke dag bijgewerkt. Met het verschil tussen de brokken en het natvoer in gewone cijfers."
 seo_title: "Whiskas aanbieding | Natvoer en brokken met korting"
 meta_description: "Whiskas aanbieding: alle kortingen van bol.com en Zooplus, elke dag bijgewerkt. Met het eerlijke verschil tussen Whiskas-brokken en Whiskas-natvoer."

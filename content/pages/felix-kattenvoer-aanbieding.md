@@ -6,7 +6,7 @@ primary_keyword: felix kattenvoer aanbieding
 synonyms: [felix aanbieding, felix natvoer aanbieding, felix brokken aanbieding]
 breadcrumb: Felix aanbieding
 h1: "Felix kattenvoer aanbieding: waar de korting wel iets oplevert"
-antwoord: "Pak de korting op Felix-natvoer, niet op de Felix-brokken."
+antwoord: "Bij een Felix kattenvoer aanbieding pak je de korting op het natvoer, niet op de brokken."
 lead: "Alle Felix-kortingen van bol.com en Zooplus, elke dag opnieuw opgehaald. Bij elke deal zie je wat je kat er per dag van eet en hoe het voer bij mij scoort."
 seo_title: "Felix kattenvoer aanbieding | Bol.com en Zooplus vergeleken"
 meta_description: "Felix kattenvoer aanbieding: alle kortingen van bol.com en Zooplus, elke dag bijgewerkt. Met prijs per dag en mijn oordeel over het voer achter de korting."

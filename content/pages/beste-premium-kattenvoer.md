@@ -5,7 +5,7 @@ template: landing
 primary_keyword: "premium kattenvoer"
 breadcrumb: Premium kattenvoer
 h1: "Beste premium kattenvoer"
-antwoord: "Soms de moeite waard, maar vaak krijg je evenveel eiwit voor minder."
+antwoord: "Premium kattenvoer is soms de moeite waard, maar vaak krijg je evenveel eiwit voor minder geld."
 seo_title: "Beste premium kattenvoer | Top {{top_n}} die het geld waard is"
 meta_description: "Beste premium kattenvoer: nu {{top1_merk}}, {{top1_dag}} per dag. Soms is premium de moeite waard, maar vaak krijg je evenveel eiwit voor minder."
 image: tabbies

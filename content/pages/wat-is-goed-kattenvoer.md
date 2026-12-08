@@ -5,7 +5,7 @@ template: landing
 primary_keyword: "goed kattenvoer"
 breadcrumb: Wat is goed kattenvoer
 h1: "Goed kattenvoer: zo herken je het in vijf checks"
-antwoord: "Compleet, veel dierlijk eiwit, weinig koolhydraten, eerlijk etiket."
+antwoord: "Goed kattenvoer is compleet, heeft veel dierlijk eiwit en weinig koolhydraten, en een eerlijk etiket."
 seo_title: "Goed kattenvoer | 5 checks om het zelf te herkennen"
 meta_description: "Goed kattenvoer is compleet, heeft veel dierlijk eiwit en weinig koolhydraten. Met deze vijf checks beoordeel je elke zak zelf, in een minuut."
 image: kom

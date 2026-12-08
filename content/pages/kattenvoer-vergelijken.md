@@ -5,7 +5,7 @@ template: vergelijker
 primary_keyword: kattenvoer vergelijken
 breadcrumb: Vergelijken
 h1: Kattenvoer vergelijken op prijs per dag
-antwoord: "Filter op soort, leeftijd en kenmerk, en sorteer op prijs per dag."
+antwoord: "Kattenvoer vergelijken doe je hier op prijs per dag. Filter op soort, leeftijd en kenmerk."
 lead: "Alle complete brokken en natvoer uit de feed, met per product wat het per dag kost. Filter op leeftijd, graanvrij, gesteriliseerd of een gevoelige maag."
 seo_title: "Kattenvoer vergelijken | {{aantal_voer}} soorten op prijs per dag"
 meta_description: "Kattenvoer vergelijken: brokken kosten gemiddeld {{droog_mid_dag}} per dag, natvoer {{nat_mid_dag}}. Filter {{aantal_voer}} soorten op leeftijd en kenmerk, met prijs per winkel. || Kattenvoer vergelijken: brokken kosten gemiddeld {{droog_mid_dag}} per dag, natvoer {{nat_mid_dag}}. Filter op leeftijd en kenmerk."

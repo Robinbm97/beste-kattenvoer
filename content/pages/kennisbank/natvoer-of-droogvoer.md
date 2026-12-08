@@ -5,7 +5,7 @@ template: article
 primary_keyword: natvoer of droogvoer
 breadcrumb: Natvoer of droogvoer
 h1: Natvoer of droogvoer voor je kat?
-antwoord: "Allebei: natvoer voor het vocht, brokken omdat ze goedkoper zijn."
+antwoord: "Natvoer of droogvoer? Allebei eigenlijk. Natvoer voor het vocht en brokken omdat ze goedkoper zijn."
 lead: "De eeuwige vraag onder kattenbaasjes. Mijn antwoord: het hoeft niet of-of te zijn. Dit zijn de voor- en nadelen, en wat ze kosten."
 seo_title: "Natvoer of droogvoer? | Combineren is vaak de slimste keuze"
 meta_description: "Natvoer of droogvoer? Allebei: natvoer voor het vocht, brokken omdat ze goedkoper zijn. Natvoer kost per dag zo'n {{verschil_nat_droog}} keer zoveel. Alle voor- en nadelen."
