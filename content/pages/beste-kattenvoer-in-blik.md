@@ -7,7 +7,7 @@ zooplus: kattenvoer_blik
 primary_keyword: "kattenvoer in blik"
 breadcrumb: Kattenvoer in blik
 h1: "Beste kattenvoer in blik"
-antwoord: "Kattenvoer in blik is per kilo {{blik_verschil}} {{blik_goedkoper}} dan losse zakjes, en je hebt minder afval."
+antwoord: "Het beste kattenvoer in blik is nu {{top1_merk}}, voor {{top1_dag}} per dag. Per kilo is blik {{blik_verschil}} {{blik_goedkoper}} dan losse zakjes."
 seo_title: "Beste kattenvoer in blik | Top {{top_n}} op eiwit en prijs"
 meta_description: "Beste kattenvoer in blik: nu {{top1_merk}}, {{top1_eiwit}} eiwit voor {{top1_dag}} per dag. Blik is per kilo {{blik_verschil}} {{blik_goedkoper}} dan losse zakjes. || Beste kattenvoer in blik: nu {{top1_merk}}, {{top1_eiwit}} eiwit voor {{top1_dag}} per dag."
 image: kom

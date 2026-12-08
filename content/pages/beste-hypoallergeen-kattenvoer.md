@@ -5,7 +5,7 @@ template: landing
 primary_keyword: "hypoallergeen kattenvoer"
 breadcrumb: Hypoallergeen kattenvoer
 h1: "Beste hypoallergeen kattenvoer"
-antwoord: "Bij hypoallergeen kattenvoer let je op één dierlijke eiwitbron, niet op de sticker op de zak."
+antwoord: "Het beste hypoallergene kattenvoer is nu {{top1_merk}}, voor {{top1_dag}} per dag. Kijk bij hypoallergeen kattenvoer naar één dierlijke eiwitbron."
 seo_title: "Beste hypoallergeen kattenvoer | Top {{top_n}}, één eiwitbron"
 meta_description: "Beste hypoallergeen kattenvoer: voer met één dierlijke eiwitbron, nu {{top1_merk}} voor {{top1_dag}} per dag. Plus wanneer je dieetvoer nodig hebt. || Beste hypoallergeen kattenvoer: voer met één dierlijke eiwitbron, nu {{top1_merk}} voor {{top1_dag}} per dag."
 image: grijs

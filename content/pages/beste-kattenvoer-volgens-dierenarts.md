@@ -6,7 +6,7 @@ primary_keyword: "beste kattenvoer volgens dierenarts"
 synonyms: [dierenartsvoer, dieetvoer, voer van de dierenarts, speciaal kattenvoer, advies van de dierenarts, dierenartsen aanraden, veterinary diet, prescription diet]
 breadcrumb: Volgens de dierenarts
 h1: "Beste kattenvoer volgens de dierenarts"
-antwoord: "Het beste kattenvoer volgens de dierenarts hangt af van het probleem, zoals blaas, nieren, maag of gewicht."
+antwoord: "Het beste kattenvoer volgens de dierenarts hangt af van het probleem, zoals blaas, nieren, maag of gewicht. Mijn nummer 1 is nu {{top1_merk}}."
 seo_title: "Beste kattenvoer volgens dierenarts | Top {{top_n}} per probleem"
 meta_description: "Beste kattenvoer volgens de dierenarts verschilt per probleem: blaas, nieren, maag of gewicht. Bij blaasproblemen is dat nu {{top1_merk}}."
 image: kitten

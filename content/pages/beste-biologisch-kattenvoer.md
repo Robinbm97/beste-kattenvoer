@@ -7,7 +7,7 @@ zooplus: kattenvoer_droog/biologisch
 primary_keyword: "biologisch kattenvoer"
 breadcrumb: Biologisch kattenvoer
 h1: "Beste biologisch kattenvoer"
-antwoord: "Biologisch kattenvoer is vooral beter voor de boer, niet per se voor je kat. Op dit moment scoort {{top1_merk}} het best."
+antwoord: "Het beste biologische kattenvoer is nu {{top1_merk}}, voor {{top1_dag}} per dag. Biologisch kattenvoer is vooral beter voor de boer, niet per se voor je kat."
 seo_title: "Beste biologisch kattenvoer | Top {{top_n}} met prijs per dag"
 meta_description: "Beste biologisch kattenvoer: nu {{top1_merk}}, voor {{top1_dag}} per dag. Beter voor boer en dier, maar niet automatisch beter voor je kat."
 image: oranje

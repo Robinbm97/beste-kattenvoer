@@ -6,7 +6,7 @@ primary_keyword: "royal canin kattenbrokken"
 synonyms: ["kattenbrokken royal canin", "royal canin droogvoer", "royal canin brokken", "royal canin sterilised", "royal canin indoor"]
 breadcrumb: Royal Canin kattenbrokken
 h1: "Royal Canin kattenbrokken: welke soort is zijn geld waard?"
-antwoord: "Er zijn Royal Canin kattenbrokken voor elke kat, maar het eiwit verschilt flink. Op dit moment scoort {{top1}} het best."
+antwoord: "Van de Royal Canin kattenbrokken is {{top1}} nu het meest zijn geld waard. Het eiwit verschilt per soort flink."
 seo_title: "Royal Canin kattenbrokken | Alle soorten met score en prijs"
 meta_description: "Royal Canin kattenbrokken nagerekend: nu wint {{top1_merk}} met {{top1_eiwit}} eiwit voor {{top1_dag}} per dag. Welke soorten zijn het geld waard, welke niet?"
 image: grijs

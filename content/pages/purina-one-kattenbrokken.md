@@ -6,7 +6,7 @@ primary_keyword: "purina one kattenbrokken"
 synonyms: ["kattenbrokken purina one", "purina one brokken", "purina one droogvoer", "purina kattenbrokken", "purina one sterilcat"]
 breadcrumb: Purina ONE kattenbrokken
 h1: "Purina ONE kattenbrokken: welke soort is het best?"
-antwoord: "Purina ONE kattenbrokken zijn degelijk middenvoer. Op dit moment scoort {{top1}} het best."
+antwoord: "De beste Purina ONE kattenbrokken zijn nu {{top1}}. Purina ONE is verder degelijk middenvoer."
 seo_title: "Purina ONE kattenbrokken | Alle soorten met score en prijs"
 meta_description: "Purina ONE kattenbrokken nagerekend: nu wint {{top1_merk}} met {{top1_eiwit}} eiwit voor {{top1_dag}} per dag. Alle soorten met score, eiwit en prijs per dag."
 image: brokken
