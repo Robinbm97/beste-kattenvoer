@@ -9,7 +9,7 @@ breadcrumb: Graanvrij kattenvoer
 h1: "Beste graanvrij kattenvoer"
 antwoord: "Het beste graanvrije kattenvoer is nu {{top1_merk}}, met {{top1_eiwit}} eiwit voor {{top1_dag}} per dag. Let bij graanvrij kattenvoer vooral op de koolhydraten."
 seo_title: "Beste graanvrij kattenvoer | Top {{top_n}} met weinig zetmeel"
-meta_description: "Beste graanvrij kattenvoer: nu {{top1_merk}}, graanvrij én weinig koolhydraten, voor {{top1_dag}} per dag. Want graanvrij alleen zegt weinig. || Beste graanvrij kattenvoer: nu {{top1_merk}}, met weinig koolhydraten voor {{top1_dag}} per dag."
+meta_description: "Beste graanvrij kattenvoer? Dat is nu {{top1_merk}}, voor {{top1_dag}} per dag. Graanvrij zegt weinig, dus ik let vooral op de koolhydraten."
 image: grijs
 image_alt: "Kat eet graanvrij kattenvoer uit een metalen voerbak"
 featured: wellness-core

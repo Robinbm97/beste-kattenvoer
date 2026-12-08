@@ -9,7 +9,7 @@ breadcrumb: Kittenvoer
 h1: "Beste kittenvoer"
 antwoord: "Het beste kittenvoer is nu {{top1_merk}}, voor {{top1_dag}} per dag. Het heeft veel eiwit en de juiste verhouding tussen calcium en fosfor."
 seo_title: "Beste kittenvoer 2026 | Top {{top_n}} met eiwit en prijs per dag"
-meta_description: "Beste kittenvoer: nu {{top1_merk}}, veel eiwit en de juiste calcium-fosforverhouding voor {{top1_dag}} per dag. Bekijk de top {{top_n}} met prijzen. || Beste kittenvoer: nu {{top1_merk}}, veel eiwit en de juiste Ca:P voor {{top1_dag}} per dag."
+meta_description: "Beste kittenvoer? Dat is nu {{top1_merk}}, voor {{top1_dag}} per dag. Veel eiwit en de juiste verhouding tussen calcium en fosfor voor een groeiende kat."
 image: kittens
 image_alt: "Twee kittens op een krabpaal wachten op kittenvoer"
 featured: edgard-en-cooper

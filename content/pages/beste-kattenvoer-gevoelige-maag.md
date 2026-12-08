@@ -9,7 +9,7 @@ breadcrumb: Gevoelige maag
 h1: "Beste kattenvoer voor een gevoelige maag"
 antwoord: "Het beste kattenvoer voor een gevoelige maag is nu {{top1_merk}}, voor {{top1_dag}} per dag. Het heeft weinig vet en weinig ruwe celstof."
 seo_title: "Beste kattenvoer gevoelige maag | Top {{top_n}} met prijzen"
-meta_description: "Beste kattenvoer voor een gevoelige maag: nu {{top1_merk}}, niet te vet en weinig celstof, voor {{top1_dag}} per dag. Plus wanneer je naar de dierenarts gaat. || Beste kattenvoer voor een gevoelige maag: nu {{top1_merk}}, niet te vet en weinig celstof, {{top1_dag}} per dag. Bekijk de top {{top_n}} met prijzen. || Beste kattenvoer voor een gevoelige maag: niet te vet en weinig celstof. Bekijk de top {{top_n}} met prijzen en wanneer je naar de dierenarts gaat."
+meta_description: "Beste kattenvoer voor een gevoelige maag? Dat is nu {{top1_merk}}, voor {{top1_dag}} per dag. Niet te vet en met weinig ruwe celstof."
 image: bak
 image_alt: "Kat zit rustig in een voerbak met kattenvoer voor een gevoelige maag"
 featured: pro-plan

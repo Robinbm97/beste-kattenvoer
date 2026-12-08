@@ -7,7 +7,7 @@ breadcrumb: Veel eiwit, eerlijke prijs
 h1: "Beste eiwitrijk kattenvoer"
 antwoord: "Het beste eiwitrijke kattenvoer is nu {{top1_merk}}, met {{top1_eiwit}} eiwit voor {{top1_dag}} per dag. Eiwitrijk kattenvoer hoeft dus niet duur te zijn."
 seo_title: "Beste eiwitrijk kattenvoer | Top {{top_n}}: meeste eiwit per euro"
-meta_description: "Beste eiwitrijk kattenvoer: nu {{top1_merk}}, {{top1_eiwit}} eiwit en het minst betalen per gram eiwit. Bekijk de top {{top_n}} met prijzen van bol.com en Zooplus. || Beste eiwitrijk kattenvoer: nu {{top1_merk}}, {{top1_eiwit}} eiwit en het minst betalen per gram eiwit. Bekijk de top {{top_n}} met prijzen."
+meta_description: "Beste eiwitrijk kattenvoer? Dat is nu {{top1_merk}}, met {{top1_eiwit}} eiwit voor {{top1_dag}} per dag. Veel eiwit hoeft dus niet duur te zijn."
 image: oranje
 image_alt: "Rode kat eet eiwitrijk kattenvoer uit een zwarte kom"
 featured: wellness-core

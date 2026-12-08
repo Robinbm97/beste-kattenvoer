@@ -10,7 +10,7 @@ breadcrumb: Beste kattenbrokken
 h1: "Beste kattenbrokken van 2026"
 antwoord: "De beste kattenbrokken zijn nu die van {{top1_merk}}, met {{top1_eiwit}} eiwit voor {{top1_dag}} per dag."
 seo_title: "Beste kattenbrokken 2026 | Top {{top_n}} met prijs per dag"
-meta_description: "Beste kattenbrokken: nu {{top1_merk}}, met {{top1_eiwit}} eiwit voor {{top1_dag}} per dag. Alleen brokken met minstens 40% eiwit in mijn top {{top_n}}."
+meta_description: "Beste kattenbrokken? Dat zijn nu die van {{top1_merk}}, met {{top1_eiwit}} eiwit voor {{top1_dag}} per dag. In mijn top {{top_n}} alleen brokken met 40% eiwit of meer."
 image: bak
 image_alt: "Grijze kat zit in een voerbak, het beste droogvoer voor katten"
 featured: iams

@@ -9,7 +9,7 @@ breadcrumb: Kattensnoepjes
 h1: "Beste kattensnoepjes"
 antwoord: "De beste kattensnoepjes zijn nu {{top1}}. Geef ze als beloning en houd het onder een tiende van wat je kat per dag eet."
 seo_title: "Beste kattensnoepjes | Top {{top_n}} met prijs en wat erin zit"
-meta_description: "Beste kattensnoepjes: nu {{top1_merk}}, voor {{top1_dag}}. Prima als beloning, zolang het onder een tiende blijft van wat je kat per dag eet. || Beste kattensnoepjes: nu {{top1_merk}}. Prima als beloning, zolang het onder een tiende van de dag blijft."
+meta_description: "Beste kattensnoepjes? Dat zijn nu {{top1}}. Prima als beloning, zolang het minder blijft dan een tiende van wat je kat per dag eet. || Beste kattensnoepjes? Dat zijn nu {{top1_merk}}. Prima als beloning, zolang het minder blijft dan een tiende van wat je kat per dag eet."
 image: poot
 image_alt: "Kat likt zijn poot na kattensnoepjes"
 updated: 2026-11-28

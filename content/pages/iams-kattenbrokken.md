@@ -8,7 +8,7 @@ breadcrumb: IAMS kattenbrokken
 h1: "IAMS kattenbrokken: veel voer voor weinig geld"
 antwoord: "IAMS kattenbrokken geven je veel voer voor weinig geld, met redelijk wat eiwit. De beste soort is nu {{top1}}."
 seo_title: "IAMS kattenbrokken | Alle soorten met score en prijs per dag"
-meta_description: "IAMS kattenbrokken nagerekend: nu wint {{top1_merk}} met {{top1_eiwit}} eiwit voor {{top1_dag}} per dag. Waarom de zak van 10 kilo zo voordelig is."
+meta_description: "IAMS kattenbrokken geven veel voer voor weinig geld. De beste soort is nu {{top1_merk}}, met {{top1_eiwit}} eiwit voor {{top1_dag}} per dag."
 image: bak
 image_alt: "Kat eet IAMS kattenbrokken uit een bak"
 featured: iams

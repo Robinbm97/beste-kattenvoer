@@ -7,7 +7,7 @@ breadcrumb: Beste kattenvoer
 h1: "Beste kattenvoer"
 antwoord: "Het beste kattenvoer is nu {{top1_merk}}, met {{top1_eiwit}} eiwit als je het water wegrekent, voor {{top1_dag}} per dag."
 seo_title: "Beste kattenvoer 2026 | Top {{top_n}} nagerekend, met prijs per dag"
-meta_description: "Beste kattenvoer: nu {{top1_merk}}, met {{top1_eiwit}} eiwit voor {{top1_dag}} per dag. Bekijk mijn top {{top_n}} met prijzen van bol.com en Zooplus, en welke merken tegenvallen. || Beste kattenvoer: nu {{top1_merk}}, met {{top1_eiwit}} eiwit voor {{top1_dag}} per dag. Bekijk mijn top {{top_n}} met prijzen van bol.com en Zooplus."
+meta_description: "Beste kattenvoer? Dat is nu {{top1_merk}}, met {{top1_eiwit}} eiwit voor {{top1_dag}} per dag. Bekijk mijn top {{top_n}} met prijzen van bol.com en Zooplus."
 image: kom
 image_alt: "Kat eet het beste kattenvoer uit een metalen voerbak"
 featured: smolke

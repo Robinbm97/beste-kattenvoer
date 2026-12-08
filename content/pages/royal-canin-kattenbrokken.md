@@ -8,7 +8,7 @@ breadcrumb: Royal Canin kattenbrokken
 h1: "Royal Canin kattenbrokken: welke soort is zijn geld waard?"
 antwoord: "Van de Royal Canin kattenbrokken is {{top1}} nu het meest zijn geld waard. Het eiwit verschilt per soort flink."
 seo_title: "Royal Canin kattenbrokken | Alle soorten met score en prijs"
-meta_description: "Royal Canin kattenbrokken nagerekend: nu wint {{top1_merk}} met {{top1_eiwit}} eiwit voor {{top1_dag}} per dag. Welke soorten zijn het geld waard, welke niet?"
+meta_description: "Royal Canin kattenbrokken verschillen flink. Het meest zijn geld waard is nu {{top1_merk}}, met {{top1_eiwit}} eiwit voor {{top1_dag}} per dag."
 image: grijs
 image_alt: "Grijze kat naast een bak Royal Canin kattenbrokken"
 featured: royal-canin

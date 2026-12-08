@@ -7,7 +7,7 @@ breadcrumb: Premium kattenvoer
 h1: "Beste premium kattenvoer"
 antwoord: "Het beste premium kattenvoer is nu {{top1_merk}}, voor {{top1_dag}} per dag. Duur is niet altijd beter, vaak krijg je evenveel eiwit voor minder."
 seo_title: "Beste premium kattenvoer | Top {{top_n}} die het geld waard is"
-meta_description: "Beste premium kattenvoer: nu {{top1_merk}}, {{top1_dag}} per dag. Soms is premium de moeite waard, maar vaak krijg je evenveel eiwit voor minder."
+meta_description: "Beste premium kattenvoer? Dat is nu {{top1_merk}}, voor {{top1_dag}} per dag. Soms de moeite waard, maar vaak krijg je evenveel eiwit voor minder."
 image: tabbies
 image_alt: "Twee katten bij een bak premium kattenvoer"
 updated: 2026-11-28

@@ -9,7 +9,7 @@ breadcrumb: Biologisch kattenvoer
 h1: "Beste biologisch kattenvoer"
 antwoord: "Het beste biologische kattenvoer is nu {{top1_merk}}, voor {{top1_dag}} per dag. Biologisch kattenvoer is vooral beter voor de boer, niet per se voor je kat."
 seo_title: "Beste biologisch kattenvoer | Top {{top_n}} met prijs per dag"
-meta_description: "Beste biologisch kattenvoer: nu {{top1_merk}}, voor {{top1_dag}} per dag. Beter voor boer en dier, maar niet automatisch beter voor je kat."
+meta_description: "Beste biologisch kattenvoer? Dat is nu {{top1_merk}}, voor {{top1_dag}} per dag. Biologisch is vooral beter voor de boer, niet per se voor je kat. || Beste biologisch kattenvoer? Dat is nu {{top1_merk}}, voor {{top1_dag}} per dag. Beter voor de boer, niet per se voor je kat."
 image: oranje
 image_alt: "Rode kat bij een bak biologisch kattenvoer"
 updated: 2026-11-28

@@ -141,6 +141,7 @@ function select(q) {
   if (q.not) for (const f of q.not.split(',')) xs = xs.filter((p) => !p.flags.includes(f));
   if (q.brand) { const bs = q.brand.split(','); xs = xs.filter((p) => bs.some((b) => { const B = brandBySlug[b]; return B ? new RegExp(B.match || B.name, 'i').test(p.brand) : slug(p.brand) === b; })); }
   if (q.zoek) { const re = new RegExp(q.zoek, 'i'); xs = xs.filter((p) => re.test(p.name)); }
+  if (q.uitsluit) { const re = new RegExp(q.uitsluit, 'i'); xs = xs.filter((p) => !re.test(p.name)); }
   if (q.class) xs = xs.filter((p) => budgetClass(p, T) === q.class);
   if (q.max) xs = xs.filter((p) => p.ppd <= Number(q.max));
   if (q.korting) xs = xs.filter((p) => p.korting >= Number(q.korting) / 100);
@@ -574,17 +575,17 @@ function prodKw(pr) {
 function brandMeta(b) {
   const xs = ALL.filter((p) => HASPAGE(p) && new RegExp(b.match || b.name, 'i').test(p.brand) && p.ppd);
   if (b.score == null) return b.meta_description;
-  const sc0 = Number(b.score), oordeel0 = sc0 >= 7.5 ? 'goed voer' : sc0 >= 6 ? 'redelijk, maar niet alles is goed' : 'vaak zijn er betere keuzes';
-  if (!xs.length) return [`${b.name} kattenvoer: ik geef het een ${score(sc0)}, ${oordeel0}. Ik rekende de etiketten door op eiwit en prijs per dag, en zeg welke ik zou kopen.`, `${b.name} kattenvoer: ik geef het een ${score(sc0)}, ${oordeel0}. Met mijn eerlijke oordeel op etiket en prijs.`].find((x) => x.length <= 155);
+  const sc0 = Number(b.score), oordeel0 = sc0 >= 7.5 ? 'dat is goed voer' : sc0 >= 6 ? 'redelijk, maar niet alles is goed' : 'er zijn vaak betere keuzes';
+  if (!xs.length) return [`${b.name} kattenvoer krijgt van mij een ${score(sc0)}, ${oordeel0}. Ik rekende de etiketten door op eiwit en prijs per dag, en zeg welke ik zou kopen.`, `${b.name} kattenvoer krijgt van mij een ${score(sc0)}, ${oordeel0}. Met mijn eerlijke oordeel op etiket en prijs.`].find((x) => x.length <= 155);
   const best = [...xs].sort((a, c) => c.score.total - a.score.total)[0];
   const nm = (() => { const ws = prodKw(best).replace(/[®™]/g, '').replace(/\s+[-–|].*$/, '').split(/\s+/); let out = ''; for (const w of ws) { if ((out + ' ' + w).trim().length > 32) break; out = (out + ' ' + w).trim(); } return out.replace(/[\s:;,&+–-]+$/, '') || best.brand; })();
-  const sc = Number(b.score), oordeel = sc >= 7.5 ? 'goed voer' : sc >= 6 ? 'redelijk, maar niet alles is goed' : 'vaak zijn er betere keuzes';
+  const sc = Number(b.score), oordeel = sc >= 7.5 ? 'dat is goed voer' : sc >= 6 ? 'redelijk, maar niet alles is goed' : 'er zijn vaak betere keuzes';
   const k = `${b.name} kattenvoer`;
   const alts = [
-    `${k}: ik geef het een ${score(sc)}, ${oordeel}. Mijn beste keuze is ${nm} voor ${eur(best.ppd)} per dag. ${xs.length >= 3 ? `Bekijk alle ${xs.length} varianten met prijs.` : 'Met prijzen per winkel.'}`,
-    `${k}: ik geef het een ${score(sc)}, ${oordeel}. Mijn beste keuze is ${nm} voor ${eur(best.ppd)} per dag, met prijzen per winkel.`,
-    `${k}: ik geef het een ${score(sc)}, ${oordeel}. Beste keuze: ${nm}, ${eur(best.ppd)} per dag.`,
-    `${k}: een ${score(sc)}, ${oordeel}. Beste keuze: ${nm}.`,
+    `${k} krijgt van mij een ${score(sc)}, ${oordeel}. Het beste is nu ${nm}, voor ${eur(best.ppd)} per dag. ${xs.length >= 3 ? `Alle ${xs.length} soorten staan erbij.` : 'Met prijzen per winkel.'}`,
+    `${k} krijgt van mij een ${score(sc)}, ${oordeel}. Het beste is nu ${nm}, voor ${eur(best.ppd)} per dag, met prijzen per winkel.`,
+    `${k} krijgt van mij een ${score(sc)}, ${oordeel}. Het beste is nu ${nm}, voor ${eur(best.ppd)} per dag.`,
+    `${k} krijgt van mij een ${score(sc)}, ${oordeel}. Het beste is nu ${nm}.`,
   ];
   return alts.find((x) => x.length >= 120 && x.length <= 155) || alts.filter((x) => x.length <= 155).sort((a, c) => c.length - a.length)[0] || b.meta_description;
 }
@@ -739,7 +740,7 @@ for (const p of pages) {
   p._top10 = top10Of(p);
   const t = p._top10 && p._top10[0].p;
   if (!t) continue;
-  const kort = (() => { const ws = String(t.short || t.name).replace(/[®™]/g, '').replace(/\s+[-–|].*$/, '').split(/\s+/); let out = ''; for (const w of ws) { if ((out + ' ' + w).trim().length > 22) break; out = (out + ' ' + w).trim(); } return out || t.brand; })();
+  const kort = (() => { const ws = String(t.short || t.name).replace(/[®™]/g, '').replace(/\s+[-–|].*$/, '').split(/\s+/); let out = ''; for (const w of ws) { if ((out + ' ' + w).trim().length > 22) break; out = (out + ' ' + w).trim(); } return out.replace(/[\s&,+:;–-]+$/, '') || t.brand; })();
   const tv = { top1_merk: kort, top1_korting: t.korting ? Math.round(t.korting * 100) + '%' : '', top1: t.short || t.name, top1_score: t.score ? score(t.score.total) : '', top1_dag: t.ppd ? eur(t.ppd) : eur(t.best.price), top1_eiwit: t.nut ? pct(t.nut.pDM) : '', top_n: String(p._top10.length), top1_url: purl(t) };
   p._tv = tv;
   for (const [k, lo, hi] of [['antwoord', 50, 170], ['seo_title', 45, 60], ['meta_description', 115, 155]]) if (typeof p[k] === 'string' && p[k].includes('||')) { const alts = p[k].split('||').map((x) => subst(x.trim().replace(/\{\{(top1\w*|top_n)\}\}/g, (_, y) => tv[y] ?? ''))); p[k] = alts.find((x) => x.length >= lo && x.length <= hi) || alts.filter((x) => x.length <= hi).sort((a, b) => b.length - a.length)[0] || alts[alts.length - 1]; }

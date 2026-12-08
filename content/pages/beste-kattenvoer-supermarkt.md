@@ -7,7 +7,7 @@ breadcrumb: Supermarkt
 h1: "Beste kattenvoer uit de supermarkt"
 antwoord: "Het beste kattenvoer uit de supermarkt is nu {{top1_merk}}, voor {{top1_dag}} per dag. Het scoort best goed, alleen zegt het etiket weinig over welk vlees erin zit."
 seo_title: "Beste kattenvoer supermarkt | Felix, Whiskas en Gourmet"
-meta_description: "Beste kattenvoer uit de supermarkt: nu {{top1_merk}}, voor {{top1_dag}} per dag. Felix en Gourmet scoren redelijk, maar het etiket blijft vaag."
+meta_description: "Beste kattenvoer uit de supermarkt? Dat is nu {{top1_merk}}, voor {{top1_dag}} per dag. Goed voer, alleen zegt het etiket weinig over welk vlees erin zit."
 image: duo
 image_alt: "Twee katten eten kattenvoer uit de supermarkt"
 updated: 2026-11-28
