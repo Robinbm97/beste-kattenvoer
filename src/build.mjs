@@ -159,7 +159,7 @@ function select(q) {
   return xs.slice(0, Number(q.n || 6));
 }
 const parseArgs = (s) => Object.fromEntries([...s.matchAll(/(\w+)=("([^"]*)"|\S+)/g)].map((m) => [m[1], m[3] ?? m[2]]));
-const grid = (xs, opts = {}) => xs.length ? `<div class="pgrid">${xs.map((p) => card(p, opts)).join('')}</div><p class="fine">*Eiwit in droge stof, dus zonder het water; zo vergelijk je nat en droog eerlijk. Prijs per dag: schatting voor een volwassen kat van 4 kilo die alleen dit voer eet. Ken ik de voedingswaarden, dan reken ik met de energie van dat voer en ${KCAL_DAY} kcal per dag; anders met ${GRAMS_PER_DAY.droog} gram droogvoer of ${GRAMS_PER_DAY.nat} gram natvoer. Prijzen van bol.com van ${nlDate(CHECKED)}, van Zooplus van ${nlDate(ZOO_DATE)}; de webshop is leidend.</p>` : '<p class="fine">Op dit moment staat er niets in de feed dat aan deze filters voldoet.</p>';
+const grid = (xs, opts = {}) => xs.length ? `<div class="pgrid">${xs.map((p) => card(p, opts)).join('')}</div><p class="fine">*Eiwit reken ik zonder het water, anders kun je nat en droog niet eerlijk vergelijken. De prijs per dag is een schatting voor een volwassen kat van 4 kilo die alleen dit voer eet. Ken ik de voedingswaarden, dan reken ik met de energie van het voer en ${KCAL_DAY} kcal per dag, anders met ${GRAMS_PER_DAY.droog} gram droogvoer of ${GRAMS_PER_DAY.nat} gram natvoer. Prijzen van bol.com van ${nlDate(CHECKED)} en van Zooplus van ${nlDate(ZOO_DATE)}. Wat de webshop zegt, is leidend.</p>` : '<p class="fine">Op dit moment staat er niets in de feed dat aan deze filters voldoet.</p>';
 
 // ---------- live samenvatting van de aanbiedingen van één merk: [[dealinfo brand=felix]] ----------
 function dealInfo(q) {
@@ -249,18 +249,18 @@ function review(p) {
   e.push(`${esc(kort)} is ${vorm}${st} van ${esc(p.brand)}. Hieronder staan de voedingswaarden van het etiket, automatisch omgerekend met mijn methode, zodat je het eerlijk kunt vergelijken met ${S.n.toLocaleString('nl-NL')} andere soorten ${vorm} in de vergelijking.`);
   if (nat) e.push(`Op het etiket staat ${pct1(n.protein)} eiwit. Dat lijkt weinig, maar natvoer bestaat voor ${pct(n.moisture)} uit vocht${n.moistureEstimated ? ' (geschat, het vochtgehalte stond niet op het etiket)' : ''}. Haal je dat water eruit, dan bestaat de rest voor <b>${pct1(n.pDM)} uit eiwit</b>. Alleen zo vergelijk je natvoer eerlijk met brokken.`);
   else e.push(`Op het etiket staat ${pct1(n.protein)} ruw eiwit. Omgerekend naar droge stof${n.moistureEstimated ? ' (met een geschat vochtgehalte van 8%)' : ''} is dat <b>${pct1(n.pDM)} eiwit</b>.`);
-  if (n.pDM >= S.pDM + 8) { e.push(`Dat is veel: het hoort bij de ${Math.max(1, top)}% meest eiwitrijke ${vorm} in mijn vergelijking (het midden ligt op ${pct(S.pDM)}). Precies wat een vleeseter als een kat nodig heeft.`); out.pros.push(`Veel eiwit: ${pct1(n.pDM)} in droge stof`); }
-  else if (n.pDM >= S.pDM) { e.push(`Dat is iets boven het midden van ${pct(S.pDM)}. Prima, niet uitzonderlijk.`); out.pros.push(`Eiwit boven het gemiddelde (${pct1(n.pDM)})`); }
-  else if (n.pDM >= 32) { e.push(`Dat zit onder het midden van ${pct(S.pDM)}. Niet slecht, maar een kat is een vleeseter en ik had liever meer gezien.`); out.cons.push(`Eiwit onder het gemiddelde (${pct1(n.pDM)})`); }
+  if (n.pDM >= S.pDM + 8) { e.push(`Dat is veel: het hoort bij de ${Math.max(1, top)}% meest eiwitrijke ${vorm} in mijn vergelijking (gemiddeld is dat ${pct(S.pDM)}). Precies wat een vleeseter als een kat nodig heeft.`); out.pros.push(`Veel eiwit: ${pct1(n.pDM)} in droge stof`); }
+  else if (n.pDM >= S.pDM) { e.push(`Dat is iets boven het gemiddelde van ${pct(S.pDM)}. Prima, maar ook niet bijzonder.`); out.pros.push(`Eiwit boven het gemiddelde (${pct1(n.pDM)})`); }
+  else if (n.pDM >= 32) { e.push(`Dat zit onder het gemiddelde van ${pct(S.pDM)}. Niet slecht, maar een kat is een vleeseter en ik had liever meer gezien.`); out.cons.push(`Eiwit onder het gemiddelde (${pct1(n.pDM)})`); }
   else { e.push(`Eerlijk gezegd: dat is weinig. Katten hebben vooral dierlijk eiwit nodig, en met ${pct1(n.pDM)} in droge stof hoort dit voer bij de eiwitarmste ${vorm} die ik ken. Het gat wordt bijna altijd gevuld met goedkopere koolhydraten.`); out.cons.push(`Weinig eiwit voor een vleeseter (${pct1(n.pDM)})`); }
-  e.push(`Nog een manier om ernaar te kijken: per 100 kcal krijgt je kat hier ${gp100k.toFixed(1).replace('.', ',')} gram eiwit${SC[f].gpk ? ` (midden bij ${vorm}: ${SC[f].gpk.toFixed(1).replace('.', ',')} gram)` : ''}. Dat getal zegt hoeveel eiwit er per hap energie meekomt, en dat is wat telt als je kat niet meer gaat eten dan hij nodig heeft.`);
+  e.push(`Nog een manier om ernaar te kijken: per 100 kcal krijgt je kat hier ${gp100k.toFixed(1).replace('.', ',')} gram eiwit${SC[f].gpk ? ` (gemiddeld bij ${vorm}: ${SC[f].gpk.toFixed(1).replace('.', ',')} gram)` : ''}. Dat getal zegt hoeveel eiwit er per hap energie meekomt, en dat is wat telt als je kat niet meer gaat eten dan hij nodig heeft.`);
   sec(`Hoeveel eiwit zit er echt in ${esc(kort)}?`, e);
 
   // 2. granen en vulmiddel
   const g = [];
   if (n.nfeDM > 35) { g.push(`Wat overblijft na eiwit, vet, vezels, as en vocht zijn koolhydraten. Ik reken ${pct(n.nfeDM)} in droge stof uit. Dat is veel voor een kat: koolhydraten zijn in kattenvoer vooral vulmiddel, omdat ze goedkoper zijn dan vlees.`); out.cons.push(`Veel koolhydraten (±${pct(n.nfeDM)})`); }
   else if (n.nfeDM < 15) { g.push(`Er blijven maar ongeveer ${pct(n.nfeDM)} koolhydraten over in de droge stof. Dat is weinig, en dat past bij hoe een kat van nature eet.`); out.pros.push(`Weinig koolhydraten (±${pct(n.nfeDM)})`); }
-  else g.push(`Aan koolhydraten reken ik ongeveer ${pct(n.nfeDM)} in droge stof uit (midden bij ${vorm}: ${pct(S.nfe)}). Dat is ${n.nfeDM > S.nfe ? 'iets meer dan gemiddeld' : 'gemiddeld of iets minder'}.`);
+  else g.push(`Zonder het water kom ik uit op ongeveer ${pct(n.nfeDM)} koolhydraten (gemiddeld bij ${vorm}: ${pct(S.nfe)}). Dat is ${n.nfeDM > S.nfe ? 'iets meer dan gemiddeld' : 'gemiddeld of iets minder'}.`);
   if (lc) {
     if (lc.firstGrain === 1) { g.push(`Het eerste ingrediënt is een graan: “${esc(lc.top[0])}”. Ingrediënten staan op volgorde van gewicht, dus er zit meer van in dan van welk vlees dan ook. Dit is precies het soort voer waar ik kritisch op ben.`); out.cons.push('Graan als eerste ingrediënt'); }
     else if (lc.grains.length >= 2) { g.push(`In de eerste zes ingrediënten tel ik ${lc.grains.length} granen: ${lc.grains.map((o) => '“' + esc(o.x) + '”').join(', ')}. Los lijken ze klein, samen kunnen ze meer wegen dan het vlees dat vooraan staat. Fabrikanten splitsen granen soms op zodat het vlees bovenaan blijft.`); out.cons.push(`${lc.grains.length} granen in de top 6 van het etiket`); }
@@ -289,7 +289,7 @@ function review(p) {
     if (!own && claim.min <= 4) out.cons.push(claim.kind === 'smaak' ? 'Naam belooft alleen een smaak' : `“Met ${claim.w}” is minimaal 4%`);
   }
   if (!n.sam && OPEN_LABEL.test(p.brand)) { l.push(`De samenstelling stond niet in de productinformatie die ik kon lezen. ${esc(p.brand)} werkt meestal met een open samenstelling, zoals “vlees en dierlijke bijproducten”. Het eiwitpercentage kan prima zijn, maar je weet niet precies van welk dier en welk deel het komt. Daarom krijgt het etiket bij mij aftrek.`); out.cons.push('Open samenstelling: niet precies welk vlees'); }
-  else if (!n.sam) l.push('De volledige samenstelling stond niet in de productinformatie. Kijk op de verpakking of er een benoemde vleessoort vooraan staat; dat is de snelste check die je in de winkel kunt doen.');
+  else if (!n.sam) l.push('De volledige samenstelling stond niet in de productinformatie. Kijk op de verpakking of er een benoemde vleessoort vooraan staat. Dat is de snelste check die je in de winkel kunt doen.');
   if (vagueMeat(n.sam)) { l.push('In de samenstelling staat “vlees en dierlijke bijproducten”. Dat is legaal, maar je weet niet precies welk vlees erin zit, en ook niet hoeveel.'); out.cons.push('Vage vleesomschrijving op het etiket'); }
   sec('Wat het etiket en de naam je vertellen', l);
 
@@ -307,9 +307,9 @@ function review(p) {
   if (p.p100) {
     const r = pctRank(f, (x) => x.p100, p.p100);
     const per10 = Math.round((10 / p.p100) * 100);
-    if (r < 0.25) { pr.push(`Per 100 gram eiwit betaal je ${eur(p.p100)}. Dat is goedkoop: bij ${vorm} ligt het midden op ${eur(S.p100)}. Voor een tientje krijg je hier ongeveer ${per10} gram eiwit.`); out.pros.push(`Goedkoop eiwit: ${eur(p.p100)} per 100 g`); }
-    else if (r > 0.75) { pr.push(`Per 100 gram eiwit betaal je ${eur(p.p100)}, terwijl het midden bij ${vorm} op ${eur(S.p100)} ligt. Voor een tientje krijg je ongeveer ${per10} gram eiwit. Je betaalt hier dus flink voor ${n.pDM >= S.pDM ? 'de kwaliteit' : 'het merk, niet voor extra eiwit'}.`); out.cons.push(`Duur eiwit: ${eur(p.p100)} per 100 g`); }
-    else pr.push(`Per 100 gram eiwit betaal je ${eur(p.p100)}. Het midden bij ${vorm} ligt op ${eur(S.p100)}, dus de prijs is gemiddeld. Voor een tientje krijg je ongeveer ${per10} gram eiwit.`);
+    if (r < 0.25) { pr.push(`Per 100 gram eiwit betaal je ${eur(p.p100)}. Dat is goedkoop, want bij ${vorm} betaal je gemiddeld ${eur(S.p100)}. Voor een tientje krijg je hier ongeveer ${per10} gram eiwit.`); out.pros.push(`Goedkoop eiwit: ${eur(p.p100)} per 100 g`); }
+    else if (r > 0.75) { pr.push(`Per 100 gram eiwit betaal je ${eur(p.p100)}, terwijl je bij ${vorm} gemiddeld ${eur(S.p100)} betaalt. Voor een tientje krijg je ongeveer ${per10} gram eiwit. Je betaalt hier dus flink voor ${n.pDM >= S.pDM ? 'de kwaliteit' : 'het merk, niet voor extra eiwit'}.`); out.cons.push(`Duur eiwit: ${eur(p.p100)} per 100 g`); }
+    else pr.push(`Per 100 gram eiwit betaal je ${eur(p.p100)}. Gemiddeld is dat bij ${vorm} ${eur(S.p100)}, dus dit zit er precies tussenin. Voor een tientje krijg je ongeveer ${per10} gram eiwit.`);
   }
   pr.push(`Per kilo kost dit voer ${eur(p.ppk)} in de voordeligste verpakking (${esc(p.best.shop)}, ${packLabel(p.best) || 'verpakking'}). Maar de prijs per kilo zegt weinig: voer met meer calorieën per hap heb je minder van nodig. Daarom reken ik altijd door naar de prijs per dag: <b>${eur(p.ppd)}</b>, of ${eur0(p.ppd * 30.4)} per maand. ${p.ppd < S.ppd * 0.8 ? `Dat is voordeliger dan het midden van ${eur(S.ppd)} per dag.` : p.ppd > S.ppd * 1.25 ? `Dat is duurder dan het midden van ${eur(S.ppd)} per dag.` : `Dat zit rond het midden van ${eur(S.ppd)} per dag.`}`);
   sec(`Is ${esc(kort)} zijn geld waard?`, pr);
@@ -329,7 +329,7 @@ function review(p) {
   if (sib.length >= 3) { const i = sib.indexOf(p) + 1; w.push(`Van ${sib.length} soorten ${esc(p.brand)} ${vorm} waarvan ik het etiket ken, staat dit voer op plek ${i}. ${i === 1 ? `Het is dus de beste keus binnen ${esc(p.brand)}.` : `De best scorende is <a href="${purl(sib[0])}">${esc(sib[0].short)}</a> (${score(sib[0].score.total)}).`}`); }
   if (p.bolRank && p.bolRank <= 100) w.push(`Bij bol.com hoort dit voer bij de populairste ${vorm} (plek ${p.bolRank} in de categorie)${p.rating ? `, met een gemiddelde beoordeling van ${String(p.rating).replace('.', ',')} uit 5` : ''}. Populair betekent niet automatisch goed, maar het zegt wel dat veel katten het lusten.`);
   else if (p.rating) w.push(`Kopers op bol.com geven het gemiddeld een ${String(p.rating).replace('.', ',')} uit 5.`);
-  w.push(noteFor(p) ? 'Mijn eigen ervaring met dit voer staat bovenaan. De rest van deze pagina is een automatische analyse van het etiket en de prijs. Of jouw kat het lust, merk je pas als je het probeert; bouw nieuw voer altijd in een week op.' : 'Eerlijk is eerlijk: dit is een automatische analyse van het etiket en de prijs, geen test. Ik heb dit voer niet zelf aan mijn katten gegeven. Of jouw kat het lust, merk je pas als je het probeert; bouw nieuw voer altijd in een week op.');
+  w.push(noteFor(p) ? 'Mijn eigen ervaring met dit voer staat bovenaan. De rest van deze pagina is een automatische analyse van het etiket en de prijs. Of jouw kat het lust, merk je pas als je het probeert. Bouw nieuw voer altijd in een week op, dan went de maag eraan.' : 'Eerlijk is eerlijk: dit is een automatische analyse van het etiket en de prijs, geen test. Ik heb dit voer niet zelf aan mijn katten gegeven. Of jouw kat het lust, merk je pas als je het probeert. Bouw nieuw voer altijd in een week op, dan went de maag eraan.');
   sec(`Voor welke kat is ${esc(kort)} geschikt?`, w);
 
   const t = p.score.total, c = p.score;
@@ -359,7 +359,7 @@ function productPage(pg) {
   const bars = `<section class="scorecard"><h2>${esc(p.brand)} score: zo komt de ${score(sc.total)} tot stand</h2>${bar('Eiwit (40%)', sc.eiwit, pct1(n.pDM) + ' in droge stof')}${bar('Prijs per eiwit (25%)', sc.prijs, p.p100 ? eur(p.p100) + ' per 100 g eiwit' : '')}${bar('Koolhydraten (20%)', sc.kh, '±' + pct(n.nfeDM) + ' in droge stof')}${bar('Etiket (15%)', sc.etiket, firstIngredient(n.sam) ? 'eerste ingrediënt: ' + esc(firstIngredient(n.sam)) : 'samenstelling niet volledig bekend')}<p class="fine">Hoe ik reken lees je bij <a href="/hoe-wij-scoren/">hoe ik kattenvoer score</a>.</p></section>`;
   const tbl = `<div class="table-wrap"><table class="ttable"><caption>Analytische bestanddelen volgens het etiket</caption><thead><tr><td></td><th scope="col">Op het etiket</th><th scope="col">In droge stof</th></tr></thead><tbody>${[['Ruw eiwit', n.protein], ['Ruw vet', n.fat], ['Ruwe celstof', n.fiber], ['Ruwe as', n.ash]].map(([l, v]) => `<tr><th scope="row">${l}</th><td>${v == null ? 'niet vermeld' : pct1(v)}</td><td>${v == null ? '–' : pct1((v / (100 - n.moisture)) * 100)}</td></tr>`).join('')}<tr><th scope="row">Vocht</th><td>${pct1(n.moisture)}${n.moistureEstimated ? ' (geschat)' : ''}</td><td>–</td></tr><tr><th scope="row">Koolhydraten (berekend)</th><td>–</td><td>±${pct(n.nfeDM)}</td></tr></tbody></table></div>`;
   const sam = n.sam ? `<h2>Samenstelling van ${esc(p.short)}</h2><p class="sam">${esc(n.sam)}</p>` : '';
-  const buy = `<h2 id="prijzen">${esc(p.brand)} ${p.form === 'nat' ? 'natvoer' : 'droogvoer'} kopen: prijzen</h2><div class="offers">${offers.map((v) => `<div class="offer"><span><b>${esc(v.shop)}</b> · ${packLabel(v) || 'verpakking'}</span><span>${eur(v.price)}${v.ppk ? ` <small>${eur(v.ppk)}/kg</small>` : ''}</span>${cta(p, v, 'Bekijk', 'btn btn-sm')}</div>`).join('')}</div><p class="fine">Prijzen van ${nlDate(CHECKED)}. De webshop is leidend. Knoppen zijn partnerlinks.</p>`;
+  const buy = `<h2 id="prijzen">${esc(p.brand)} ${p.form === 'nat' ? 'natvoer' : 'droogvoer'} kopen: prijzen</h2><div class="offers">${offers.map((v) => `<div class="offer"><span><b>${esc(v.shop)}</b> · ${packLabel(v) || 'verpakking'}</span><span>${eur(v.price)}${v.ppk ? ` <small>${eur(v.ppk)}/kg</small>` : ''}</span>${cta(p, v, 'Bekijk', 'btn btn-sm')}</div>`).join('')}</div><p class="fine">Prijzen van ${nlDate(CHECKED)}. Wat de webshop zegt, is leidend. Koop je via een knop, dan krijg ik een kleine vergoeding en betaal jij niets extra.</p>`;
   const altHtml = alts.length ? `<h2>Beter voor ongeveer hetzelfde geld</h2><p>Deze ${p.form === 'nat' ? 'natvoeders' : 'droogvoeders'} scoren hoger en kosten per dag niet meer dan ${eur(p.ppd * 1.15)}:</p>${grid(alts)}` : '';
   const note = noteFor(p);
   const noteHtml = note ? `<section class="note"><h2>Mijn ervaring met ${esc(p.short)}</h2>${String(note.tekst).trim().split(/\n\s*\n/).map((t) => `<p>${esc(t)}</p>`).join('')}${note.datum ? `<p class="fine">Geschreven op ${nlDate(note.datum)}.</p>` : ''}</section>` : `<p class="fine">Dit is een automatische analyse van het etiket en de prijs. Hoe die werkt, lees je bij <a href="/hoe-wij-scoren/">hoe ik kattenvoer score</a>.</p>`;
@@ -378,10 +378,10 @@ function uitleg(p, seed = 0) {
   const sd = (hsh(p.id) + seed) >>> 0;
   const lc = labelCheck(n.sam), claim = nameClaim(p.name);
   const plus = [], min = [];
-  if (n.pDM >= S.pDM + 6) plus.push(pickV([`met ${pct1(n.pDM)} eiwit in droge stof zit het ruim boven het midden van ${pct(S.pDM)}`, `het eiwit is sterk: ${pct1(n.pDM)} in droge stof, waar het gemiddelde ${vorm} op ${pct(S.pDM)} blijft steken`, `je kat krijgt hier echt veel eiwit binnen, ${pct1(n.pDM)} als je het water wegrekent`], sd));
-  else if (n.pDM >= S.pDM) plus.push(`het eiwit zit met ${pct1(n.pDM)} in droge stof net boven het midden`);
-  else if (n.pDM >= S.pDM - 5) min.push(`het eiwit zit met ${pct1(n.pDM)} in droge stof net onder het midden van ${pct(S.pDM)}`);
-  else min.push(pickV([`het eiwit blijft met ${pct1(n.pDM)} in droge stof duidelijk onder het midden van ${pct(S.pDM)}`, `het is mager qua eiwit, met ${pct1(n.pDM)} in droge stof`, `ik had voor een vleeseter meer eiwit gewild dan ${pct1(n.pDM)} in droge stof`], sd));
+  if (n.pDM >= S.pDM + 6) plus.push(pickV([`met ${pct1(n.pDM)} eiwit in droge stof zit het ruim boven het gemiddelde van ${pct(S.pDM)}`, `het eiwit is sterk: ${pct1(n.pDM)} in droge stof, waar het gemiddelde ${vorm} op ${pct(S.pDM)} blijft steken`, `je kat krijgt hier echt veel eiwit binnen, ${pct1(n.pDM)} als je het water wegrekent`], sd));
+  else if (n.pDM >= S.pDM) plus.push(`het eiwit zit met ${pct1(n.pDM)} in droge stof net boven het gemiddelde`);
+  else if (n.pDM >= S.pDM - 5) min.push(`het eiwit zit met ${pct1(n.pDM)} in droge stof net onder het gemiddelde van ${pct(S.pDM)}`);
+  else min.push(pickV([`het eiwit blijft met ${pct1(n.pDM)} in droge stof duidelijk onder het gemiddelde van ${pct(S.pDM)}`, `het is mager qua eiwit, met ${pct1(n.pDM)} in droge stof`, `ik had voor een vleeseter meer eiwit gewild dan ${pct1(n.pDM)} in droge stof`], sd));
   if (p.p100 && p.p100 < S.p100 * 0.75) plus.push(pickV([`per 100 gram eiwit betaal je maar ${eur(p.p100)}`, `je krijgt veel eiwit voor je geld (${eur(p.p100)} per 100 gram eiwit)`, `het eiwit is goedkoop: ${eur(p.p100)} per 100 gram, tegen ${eur(S.p100)} gemiddeld`], (sd >>> 2)));
   else if (p.p100 && p.p100 > S.p100 * 1.4) min.push(`je betaalt ${eur(p.p100)} per 100 gram eiwit, flink meer dan de ${eur(S.p100)} die gemiddeld is`);
   if (n.nfeDM < 15) plus.push(`er zit weinig vulling in (±${pct(n.nfeDM)} koolhydraten)`);
@@ -685,33 +685,33 @@ function whyFor(p, pg) {
   const pm = perMcal(n.p, n.kcal100), mg = mgPer100kcal(n.mg, n.kcal100), cap = n.ca && n.p ? n.ca / n.p : null;
   const cmp = (v, m, hi, lo) => (v > m ? hi : lo);
   switch (kind) {
-    case 'goedkoop': return `${eur(p.ppd)} per dag, terwijl het midden van de markt op ${eur(A.ppd)} ligt, en toch een ${score(p.score.total)} op het etiket.`;
-    case 'eiwit': return `Je betaalt ${eur(p.p100)} per 100 gram eiwit (gemiddeld ${eur(A.p100)}), bij ${pct1(n.pDM)} eiwit in de droge stof.`;
-    case 'korting': return p.korting ? `Nu ${Math.round(p.korting * 100)}% onder de normale prijs (${eur(p.kortingV.price_old)} → ${eur(p.kortingV.price)}), en het voer zelf scoort een ${score(p.score.total)}.` : `Scoort een ${score(p.score.total)} voor ${eur(p.ppd)} per dag.`;
-    case 'groot': return `In de grote zak betaal je ${eur(p.ppk)} per kilo, tegen ${eur(S.ppk)} voor een gemiddelde zak brokken.`;
-    case 'steri': return `${n.kcal100} kcal per 100 gram (${cmp(n.kcal100, S.kcal, 'iets boven', 'onder')} het midden van ${Math.round(S.kcal)}), met ${n1(gpk)} g eiwit per 100 kcal.`;
-    case 'gevoelig': return `Niet te vet (${pct1(n.fDM)} in droge stof, midden ${pct(S.fat)})${fibDM != null ? ` en weinig ruwe celstof (${pct1(fibDM)})` : ''}, dus rustig voor de darmen.`;
-    case 'nier': return pm ? `${n1(pm, 2)} g fosfor per 1000 kcal, terwijl gewoon voer rond ${n1(MST.pM)} g zit. Alleen op advies van je dierenarts.` : 'Nierdieet; geef het alleen op advies van je dierenarts.';
-    case 'urinary': return mg ? `${Math.round(mg)} mg magnesium per 100 kcal (midden ${Math.round(MST.mg)})${p.form === 'nat' ? `, plus ${pct(n.moisture)} vocht` : ''}.` : `Veel vocht en een score van ${score(p.score.total)}.`;
-    case 'kitten': return cap ? `Ca:P van ${n1(cap, 2)} : 1, netjes binnen de groeinorm van 1 tot 1,5, met ${pct1(n.pDM)} eiwit.` : `${pct1(n.pDM)} eiwit voor de groei, ${eur(p.ppd)} per dag.`;
-    case 'senior': return `${n1(gpk)} g eiwit per 100 kcal om spieren te houden${pm ? `, en ${n1(pm, 2)} g fosfor per 1000 kcal (midden ${n1(MST.pM)})` : ''}.`;
-    case 'graanvrij': return `Graanvrij én maar ±${pct(n.nfeDM)} koolhydraten in de droge stof, tegen ${pct(A.nfe)} gemiddeld.`;
-    case 'hypo': { const src = animalSources(n.sam) || []; return src.length === 1 ? `Eén dierlijke eiwitbron volgens de samenstelling: ${src[0]}.` : `Score ${score(p.score.total)}, ${eur(p.ppd)} per dag.`; }
-    case 'indoor': return `${n.kcal100} kcal per 100 gram (midden ${Math.round(S.kcal)}), handig voor een kat die weinig beweegt.`;
-    case 'supermarkt': return `${pct1(n.pDM)} eiwit voor ${eur(p.ppd)} per dag${p.score.open ? ', maar met een open etiket, dus hooguit een 7' : ''}.`;
-    case 'premium': return `${pct1(n.pDM)} eiwit en ±${pct(n.nfeDM)} koolhydraten, voor ${eur(p.ppd)} per dag (midden ${eur(A.ppd)}).`;
-    default: return `${pct1(n.pDM)} eiwit in de droge stof (midden ${pct(A.pDM)}) en ±${pct(n.nfeDM)} koolhydraten, voor ${eur(p.ppd)} per dag.`;
+    case 'goedkoop': return `Kost je ${eur(p.ppd)} per dag, waar je gemiddeld ${eur(A.ppd)} kwijt bent, en het etiket is toch goed voor een ${score(p.score.total)}.`;
+    case 'eiwit': return `Voor 100 gram eiwit betaal je hier ${eur(p.p100)}, waar dat gemiddeld ${eur(A.p100)} is. En zonder het water is het ${pct1(n.pDM)} eiwit.`;
+    case 'korting': return p.korting ? `Nu ${Math.round(p.korting * 100)}% goedkoper: ${eur(p.kortingV.price)} in plaats van ${eur(p.kortingV.price_old)}. Het voer zelf krijgt van mij een ${score(p.score.total)}.` : `Krijgt van mij een ${score(p.score.total)} en kost ${eur(p.ppd)} per dag.`;
+    case 'groot': return `In de grote zak betaal je ${eur(p.ppk)} per kilo. Voor een gemiddelde zak brokken is dat ${eur(S.ppk)}.`;
+    case 'steri': return `Met ${n.kcal100} kcal per 100 gram zit het ${cmp(n.kcal100, S.kcal, 'iets boven', 'onder')} het gemiddelde van ${Math.round(S.kcal)}, en je kat krijgt ${n1(gpk)} gram eiwit per 100 kcal.`;
+    case 'gevoelig': return `Niet te vet (${pct1(n.fDM)} zonder het water, gemiddeld is ${pct(S.fat)})${fibDM != null ? ` en met weinig ruwe celstof (${pct1(fibDM)})` : ''}, dus licht voor de darmen.`;
+    case 'nier': return pm ? `Er zit ${n1(pm, 2)} gram fosfor in per 1000 kcal, waar gewoon voer rond de ${n1(MST.pM)} gram zit. Geef dit alleen als je dierenarts het adviseert.` : 'Dit is nierdieetvoer, dus geef het alleen als je dierenarts dat adviseert.';
+    case 'urinary': return mg ? `Bevat ${Math.round(mg)} mg magnesium per 100 kcal (gemiddeld is ${Math.round(MST.mg)})${p.form === 'nat' ? `, en met ${pct(n.moisture)} vocht krijgt je kat ook flink wat water binnen` : ''}.` : `Veel vocht, en van mij krijgt het een ${score(p.score.total)}.`;
+    case 'kitten': return cap ? `Calcium en fosfor staan in een verhouding van ${n1(cap, 2)} op 1, precies goed voor een groeiende kat (tussen 1 en 1,5). En er zit ${pct1(n.pDM)} eiwit in.` : `${pct1(n.pDM)} eiwit om goed te groeien, voor ${eur(p.ppd)} per dag.`;
+    case 'senior': return `Met ${n1(gpk)} gram eiwit per 100 kcal blijven de spieren op peil${pm ? `, en er zit ${n1(pm, 2)} gram fosfor in per 1000 kcal (gemiddeld ${n1(MST.pM)})` : ''}.`;
+    case 'graanvrij': return `Geen granen en ook maar ±${pct(n.nfeDM)} koolhydraten zonder het water, waar gemiddeld ${pct(A.nfe)} in zit.`;
+    case 'hypo': { const src = animalSources(n.sam) || []; return src.length === 1 ? `Volgens het etiket zit er maar één dierlijke eiwitbron in: ${src[0]}.` : `Krijgt van mij een ${score(p.score.total)} en kost ${eur(p.ppd)} per dag.`; }
+    case 'indoor': return `Met ${n.kcal100} kcal per 100 gram (gemiddeld ${Math.round(S.kcal)}) is het niet te zwaar voor een kat die vooral binnen ligt.`;
+    case 'supermarkt': return `${pct1(n.pDM)} eiwit voor ${eur(p.ppd)} per dag${p.score.open ? '. Wel met een open etiket, en daarom geef ik het nooit meer dan een 7' : ''}.`;
+    case 'premium': return `${pct1(n.pDM)} eiwit en maar ±${pct(n.nfeDM)} koolhydraten. Het kost ${eur(p.ppd)} per dag, waar je gemiddeld ${eur(A.ppd)} betaalt.`;
+    default: return `${pct1(n.pDM)} eiwit zonder het water (gemiddeld ${pct(A.pDM)}) en ±${pct(n.nfeDM)} koolhydraten, voor ${eur(p.ppd)} per dag.`;
   }
 }
 const ORDER_TXT = {
-  score: 'Bovenaan staat het voer met de hoogste score. Scheelt het 0,2 punt of minder bij dezelfde soort voer, dan zet ik het goedkoopste hoger.',
-  ppd: 'Ik zet het voer dat per dag het minst kost bovenaan.',
-  prijs: 'Ik zet de laagste prijs bovenaan.',
-  korting: 'Bovenaan staat de grootste korting, alleen voor voer met een goede score.',
-  p100: 'Bovenaan staat het voer waar je het minst betaalt per 100 gram eiwit.',
-  eiwit: 'Bovenaan staat het voer met het meeste eiwit in de droge stof.',
-  ranking: 'Ik heb ze gezet in de volgorde van mijn ranglijst voor deze categorie, en verderop leg ik uit waar die op gebaseerd is.',
-  ids: 'Ik heb deze tien zelf gekozen, elk voor een eigen situatie.',
+  score: 'Hoe hoger de score, hoe hoger in de lijst. Scoren twee soorten bijna hetzelfde, dan zet ik de goedkoopste eerst.',
+  ppd: 'Wat je per dag het minst kost, staat bovenaan.',
+  prijs: 'De laagste prijs staat bovenaan.',
+  korting: 'De grootste korting staat bovenaan, maar ik neem alleen voer mee dat ook echt goed scoort.',
+  p100: 'Bovenaan staat het voer waar je voor je geld het meeste eiwit krijgt.',
+  eiwit: 'Het voer met het meeste eiwit staat bovenaan, gerekend zonder het water.',
+  ranking: 'De volgorde komt uit mijn ranglijst voor deze categorie. Verderop lees je hoe ik die maak.',
+  ids: 'Deze heb ik zelf uitgekozen, elk voor een andere situatie.',
 };
 function top10Html(pg) {
   const rows = pg._top10;
@@ -721,10 +721,10 @@ function top10Html(pg) {
   const fine = (grid([rows[0].p]).match(/<p class="fine">[\s\S]*<\/p>$/) || [''])[0];
   const keuze = pg.keuze ? `<div class="keuze"><p class="keuze-kop">Mijn keuze</p>${marked.parse(subst(pg.keuze.replace(/\{\{(top1\w*|top_n)\}\}/g, (_, x) => pg._tv[x] ?? '')))}</div>` : '';
   const intro = pickV([
-    `Dit is mijn top ${rows.length} ${kw}, bijgewerkt op ${nlDate(CHECKED)}.`,
-    `Zo ziet mijn lijst ${kw} eruit op ${nlDate(CHECKED)}.`,
-    `Op ${nlDate(CHECKED)} zou ik deze ${rows.length} kiezen.`,
-    `Dit zijn mijn ${rows.length} favorieten, met de prijzen zoals ik ze op ${nlDate(CHECKED)} zag.`,
+    `Dit is mijn top ${rows.length} ${kw}, met de prijzen zoals ze op ${nlDate(CHECKED)} waren.`,
+    `Hieronder mijn lijst ${kw}. De prijzen heb ik op ${nlDate(CHECKED)} voor het laatst nagekeken.`,
+    `Als ik vandaag moest kiezen, werd het een van deze ${rows.length}. De prijzen zijn van ${nlDate(CHECKED)}.`,
+    `Dit zijn mijn ${rows.length} favorieten van dit moment, met de prijzen van ${nlDate(CHECKED)}.`,
   ], hsh(pg.slug));
   const qrow = (r, i) => { const p = r.p; const os = shopOffers(p); const list = os.length ? os : [p.best]; const o = list[0];
     const btns = list.map((v, j) => `<a class="qb${j === 0 ? ' is-cheap' : ''}" href="${esc(affUrl(v, p))}" rel="sponsored nofollow noopener" target="_blank" data-out="${esc(p.id)}"><b>${eur(v.price)}</b><span>bij ${esc(v.shop)}</span>${list.length > 1 && v.ppk ? `<small>${eur(v.ppk)}/kg</small>` : ''}</a>`).join('');
