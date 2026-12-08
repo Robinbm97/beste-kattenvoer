@@ -16,7 +16,7 @@ image_alt: "Grijze Britse Korthaar kat naast een voerbak"
 updated: 2026-11-28
 published: 2026-11-28
 sources: [wsava, fediaf, fediaf_energie]
-related: [/beste-kittenvoer/, /beste-droogvoer-katten/, /merken/royal-canin/, /kennisbank/hoeveel-kattenvoer-per-dag/]
+related: [/beste-kittenvoer/, /beste-kattenbrokken/, /merken/royal-canin/, /kennisbank/hoeveel-kattenvoer-per-dag/]
 faq:
   - q: Heeft een raskat speciaal voer nodig?
     a: "Nee. Elk compleet kattenvoer is geschikt voor elk ras. Rasvoer past vooral de vorm van de brok en de energie aan. Dat kan handig zijn, maar het is geen must."
@@ -60,7 +60,7 @@ Liever geen rasvoer? Dit is gewoon volwassen voer met veel eiwit en een goede sc
 
 [[mini form=droog stage=adult minscore=7 sort=score n=3]]
 
-Meer bij [beste droogvoer voor katten](/beste-droogvoer-katten/) en de [Royal Canin merkpagina](/merken/royal-canin/).
+Meer bij [beste droogvoer voor katten](/beste-kattenbrokken/) en de [Royal Canin merkpagina](/merken/royal-canin/).
 
 ## Hoe groot wordt een Maine Coon?
 

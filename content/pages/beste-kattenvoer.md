@@ -51,7 +51,7 @@ Als je het water wegrekent, heeft natvoer vaak meer eiwit dan je zou denken. Sup
 
 [[mini form=droog stage=adult sort=score n=3]]
 
-Bij brokken hou ik één grens aan: minstens 40% eiwit in de droge stof, want daaronder koop je vooral vulling. Alles op een rij staat bij [de beste kattenbrokken](/beste-droogvoer-katten/).
+Bij brokken hou ik één grens aan: minstens 40% eiwit in de droge stof, want daaronder koop je vooral vulling. Alles op een rij staat bij [de beste kattenbrokken](/beste-kattenbrokken/).
 
 ## Goed én goedkoop
 

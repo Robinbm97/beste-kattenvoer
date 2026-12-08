@@ -16,7 +16,7 @@ featured: royal-canin
 updated: 2026-11-28
 published: 2026-11-18
 sources: [wsava, fediaf, icatcare_flutd, iris]
-related: [/beste-urinary-kattenvoer/, /beste-kattenvoer-nierproblemen/, /beste-hypoallergeen-kattenvoer/, /merken/royal-canin/, /beste-droogvoer-katten/]
+related: [/beste-urinary-kattenvoer/, /beste-kattenvoer-nierproblemen/, /beste-hypoallergeen-kattenvoer/, /merken/royal-canin/, /beste-kattenbrokken/]
 faq:
   - q: Wat is het beste kattenvoer volgens de dierenarts?
     a: "Dierenartsen raden meestal Royal Canin of Hill's aan, soms Purina Pro Plan. Die merken hebben voor bijna elk probleem een eigen dieetvoer, zoals voor de blaas, de nieren, de maag of overgewicht. Voor een gezonde kat is dierenartsvoer niet automatisch het beste: kijk dan vooral naar veel eiwit."

@@ -1,13 +1,13 @@
 ---
-title: Beste droogvoer voor katten
-slug: /beste-droogvoer-katten/
+title: Beste kattenbrokken
+slug: /beste-kattenbrokken/
 template: landing
 zooplus_titel: "Alle droogvoer voor katten bij Zooplus"
 zooplus: kattenvoer_droog
-primary_keyword: "beste kattenbrokken"
-synonyms: ["droogvoer", "brokken", "droogvoer voor katten", "droogvoer voor je kat"]
-breadcrumb: Beste droogvoer
-h1: "Beste kattenbrokken"
+primary_keyword: "kattenbrokken"
+synonyms: ["beste kattenbrokken", "goede kattenbrokken", "droogvoer voor katten", "brokken", "gezonde kattenbrokken"]
+breadcrumb: Beste kattenbrokken
+h1: "Beste kattenbrokken van 2026"
 antwoord: "Kies brokken met 40%+ eiwit; nu wint {{top1_merk}} voor {{top1_dag}} per dag. || Kies brokken met minstens 40% eiwit; nu wint {{top1_merk}}. || Kies brokken met minstens 40% eiwit in de droge stof."
 antwoord_kw: "De beste kattenbrokken"
 seo_title: "Beste kattenbrokken 2026 | Top {{top_n}} met prijs per dag"
@@ -15,7 +15,7 @@ meta_description: "Beste kattenbrokken: nu {{top1_merk}}, met {{top1_eiwit}} eiw
 image: bak
 image_alt: "Grijze kat zit in een voerbak, het beste droogvoer voor katten"
 featured: iams
-updated: 2026-11-28
+updated: 2026-12-08
 published: 2026-11-18
 sources: [consumentenbond, fediaf, wsava, claims]
 related: [/beste-natvoer-kat/, /beste-eiwitrijk-kattenvoer/, /beste-kattenvoer-grootverpakking/, /beste-goedkope-kattenvoer/, /beste-kattenvoer/]
@@ -64,6 +64,34 @@ Een kat is een vleeseter. Dus eiwit is het eerste waar ik naar kijk. Onder de 35
 
 Mooie brokken. Maar mijn nummer 1 scoort hoger en is goedkoper. Premium hoeft dus echt niet.
 
+## Graanvrije kattenbrokken
+
+[[mini form=droog stage=adult flag=graanvrij sort=score n=3]]
+
+Graanvrij klinkt gezond, maar kijk wat er in de plaats van het graan zit. Vaak is dat aardappel of erwt, en dan heb je net zoveel koolhydraten. Het eiwitgetal zegt meer. Alle opties staan bij [graanvrij kattenvoer](/beste-graanvrij-kattenvoer/).
+
+## Kattenbrokken met veel vlees
+
+[[mini form=droog stage=adult mineiwit=45 sort=ppd n=3]]
+
+Dit zijn de goedkoopste brokken met minstens 45% eiwit in de droge stof. Een hoog vleespercentage op de zak is mooi, maar het eiwitgetal laat beter zien hoeveel dier er echt in zit. Meer keuze vind je bij [eiwitrijk kattenvoer](/beste-eiwitrijk-kattenvoer/).
+
+## Kattenbrokken per merk
+
+Veel mensen zoeken op hun eigen merk. Daarom heb ik de bekendste merken apart doorgerekend:
+
+- [Purina ONE kattenbrokken](/purina-one-kattenbrokken/) is degelijk middenvoer, waarvan de Junior- en Sterilcat-brokken het best scoren.
+- [Felix kattenbrokken](/felix-kattenbrokken/) zijn goedkoop en katten zijn er gek op, alleen zit er weinig eiwit in. Het natvoer van Felix is beter.
+- [IAMS kattenbrokken](/iams-kattenbrokken/) zijn per dag een van de goedkoopste brokken met redelijk eiwit, vooral in de zak van 10 kilo.
+- Van [Royal Canin kattenbrokken](/royal-canin-kattenbrokken/) is er voor bijna elk ras en elke situatie een zak, en je betaalt er veel voor per dag.
+- Van de meeste Hill's-kattenbrokken staan geen volledige voedingswaarden in de feeds, dus die kan ik niet doorrekenen. Wat ik wel weet, staat bij [mijn oordeel over Hill's](/merken/hill-s/).
+
+Zoek je brokken voor een speciale situatie? Kijk dan bij [kittenvoer](/beste-kittenvoer/), [voer voor oudere katten](/beste-kattenvoer-oudere-katten/), [gesteriliseerde katten](/beste-kattenvoer-gesteriliseerde-kat/) of [urinary voer bij blaasgruis](/beste-urinary-kattenvoer/).
+
+## Kattenbrokken in de aanbieding
+
+Op brokken zie ik de meeste kortingen, vaak op grote zakken. Ik zet alle kortingen van bol.com en Zooplus elke dag op een rij bij [kattenbrokken in de aanbieding](/kattenbrokken-aanbieding/).
+
 ## Brokken die ik zou laten staan
 
 [[mini ids=royal-canin-indoor-27-kattenvoer-10kg-voor-de-volwassen-binnenkat-xn12c,edgard-en-cooper-kattenvoer-adult-kip-4-kg-1384y,whiskas-kattenbrokken-adult-ihqsu]]
@@ -103,7 +131,9 @@ Gesteriliseerd of een rustige binnenkat? Dan is 35 tot 50 gram vaak genoeg voor 
 
 Mijn tip: laat de brokken in de originele zak en zet die zak in een afgesloten bak. Dan blijven ze vers en heb je de houdbaarheidsdatum nog.
 
-## Brokken weken: wanneer en hoe?
+## Zachte kattenbrokken en brokken weken
+
+Zachte brokken (semi-moist) blijven zacht door bevochtigers zoals glycerine, en er zit vaak suiker in. Als hoofdvoer raad ik ze niet aan. Wil je zachte brokken voor een kitten of een oude kat met slechte tanden, week dan gewone brokken.
 
 Weken is handig voor kittens, oude katten en katten met slechte tanden. Zet de brokken tien tot vijftien minuten in lauw water. Geweekte brokken bederven net zo snel als natvoer: haal ze na een paar uur weg.
 

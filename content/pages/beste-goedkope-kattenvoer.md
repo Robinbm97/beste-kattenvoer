@@ -15,7 +15,7 @@ featured: iams
 updated: 2026-11-28
 published: 2026-11-18
 sources: [fediaf, claims]
-related: [/beste-kattenvoer/, /kennisbank/kosten-kattenvoer-per-maand/, /beste-droogvoer-katten/, /merken/iams/]
+related: [/beste-kattenvoer/, /kennisbank/kosten-kattenvoer-per-maand/, /beste-kattenbrokken/, /merken/iams/]
 faq:
   - q: Wat is het goedkoopste kattenvoer dat nog goed is?
     a: "Kijk naar compleet droogvoer van een merk met een duidelijk etiket, in een grote zak. In mijn vergelijking zijn IAMS, Voskes en Smolke sterke keuzes met een lage prijs per dag."

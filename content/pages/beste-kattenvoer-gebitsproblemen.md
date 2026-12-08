@@ -15,7 +15,7 @@ image_alt: "Oudere kat met slechte tanden eet zacht kattenvoer uit een bakje"
 updated: 2026-11-28
 published: 2026-11-28
 sources: [wsava, fediaf]
-related: [/beste-kattenvoer-oudere-katten/, /beste-droogvoer-katten/, /beste-natvoer-kat/, /beste-kattenvoer-volgens-dierenarts/]
+related: [/beste-kattenvoer-oudere-katten/, /beste-kattenbrokken/, /beste-natvoer-kat/, /beste-kattenvoer-volgens-dierenarts/]
 faq:
   - q: Welk kattenvoer is goed voor het gebit?
     a: "Dental brokken zijn groter en vezeliger, zodat de tand er dieper in zakt voordat de brok breekt. Dat schraapt tandplak weg. Gewone kleine brokken doen dat nauwelijks: die slikt een kat bijna heel door."
