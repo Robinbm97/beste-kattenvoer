@@ -847,13 +847,13 @@ ${site.google_verification ? `<meta name="google-site-verification" content="${s
 </head>
 <body class="t-${p.template}">
 <a class="skip" href="#inhoud">Naar de inhoud</a>
-<script>(function(){var b=document.body,t=0;function f(){var s=window.scrollY>90;if(s!==t){t=s;b.classList.toggle('is-scrolled',s);}}addEventListener('scroll',f,{passive:true});f();})();</script>
-<header class="site-header"><div class="wrap header-in">
-<a class="brand" href="/" aria-label="Beste kattenvoer, naar home"><svg class="brand-bg" viewBox="0 0 320 130" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0H320C262 0 246 34 220 70 192 108 150 130 86 130H0Z"/></svg>${logo}</a>
+<script>(function(){var b=document.body,t=0;function f(){var s=window.scrollY>90;if(s!==t){t=s;b.classList.toggle('is-scrolled',s);}}addEventListener('scroll',f,{passive:true});f();document.addEventListener('click',function(e){var d=document.querySelector('.mobile-nav[open]');if(d&&!d.contains(e.target))d.removeAttribute('open');});})();</script>
+<header class="site-header"><div class="wrap"><div class="header-pill">
+<a class="brand" href="/" aria-label="Beste kattenvoer, naar home">${logo}</a>
 <nav class="main-nav" aria-label="Hoofdmenu">${nav}</nav>
 <a class="head-cta" href="/kattenvoer-vergelijken/">Vergelijk</a>
-<details class="mobile-nav"><summary aria-label="Menu openen"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M4 8h16M4 16h16"/></svg></summary><nav aria-label="Mobiel menu">${nav}</nav></details>
-</div></header>
+<details class="mobile-nav"><summary aria-label="Menu openen"><svg class="i-open" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg><svg class="i-close" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></summary><nav aria-label="Mobiel menu">${nav}<a class="mnav-cta" href="/kattenvoer-vergelijken/">Kattenvoer vergelijken</a></nav></details>
+</div></div></header>
 <main id="inhoud">
 ${main.replace('<!--crumbs-->', bcHtml)}
 </main>

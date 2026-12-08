@@ -27,34 +27,46 @@ h2{font-weight:850;font-size:clamp(1.45rem,2.6vw,2rem);margin:2.2em 0 .6em}
 h3{font-weight:800;font-size:1.12rem;margin:1.6em 0 .4em}
 p{margin:0 0 1em}
 
-/* header */
-.site-header{background:var(--petrol);color:var(--creme);position:sticky;top:0;z-index:50;transition:background .3s ease}
-.brand{position:relative;padding:0}
-.brand::before{content:'';position:absolute;right:calc(100% + 59px);top:-30px;height:calc(100% + 46px);width:100vw;background:var(--petrol);opacity:0;transition:opacity .3s ease;z-index:-1}
-.is-scrolled .site-header .brand::before{opacity:1}
-.brand-bg{position:absolute;left:-60px;top:-30px;width:calc(100% + 150px);height:calc(100% + 46px);fill:var(--petrol);opacity:0;transition:opacity .3s ease;z-index:-1}
-.brand .logo{transition:transform .3s ease;transform-origin:left top}
-.head-cta{display:none;background:var(--lila);color:var(--petrol-2);font:900 .95rem/1 var(--display);font-stretch:125%;text-transform:uppercase;text-decoration:none;padding:13px 18px;border-radius:4px;letter-spacing:.02em}
-.head-cta:hover{background:#EDCBFA;color:var(--petrol-2)}
+/* header: zwevende pill */
+.site-header{background:var(--petrol);position:sticky;top:0;z-index:50;padding:14px 0 12px;transition:background .3s ease}
+.header-pill{position:relative;display:flex;align-items:center;gap:14px;background:var(--petrol-2);border-radius:999px;padding:8px 8px 8px 30px;min-height:74px;box-shadow:inset 0 0 0 1px rgba(255,255,255,.07);transition:box-shadow .3s ease}
 .is-scrolled .site-header{background:transparent;pointer-events:none}
-.is-scrolled .site-header a,.is-scrolled .site-header summary,.is-scrolled .site-header nav{pointer-events:auto}
-.is-scrolled .header-in{min-height:70px}
-.is-scrolled .site-header .brand-bg{opacity:1}
-.is-scrolled .site-header .brand .logo{transform:scale(.78)}
-.is-scrolled .main-nav{background:var(--petrol);border-radius:999px;padding:5px;box-shadow:0 8px 24px rgba(15,47,49,.25)}
-.is-scrolled .head-cta{display:inline-block;box-shadow:0 8px 24px rgba(15,47,49,.25)}
-.is-scrolled .mobile-nav summary{background:var(--petrol);border-radius:12px}
-.header-in{display:flex;align-items:center;gap:28px;min-height:84px}
+.is-scrolled .header-pill{pointer-events:auto;box-shadow:0 10px 30px rgba(15,47,49,.3)}
 .brand{display:inline-flex;text-decoration:none;flex:none}
-.main-nav{display:flex;gap:4px;margin-left:auto;flex-wrap:wrap}
-.main-nav a{color:var(--creme);text-decoration:none;font-weight:600;padding:8px 13px;border-radius:999px}
+.brand .logo{padding:4px 0 2px}
+.brand .lg-0{font-size:9px;margin-bottom:3px}
+.brand .lg-1,.brand .lg-2{font-size:25px}
+.main-nav{display:flex;flex-wrap:nowrap;gap:2px;margin-left:auto}
+.main-nav a{color:var(--creme);text-decoration:none;font-weight:600;font-size:.97rem;white-space:nowrap;padding:10px 12px;border-radius:999px;transition:background .15s ease}
 .main-nav a:hover,.main-nav a[aria-current]{background:var(--petrol-3);color:#fff}
+.head-cta{flex:none;background:var(--lila);color:var(--petrol-2);font:900 .9rem/1 var(--display);font-stretch:125%;text-transform:uppercase;text-decoration:none;padding:17px 22px;border-radius:999px;letter-spacing:.02em}
+.head-cta:hover{background:#EDCBFA;color:var(--petrol-2)}
 .mobile-nav{display:none;margin-left:auto}
-.mobile-nav summary{list-style:none;cursor:pointer;color:var(--lila);padding:8px}
+.mobile-nav summary{list-style:none;cursor:pointer;color:var(--creme);width:50px;height:50px;display:grid;place-items:center;border-radius:50%}
+.mobile-nav summary:hover{background:var(--petrol-3)}
 .mobile-nav summary::-webkit-details-marker{display:none}
-.mobile-nav nav{position:absolute;right:12px;top:76px;background:var(--petrol-2);border-radius:var(--r);padding:10px;display:flex;flex-direction:column;min-width:230px;box-shadow:0 18px 40px rgba(0,0,0,.25)}
-.mobile-nav nav a{color:var(--creme);text-decoration:none;padding:12px 14px;font-weight:600;border-radius:12px}
-.mobile-nav nav a:hover{background:var(--petrol-3)}
+.mobile-nav .i-close,.mobile-nav[open] .i-open{display:none}
+.mobile-nav[open] .i-close{display:block}
+.mobile-nav nav{position:absolute;left:0;right:0;top:calc(100% + 10px);background:var(--petrol-2);border-radius:28px;padding:12px;display:flex;flex-direction:column;box-shadow:0 18px 40px rgba(0,0,0,.28)}
+.mobile-nav nav a{color:var(--creme);text-decoration:none;padding:14px 16px;font-weight:600;font-size:1.05rem;border-radius:16px}
+.mobile-nav nav a:hover,.mobile-nav nav a[aria-current]{background:var(--petrol-3);color:#fff}
+.mobile-nav .mnav-cta{display:none;margin-top:8px;background:var(--lila);color:var(--petrol-2);text-align:center;font:900 .95rem/1 var(--display);font-stretch:125%;text-transform:uppercase;padding:17px}
+.mobile-nav .mnav-cta:hover{background:#EDCBFA;color:var(--petrol-2)}
+@media (max-width:1120px){
+  .main-nav{display:none}
+  .mobile-nav{display:block;margin-left:0}
+  .head-cta{margin-left:auto}
+}
+@media (max-width:560px){
+  .site-header{padding:10px 0 8px}
+  .site-header .wrap{padding:0 12px}
+  .header-pill{min-height:62px;padding:6px 6px 6px 22px}
+  .brand .lg-0{font-size:8px}
+  .brand .lg-1,.brand .lg-2{font-size:21px}
+  .head-cta{display:none}
+  .mobile-nav{margin-left:auto}
+  .mobile-nav .mnav-cta{display:block}
+}
 
 /* logo, in de geest van Velvet: letters met eigen hoogte */
 .logo{display:inline-flex;flex-direction:column;align-items:flex-start;font-family:var(--display);font-stretch:125%;font-weight:900;color:var(--lila);line-height:.8;letter-spacing:-.045em;transform:skewY(-6deg) translateY(4px);padding:10px 0 4px}
@@ -268,10 +280,6 @@ p{margin:0 0 1em}
 .footer-fine{font-size:.8rem;color:#A9BDBA;margin-top:28px;border-top:1px solid var(--petrol-3);padding-top:16px}
 
 @media (max-width:900px){
-  .main-nav{display:none}
-  .mobile-nav{display:block}
-  .is-scrolled .head-cta{display:none}
-  .is-scrolled .mobile-nav summary{color:var(--lila)}
   .hero-in,.phead-in{grid-template-columns:1fr}
   .hero-photo{max-width:420px}
   .hero{padding-top:0}
@@ -294,7 +302,6 @@ p{margin:0 0 1em}
 }
 @media (max-width:560px){
   body{font-size:16.5px}
-  .header-in{min-height:70px}
   .stats{gap:18px}
   .stats p{flex:1 1 40%}
   .verdict{grid-template-columns:1fr}
@@ -372,8 +379,6 @@ p{margin:0 0 1em}
   .pstats b{font-size:1rem}
   .btn-buy{padding:11px 12px;font-size:.86rem}
   .pick-tag{top:8px;left:8px;font-size:.68rem;padding:6px 8px}
-  .is-scrolled .brand-bg{left:-60px;top:-30px;width:calc(100% + 70px);height:calc(100% + 10px)}
-  .is-scrolled .header-in{min-height:58px}
 }
 
 /* vergelijker v2: zoeken + sorteren altijd zichtbaar, filters inklapbaar */
@@ -403,19 +408,10 @@ p{margin:0 0 1em}
   .vgl-actions{display:flex}
   .vgl-actions .btn{flex:1}
 }
-@media (max-width:900px){
-  .is-scrolled .site-header{background:var(--petrol);pointer-events:auto;box-shadow:0 6px 18px rgba(15,47,49,.25)}
-  .is-scrolled .site-header .brand-bg,.is-scrolled .site-header .brand::before{opacity:0!important}
-  .is-scrolled .mobile-nav summary{background:transparent}
-  .is-scrolled .header-in{min-height:56px}
-  .is-scrolled .site-header .brand .logo{transform:none;padding:4px 0}
-  .is-scrolled .site-header .lg-1,.is-scrolled .site-header .lg-2{font-size:22px}
-  .is-scrolled .site-header .lg-0{font-size:8px;margin-bottom:2px}
 }
 [hidden]{display:none!important}
 
 .site-footer .brand{margin:0 0 14px}
-.site-footer .brand-bg,.site-footer .brand::before{display:none}
 .site-footer .logo{transform:skewY(-6deg)!important}
 
 /* vaste opbouw: top 10 direct onder de H1 */
