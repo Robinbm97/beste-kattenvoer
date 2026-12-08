@@ -6,8 +6,7 @@ primary_keyword: "felix kattenbrokken"
 synonyms: ["kattenbrokken felix", "felix droogvoer", "felix brokken", "felix dubbel zo lekker", "felix kattenbrokken aanbieding"]
 breadcrumb: Felix kattenbrokken
 h1: "Felix kattenbrokken: lekker, goedkoop, maar mager"
-antwoord: "Katten zijn er gek op, maar er zit weinig eiwit in. Nu scoort {{top1}} het best. || Katten zijn er gek op, maar er zit weinig eiwit in."
-antwoord_kw: "Felix kattenbrokken"
+antwoord: "Felix kattenbrokken zijn lekker en goedkoop, maar er zit weinig eiwit in. De beste soort is nu {{top1}}."
 seo_title: "Felix kattenbrokken | Is het goed? Score en prijs per dag"
 meta_description: "Felix kattenbrokken nagerekend: lekker en goedkoop, maar met weinig eiwit. Nu scoort {{top1_merk}} het best, voor {{top1_dag}} per dag. Plus betere brokken."
 image: brokken

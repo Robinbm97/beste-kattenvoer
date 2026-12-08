@@ -5,7 +5,7 @@ template: article
 primary_keyword: kosten kattenvoer per maand
 breadcrumb: Kosten per maand
 h1: "Kosten kattenvoer per maand: reken het uit"
-antwoord: "Reken op zo'n {{droog_mid_maand}} per maand voor brokken en {{nat_mid_maand}} voor natvoer."
+antwoord: "De kosten van kattenvoer per maand liggen rond {{droog_mid_maand}} voor brokken en {{nat_mid_maand}} voor natvoer."
 lead: "Reken uit wat jouw kat per maand aan voer kost: voordelig, gemiddeld en duur. Met echte prijzen van vandaag."
 seo_title: "Kosten kattenvoer per maand | Rond {{droog_mid_maand}} voor brokken"
 meta_description: "Kosten kattenvoer per maand: reken op zo'n {{droog_mid_maand}} voor brokken en {{nat_mid_maand}} voor natvoer bij een kat van 4 kilo. Reken het hier uit voor jouw kat."

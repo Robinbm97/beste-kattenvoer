@@ -6,8 +6,7 @@ primary_keyword: "iams kattenbrokken"
 synonyms: ["kattenbrokken iams", "iams droogvoer", "iams brokken", "iams kattenvoer 10 kg", "iams kattenbrokken aanbieding"]
 breadcrumb: IAMS kattenbrokken
 h1: "IAMS kattenbrokken: veel voer voor weinig geld"
-antwoord: "IAMS is een van de goedkoopste brokken per dag met redelijk eiwit; nu wint {{top1}}. || IAMS is per dag een van de goedkoopste brokken met redelijk eiwit."
-antwoord_kw: "De beste IAMS kattenbrokken"
+antwoord: "IAMS kattenbrokken geven je veel voer voor weinig geld, met redelijk wat eiwit. De beste soort is nu {{top1}}."
 seo_title: "IAMS kattenbrokken | Alle soorten met score en prijs per dag"
 meta_description: "IAMS kattenbrokken nagerekend: nu wint {{top1_merk}} met {{top1_eiwit}} eiwit voor {{top1_dag}} per dag. Waarom de zak van 10 kilo zo voordelig is."
 image: bak

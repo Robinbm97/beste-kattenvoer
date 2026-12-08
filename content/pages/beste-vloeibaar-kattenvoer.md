@@ -5,7 +5,7 @@ template: landing
 primary_keyword: "vloeibaar kattenvoer"
 breadcrumb: Vloeibaar kattenvoer
 h1: "Beste vloeibaar kattenvoer"
-antwoord: "Een likbare snack waar katten gek op zijn, maar geen echte maaltijd."
+antwoord: "Het beste vloeibare kattenvoer is een likbare snack zonder onnodige vulling. Katten zijn er gek op, maar vloeibaar kattenvoer is geen echte maaltijd."
 seo_title: "Beste vloeibaar kattenvoer | Top {{top_n}} likbare snacks met prijs"
 meta_description: "Beste vloeibaar kattenvoer: een likbare snack waar katten gek op zijn, maar geen echte maaltijd. Bekijk de top {{top_n}} met prijs per verpakking."
 image: likken

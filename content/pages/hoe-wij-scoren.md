@@ -5,7 +5,7 @@ template: article
 primary_keyword: kattenvoer score
 breadcrumb: Hoe ik score
 h1: "Kattenvoer score: zo reken ik het uit"
-antwoord: "Eiwit 40%, prijs per eiwit 25%, koolhydraten 20% en etiket 15%."
+antwoord: "Mijn kattenvoer score telt eiwit voor 40% mee, de prijs per eiwit voor 25%, koolhydraten voor 20% en het etiket voor 15%."
 lead: "Geen gevoel, geen sponsoring: elke score is berekend uit het etiket en de prijs. Hier lees je precies hoe."
 seo_title: "Kattenvoer score | Zo reken ik elk etiket eerlijk door"
 meta_description: "Kattenvoer score uitgelegd: eiwit 40%, prijs per eiwit 25%, koolhydraten 20% en etiket 15%. Plus waarom een open etiket bij mij niet boven een 7 komt."

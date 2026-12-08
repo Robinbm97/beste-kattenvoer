@@ -5,7 +5,7 @@ template: article
 primary_keyword: kat overzetten op ander voer
 breadcrumb: Overstappen op ander voer
 h1: "Kat overzetten op ander voer in tien dagen"
-antwoord: "Meng het nieuwe voer in tien dagen steeds verder door het oude."
+antwoord: "Je kat overzetten op ander voer doe je in tien dagen, door het nieuwe voer steeds verder door het oude te mengen."
 lead: "Een kat is een gewoontedier, en zijn maag ook. Zo stap je over op nieuw voer zonder diarree, braken of een kat die zijn bak negeert."
 seo_title: "Kat overzetten op ander voer | 10 dagen, zonder diarree"
 meta_description: "Kat overzetten op ander voer: meng het nieuwe voer in tien dagen steeds verder door het oude. Met schema per dag en tips voor kieskeurige katten."

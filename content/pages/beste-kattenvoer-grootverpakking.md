@@ -5,8 +5,7 @@ template: landing
 primary_keyword: "kattenvoer grootverpakking"
 breadcrumb: Grootverpakking
 h1: "Beste kattenvoer in grootverpakking"
-antwoord: "Een grote zak is per kilo gemiddeld {{groot_besparing}} goedkoper dan een kleine."
-antwoord_kw: "Kattenvoer in grootverpakking"
+antwoord: "Het beste kattenvoer in grootverpakking is nu {{top1_merk}}, voor {{top1_dag}} per dag. Een grote zak is per kilo gemiddeld {{groot_besparing}} goedkoper."
 seo_title: "Kattenvoer grootverpakking | Tot {{groot_besparing}} goedkoper per kilo"
 meta_description: "Kattenvoer grootverpakking: nu {{top1_merk}}, het meeste eiwit per euro in een grote zak, {{top1_dag}} per dag. Top {{top_n}} met kiloprijzen. || Kattenvoer grootverpakking: nu {{top1_merk}}, {{top1_dag}} per dag. Grote zakken zijn gemiddeld {{groot_besparing}} goedkoper per kilo."
 image: brokken

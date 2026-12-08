@@ -5,8 +5,7 @@ template: landing
 primary_keyword: "goedkoop kattenvoer"
 breadcrumb: Goedkoop kattenvoer
 h1: "Beste goedkope kattenvoer"
-antwoord: "Voor {{top1_dag}} per dag heb je al voer dat deugt, zoals {{top1_merk}}. || Voor {{top1_dag}} per dag heb je al kattenvoer dat gewoon deugt."
-antwoord_kw: "Goedkoop kattenvoer"
+antwoord: "Het beste goedkope kattenvoer is nu {{top1_merk}}, voor {{top1_dag}} per dag. Goedkoop kattenvoer kan dus prima deugen."
 seo_title: "Beste goedkope kattenvoer | Vanaf {{top1_dag}} per dag, wél goed"
 meta_description: "Beste goedkope kattenvoer: nu {{top1_merk}}, {{top1_dag}} per dag en toch een voldoende. Alleen voer dat deugt in mijn top {{top_n}}, met prijzen per winkel."
 image: duo

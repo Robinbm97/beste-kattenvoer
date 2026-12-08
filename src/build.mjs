@@ -721,8 +721,8 @@ function top10Html(pg) {
   const fine = (grid([rows[0].p]).match(/<p class="fine">[\s\S]*<\/p>$/) || [''])[0];
   const keuze = pg.keuze ? `<div class="keuze"><p class="keuze-kop">Mijn keuze</p>${marked.parse(subst(pg.keuze.replace(/\{\{(top1\w*|top_n)\}\}/g, (_, x) => pg._tv[x] ?? '')))}</div>` : '';
   const intro = pickV([
-    `Dit is mijn top ${rows.length} ${kw}, met de prijzen zoals ze op ${nlDate(CHECKED)} waren.`,
-    `Hieronder mijn lijst ${kw}. De prijzen heb ik op ${nlDate(CHECKED)} voor het laatst nagekeken.`,
+    `Dit is mijn top ${rows.length}, met de prijzen zoals ze op ${nlDate(CHECKED)} waren.`,
+    `Hieronder staat mijn lijst. De prijzen heb ik op ${nlDate(CHECKED)} voor het laatst nagekeken.`,
     `Als ik vandaag moest kiezen, werd het een van deze ${rows.length}. De prijzen zijn van ${nlDate(CHECKED)}.`,
     `Dit zijn mijn ${rows.length} favorieten van dit moment, met de prijzen van ${nlDate(CHECKED)}.`,
   ], hsh(pg.slug));
@@ -742,7 +742,7 @@ for (const p of pages) {
   const kort = (() => { const ws = String(t.short || t.name).replace(/[®™]/g, '').replace(/\s+[-–|].*$/, '').split(/\s+/); let out = ''; for (const w of ws) { if ((out + ' ' + w).trim().length > 22) break; out = (out + ' ' + w).trim(); } return out || t.brand; })();
   const tv = { top1_merk: kort, top1_korting: t.korting ? Math.round(t.korting * 100) + '%' : '', top1: t.short || t.name, top1_score: t.score ? score(t.score.total) : '', top1_dag: t.ppd ? eur(t.ppd) : eur(t.best.price), top1_eiwit: t.nut ? pct(t.nut.pDM) : '', top_n: String(p._top10.length), top1_url: purl(t) };
   p._tv = tv;
-  for (const [k, lo, hi] of [['antwoord', 50, 70], ['seo_title', 45, 60], ['meta_description', 115, 155]]) if (typeof p[k] === 'string' && p[k].includes('||')) { const alts = p[k].split('||').map((x) => subst(x.trim().replace(/\{\{(top1\w*|top_n)\}\}/g, (_, y) => tv[y] ?? ''))); p[k] = alts.find((x) => x.length >= lo && x.length <= hi) || alts.filter((x) => x.length <= hi).sort((a, b) => b.length - a.length)[0] || alts[alts.length - 1]; }
+  for (const [k, lo, hi] of [['antwoord', 50, 170], ['seo_title', 45, 60], ['meta_description', 115, 155]]) if (typeof p[k] === 'string' && p[k].includes('||')) { const alts = p[k].split('||').map((x) => subst(x.trim().replace(/\{\{(top1\w*|top_n)\}\}/g, (_, y) => tv[y] ?? ''))); p[k] = alts.find((x) => x.length >= lo && x.length <= hi) || alts.filter((x) => x.length <= hi).sort((a, b) => b.length - a.length)[0] || alts[alts.length - 1]; }
   for (const k of ['seo_title', 'meta_description', 'lead', 'h1', 'antwoord']) if (typeof p[k] === 'string') p[k] = subst(p[k].replace(/\{\{(top1\w*|top_n)\}\}/g, (_, x) => tv[x] ?? ''));
   // meta binnen 155 tekens houden: eerst de productnaam inkorten, pas als laatste de slotzin weg
   const m0 = p.meta_description || '';
@@ -756,7 +756,7 @@ for (const p of pages) {
 }
 
 // cijfers in titels, descriptions en intro's invullen (zodat ze met de feed meebewegen)
-for (const p of pages) { for (const [k, lo, hi] of [['antwoord', 50, 70], ['seo_title', 50, 60], ['meta_description', 120, 155]]) if (typeof p[k] === 'string' && p[k].includes('||')) { const alts = p[k].split('||').map((x) => subst(x.trim())); p[k] = alts.find((x) => x.length >= lo && x.length <= hi) || alts.filter((x) => x.length <= hi).sort((a, b) => b.length - a.length)[0] || alts[alts.length - 1]; } for (const k of ['seo_title', 'meta_description', 'lead', 'h1', 'antwoord']) if (typeof p[k] === 'string' && p[k].includes('{{')) p[k] = subst(p[k]); }
+for (const p of pages) { for (const [k, lo, hi] of [['antwoord', 50, 170], ['seo_title', 50, 60], ['meta_description', 120, 155]]) if (typeof p[k] === 'string' && p[k].includes('||')) { const alts = p[k].split('||').map((x) => subst(x.trim())); p[k] = alts.find((x) => x.length >= lo && x.length <= hi) || alts.filter((x) => x.length <= hi).sort((a, b) => b.length - a.length)[0] || alts[alts.length - 1]; } for (const k of ['seo_title', 'meta_description', 'lead', 'h1', 'antwoord']) if (typeof p[k] === 'string' && p[k].includes('{{')) p[k] = subst(p[k]); }
 
 // ---------- logo ----------
 const logo = `<span class="logo" role="img" aria-label="Beste kattenvoer"><span class="lg-0" aria-hidden="true">beste</span><span class="lg-1" aria-hidden="true">KATTEN</span><span class="lg-2" aria-hidden="true">VOER</span></span>`;
@@ -878,9 +878,7 @@ const related = (p) => p.related && p.related.length ? `<section class="related"
 // kort antwoord onder de H1: het zoekwoord vooraan (vet), dan het antwoord zelf
 const LOWER_START = /^(Kies|Minder|Graanvrij|Speciaal|Prima|Dental|Een|Blik|Genoeg|Elk|De|Dat|Veel|Soms|Vocht|Beter|Het|Voor|Compleet|Weinig|Nu|Ik|Filter|Geen|Eiwit|Etiket|Meng|Kijk|Reken|Allebei|Mijn|Kattenvoer)\b/;
 function antwoordHtml(p) {
-  const kw = p.antwoord_kw || (/^Beste\s/.test(p.h1 || '') ? (p.h1.slice(6).charAt(0).toUpperCase() + p.h1.slice(7)) : '');
-  const a = kw && LOWER_START.test(p.antwoord) ? p.antwoord.charAt(0).toLowerCase() + p.antwoord.slice(1) : p.antwoord;
-  return `<p class="antwoord">${kw ? `<strong>${esc(kw)}:</strong> ` : ''}${esc(a)}</p>`;
+  return `<p class="antwoord">${esc(p.antwoord)}</p>`;
 }
 function pageHead(p, opts = {}) {
   return `<section class="phead${opts.dark ? ' is-dark' : ''}${p._top10 ? ' has-top' : ''}"><div class="wrap phead-in">

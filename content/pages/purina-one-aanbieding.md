@@ -6,7 +6,7 @@ primary_keyword: purina one aanbieding
 synonyms: [purina one kattenvoer aanbieding, purina one sterilcat aanbieding, purina one brokken aanbieding]
 breadcrumb: Purina ONE aanbieding
 h1: "Purina ONE aanbieding: is die grote zak echt voordelig?"
-antwoord: "De korting zit op grote zakken brokken. Reken eerst even na."
+antwoord: "Een Purina ONE aanbieding op een grote zak is niet altijd voordelig. Reken eerst even na wat het je per dag kost."
 lead: "De kortingen op Purina ONE van bol.com en Zooplus, elke dag bijgewerkt. Met een rekensom of zo'n voordeelpak bij jouw kat past."
 seo_title: "Purina ONE aanbieding | Kortingen bol.com en Zooplus"
 meta_description: "Purina ONE aanbieding: de kortingen van bol.com en Zooplus, elke dag bijgewerkt. Plus de rekensom of een voordeelpak van 12 kilo bij jouw kat past."

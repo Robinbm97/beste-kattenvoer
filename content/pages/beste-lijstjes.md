@@ -6,8 +6,7 @@ primary_keyword: beste kattenvoer lijstjes
 search_intent: navigational
 breadcrumb: Alle beste-lijstjes
 h1: "Beste kattenvoer lijstjes per situatie"
-antwoord: "Kies de situatie van je kat en zie meteen mijn nummer 1 met prijs."
-antwoord_kw: "Alle lijstjes"
+antwoord: "Het beste kattenvoer hangt af van je kat. Kies hieronder de situatie die past, dan zie je meteen mijn nummer 1 met prijs."
 lead: "Elke top-lijst op één plek. Kies de situatie van je kat en je ziet direct mijn nummer 1, nagerekend op eiwit en prijs per dag."
 seo_title: "Beste kattenvoer lijstjes | Alle top-lijsten per situatie"
 meta_description: 'Beste kattenvoer lijstjes op één plek: per leeftijd, gezondheid, soort voer en budget. Kies je situatie en zie direct mijn nummer 1 met prijs per dag.'

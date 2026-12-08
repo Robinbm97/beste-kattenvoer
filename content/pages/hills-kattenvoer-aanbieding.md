@@ -6,7 +6,7 @@ primary_keyword: hills kattenvoer aanbieding
 synonyms: [hills aanbieding, hill's science plan aanbieding, hills kattenvoer korting]
 breadcrumb: Hill's aanbieding
 h1: "Hill's kattenvoer aanbieding: Science Plan met korting"
-antwoord: "Bijna alle Hill's-kortingen staan bij Zooplus, op Science Plan."
+antwoord: "Bijna elke Hill's kattenvoer aanbieding staat bij Zooplus, en meestal op Science Plan."
 lead: "Alle kortingen op Hill's van bol.com en Zooplus, elke dag bijgewerkt. Prescription Diet staat er bewust niet tussen."
 seo_title: "Hill's kattenvoer aanbieding | Science Plan met korting"
 meta_description: "Hill's kattenvoer aanbieding: de kortingen op Science Plan bij Zooplus en bol.com, elke dag bijgewerkt. En waarom Prescription Diet er niet tussen staat."

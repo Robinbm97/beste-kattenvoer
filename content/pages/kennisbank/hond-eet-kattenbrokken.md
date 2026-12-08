@@ -6,7 +6,7 @@ primary_keyword: hond eet kattenbrokken
 synonyms: [mag een hond kattenbrokken eten, mogen honden kattenbrokken, hond heeft kattenbrokken gegeten, kan een hond kattenbrokken eten, kattenvoer voor hond]
 breadcrumb: Hond eet kattenbrokken
 h1: "Hond eet kattenbrokken: is dat erg?"
-antwoord: "Een handje kan geen kwaad, maar elke dag kattenvoer wel."
+antwoord: "Eet je hond kattenbrokken, dan kan een handje geen kwaad. Elke dag kattenvoer is wel een probleem."
 lead: "Heb je een hond én een kat, dan ken je het: de hond staat met zijn kop in de voerbak van de kat. Is dat erg? Meestal niet. Maar als het elke dag gebeurt, wordt het een ander verhaal."
 seo_title: "Hond eet kattenbrokken | Is dat erg en wat doe je eraan?"
 meta_description: "Hond eet kattenbrokken? Een handje is meestal niet erg, elke dag wel: kattenvoer is vetter en eiwitrijker. Waar je op let en hoe je de voerbak afschermt."

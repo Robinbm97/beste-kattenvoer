@@ -7,7 +7,7 @@ zooplus: kattenvoer_droog/sterilised
 primary_keyword: "kattenvoer gesteriliseerde kat"
 breadcrumb: Gesteriliseerde kat
 h1: "Beste kattenvoer voor een gesteriliseerde kat"
-antwoord: "Minder kcal, wel veel eiwit; nu wint {{top1_merk}}. || Kies voer met minder kcal maar wel veel eiwit per kcal."
+antwoord: "Het beste kattenvoer voor een gesteriliseerde kat is nu {{top1_merk}}, voor {{top1_dag}} per dag. Het heeft minder calorieën, maar wel veel eiwit."
 seo_title: "Beste kattenvoer gesteriliseerde kat | Top {{top_n}} met prijzen"
 meta_description: "Beste kattenvoer voor een gesteriliseerde kat: nu {{top1_merk}}, minder kcal en veel eiwit voor {{top1_dag}} per dag. Bekijk de top {{top_n}} met prijzen. || Beste kattenvoer voor een gesteriliseerde kat: nu {{top1_merk}}, minder kcal en veel eiwit voor {{top1_dag}} per dag."
 image: duo

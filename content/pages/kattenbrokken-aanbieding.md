@@ -6,7 +6,7 @@ primary_keyword: kattenbrokken aanbieding
 synonyms: [aanbieding kattenbrokken, kattenbrokken aanbiedingen, kattenbrokken korting, droogvoer aanbieding, kattenbrokken 10 kg aanbieding]
 breadcrumb: Kattenbrokken aanbieding
 h1: "Kattenbrokken in de aanbieding: alle kortingen van vandaag"
-antwoord: "Grote zakken geven de beste deals; reken met de prijs per dag."
+antwoord: "Een goede kattenbrokken aanbieding zit meestal op grote zakken. Reken wel even met de prijs per dag."
 lead: "Alle kortingen op kattenbrokken bij bol.com en Zooplus, elke dag opnieuw opgehaald. Met de score erbij, zodat je ziet of de aanbieding ook goed voer is."
 seo_title: "Kattenbrokken aanbieding | Alle kortingen van vandaag"
 meta_description: "Kattenbrokken aanbieding: alle kortingen op brokken bij bol.com en Zooplus, elke dag bijgewerkt. Met score en prijs per dag, dus je ziet wat echt loont."
