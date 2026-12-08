@@ -38,17 +38,13 @@ keuze: |
 
 Royal Canin is een Frans merk dat bij Mars hoort, net als Whiskas, Sheba en Perfect Fit. Het is groot geworden via dierenartsen en fokkers. In de feeds van bol.com en Zooplus staan meer dan honderd soorten Royal Canin-brokken. Van een groot deel daarvan ken ik de voedingswaarden, en die heb ik allemaal doorgerekend.
 
-De uitkomst: de scores lopen uiteen van ruim 1 tot 6,5. Bij geen ander merk zie ik zo'n groot verschil. De naam op de zak zegt bij Royal Canin dus weinig. Je moet per soort kijken.
+De scores lopen uiteen van ruim 1 tot 6,5, dus bij Royal Canin moet je per soort kijken.
 
 ## Welke Royal Canin-brokken het geld waard zijn
 
-De hoogste scores zie ik bij:
+De hoogste scores zie ik bij rasvoer zoals Bengal Adult en bij de Fussy-lijn (Exigent) voor kieskeurige eters. Die hebben allebei zo'n 43% eiwit in de droge stof. Sterilised 37, de bekendste zak voor een geholpen kat, heeft rond de 40% eiwit. Dat is redelijk voor de prijs, zeker in de bonusbag van 12 kilo.
 
-- **Rasvoer zoals Bengal Adult**: veel eiwit, rond de 43% in de droge stof.
-- **Fussy (Exigent)**: voor kieskeurige eters, ook met ruim 43% eiwit.
-- **Sterilised 37**: de bekendste zak, voor een geholpen kat. Rond de 40% eiwit, redelijk voor de prijs, zeker in de bonusbag van 12 kilo.
-
-Het rasvoer is niet alleen voor die rassen. Bengal Adult is gewoon eiwitrijk voer dat elke volwassen kat mag eten. Meer over voer per ras staat bij [kattenvoer per ras](/beste-kattenvoer-per-ras/).
+Bengal Adult mag elke volwassen kat eten, ook als het geen Bengaal is. Meer over voer per ras staat bij [kattenvoer per ras](/beste-kattenvoer-per-ras/).
 
 ## Welke Royal Canin-brokken ik zou laten staan
 
@@ -56,7 +52,7 @@ De **Indoor-lijn** scoort bij mij het laagst. Indoor 27, Indoor 7+ en Indoor Lon
 
 ## Wat kost Royal Canin per dag?
 
-Royal Canin-brokken kosten gemiddeld zo'n 50 cent per dag voor een kat van 4 kilo. Het midden van alle brokken in mijn vergelijking ligt rond de 44 cent. Royal Canin is dus duurder dan gemiddeld, maar niet extreem. Het scheelt veel welke zak je koopt: een bonusbag van 10 of 12 kilo is per dag een stuk goedkoper dan een zak van 2 kilo.
+Royal Canin-brokken kosten gemiddeld zo'n 50 cent per dag voor een kat van 4 kilo. Het midden van alle brokken in mijn vergelijking ligt rond de 44 cent. Royal Canin is dus wat duurder dan gemiddeld. Het scheelt veel welke zak je koopt: een bonusbag van 10 of 12 kilo is per dag een stuk goedkoper dan een zak van 2 kilo.
 
 Royal Canin staat bijna altijd ergens in de aanbieding. De kortingen van vandaag staan bij [Royal Canin aanbieding](/royal-canin-aanbieding/).
 

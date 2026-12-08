@@ -28,7 +28,7 @@ top10: 'brand=iams form=droog sort=score permerk=nee'
 top10_kw: "IAMS kattenbrokken"
 top_n: 6
 keuze: |
-  IAMS valt in mijn vergelijking op door de prijs. In de zak van 10 kilo betaal je zo'n 20 cent per dag voor brokken met kip vooraan en redelijk veel eiwit. Daar zijn weinig merken die dat verslaan.
+  IAMS valt in mijn vergelijking op door de prijs. In de zak van 10 kilo betaal je zo'n 20 cent per dag voor brokken met kip vooraan en redelijk veel eiwit. Voor dat geld vind je weinig vergelijkbaars.
 
   **De beste IAMS kattenbrokken zijn nu {{top1}}**: {{top1_eiwit}} eiwit in de droge stof voor {{top1_dag}} per dag.
 ---
@@ -36,16 +36,13 @@ keuze: |
 
 IAMS is een Amerikaans merk dat nu van Spectrum Brands is. In Nederland koop je het vooral online, bij bol.com en Zooplus, en bij sommige dierenwinkels. Bijna alles is droogvoer. Je ziet twee lijnen: Proactive Health en Advanced Nutrition, met varianten voor kittens, volwassen katten, gesteriliseerde katten en oudere katten.
 
-Ik heb dertien soorten IAMS-brokken kunnen doorrekenen. Ze scoren tussen de 3 en bijna 6. Dat is geen topper, maar wel netjes. En per dag is IAMS een van de goedkoopste merken met een benoemde vleessoort vooraan.
+Ik heb dertien soorten IAMS-brokken kunnen doorrekenen. Ze scoren tussen de 3 en bijna 6, met de meeste rond de 5. Per dag is IAMS een van de goedkoopste merken met een benoemde vleessoort vooraan.
 
 ## Waarom de zak van 10 kilo zo voordelig is
 
 Bij IAMS is het verschil tussen een kleine en een grote zak groot. In een zak van 1,5 kilo betaal je per dag ruim drie keer zoveel als in een zak van 10 kilo. Dat zie je in de tabel hierboven terug: de goedkoopste prijs per dag is bijna altijd de grote zak.
 
-Heb je één kat? Een zak van 10 kilo is dan ruim zes maanden open. Dat is te lang om vers te blijven. Twee oplossingen:
-
-- Doe de brokken in een luchtdichte bak, met de zak erin.
-- Of koop samen met iemand anders en verdeel de zak.
+Met één kat is een zak van 10 kilo ruim zes maanden open, en zo lang blijven brokken niet vers. Doe ze dan in een luchtdichte bak, met de zak erin, of koop samen met iemand anders en verdeel de zak.
 
 Meer over grote zakken lees je bij [kattenvoer in grootverpakking](/beste-kattenvoer-grootverpakking/).
 
@@ -53,13 +50,11 @@ Meer over grote zakken lees je bij [kattenvoer in grootverpakking](/beste-katten
 
 Op de zak van IAMS Adult staat kip vooraan, gevolgd door granen zoals maïs en tarwe. Het eiwit komt daardoor uit op zo'n 36 tot 40% van de droge stof. Bij de Kitten & Junior-brokken is het iets hoger.
 
-De koolhydraten zijn wat hoger dan bij de beste brokken in mijn vergelijking. Voor een gezonde kat is dat geen probleem. Let wel op de portie: brokken met veel koolhydraten maken het makkelijk om te veel te geven. Weeg het af. Hoeveel gram je geeft, staat bij [hoeveel kattenvoer per dag](/kennisbank/hoeveel-kattenvoer-per-dag/).
+De koolhydraten zijn wat hoger dan bij de beste brokken in mijn vergelijking. Voor een gezonde kat is dat geen probleem, maar weeg de portie af: met zulke brokken geef je snel te veel. Hoeveel gram je geeft, staat bij [hoeveel kattenvoer per dag](/kennisbank/hoeveel-kattenvoer-per-dag/).
 
 ## IAMS voor kittens, gesteriliseerde en oudere katten
 
-- **Kitten & Junior** heeft het meeste eiwit en scoort het best. Een goede, betaalbare keuze voor een kitten. Andere opties staan bij [het beste kittenvoer](/beste-kittenvoer/).
-- **Sterilised** of **Light** heeft minder calorieën, voor een geholpen kat die makkelijk aankomt.
-- **Senior 7+** is bedoeld voor katten vanaf een jaar of zeven. Kijk ook bij [voer voor oudere katten](/beste-kattenvoer-oudere-katten/).
+Kitten & Junior heeft het meeste eiwit en scoort het best. Voor een kitten is dat een goede, betaalbare keuze; andere opties staan bij [het beste kittenvoer](/beste-kittenvoer/). Sterilised of Light heeft minder calorieën, voor een geholpen kat die makkelijk aankomt. Senior 7+ is bedoeld voor katten vanaf een jaar of zeven. Daarvoor kun je ook kijken bij [voer voor oudere katten](/beste-kattenvoer-oudere-katten/).
 
 ## IAMS of iets anders?
 

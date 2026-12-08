@@ -30,7 +30,7 @@ top10: 'brand=felix form=droog sort=score permerk=nee'
 top10_kw: "Felix kattenbrokken"
 top_n: 6
 keuze: |
-  Felix is in Nederland vooral bekend van de zakjes natvoer. De brokken zijn minder bekend, en eerlijk gezegd ook minder goed. Ze zijn goedkoop en katten eten ze graag, maar er zit vooral graan in.
+  Felix is in Nederland vooral bekend van de zakjes natvoer. De brokken zijn minder bekend en ook minder goed. Ze zijn goedkoop en katten eten ze graag, maar er zit vooral graan in.
 
   **De beste Felix kattenbrokken zijn nu {{top1}}**: {{top1_eiwit}} eiwit in de droge stof voor {{top1_dag}} per dag.
 ---
@@ -42,12 +42,11 @@ Ik heb ruim twintig soorten Felix-brokken doorgerekend. De beste komen uit op ee
 
 ## Waarom Felix-brokken zo laag scoren
 
-Twee redenen:
+Om te beginnen zit er weinig eiwit in. De meeste Felix-brokken hebben zo'n 34 tot 38% eiwit in de droge stof. Bij goede brokken is dat 40% of meer. Een kat is een vleeseter, dus eiwit is voor mij het belangrijkste getal.
 
-- **Weinig eiwit.** De meeste Felix-brokken hebben zo'n 34 tot 38% eiwit in de droge stof. Bij goede brokken is dat 40% of meer. Een kat is een vleeseter, dus eiwit is voor mij het belangrijkste getal.
-- **Een vaag etiket.** Op de zak staat vaak "granen" en "vlees en dierlijke bijproducten (waarvan bijvoorbeeld 4% kip)". Je weet dan niet welk vlees erin zit en hoeveel. Wat die woorden op een etiket betekenen, leg ik uit bij [etiket lezen](/kennisbank/kattenvoer-etiket-lezen/).
+Daarnaast is het etiket vaag. Op de zak staat vaak "granen" en "vlees en dierlijke bijproducten (waarvan bijvoorbeeld 4% kip)". Je weet dan niet welk vlees erin zit en hoeveel. Wat die woorden op een etiket betekenen, leg ik uit bij [etiket lezen](/kennisbank/kattenvoer-etiket-lezen/).
 
-Het grappige is: het natvoer van Felix scoort juist goed. Als je het water wegrekent, heeft dat veel eiwit en weinig koolhydraten, voor weinig geld. Mijn oordeel over het hele merk staat bij [Felix kattenvoer](/merken/felix/).
+Het natvoer van Felix scoort juist goed. Als je het water wegrekent, heeft dat veel eiwit en weinig koolhydraten, voor weinig geld. Mijn oordeel over het hele merk staat bij [Felix kattenvoer](/merken/felix/).
 
 ## Felix brokken: kitten en binnenkat
 
@@ -65,9 +64,6 @@ Staat Felix in de aanbieding? De kortingen van vandaag vind je bij [Felix katten
 
 ## Mijn advies als je kat gek is op Felix
 
-Je hoeft niet meteen te stoppen. Een kat die goed eet en op gewicht blijft, is het belangrijkste. Wel twee tips:
-
-1. **Geef Felix-natvoer in plaats van de brokken.** Daar heb je zelf ook voordeel van: je kat krijgt meer vocht binnen.
-2. **Meng de Felix-brokken met betere brokken.** Begin met een kwart en bouw het op in een week. Veel katten merken het verschil nauwelijks. Zie [overstappen op ander voer](/kennisbank/kat-overzetten-op-ander-voer/).
+Je hoeft niet meteen te stoppen. Een kat die goed eet en op gewicht blijft, is het belangrijkste. Je kunt Felix-natvoer geven in plaats van de brokken, dan krijgt je kat ook meer vocht binnen. Of je mengt de Felix-brokken met betere brokken: begin met een kwart en bouw dat in een week op. Veel katten merken het verschil nauwelijks. Hoe je dat aanpakt, staat bij [overstappen op ander voer](/kennisbank/kat-overzetten-op-ander-voer/).
 
 Alle brokken op een rij, van alle merken, staan bij [de beste kattenbrokken](/beste-kattenbrokken/).

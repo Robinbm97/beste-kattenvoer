@@ -38,14 +38,11 @@ keuze: |
 
 Purina ONE is een merk van Nestlé Purina, net als Felix, Gourmet en Pro Plan. In Nederland koop je het in de supermarkt, bij de dierenwinkel en online. De brokken zijn er voor elke levensfase: Junior voor kittens, Adult, Sterilcat voor gesteriliseerde katten, en varianten voor binnenkatten en een gevoelige maag.
 
-Wat ik ervan vind: het is degelijk voer. Geen topper, wel een stuk beter dan de goedkoopste brokken. Van de Purina ONE-brokken in de feeds heb ik er ruim twintig kunnen doorrekenen. Die zitten bijna allemaal rond de 40% eiwit in de droge stof.
+Ik vind het degelijk voer, een stuk beter dan de goedkoopste brokken. Van de Purina ONE-brokken in de feeds heb ik er ruim twintig kunnen doorrekenen, en die zitten bijna allemaal rond de 40% eiwit in de droge stof.
 
 ## Junior, Adult of Sterilcat?
 
-- **Junior** heeft het meeste eiwit en de meeste energie. Bedoeld voor kittens tot een jaar. Het scoort bij mij het hoogst.
-- **Adult** is het gewone voer voor een volwassen kat die buiten komt of veel beweegt.
-- **Sterilcat** heeft iets minder calorieën. Logisch voor een gesteriliseerde of gecastreerde kat, die minder energie nodig heeft.
-- **Indoor** en **Sensitive** zijn varianten voor binnenkatten en katten met een gevoelige maag.
+Junior is bedoeld voor kittens tot een jaar. Het heeft het meeste eiwit en de meeste energie, en scoort bij mij het hoogst. Adult is het gewone voer voor een volwassen kat die buiten komt of veel beweegt. Sterilcat heeft iets minder calorieën, wat past bij een gesteriliseerde of gecastreerde kat die minder energie verbruikt. Daarnaast zijn er Indoor voor binnenkatten en Sensitive voor een gevoelige maag.
 
 Is je kat geholpen? Dan is Sterilcat de beste keuze binnen Purina ONE. Meer keuze, ook van andere merken, staat bij [kattenvoer voor een gesteriliseerde kat](/beste-kattenvoer-gesteriliseerde-kat/).
 
@@ -53,7 +50,7 @@ Is je kat geholpen? Dan is Sterilcat de beste keuze binnen Purina ONE. Meer keuz
 
 Draai een zak Purina ONE om en je ziet meestal een benoemde vleessoort vooraan, zoals kip of rund. Dat is goed. Daarna komen vaak granen: tarwe, maïs of volkoren granen. Die leveren energie, maar een kat heeft ze eigenlijk niet nodig.
 
-Daardoor komen de koolhydraten bij Purina ONE uit op ongeveer een derde van de droge stof. Bij de beste brokken in mijn vergelijking is dat minder dan een kwart. Is dat erg? Voor een gezonde kat niet. Maar als je op eiwit per euro let, zijn er betere keuzes. Die staan bij [de beste kattenbrokken](/beste-kattenbrokken/).
+Daardoor komen de koolhydraten bij Purina ONE uit op ongeveer een derde van de droge stof. Bij de beste brokken in mijn vergelijking is dat minder dan een kwart. Voor een gezonde kat is dat geen probleem. Let je op eiwit per euro, dan zijn er betere keuzes. Die staan bij [de beste kattenbrokken](/beste-kattenbrokken/).
 
 ## Wat kost Purina ONE per dag?
 

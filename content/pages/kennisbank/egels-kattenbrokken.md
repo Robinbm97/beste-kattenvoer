@@ -32,17 +32,13 @@ faq:
 ---
 ## Mogen egels kattenbrokken?
 
-Ja. Egelbescherming Nederland zegt het zelf: kattenbrokjes en vers water zijn het beste wat je een egel in je tuin kunt geven. Melk mag nooit.
+Ja. Volgens Egelbescherming Nederland zijn kattenbrokjes en vers water het beste wat je een egel in je tuin kunt geven. Melk mag nooit.
 
-Dat klinkt misschien vreemd, want een egel is geen kat. Maar een egel eet van nature vooral insecten, kevers, rupsen, regenwormen en slakken. Dat is eiwitrijk en vet voedsel. Goede kattenbrokken komen daar redelijk dicht bij: veel dierlijk eiwit, genoeg vet, en ze bederven niet snel als ze een nacht buiten staan.
+Een egel eet van nature vooral insecten, kevers, rupsen, regenwormen en slakken. Dat is eiwitrijk en vet voedsel. Goede kattenbrokken komen daar redelijk dicht bij: veel dierlijk eiwit, genoeg vet, en ze bederven niet snel als ze een nacht buiten staan.
 
 ## Welke kattenbrokken zijn het best voor egels?
 
-Niet elke brok is even goed. Let op drie dingen:
-
-- **Klein formaat.** Een egel heeft een kleine bek. Kittenbrokken zijn ideaal, want die zijn klein en hebben extra veel eiwit.
-- **Veel eiwit, vlees vooraan.** Kijk op de zak of er kip, kalkoen of ander vlees als eerste ingrediënt staat. Brokken met veel granen vullen wel, maar geven weinig.
-- **Geen suiker of kleurstoffen.** Zachte "semi-moist" brokjes en goedkope brokken met suiker kun je beter niet buiten zetten.
+Een egel heeft een kleine bek, dus kleine brokjes werken het best. Kittenbrokken zijn ideaal: ze zijn klein en hebben extra veel eiwit. Kijk op de zak of er kip, kalkoen of ander vlees als eerste ingrediënt staat. Brokken met veel granen vullen wel, maar geven weinig. Zachte "semi-moist" brokjes en goedkope brokken met suiker of kleurstoffen kun je beter niet buiten zetten.
 
 Je hoeft geen duur speciaal egelvoer te kopen. Gewone kattenbrokken van een goed merk zijn prima. Welke brokken veel eiwit hebben voor weinig geld, zie je hieronder.
 
@@ -52,16 +48,16 @@ Meer kittenbrokken staan bij [het beste kittenvoer](/beste-kittenvoer/). Wil je 
 
 ## Wat je een egel nooit moet geven
 
-- **Melk.** Ook geen lactosevrije. Egels kunnen het niet verteren, krijgen diarree en drogen uit.
-- **Brood en pap.** Dat vult de maag, maar er zit niets in wat een egel nodig heeft.
-- **Restjes van tafel.** Gekruid, gezouten of zoet eten is slecht voor een egel.
-- **Meelwormen.** Die zie je vaak in egelvoer uit de winkel, maar Egelbescherming Nederland raadt ze af. Kattenbrokken en water zijn genoeg.
+- Melk, ook geen lactosevrije. Egels kunnen het niet verteren, krijgen diarree en drogen uit.
+- Brood en pap. Dat vult de maag, maar er zit niets in wat een egel nodig heeft.
+- Restjes van tafel. Gekruid, gezouten of zoet eten is slecht voor een egel.
+- Meelwormen. Die zitten vaak in egelvoer uit de winkel, maar Egelbescherming Nederland raadt ze af.
 
 ## Hoeveel kattenbrokken geef je een egel?
 
 Een vaste hoeveelheid is er niet. Begin met een klein handje en kijk de volgende ochtend of het op is. Komen er meer egels, dan zie je dat vanzelf aan het lege bakje. Zet 's avonds een klein bakje neer en haal 's ochtends op wat over is. Dan trek je geen ratten of muizen aan.
 
-Bijvoeren is een steuntje in de rug, geen vervanging van wat de egel zelf zoekt. Een tuin met bladeren, een rommelhoek en een opening in de schutting helpt een egel nog meer.
+De egel zoekt daarnaast zelf zijn eten. Een tuin met bladeren, een rommelhoek en een opening in de schutting helpt een egel nog meer.
 
 ## Zo houd je je kat bij het egelvoer weg
 
@@ -72,7 +68,7 @@ Katten vinden kattenbrokken in de tuin natuurlijk ook lekker. De oplossing van E
 3. Leg er een plastic zak of plaat over tegen de regen.
 4. Leg een zware steen op het dak, zodat een kat of hond het niet kan omgooien.
 
-Zet het voer en het water binnen in het huisje, een eindje van de opening af. Een egel loopt erin, een kat kan er niet bij.
+Zet het voer en het water binnen in het huisje, een eindje van de opening af, zodat een kat er niet met zijn poot bij kan.
 
 ## Egel overdag of in de winter? Bel de egelopvang
 

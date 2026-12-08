@@ -34,7 +34,7 @@ In deze tabel staan alle brokken met minstens 10% korting bij bol.com en Zooplus
 
 [[deals form=droog minscore=6 korting=5 n=10 titel="Kattenbrokken met korting en een score van 6 of hoger"]]
 
-Korting op slecht voer is geen koopje. Daarom deze tweede lijst: alleen brokken die bij mij een 6 of hoger scoren. Die score komt uit het etiket: eiwit en koolhydraten in de droge stof, hoe open de samenstelling is en wat het per dag kost. Hoe ik dat precies doe, lees je bij [hoe ik kattenvoer beoordeel](/hoe-wij-scoren/).
+In deze tweede lijst staan alleen brokken die bij mij een 6 of hoger scoren, zodat je niet met korting matig voer koopt. Die score komt uit het etiket: eiwit en koolhydraten in de droge stof, hoe open de samenstelling is en wat het per dag kost. Hoe ik dat precies doe, lees je bij [hoe ik kattenvoer beoordeel](/hoe-wij-scoren/).
 
 ## Grote zakken in de aanbieding
 
@@ -42,20 +42,20 @@ Korting op slecht voer is geen koopje. Daarom deze tweede lijst: alleen brokken 
 
 De meeste kortingen zitten op grote verpakkingen: zakken van 7 tot 15 kilo, of dubbelpakken. Per kilo is dat bijna altijd het goedkoopst. Maar een open zak brokken wordt na vier tot zes weken minder vers. De vetten worden dan ranzig en veel katten eten het minder graag.
 
-Mijn tip: koop de grote zak alleen als je twee of meer katten hebt, of als je de brokken overdoet in een luchtdichte bak. Laat ze dan in de originele zak zitten en zet die zak in de bak. Zo heb je de houdbaarheidsdatum nog. Meer over grote zakken staat bij [kattenvoer in grootverpakking](/beste-kattenvoer-grootverpakking/).
+Koop de grote zak dus alleen als je twee of meer katten hebt, of als je de brokken bewaart in een luchtdichte bak. Laat ze dan in de originele zak zitten en zet die zak in de bak, dan heb je de houdbaarheidsdatum nog. Meer over grote zakken staat bij [kattenvoer in grootverpakking](/beste-kattenvoer-grootverpakking/).
 
 ## Zo zie je of een aanbieding echt voordelig is
 
-Een kortingspercentage zegt weinig. Twee dingen zeggen meer:
+Aan het kortingspercentage alleen zie je dat niet. Let op twee dingen:
 
-1. **De prijs per dag.** Brokken met meer calorieën per 100 gram heb je minder van nodig. Een zak die per kilo duurder is, kan per dag dus goedkoper zijn. Ik reken elke aanbieding om naar een kat van 4 kilo die alleen dit voer eet.
-2. **De oude prijs.** Soms is de "van"-prijs een paar dagen eerder verhoogd. Ik vergelijk met de prijs die in de feeds stond, maar de webshop is altijd leidend.
+1. De prijs per dag. Brokken met meer calorieën per 100 gram heb je minder van nodig. Een zak die per kilo duurder is, kan per dag dus goedkoper zijn. Ik reken elke aanbieding om naar een kat van 4 kilo die alleen dit voer eet.
+2. De oude prijs. Soms is de "van"-prijs een paar dagen eerder verhoogd. Ik vergelijk met de prijs die in de feeds stond, maar de webshop is altijd leidend.
 
-Goede brokken kosten normaal zo'n 20 tot 30 cent per dag. Zie je een aanbieding die daaronder komt, met een score van 6 of hoger? Dan is het echt een goede deal.
+Goede brokken kosten normaal zo'n 20 tot 30 cent per dag. Een aanbieding die daaronder komt met een score van 6 of hoger, is een goede deal.
 
 ## Aanbiedingen per merk
 
-Zoek je een aanbieding van één merk? Daar heb ik aparte pagina's voor:
+Voor een paar merken heb ik aparte aanbiedingspagina's:
 
 - [Purina ONE aanbieding](/purina-one-aanbieding/): vaak vier zakken van 3 kilo.
 - [Royal Canin aanbieding](/royal-canin-aanbieding/): vooral bij Zooplus.
@@ -66,6 +66,6 @@ Alle kortingen op natvoer en brokken samen vind je bij [kattenvoer aanbiedingen]
 
 ## Overstappen op een ander merk?
 
-Is de aanbieding van een ander merk dan je kat gewend is? Bouw het nieuwe voer dan rustig op, verdeeld over een week. Begin met een kwart nieuw en driekwart oud. Zo voorkom je diarree. Uitleg staat bij [overstappen op ander voer](/kennisbank/kat-overzetten-op-ander-voer/).
+Is de aanbieding van een ander merk dan je kat gewend is, bouw het nieuwe voer dan rustig op, verdeeld over een week. Begin met een kwart nieuw en driekwart oud. Zo voorkom je diarree. Uitleg staat bij [overstappen op ander voer](/kennisbank/kat-overzetten-op-ander-voer/).
 
 Wil je eerst weten welke brokken het best zijn, los van de korting? Kijk dan bij [de beste kattenbrokken](/beste-kattenbrokken/).

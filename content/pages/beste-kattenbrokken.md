@@ -78,19 +78,19 @@ Dit zijn de goedkoopste brokken met minstens 45% eiwit in de droge stof. Een hoo
 
 ## Kattenbrokken per merk
 
-De meeste mensen zoeken niet op "brokken", maar op hun eigen merk. Daarom heb ik de bekendste merken apart doorgerekend:
+Veel mensen zoeken op hun eigen merk. Daarom heb ik de bekendste merken apart doorgerekend:
 
-- **[Purina ONE kattenbrokken](/purina-one-kattenbrokken/)**: degelijk middenvoer. De Junior- en Sterilcat-brokken scoren het best.
-- **[Felix kattenbrokken](/felix-kattenbrokken/)**: goedkoop en katten zijn er gek op, maar weinig eiwit. Het natvoer van Felix is beter.
-- **[IAMS kattenbrokken](/iams-kattenbrokken/)**: per dag een van de goedkoopste merken met redelijk eiwit, vooral in de zak van 10 kilo.
-- **[Royal Canin kattenbrokken](/royal-canin-kattenbrokken/)**: voor bijna elk ras en elke situatie een variant, maar je betaalt veel per dag.
-- **Hill's kattenbrokken**: van de meeste Hill's-brokken staan geen volledige voedingswaarden in de feeds, dus daar reken ik niet aan. Wat ik wel weet, lees je bij [mijn oordeel over Hill's](/merken/hill-s/).
+- [Purina ONE kattenbrokken](/purina-one-kattenbrokken/) is degelijk middenvoer, waarvan de Junior- en Sterilcat-brokken het best scoren.
+- [Felix kattenbrokken](/felix-kattenbrokken/) zijn goedkoop en katten zijn er gek op, alleen zit er weinig eiwit in. Het natvoer van Felix is beter.
+- [IAMS kattenbrokken](/iams-kattenbrokken/) zijn per dag een van de goedkoopste brokken met redelijk eiwit, vooral in de zak van 10 kilo.
+- Van [Royal Canin kattenbrokken](/royal-canin-kattenbrokken/) is er voor bijna elk ras en elke situatie een zak, en je betaalt er veel voor per dag.
+- Van de meeste Hill's-kattenbrokken staan geen volledige voedingswaarden in de feeds, dus die kan ik niet doorrekenen. Wat ik wel weet, staat bij [mijn oordeel over Hill's](/merken/hill-s/).
 
 Zoek je brokken voor een speciale situatie? Kijk dan bij [kittenvoer](/beste-kittenvoer/), [voer voor oudere katten](/beste-kattenvoer-oudere-katten/), [gesteriliseerde katten](/beste-kattenvoer-gesteriliseerde-kat/) of [urinary voer bij blaasgruis](/beste-urinary-kattenvoer/).
 
 ## Kattenbrokken in de aanbieding
 
-Brokken zijn het voer met de meeste korting, vaak op grote zakken. Ik zet alle kortingen van bol.com en Zooplus elke dag op een rij bij [kattenbrokken in de aanbieding](/kattenbrokken-aanbieding/).
+Op brokken zie ik de meeste kortingen, vaak op grote zakken. Ik zet alle kortingen van bol.com en Zooplus elke dag op een rij bij [kattenbrokken in de aanbieding](/kattenbrokken-aanbieding/).
 
 ## Brokken die ik zou laten staan
 
