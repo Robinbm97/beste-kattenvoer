@@ -522,3 +522,101 @@ p{margin:0 0 1em}
 }
 .q-sc{display:none}
 @media (max-width:640px){.q-sc{display:inline-block;background:var(--mint);color:var(--petrol);font:800 11px/1 var(--display);padding:3px 6px;border-radius:6px;margin-right:4px;opacity:1}}
+
+/* ===== ontwerp v3: één kleurregel, rustige cijfers, duidelijke koopknoppen =====
+   - mint = alleen koop-/winkelknoppen
+   - petrol = scores (met lila cijfer)
+   - lila = merk-accent en navigatie
+   - cijfers en prijzen in Archivo op normale breedte, zodat het €-teken niet tegen de cijfers plakt */
+
+/* cijfers: normale breedte + gelijke cijferbreedte */
+.stats b,.pstats b,.ppd b,.calc-out b,.calc output,.prod-score b,.sbar b,.ring-big,.bscore,.sc,.qb b,.q-dag,.shop-p b,.pscore-b,.q-sc,.q-nr,.top10-nr,.hero-buy b,.stickybuy b,.facts dd{font-family:var(--display);font-stretch:100%!important;font-variant-numeric:tabular-nums;letter-spacing:.005em}
+.stats b{font-weight:800}
+
+/* topbalk met vertrouwen */
+.topbar{background:var(--petrol-2);color:#CFE0DD;font-size:.8rem;font-weight:600}
+.topbar .wrap{display:flex;justify-content:center;flex-wrap:wrap;gap:4px 26px;padding-top:7px;padding-bottom:7px}
+.topbar span::before{content:"";display:inline-block;width:7px;height:12px;border:solid var(--mint);border-width:0 2px 2px 0;transform:rotate(45deg);margin:0 9px 2px 0}
+@media (max-width:700px){.topbar span:not(:first-child){display:none}}
+
+/* home: missie en snelkeuze */
+.hero .eyebrow{display:inline-block;background:var(--petrol-3);color:var(--lila);font-weight:700;font-size:.95rem;padding:8px 15px;border-radius:999px;margin:6px 0 18px}
+.finder{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:22px 0 0}
+.finder span{font-weight:700;font-size:.92rem;color:#CFE0DD;margin-right:4px}
+.finder a{color:var(--creme);text-decoration:none;font-weight:600;font-size:.92rem;padding:9px 15px;border-radius:999px;box-shadow:inset 0 0 0 1.5px rgba(240,235,227,.35);transition:background .15s,box-shadow .15s}
+.finder a:hover{background:var(--creme);color:var(--petrol);box-shadow:none}
+.statband{padding:0 0 10px;margin-top:-34px;position:relative;z-index:3}
+.statband .stats{background:var(--paper);border-radius:26px;padding:24px 30px;box-shadow:0 12px 34px rgba(19,48,47,.09);gap:clamp(20px,5vw,70px)}
+.statband .stats b{font-size:clamp(2rem,4vw,3.1rem)}
+.statband .stats span{color:var(--ink-2);font-size:.95rem}
+
+/* scores: petrol met lila cijfer (niet meer groen) */
+.pstats .st-score{background:var(--petrol)}
+.pstats .st-score b{color:#fff}
+.pstats .st-score span{color:var(--lila)}
+.sc,.q-sc,.pscore-b,.bscore{background:var(--petrol)!important;color:#fff!important}
+.ring-big{background:var(--petrol);color:#fff}
+.prod-score{background:var(--petrol);color:#fff;box-shadow:0 0 0 5px var(--lila),0 10px 26px rgba(15,47,49,.3)}
+.prod-score span{color:var(--lila)}
+.sbar i{background:linear-gradient(90deg,var(--petrol-3) var(--v),var(--creme) var(--v))}
+
+/* koopknoppen: altijd mint, met pijl */
+.btn-buy{border-radius:14px;font-size:1rem;padding:15px 18px;box-shadow:0 2px 0 rgba(15,47,49,.12)}
+.btn-buy::after,.shop.is-cheap .shop-go::after,.qb.is-cheap span::after{content:" →"}
+.btn-buy:hover{background:#45B98E}
+.offer .btn{background:transparent;box-shadow:inset 0 0 0 2px var(--petrol);border-radius:12px}
+.offer .btn:hover{background:var(--petrol);color:#fff}
+.offer:first-child{border:2px solid var(--mint);background:var(--mint-soft)}
+.offer:first-child .btn{background:var(--mint);box-shadow:none}
+.offer:first-child .btn:hover{background:#45B98E;color:var(--petrol-2)}
+
+/* bol.com en Zooplus: voordeligste als echte knop */
+.shop{border-radius:14px;padding:10px 14px}
+.shop.is-cheap{background:var(--mint);border-color:var(--mint);border-width:1px}
+.shop.is-cheap:hover{background:#45B98E;border-color:#45B98E}
+.shop.is-cheap .shop-n i{background:var(--petrol);color:#fff}
+.shop:not(.is-cheap){border:1.5px solid var(--line)}
+.shop:not(.is-cheap):hover{border-color:var(--petrol)}
+.shop-go{text-decoration:none;background:var(--paper);padding:8px 12px;border-radius:10px}
+.shop:not(.is-cheap) .shop-go{background:transparent;box-shadow:inset 0 0 0 1.5px var(--petrol)}
+.qb{border-radius:12px}
+.qb.is-cheap:hover{background:#45B98E;border-color:#45B98E}
+
+/* productkaarten: gelijke rijen, geen losse kaart */
+.pgrid{grid-template-columns:repeat(auto-fill,minmax(236px,1fr));justify-content:stretch}
+.pcard{border-radius:24px;transition:box-shadow .2s,transform .2s}
+.pcard:hover{box-shadow:0 14px 34px rgba(19,48,47,.1);transform:translateY(-2px)}
+.pcard.is-pick{border:2px solid var(--lila)}
+.pick-tag{background:var(--lila-soft);color:var(--lila-d)}
+.pcard-img{margin:10px 10px 0;border-radius:18px}
+.pmeta b{color:var(--ink)}
+
+/* tegels: één rustige stijl met pijl */
+.tile span,.tile:nth-child(3n+2) span,.tile:nth-child(3n) span{background:var(--paper);color:var(--petrol-2);display:flex;justify-content:space-between;align-items:center}
+.tile span::after{content:"→";width:34px;height:34px;flex:none;border-radius:50%;background:var(--lila);display:grid;place-items:center;font-size:1rem}
+
+/* productpagina: koopbox direct in beeld */
+.phead .prod-hero{display:flex;flex-direction:column;align-items:flex-end;gap:16px}
+.hero-buy{grid-column:1/-1;background:var(--paper);color:var(--ink);border-radius:22px;padding:14px 14px 14px 20px;display:grid;grid-template-columns:1fr auto;align-items:center;gap:6px 18px;width:min(640px,100%);box-shadow:0 14px 34px rgba(0,0,0,.22)}
+.hero-buy-all{grid-column:1/-1}
+@media (max-width:560px){.hero-buy{grid-template-columns:1fr}}
+.hero-buy p{margin:0;font-size:.9rem;line-height:1.4}
+.hero-buy p span{display:block;font-weight:700;font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--lila-d)}
+.hero-buy b{font-size:1.5rem;margin-right:2px}
+.hero-buy .btn-buy{margin:0;width:auto;white-space:nowrap}
+.hero-buy-all{font-size:.86rem;font-weight:600}
+.stickybuy{display:none}
+@media (max-width:900px){
+  .phead .prod-hero{align-items:flex-start}
+  .stickybuy{display:flex;position:fixed;left:10px;right:10px;bottom:10px;z-index:60;align-items:center;justify-content:space-between;gap:12px;background:var(--petrol-2);color:var(--creme);padding:10px 10px 10px 16px;border-radius:18px;box-shadow:0 10px 30px rgba(0,0,0,.3);font-size:.88rem}
+  .stickybuy .btn-buy{width:auto;margin:0;padding:12px 16px;font-size:.92rem}
+  .t-product .site-footer{padding-bottom:84px}
+}
+
+/* top 10: rijen rustiger, nummer in petrol */
+.qlist tbody tr:hover{background:#FBF8F3}
+.q-lbl{background:var(--lila-soft);color:var(--lila-d)}
+.keuze{border-color:var(--lila);border-radius:24px}
+.keuze-kop{color:var(--lila-d)}
+@media (max-width:900px){.statband{margin-top:0;padding-top:14px}.statband .stats{margin:0 12px;padding:20px 22px}.hero .eyebrow{font-size:.85rem}}
+@media (max-width:900px){.t-product .prod-hero{order:3}}
