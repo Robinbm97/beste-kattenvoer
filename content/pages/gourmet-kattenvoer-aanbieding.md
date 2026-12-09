@@ -23,20 +23,18 @@ faq:
     a: "Het Gourmet-natvoer scoort bij mij gemiddeld een 6,4, met veel eiwit en weinig koolhydraten. De lijn Nature's Creations scoort het hoogst. Het grootste minpunt is de prijs per dag."
   - q: Waar is Gourmet in de aanbieding?
     a: "Op 6 december stonden de kortingen op Gourmet vooral bij bol.com, op dozen van 24 blikjes."
-top10: 'brand=gourmet korting=10 sort=korting permerk=nee'
+top10: 'brand=gourmet korting=5 sort=korting permerk=nee'
 top10_kw: 'Gourmet aanbiedingen'
 top_n: 10
 waarom: korting
+deallijst: 'brand=gourmet minscore=0 korting=5 n=60'
+deal_label: "Gourmet"
 ---
 ## Gourmet kattenvoer aanbieding: de stand van vandaag
 
 [[dealinfo brand=gourmet]]
 
 Gourmet verkoopt kleine blikjes van 85 gram die eruitzien als een traktatie, en zo zijn ze ook geprijsd. Een kat van 4 kilo die alleen natvoer eet, heeft er bijna drie per dag nodig. Met alleen Gourmet kom je dan uit rond de €2,47 per dag, ofwel zo'n €75 per maand.
-
-## Alle Gourmet-aanbiedingen
-
-[[deals brand=gourmet minscore=0 korting=5 n=20 titel="Gourmet in de aanbieding"]]
 
 ## Wat een korting op Gourmet per maand scheelt
 

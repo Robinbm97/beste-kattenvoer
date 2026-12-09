@@ -4,9 +4,9 @@ slug: /beste-kattenvoer-aanbiedingen/
 template: landing
 primary_keyword: "kattenvoer aanbieding"
 breadcrumb: Kattenvoer aanbieding
-h1: "Kattenvoer aanbieding: de top {{top_n}} van deze week"
+h1: "Kattenvoer aanbieding van deze week"
 antwoord: "De beste kattenvoer aanbieding van deze week is {{top1_merk}}, met {{top1_korting}} korting op voer dat ook zonder korting goed is."
-seo_title: "Kattenvoer aanbieding deze week | Top {{top_n}} tot {{max_korting}} korting || Kattenvoer aanbieding deze week | Tot {{max_korting}} korting || Kattenvoer aanbieding | Tot {{max_korting}} korting deze week"
+seo_title: "Kattenvoer aanbieding deze week | {{deal_n}} deals tot {{deal_max}} korting || Kattenvoer aanbieding deze week | Tot {{deal_max}} korting || Kattenvoer aanbieding | {{deal_n}} deals deze week"
 meta_description: "Kattenvoer aanbieding: nu {{top1_merk}} met {{top1_korting}} korting. Elke week de beste deals van bol.com en Zooplus, alleen op voer dat goed is. || Kattenvoer aanbieding: nu {{top1_merk}} met {{top1_korting}} korting. Elke week de beste deals, alleen op goed voer."
 image: samen
 image_alt: "Twee katten bij een bak kattenvoer uit de aanbieding"
@@ -25,20 +25,17 @@ faq:
     a: "Dichte zakken brokken en blikken kun je tot de datum op de verpakking bewaren, vaak een jaar of langer. Een open zak brokken is vier tot zes weken echt vers. Sla daarom brokken in dichte, kleinere zakken in."
   - q: "Wanneer is kattenvoer het goedkoopst?"
     a: "Rond Black Friday, Cyber Monday en in januari zie je de meeste kortingen. Ook hebben webshops bijna elke week wel een actie op natvoer."
-top10: 'korting=10 minscore=6 sort=korting'
+top10: 'korting=5 minscore=6 sort=korting'
 top10_kw: 'kattenvoer aanbiedingen'
 top_n: 10
 keuze: |
   Kattenvoer is duur geworden, en als je twee of drie katten hebt merk je dat elke maand. Daarom zet ik hier elke week de beste aanbiedingen van bol.com en Zooplus op een rij. De prijzen van bol.com ververs ik zelfs elke dag, dus die zijn van vandaag.
 
   **De beste kattenvoer aanbieding van dit moment is {{top1}}**: flinke korting en een score van {{top1_score}}. Ik laat alleen voer zien dat ook zonder korting goed is, want een koopje dat je kat laat staan of dat vooral uit granen bestaat, is geen koopje.
+deallijst: 'korting=5 n=40'
+deal_label: "kattenvoer"
+deal_na: " op voer dat bij mij een 6 of hoger scoort"
 ---
-## Alle kattenvoer aanbiedingen op een rij
-
-Hieronder staat alles wat nu in de aanbieding is met minstens 10% korting, de grootste korting bovenaan. Bij elke deal zie je meteen wat het voer per dag kost voor een kat van 4 kilo, want daar zie je pas of een korting echt iets oplevert. En ik zet er mijn score bij, zodat je niet per ongeluk een zak vol granen inslaat omdat er een rode sticker op zit.
-
-[[deals n=30 titel="Kattenvoer aanbiedingen van deze week"]]
-
 
 ## Kortingen per merk deze week
 
@@ -72,6 +69,6 @@ Bijna elke week is er wel ergens een actie, vooral op natvoer. De grootste korti
 
 ## Hoe ik deze lijst maak
 
-Elke dag haal ik de prijzen op van bol.com en Zooplus. Ligt de prijs minstens 10% onder de doorgestreepte prijs van de winkel, en heeft het voer bij mij een score van 6 of hoger, dan komt het in de lijst. Een korting tel ik alleen als je hetzelfde voer niet in een andere verpakking of bij de andere winkel goedkoper per kilo koopt, en als de oude prijs niet absurd hoog is (meer dan 50% korting vertrouw ik niet). Aanvullend voer en dieetvoer laat ik eruit, omdat dat geen eerlijke vergelijking is. Koop je via een knop, dan krijg ik een kleine vergoeding van de winkel. Dat verandert niets aan de volgorde en jij betaalt er niets extra voor.
+Elke dag haal ik de prijzen op van bol.com en Zooplus. Ligt de prijs minstens 5% onder de doorgestreepte prijs van de winkel, en heeft het voer bij mij een score van 6 of hoger, dan komt het in de lijst. Een korting tel ik alleen als je hetzelfde voer niet in een andere verpakking of bij de andere winkel goedkoper per kilo koopt, en als de oude prijs niet absurd hoog is (meer dan 50% korting vertrouw ik niet). Aanvullend voer en dieetvoer laat ik eruit, omdat dat geen eerlijke vergelijking is. Koop je via een knop, dan krijg ik een kleine vergoeding van de winkel. Dat verandert niets aan de volgorde en jij betaalt er niets extra voor.
 
 Zoek je liever op de laagste prijs per dag, met of zonder korting? Dan is [goedkoop kattenvoer](/beste-goedkope-kattenvoer/) of de [vergelijker](/kattenvoer-vergelijken/) handiger.

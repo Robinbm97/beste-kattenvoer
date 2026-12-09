@@ -25,10 +25,12 @@ faq:
     a: "Soms, als er een folderactie loopt. Reken de prijs om naar de prijs per kilo en vergelijk die met de richtprijs hierboven. Zonder actie zijn de grote dozen van 40 of 80 zakjes online bijna altijd goedkoper per zakje dan de kleine pakjes in de winkel."
   - q: Kan ik Whiskas-brokken en -natvoer mengen?
     a: "Ja. Eén maaltijd natvoer per dag en verder brokken is voor de meeste katten een goede en betaalbare combinatie."
-top10: 'brand=whiskas korting=10 sort=korting permerk=nee'
+top10: 'brand=whiskas korting=5 sort=korting permerk=nee'
 top10_kw: 'Whiskas aanbiedingen'
 top_n: 10
 waarom: korting
+deallijst: 'brand=whiskas minscore=0 korting=5 n=60'
+deal_label: "Whiskas"
 ---
 ## Whiskas aanbieding: wat er deze week te halen is
 
@@ -38,15 +40,11 @@ Whiskas heeft bij kattenbaasjes een slechte naam, en ik begrijp waar dat vandaan
 
 ## Natvoer: de zakjes met korting
 
-De zakjes en multipacks zijn het deel van Whiskas dat ik zelf zou kopen. Hier staan alle natvoerdeals van vandaag, de grootste korting bovenaan. Wil je alleen de zakjes zien, met welke smaak het meest oplevert, kijk dan bij [Whiskas natvoer aanbieding](/whiskas-natvoer-aanbieding/).
-
-[[deals brand=whiskas form=nat minscore=0 korting=10 n=10 titel="Whiskas natvoer in de aanbieding"]]
+De zakjes en multipacks zijn het deel van Whiskas dat ik zelf zou kopen. In de lijst bovenaan staan ze tussen de brokken. Wil je alleen de zakjes zien, met wat een goede prijs per zakje is, kijk dan bij [Whiskas natvoer aanbieding](/whiskas-natvoer-aanbieding/).
 
 ## Brokken: de zakken met korting
 
 Op brokken zie ik minder kortingen, en de brokken scoren bij mij ook lager. Staan ze toch in de aanbieding, dan zijn het meestal de grote zakken van 7 of 14 kilo. Meer daarover bij [Whiskas brokken aanbieding](/whiskas-brokken-aanbieding/).
-
-[[deals brand=whiskas form=droog minscore=0 korting=10 n=10 titel="Whiskas brokken in de aanbieding"]]
 
 ## Whiskas in de folder van AH, Jumbo of Kruidvat?
 

@@ -23,10 +23,12 @@ faq:
     a: "Dat kan, maar alleen als je dierenarts het heeft voorgeschreven. Prescription Diet is dieetvoer voor een specifieke aandoening, zoals nier- of blaasproblemen."
   - q: Waarom staat er bij Hill's vaak geen score?
     a: "Voor de meeste Hill's-producten in de feeds kon ik geen complete voedingswaarden vinden. Zonder die cijfers reken ik geen score uit."
-top10: 'brand=hill-s korting=10 sort=korting permerk=nee'
+top10: 'brand=hill-s korting=5 sort=korting permerk=nee'
 top10_kw: "Hill's aanbiedingen"
 top_n: 10
 waarom: korting
+deallijst: 'brand=hill-s minscore=0 korting=5 n=60'
+deal_label: "Hill's"
 ---
 ## Hill's in de aanbieding
 
@@ -34,9 +36,7 @@ waarom: korting
 
 Hill's koop je meestal niet zomaar. Vaak heeft de dierenarts het genoemd, of heeft je kat er een tijd goed op gedaan. Dan wil je vooral weten waar het nu het goedkoopst is. Het korte antwoord: bijna altijd bij Zooplus.
 
-## Alle Hill's-aanbiedingen, zonder Prescription Diet
-
-[[deals brand=hill-s minscore=0 korting=5 n=20 titel="Hill's in de aanbieding"]]
+## Waarom Prescription Diet er niet tussen staat
 
 Prescription Diet staat niet in de tabel. Dat is voer voor een specifieke aandoening, en dat hoor je alleen te geven als je dierenarts het voorschrijft. Een korting is geen reden om ermee te beginnen of te stoppen.
 

@@ -15,7 +15,7 @@ updated: 2026-12-09
 published: 2026-12-09
 sources: [zooplus_feed, bol_api, claims]
 related: [/whiskas-aanbieding/, /whiskas-natvoer-aanbieding/, /merken/whiskas/, /kattenbrokken-aanbieding/]
-top10: 'brand=whiskas form=droog korting=10 sort=korting permerk=nee'
+top10: 'brand=whiskas form=droog korting=5 sort=korting permerk=nee'
 top10_kw: 'Whiskas brokken aanbiedingen'
 top_n: 10
 waarom: korting
@@ -26,14 +26,12 @@ faq:
     a: "Ze zijn compleet, maar scoren bij mij laag: veel koolhydraten en weinig dierlijk eiwit. Het natvoer van Whiskas is beter. Brokken met korting koop ik alleen als ze toch al in je vaste mix zitten."
   - q: Is Whiskas 1+, Junior of 7+ het meest in de aanbieding?
     a: "Meestal de 1+ voor volwassen katten, in zakken van 7 en 14 kilo. Junior en 7+ zie ik minder vaak met korting."
+deallijst: 'brand=whiskas form=droog minscore=0 korting=5 n=60'
+deal_label: "Whiskas brokken"
 ---
 ## Whiskas brokken in de aanbieding: is het de moeite?
 
 Eerlijk gezegd zijn de Whiskas-brokken niet het deel van het merk waar ik warm van word. Ze zijn goedkoop per dag, maar bijna de helft van de droge stof is zetmeel en er zit weinig dierlijk eiwit in. Een korting maakt ze goedkoper, niet beter. Eet je kat ze al en wil je besparen, dan is een grote zak in de aanbieding prima, zolang je hem op tijd leeg hebt.
-
-## Alle Whiskas-brokkendeals van vandaag
-
-[[deals brand=whiskas form=droog minscore=0 korting=10 n=20 titel="Whiskas brokken in de aanbieding"]]
 
 ## Geen korting? Dit zijn nu de voordeligste per dag
 
