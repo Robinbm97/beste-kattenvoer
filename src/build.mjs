@@ -97,7 +97,10 @@ const zooBox = (links, titel, ref, brandName) => {
 };
 
 // ---------- productkaart ----------
-const shortOf = (name) => name.split(/\s+[-–|]\s+/).filter((seg, i) => i === 0 || !/kattenvoer|kattenbrok|natvoer|droogvoer|brokjes|brokken|natte voeding|\d|kat\b|multipack|voordeel/i.test(seg)).join(' - ').replace(/\s*-\s*\d.*$/, '').replace(/\s+\d+\s*x\s*\d.*$/i, '').replace(/\s+\d+([.,]\d+)?\s*(kg|gr|gram|g)\b.*$/i, '').trim();
+// Een segment telt als ruis als er na het weghalen van woorden als 'kattenvoer', 'multipack' en gewichten
+// minder dan twee echte woorden overblijven. Zo blijft 'Whiskas - 1+ Adult Vis Selectie in Gelei' staan.
+const segNoise = (seg) => { const c = seg.replace(/\b(kattenvoer|kattenbrokken|kattenbrokjes|brokjes|brokken|natvoer|droogvoer|natte voeding|multipack|voordeelverpakking|voordeelpak|voordeel|kat|katten)\b/gi, ' ').replace(/\b\d+\s*x\s*\d+([.,]\d+)?\s*(g|gr|gram|kg|ml)\b/gi, ' ').replace(/\b\d+([.,]\d+)?\s*(kg|gr|gram|g|ml|stuks)\b/gi, ' ').replace(/\b\d+x\b/gi, ' '); return (c.match(/[a-zà-ÿ]{3,}/gi) || []).length < 2; };
+const shortOf = (name) => name.replace(/^\d+x\s+/i, '').replace(/\s*\([^)]*$/, '').split(/\s+[-–|]\s+/).filter((seg, i) => i === 0 || !segNoise(seg)).join(' - ').replace(/\s*-\s*\d+([.,]\d+)?\s*(x\b|kg\b|g\b|gr\b|gram\b|stuks\b|x\d).*$/i, '').replace(/\s+\d+\s*x\s*\d.*$/i, '').replace(/\s+\d+([.,]\d+)?\s*(kg|gr|gram|g)\b.*$/i, '').replace(/[\s,]*\([^)]*$/, '').replace(/[\s,'-]+$/, '').trim();
 for (const p of ALL) p.short = shortOf(p.name) || p.name;
 const HASPAGE = (p) => p.score && p.ppd && (p.form === 'droog' || p.form === 'nat');
 const purl = (p) => `/kattenvoer/${p.id}/`;
@@ -210,23 +213,39 @@ function sparkline(v) {
   const W = 96, H = 30, pad = 3, sp = stepPath(i, W, H, pad, i.min, i.max);
   return `<svg class="spark" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" role="img" aria-label="Prijs de afgelopen ${Math.round(i.days)} dagen: van ${eur(i.h[0][1])} naar ${eur(v.price)}, laagste ${eur(i.min)}"><path d="${sp.d}" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="${W - pad}" cy="${sp.endY.toFixed(1)}" r="2.6" fill="currentColor"/></svg>`;
 }
-function priceChart(p, v) {
+function priceChart(p, v, opts = {}) {
   const i = histOf(v); if (i.days < 7 || i.h.length < 2) return '';
-  const W = 640, H = 220, padL = 64, pad = 16, old = v.price_old && v.price_old > v.price ? v.price_old : null;
-  const lo = Math.min(i.min, v.price) * 0.97, hi = Math.max(i.max, old || 0) * 1.03;
+  const np = normalPrice(v), old = v.price_old && v.price_old > v.price ? v.price_old : null;
+  const W = 520, H = 250, padL = 70, padR = 14, padT = 22, padB = 40;
+  const lo = Math.min(i.min, v.price, np || Infinity) * 0.96, hi = Math.max(i.max, old || 0, np || 0) * 1.04;
   const t0 = Date.parse(i.h[0][0]), t1 = Math.max(Date.parse(i.today), t0 + 864e5);
-  const X = (d) => padL + ((Date.parse(d) - t0) / (t1 - t0)) * (W - padL - pad), Y = (q) => pad + (1 - (q - lo) / (hi - lo)) * (H - 2 * pad - 18);
-  let d = ''; i.h.forEach((x, k) => { d += k === 0 ? `M${X(x[0]).toFixed(1)},${Y(x[1]).toFixed(1)}` : `H${X(x[0]).toFixed(1)}V${Y(x[1]).toFixed(1)}`; }); d += `H${(W - pad).toFixed(1)}`;
-  const ticks = [...new Set([i.max, i.min, old].filter(Boolean).map((x) => Math.round(x * 100) / 100))];
-  const nm = esc(p.short || p.name), dd = (x) => new Date(x).toLocaleDateString('nl-NL', { day: 'numeric', month: 'short' });
-  const lbl = `Prijs van ${p.short || p.name} bij ${v.shop} van ${dd(i.h[0][0])} tot ${dd(i.today)}: tussen ${eur(i.min)} en ${eur(i.max)}, nu ${eur(v.price)}${old ? `, van-prijs ${eur(old)}` : ''}.`;
-  return `<figure class="pchart"><figcaption>Prijsverloop van <b>${nm}</b> bij ${esc(v.shop)} (${esc(packLabel(v) || 'verpakking')})</figcaption><svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(lbl)}">
-${ticks.map((t) => `<line x1="${padL}" x2="${W - pad}" y1="${Y(t).toFixed(1)}" y2="${Y(t).toFixed(1)}" class="pc-grid"/><text x="${padL - 8}" y="${(Y(t) + 4).toFixed(1)}" text-anchor="end" class="pc-t">${eur(t)}</text>`).join('')}
-${old ? `<line x1="${padL}" x2="${W - pad}" y1="${Y(old).toFixed(1)}" y2="${Y(old).toFixed(1)}" class="pc-old"/><text x="${W - pad}" y="${(Y(old) - 6).toFixed(1)}" text-anchor="end" class="pc-t">van-prijs</text>` : ''}
-<path d="${d}" class="pc-line"/><circle cx="${W - pad}" cy="${Y(v.price).toFixed(1)}" r="5" class="pc-dot"/>
-<text x="${padL}" y="${H - 4}" class="pc-t">${dd(i.h[0][0])}</text><text x="${W - pad}" y="${H - 4}" text-anchor="end" class="pc-t">vandaag ${eur(v.price)}</text></svg>
-<p class="fine">${normalPrice(v) ? `Normaal kost dit ${eur(normalPrice(v))}. ` : ''}${v.price <= i.min + 0.005 && i.max > v.price + 0.005 ? `Dit is de laagste prijs die ik sinds ${dd(i.h[0][0])} heb gezien.` : v.price <= i.min + 0.005 ? `De prijs is sinds ${dd(i.h[0][0])} niet veranderd.` : `Sinds ${dd(i.h[0][0])} was hij al eens ${eur(i.min)}, dus wacht eventueel nog even.`}${old && i.max < old * 0.95 ? ` De van-prijs van ${eur(old)} heb ik in die tijd niet gezien.` : ''}</p></figure>`;
+  const X = (d) => padL + ((Date.parse(d) - t0) / (t1 - t0)) * (W - padL - padR), Y = (q) => padT + (1 - (q - lo) / (hi - lo)) * (H - padT - padB);
+  let d = '', pts = [];
+  i.h.forEach((x, k) => { const nx = X(x[0]), ny = Y(x[1]); if (k === 0) d = `M${nx.toFixed(1)},${ny.toFixed(1)}`; else { d += `H${nx.toFixed(1)}V${ny.toFixed(1)}`; pts.push([nx, ny, x[1], x[0]]); } });
+  d += `H${(W - padR).toFixed(1)}`;
+  const area = `${d}V${(H - padB).toFixed(1)}H${padL}Z`;
+  const dd = (x) => new Date(x).toLocaleDateString('nl-NL', { day: 'numeric', month: 'short' });
+  const mid = new Date((t0 + t1) / 2).toISOString().slice(0, 10);
+  const name = dispName(p);
+  const vsNormal = np ? Math.round((1 - v.price / np) * 100) : null;
+  const lbl = `Prijs van ${name} bij ${v.shop} van ${dd(i.h[0][0])} tot vandaag: tussen ${eur(i.min)} en ${eur(i.max)}${np ? `, normaal ${eur(np)}` : ''}, nu ${eur(v.price)}.`;
+  const line = (q, cls, txt, anchor = 'end') => `<line x1="${padL}" x2="${W - padR}" y1="${Y(q).toFixed(1)}" y2="${Y(q).toFixed(1)}" class="${cls}"/><text x="${anchor === 'end' ? W - padR : padL + 6}" y="${(Y(q) - 6).toFixed(1)}" text-anchor="${anchor}" class="pc-t ${cls}-t">${txt}</text>`;
+  const story = vsNormal != null && vsNormal >= 5 ? `Normaal kost dit ${eur(np)}, nu betaal je ${eur(v.price)}. Dat is ${vsNormal}% minder dan wat het de afgelopen weken meestal kostte${v.price <= i.min + 0.005 ? ', en de laagste prijs die ik sinds ' + dd(i.h[0][0]) + ' heb gezien' : ''}.${v.price > i.min + 0.005 ? ` Wel was hij sinds ${dd(i.h[0][0])} al eens ${eur(i.min)}, dus het kan nog goedkoper.` : ''}`
+    : np ? `Normaal kost dit ${eur(np)}. De prijs van nu wijkt daar weinig van af, dus de korting op het prijskaartje zegt hier niet zoveel.`
+    : `Ik volg deze prijs sinds ${dd(i.h[0][0])}. ${v.price <= i.min + 0.005 ? 'Zo laag heb ik hem in die tijd niet eerder gezien.' : `Hij was in die tijd al eens ${eur(i.min)}.`}`;
+  return `<figure class="pchart"><figcaption><b>${esc(name)}</b><span>${esc(v.shop)} · ${esc(packLabel(v) || 'verpakking')}${vsNormal != null && vsNormal >= 5 ? ` · <em class="pc-pill">${vsNormal}% onder normaal</em>` : ''}</span></figcaption><svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(lbl)}">
+<path d="${area}" class="pc-area"/>
+${old ? line(old, 'pc-old', `van-prijs ${eur(old)}`) : ''}${np ? line(np, 'pc-norm', `normaal ${eur(np)}`, 'start') : ''}
+<path d="${d}" class="pc-line"/>${pts.map((q) => `<circle cx="${q[0].toFixed(1)}" cy="${q[1].toFixed(1)}" r="3" class="pc-pt"><title>${dd(q[3])}: ${eur(q[2])}</title></circle>`).join('')}
+<circle cx="${W - padR}" cy="${Y(v.price).toFixed(1)}" r="6" class="pc-dot"/>
+<text x="${W - padR - 10}" y="${(Y(v.price) + (Y(v.price) > H - padB - 24 ? -12 : 22)).toFixed(1)}" text-anchor="end" class="pc-now">nu ${eur(v.price)}</text>
+<line x1="${padL}" x2="${W - padR}" y1="${H - padB}" y2="${H - padB}" class="pc-axis"/>
+<text x="${padL}" y="${H - 10}" class="pc-t">${dd(i.h[0][0])}</text><text x="${X(mid).toFixed(1)}" y="${H - 10}" text-anchor="middle" class="pc-t">${dd(mid)}</text><text x="${W - padR}" y="${H - 10}" text-anchor="end" class="pc-t">vandaag</text>
+<text x="${padL - 8}" y="${(Y(i.max) + 4).toFixed(1)}" text-anchor="end" class="pc-t">${eur(i.max)}</text><text x="${padL - 8}" y="${(Y(i.min) + 4).toFixed(1)}" text-anchor="end" class="pc-t">${eur(i.min)}</text></svg>
+<p class="pc-story">${story}${old && i.max < old * 0.95 ? ` De doorgestreepte prijs van ${eur(old)} heb ik in die weken nergens gezien.` : ''}</p></figure>`;
 }
+// leesbare naam: valt de korte naam terug op alleen het merk, gebruik dan de opgeschoonde titel
+const dispName = (p) => { const s0 = p.short || p.name; return s0.replace(/[^a-z]/gi, '').length > String(p.brand).replace(/[^a-z]/gi, '').length + 3 ? s0 : (shortOf(String(p.best && p.best.title || p.name)) || s0); };
 // ---------- de aanbiedingslijst bovenaan: telling in de kop, lijst en prijsgrafiek ----------
 const dealRows = (q) => {
   const ms = Number(q.minscore ?? 6);
@@ -246,12 +265,12 @@ function dealCount(p) {
 function dealTop(p) {
   const q = parseArgs(p.deallijst); const all = dealRows(q); const n = Number(q.n || 60);
   const lab = p.deal_label || 'kattenvoer';
-  const head = `<h2>Alle ${esc(lab)} aanbiedingen van deze week</h2><p class="q-intro deal-count">De grootste korting staat bovenaan. Ik tel alleen echte korting: minstens 5% onder de normale prijs van de afgelopen 30 dagen, en niet duurder per kilo dan een andere verpakking.</p>`;
+  const head = `<h2>Alle ${esc(lab)} aanbiedingen van deze week</h2><p class="q-intro deal-count">Bovenaan staat de grootste korting. Alles in deze lijst is minstens 5% goedkoper dan wat het de afgelopen dertig dagen normaal kostte, en je koopt het nergens goedkoper per kilo in een andere verpakking.</p>`;
   if (!all.length) return head;
   const table = dealsTable({ ...q, n, spark: 'ja', titel: q.titel || `${p.deal_label || 'Kattenvoer'} in de aanbieding` });
-  const top = all[0];
-  const chart = priceChart(top, top.kortingV);
-  return `<section class="deal-top">${head}${table}${chart ? `<h2>Prijsverloop van de nummer 1</h2>${chart}` : ''}</section>`;
+  const charts = all.filter((x) => histOf(x.kortingV).days >= 7 && histOf(x.kortingV).h.length >= 2).slice(0, 3).map((x) => priceChart(x, x.kortingV)).filter(Boolean);
+  const intro = `<p>Een doorgestreepte prijs zegt weinig als je niet weet wat iets normaal kost. Daarom houd ik sinds ${new Date(HIST.sinds || CHECKED).toLocaleDateString('nl-NL', { day: 'numeric', month: 'long' })} elke dag de prijzen bij. De groene lijn is de prijs, de gestippelde groene lijn wat het voer meestal kost, en de paarse stippellijn de van-prijs van de winkel.</p>`;
+  return `<section class="deal-top">${head}${table}${charts.length ? `<h2>Zo bewoog de prijs van de grootste deals</h2>${intro}<div class="pcharts">${charts.join('')}</div>` : ''}</section>`;
 }
 // ---------- aanbiedingen als overzichtelijke lijst: [[deals form=nat minscore=6 n=20]] ----------
 function dealsTable(q) {
@@ -265,7 +284,7 @@ function dealsTable(q) {
   const seen = new Set();
   xs = xs.filter((p) => { const k = (p.brand + ' ' + (p.short || p.name)).toLowerCase(); return !seen.has(k) && seen.add(k); }).slice(0, Number(q.n || 20));
   if (!xs.length) return q.brand ? `<p class="fine">Op dit moment staat er geen voer van dit merk met ${q.korting || 5}% korting of meer bij bol.com of Zooplus. De lijst wordt elke dag opnieuw opgebouwd. Kijk intussen bij <a href="/beste-kattenvoer-aanbiedingen/">alle kattenvoer aanbiedingen</a>.</p>` : '<p class="fine">Er staan op dit moment geen kortingen van 10% of meer op voer met een goede score. Kom over een paar dagen terug, of kijk bij <a href="/beste-goedkope-kattenvoer/">goedkoop kattenvoer</a>.</p>';
-  const rows = xs.map((p) => { const v = p.kortingV; const name = HASPAGE(p) ? `<a href="${purl(p)}">${esc(p.short || p.name)}</a>` : esc(p.short || p.name); return `<tr><td class="deal-img"><img src="${esc(p.image)}" alt="${esc(p.short || p.name)}" loading="lazy" width="56" height="56"></td><th scope="row">${q.spark && lowestBadge(v) ? `<span class="q-lbl q-deal">${lowestBadge(v)}</span> ` : ''}${name}<small>${esc(p.brand)} · ${formLabel[p.form]} · ${esc(packLabel(v) || 'verpakking')} · ${esc(v.shop)}</small>${(() => { const o = shopOffers(p).find((x) => x.shop !== v.shop); return o ? `<small class="deal-alt">Bij ${esc(o.shop)}: <a href="${esc(affUrl(o, p))}" rel="sponsored nofollow noopener" target="_blank" data-out="${esc(p.id)}">${eur(o.price)} · ${esc(packLabel(o) || 'verpakking')}${o.ppk ? ` · ${eur(o.ppk)}/kg` : ''}</a></small>` : ''; })()}</th><td data-l="Prijs"><s>${eur(v.price_old)}</s><b>${eur(v.price)}</b></td><td data-l="Korting"><b class="deal-pct">-${Math.round(p.korting * 100)}%</b></td><td data-l="Per dag">${v.ppk && p.gpd ? eur((v.ppk * p.gpd) / 1000) : p.ppd ? eur(p.ppd) : '–'}</td><td data-l="Score">${p.score ? `<b class="sc">${score(p.score.total)}</b>` : '<span class="fine">geen etiket</span>'}</td>${q.spark ? `<td data-l="Prijsverloop" class="deal-spark">${sparkline(v)}</td>` : ''}<td class="deal-cta">${cta(p, v, 'Naar deal', 'btn btn-buy')}</td></tr>`; }).join('');
+  const rows = xs.map((p) => { const v = p.kortingV; const name = HASPAGE(p) ? `<a href="${purl(p)}">${esc(dispName(p))}</a>` : esc(dispName(p)); return `<tr><td class="deal-img"><img src="${esc(p.image)}" alt="${esc(p.short || p.name)}" loading="lazy" width="56" height="56"></td><th scope="row">${q.spark && lowestBadge(v) ? `<span class="q-lbl q-deal">${lowestBadge(v)}</span> ` : ''}${name}<small>${esc(p.brand)} · ${formLabel[p.form]} · ${esc(packLabel(v) || 'verpakking')} · ${esc(v.shop)}</small>${(() => { const o = shopOffers(p).find((x) => x.shop !== v.shop); return o ? `<small class="deal-alt">Bij ${esc(o.shop)}: <a href="${esc(affUrl(o, p))}" rel="sponsored nofollow noopener" target="_blank" data-out="${esc(p.id)}">${eur(o.price)} · ${esc(packLabel(o) || 'verpakking')}${o.ppk ? ` · ${eur(o.ppk)}/kg` : ''}</a></small>` : ''; })()}</th><td data-l="Prijs"><s>${eur(v.price_old)}</s><b>${eur(v.price)}</b></td><td data-l="Korting"><b class="deal-pct">-${Math.round(p.korting * 100)}%</b></td><td data-l="Per dag">${v.ppk && p.gpd ? eur((v.ppk * p.gpd) / 1000) : p.ppd ? eur(p.ppd) : '–'}</td><td data-l="Score">${p.score ? `<b class="sc">${score(p.score.total)}</b>` : '<span class="fine">geen etiket</span>'}</td>${q.spark ? `<td data-l="Prijsverloop" class="deal-spark">${sparkline(v)}</td>` : ''}<td class="deal-cta">${cta(p, v, 'Naar deal', 'btn btn-buy')}</td></tr>`; }).join('');
   return `<div class="table-wrap"><table class="ttable deals"><caption>${esc(q.titel || 'Kattenvoer in de aanbieding')}, grootste korting eerst</caption><thead><tr><td class="deal-img"></td><th scope="col">Voer</th><th scope="col">Prijs</th><th scope="col">Korting</th><th scope="col">Per dag</th><th scope="col">Score</th>${q.spark ? '<th scope="col">Prijs, 3 weken</th>' : ''}<th scope="col"><span class="sr">Winkel</span></th></tr></thead><tbody>${rows}</tbody></table></div><p class="fine">Korting ten opzichte van de doorgestreepte prijs bij de winkel. ${ms > 0 ? `Alleen complete voeding met een score van ${String(ms).replace('.', ',')} of hoger.` : 'Alleen complete voeding. Zonder volledig etiket geef ik geen score.'} Prijzen van ${nlDate(CHECKED)}; de webshop is leidend, want aanbiedingen kunnen op zijn.</p>`;
 }
 
@@ -667,7 +686,7 @@ function fillAuto(b) {
 for (const b of brands) if (b.auto) fillAuto(b);
 // zoekwoord voor een productpagina: productnaam zonder gewicht, aantallen en losse woorden aan het eind
 function prodKw(pr) {
-  let x = pr.name.split(/\s+[-–|]\s+/).filter((seg, i) => i === 0 || !/kattenvoer|kattenbrok|natvoer|droogvoer|brokjes|brokken|natte voeding|\d|kat\b|multipack|voordeel/i.test(seg)).join(' - ').replace(/\s*-\s*\d.*$/, '').replace(/\s+\d+\s*x\s*\d.*$/i, '').replace(/\s+\d+([.,]\d+)?\s*(kg|gr|gram|g)\b.*$/i, '').trim();
+  let x = pr.name.split(/\s+[-–|]\s+/).filter((seg, i) => i === 0 || !/kattenvoer|kattenbrok|natvoer|droogvoer|brokjes|brokken|natte voeding|\d|kat\b|multipack|voordeel/i.test(seg)).join(' - ').replace(/\s*-\s*\d+([.,]\d+)?\s*(x\b|kg\b|g\b|gr\b|gram\b|stuks\b|x\d).*$/i, '').replace(/\s+\d+\s*x\s*\d.*$/i, '').replace(/\s+\d+([.,]\d+)?\s*(kg|gr|gram|g)\b.*$/i, '').trim();
   for (let i = 0; i < 3; i++) x = x.replace(/[\s:;,&+–-]+$/, '').replace(/\s+(in|met|voor|en|van|de|het|op)$/i, '').trim();
   return x.length > 8 ? x : pr.name;
 }
@@ -745,23 +764,17 @@ for (const [bi, b] of brands.entries()) {
   const n = ds.length, nat = ds.filter((p) => p.form === 'nat').length, droog = n - nat;
   const avg = (a) => a.length ? a.reduce((x, y) => x + y, 0) / a.length : null;
   const sc = ds.filter((p) => p.score); const goed = sc.filter((p) => p.score.total >= 6).length;
-  const body = `## ${b.name} in de aanbieding: wat er nu te halen is
+  const body = `## Is ${b.name} in de aanbieding de moeite waard?
 
-[[dealinfo brand=${b.slug}]]
+${b.verdict || ''} Een korting maakt het voer niet beter of slechter, dus ik kijk eerst wat je kat er per dag van eet en pas daarna naar het percentage.
 
-${b.verdict || ''} Een korting maakt het voer niet beter of slechter. Ik kijk daarom eerst wat je kat er per dag van eet, en pas daarna naar het percentage.
+${n ? `Van de ${n === 1 ? 'deal' : `${n} deals`} in de lijst ${sc.length ? `ken ik bij ${sc.length} het etiket${goed ? `, en ${goed === 1 ? 'één daarvan scoort' : `${goed} daarvan scoren`} bij mij een 6 of hoger` : ', maar geen daarvan haalt bij mij een 6'}` : 'ken ik van geen enkele het volledige etiket, dus daar staat geen score bij'}.${droog && nat ? ` Het zijn ${droog} keer brokken en ${nat} keer natvoer.` : ''}` : `Vandaag staat er geen ${b.name} met echte korting bij bol.com of Zooplus. De lijst wordt elke nacht opnieuw opgebouwd, dus kijk gerust over een paar dagen nog eens.`}
 
-## Wat er in de lijst zit
+## Hoe ik bepaal of een korting echt is
 
-${n ? `Van deze ${n === 1 ? 'deal' : `${n} deals`} ${sc.length ? `ken ik bij ${sc.length} het etiket${goed ? `, en ${goed === 1 ? 'één daarvan scoort' : `${goed} daarvan scoren`} bij mij een 6 of hoger` : ', maar geen daarvan haalt bij mij een 6'}` : 'ken ik van geen enkele het volledige etiket'}.${droog && nat ? ` Het zijn ${droog} keer brokken en ${nat} keer natvoer.` : ''}` : `Vandaag staat er geen ${b.name} met echte korting bij bol.com of Zooplus. De lijst wordt elke nacht opnieuw opgebouwd.`}
+Een doorgestreepte prijs zegt weinig als je niet weet wat iets normaal kost. Daarom houd ik de prijzen elke dag bij, en een product komt pas in de lijst als het minstens 5% goedkoper is dan wat het de afgelopen dertig dagen meestal kostte. Een zak van 2 kilo met 30% korting die per kilo nog duurder is dan de gewone zak van 10 kilo laat ik ook weg.
 
-## Is de korting echt?
-
-Niet elke doorgestreepte prijs is een echte korting. Ik tel een product alleen mee als het minstens 5% onder de oude prijs zit, en als je hetzelfde voer niet in een andere verpakking of bij de andere winkel goedkoper per kilo koopt. Een zak van 2 kilo met 30% korting die per kilo nog steeds duurder is dan de gewone zak van 10 kilo, zie je hier dus niet.
-
-## Wat ik zou doen
-
-Sla alleen in als je kat ${b.name} al eet en lust. Neem natvoer gerust voor een paar maanden mee, maar koop brokken in een zak die je binnen zes tot acht weken leeg hebt, want een open zak wordt langzaam ranzig. Wat ik van het voer zelf vind, ook zonder korting, staat bij [mijn top 10 ${b.name} kattenvoer](/merken/${b.slug}/). Alle kortingen van andere merken staan bij [kattenvoer aanbiedingen van deze week](/beste-kattenvoer-aanbiedingen/).`;
+Wil je inslaan, doe dat dan alleen met voer dat je kat al kent en lust. Natvoer kun je gerust voor een paar maanden meenemen, maar koop brokken in een zak die je binnen zes tot acht weken leeg hebt. Wat ik van het voer zelf vind, ook zonder korting, staat bij [mijn top 10 ${b.name} kattenvoer](/merken/${b.slug}/), en de kortingen van andere merken vind je bij [kattenvoer aanbiedingen van deze week](/beste-kattenvoer-aanbiedingen/).`;
   const bestShop = (() => { const c = {}; for (const p of ds) c[p.kortingV.shop] = (c[p.kortingV.shop] || 0) + 1; return Object.entries(c).sort((a, c2) => c2[1] - a[1])[0]?.[0]; })();
   pages.push({
     title: k, slug: sl, template: 'landing', primary_keyword: k.toLowerCase(), breadcrumb: `${b.name} aanbieding`,

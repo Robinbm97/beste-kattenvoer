@@ -644,9 +644,21 @@ p{margin:0 0 1em}
 .deal-spark .spark{display:block}
 .pchart{margin:1rem 0 1.5rem;padding:1rem 1.1rem;background:var(--paper);border:1px solid var(--line);border-radius:var(--r)}
 .pchart figcaption{font-size:.95rem;color:var(--ink-2);margin-bottom:.5rem}
-.pchart svg{width:100%;height:auto;display:block}
+.pchart svg{width:100%;max-width:620px;height:auto;display:block}
 .pc-line{fill:none;stroke:var(--mint-d);stroke-width:3;stroke-linejoin:round}
 .pc-dot{fill:var(--mint-d);stroke:var(--paper);stroke-width:2}
 .pc-grid{stroke:var(--line);stroke-width:1}
 .pc-old{stroke:var(--lila-d);stroke-width:1.5;stroke-dasharray:6 5}
-.pc-t{font:500 13px var(--body);fill:var(--ink-2)}
+.pc-t{font:500 15px var(--body);fill:var(--ink-2)}
+.pcharts{display:grid;gap:1rem}
+.pchart figcaption{display:flex;flex-wrap:wrap;gap:.3rem .8rem;align-items:baseline}
+.pchart figcaption b{color:var(--ink);font-size:1rem}
+.pc-pill{font-style:normal;background:var(--mint-soft);color:var(--mint-d);font-weight:600;padding:.1rem .5rem;border-radius:999px;font-size:.85rem}
+.pc-area{fill:var(--mint-soft);opacity:.7}
+.pc-pt{fill:var(--paper);stroke:var(--mint-d);stroke-width:2}
+.pc-norm{stroke:var(--mint-d);stroke-width:1.5;stroke-dasharray:3 4;opacity:.8}
+.pc-norm-t{fill:var(--mint-d)}
+.pc-old-t{fill:var(--lila-d)}
+.pc-axis{stroke:var(--line)}
+.pc-now{font:700 18px var(--body);fill:var(--ink)}
+.pc-story{font-size:.95rem;color:var(--ink-2);margin:.4rem 0 0}
