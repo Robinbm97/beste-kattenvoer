@@ -600,17 +600,16 @@ function brandList(b) {
   const adult = brandTop(b, { stage: 'adult' }) >= TOP_MIN;
   return {
     synonyms: b.synonyms || [`${b.name} voer`, `${b.name} natvoer`, `${b.name} brokken`, `${b.name} droogvoer`, `voer van ${b.name}`], top10: b.top10 || `brand=${b.slug} sort=score permerk=nee mix=ja${adult ? ' stage=adult' : ''}`, waarom: 'algemeen', top10_kw: k, top_n: Math.min(10, adult ? brandTop(b, { stage: 'adult' }) : n), keuze: b.keuze,
-    h1: b.h1_lijst || `${k}: de {{top_n}} beste soorten van {{jaar}}`,
-    seo_title: b.seo_title_lijst || [`${k}: de {{top_n}} beste soorten van {{jaar}}, met prijzen`, `${k}: de {{top_n}} beste soorten van {{jaar}} met prijs`, `${k}: de {{top_n}} beste soorten van {{jaar}}`, `${k}: top {{top_n}} beste soorten van {{jaar}}`, `${k}: de {{top_n}} beste soorten`].join(' || '),
+    h1: b.h1_lijst || k,
+    seo_title: b.seo_title_lijst || [`${k} {{jaar}} | Top {{top_n}} nagerekend, met prijs per dag`, `${k} {{jaar}} | Top {{top_n}} met prijs per dag`, `${k} | Top {{top_n}} met prijs per dag`, `${k} | Top {{top_n}}`].join(' || '),
     meta_description: b.meta_lijst || [
-      `${k}: de {{top_n}} beste soorten op eiwit en prijs per dag. Nummer 1 is {{top1}} voor {{top1_dag}}. Plus welke soorten ik zou laten staan.`,
-      `${k}: de {{top_n}} beste soorten op eiwit en prijs per dag. Nummer 1 is {{top1_soort}} voor {{top1_dag}}. Plus welke soorten ik laat staan.`,
-      `${k}: de {{top_n}} beste soorten op eiwit en prijs per dag. Nummer 1 is {{top1_soort}}, voor {{top1_dag}} per dag.`,
-      `${k}: de {{top_n}} beste soorten op eiwit en prijs. Nummer 1: {{top1_soort}}, {{top1_dag}} per dag.`,
+      `${k}: nu {{top1_soort}}, met {{top1_eiwit}} eiwit voor {{top1_dag}} per dag. Bekijk mijn top {{top_n}} met prijzen van bol.com en Zooplus, en welke soorten tegenvallen.`,
+      `${k}: nu {{top1_soort}}, met {{top1_eiwit}} eiwit voor {{top1_dag}} per dag. Bekijk mijn top {{top_n}} met prijzen van bol.com en Zooplus.`,
+      `${k}: nu {{top1_soort}}, met {{top1_eiwit}} eiwit voor {{top1_dag}} per dag. Bekijk mijn top {{top_n}} met prijzen.`,
     ].join(' || '),
     antwoord: b.antwoord_lijst || [
-      `Het beste ${k} is nu {{top1_soort}}: een {{top1_score}}, met {{top1_eiwit}} eiwit voor {{top1_dag}} per dag.`,
-      `Het beste ${k} is nu {{top1_soort}}: een {{top1_score}} voor {{top1_dag}} per dag.`,
+      `Het beste ${k} is nu {{top1_soort}}, met {{top1_eiwit}} eiwit als je het water wegrekent, voor {{top1_dag}} per dag.`,
+      `Het beste ${k} is nu {{top1_soort}}, met {{top1_eiwit}} eiwit voor {{top1_dag}} per dag.`,
     ].join(' || '),
   };
 }
@@ -778,7 +777,7 @@ for (const p of pages) {
   const soort = (() => { const bn = String(t.brand || '').replace(/[.*+?^${}()|[\]\\]/g, '\\$&'); const rest = String(t.short || t.name).replace(/[®™]/g, '').replace(new RegExp('^' + bn + '\\b', 'i'), '').replace(/\s+-\s+/g, ' ').replace(/^[\s\-–:]+/, '').trim(); const ws = rest.split(/\s+/); let out = ''; for (const w of ws) { if ((out + ' ' + w).trim().length > 26) break; out = (out + ' ' + w).trim(); } out = out.replace(/[\s:;,&+–-]+$/, '').replace(/\s+(in|met|voor|en|van|de|het|op)$/i, ''); return out ? `${t.brand.replace(/^PURINA ONE$/i, 'Purina ONE')} ${out}`.replace(/\s+/g, ' ') : kort; })();
   const tv = { top1_soort: soort, top1_merk: kort, top1_korting: t.korting ? Math.round(t.korting * 100) + '%' : '', top1: t.short || t.name, top1_score: t.score ? score(t.score.total) : '', top1_dag: t.ppd ? eur(t.ppd) : eur(t.best.price), top1_eiwit: t.nut ? pct(t.nut.pDM) : '', top_n: String(p._top10.length), top1_url: purl(t) };
   p._tv = tv;
-  for (const [k, lo, hi] of [['antwoord', 50, 170], ['seo_title', 50, 60], ['meta_description', 115, 155]]) if (typeof p[k] === 'string' && p[k].includes('||')) { const alts = p[k].split('||').map((x) => subst(x.trim().replace(/\{\{(top1\w*|top_n)\}\}/g, (_, y) => tv[y] ?? ''))); p[k] = alts.find((x) => x.length >= lo && x.length <= hi) || alts.filter((x) => x.length <= hi).sort((a, b) => b.length - a.length)[0] || alts[alts.length - 1]; }
+  for (const [k, lo, hi] of [['antwoord', 50, 170], ['seo_title', 45, 60], ['meta_description', 115, 155]]) if (typeof p[k] === 'string' && p[k].includes('||')) { const alts = p[k].split('||').map((x) => subst(x.trim().replace(/\{\{(top1\w*|top_n)\}\}/g, (_, y) => tv[y] ?? ''))); p[k] = alts.find((x) => x.length >= lo && x.length <= hi) || alts.filter((x) => x.length <= hi).sort((a, b) => b.length - a.length)[0] || alts[alts.length - 1]; }
   for (const k of ['seo_title', 'meta_description', 'lead', 'h1', 'antwoord']) if (typeof p[k] === 'string') p[k] = subst(p[k].replace(/\{\{(top1\w*|top_n)\}\}/g, (_, x) => tv[x] ?? ''));
   // meta binnen 155 tekens houden: eerst de productnaam inkorten, pas als laatste de slotzin weg
   const m0 = p.meta_description || '';
