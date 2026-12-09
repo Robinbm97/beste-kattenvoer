@@ -1,0 +1,192 @@
+# Aanbiedings-subpagina's per merk en productlijn. src/build.mjs maakt hier pagina's van met de vaste opbouw:
+# H1, kort antwoord, telling, alle echte deals met prijsgrafiek, dan de tekst hieronder, richtprijs, beste soorten en FAQ.
+# query: filter in shortcode-vorm (brand, form, zoek = regex op de productnaam, mingram, aanvullend=ja).
+# Zoekvolumes (Semrush NL, december 2026) staan erbij als reden voor de pagina.
+
+- slug: /felix-natvoer-aanbieding/
+  kw: Felix natvoer aanbieding          # 390 + 30 + 20 (maaltijdzakjes)
+  label: Felix natvoer
+  query: brand=felix form=nat
+  synonyms: [aanbieding felix natvoer, felix zakjes aanbieding, felix maaltijdzakjes aanbieding, felix 44 zakjes aanbieding, felix natvoer 120 stuks aanbieding, felix multipack aanbieding]
+  meta_staart: Met de prijs per zakje, per dag en hoe de prijs bewoog.
+  eenheid: zakje
+  image: likken
+  intro: |
+    De zakjes zijn waar Felix goed in is. Als je het water wegrekent zit er veel eiwit in en weinig koolhydraten, het meeste Felix-natvoer haalt bij mij rond de 7, en per dag hoort het bij het goedkoopste natvoer dat je in Nederland kunt kopen. Een aanbieding op de zakjes is dus eigenlijk altijd interessant, zolang je kat het lust.
+
+    Waar je wel op moet letten, is de verpakking. Felix zit in dozen van 12, 44, 80 en soms 120 zakjes, en een kleine doos met 20% korting is per zakje nog vaak duurder dan de grote doos zonder actie. Die laat ik uit de lijst. Wat er wel in staat, is minstens 5% goedkoper dan wat het de afgelopen dertig dagen normaal kostte.
+  advies: |
+    Tussen de smaken zit op het etiket weinig verschil. Gelei of saus, vis of vlees, het scoort allemaal ongeveer hetzelfde, dus ik zou gewoon de doos nemen die je kat het liefst eet en zo groot als je kwijt kunt. Zakjes blijven dicht maanden goed, dus inslaan is hier geen probleem.
+  faq:
+    - q: Hoeveel Felix-zakjes geef je per dag?
+      a: "Een volwassen kat van 4 kilo die alleen natvoer eet, heeft ongeveer drie zakjes van 85 gram per dag nodig. Geef je ook brokken, dan is één of twee zakjes genoeg."
+    - q: Is een doos van 120 Felix-zakjes voordeliger?
+      a: "Per zakje bijna altijd wel. Reken het even na: deel de prijs door het aantal zakjes en leg dat naast de richtprijs op deze pagina."
+  related: [/felix-kattenvoer-aanbieding/, /felix-elke-dag-feest-aanbieding/, /felix-brokken-aanbieding/, /merken/felix/]
+
+- slug: /felix-elke-dag-feest-aanbieding/
+  kw: Felix Elke Dag Feest aanbieding   # 170 + 140
+  label: Felix Elke Dag Feest
+  query: brand=felix zoek="elke dag feest"
+  synonyms: [aanbieding felix elke dag feest, felix elke dag feest korting, felix elke dag feest multipack aanbieding, felix elke dag feest gelei aanbieding]
+  meta_staart: Met de prijs per zakje, per dag en hoe de prijs bewoog.
+  eenheid: zakje
+  image: kom
+  intro: |
+    Elke Dag Feest is de lijn van Felix met de gemengde dozen, zoals de Mix Selectie en de Countryside Selectie in gelei of saus. Op het etiket is het eigenlijk gewoon goed natvoer: de soorten die ik ken scoren allemaal rond de 7, met veel eiwit als je het water wegrekent.
+
+    De korting zie je vooral op de grote multipacks. Die dozen zijn per zakje meestal al de goedkoopste manier om Felix te kopen, dus een echte aanbieding daarop is dubbel voordelig. In de lijst staat alleen wat minstens 5% onder de normale prijs van de afgelopen dertig dagen zit.
+  advies: |
+    Omdat de soorten zo dicht bij elkaar liggen, zou ik kiezen op wat je kat lust en op de prijs per zakje. Heeft je kat een voorkeur voor gelei of juist voor saus, dan maakt dat voor de voeding weinig uit.
+  faq:
+    - q: Wat is het verschil tussen Felix Elke Dag Feest en gewone Felix?
+      a: "Elke Dag Feest zijn gemengde dozen met meerdere smaken in één verpakking. Qua samenstelling scoort het bij mij hetzelfde als de andere Felix-zakjes."
+    - q: Is Felix Elke Dag Feest compleet voer?
+      a: "Ja, het is een complete maaltijd voor volwassen katten. Je kunt het als enige voer geven."
+  related: [/felix-natvoer-aanbieding/, /felix-kattenvoer-aanbieding/, /merken/felix/]
+
+- slug: /felix-soup-aanbieding/
+  kw: Felix Soup aanbieding             # 210
+  label: Felix Soup
+  query: brand=felix zoek=soup aanvullend=ja
+  synonyms: [aanbieding felix soup, felix soep aanbieding, felix soup korting, felix soup multipack aanbieding]
+  meta_staart: Met de prijs per zakje en hoe de prijs bewoog. Let op, het is bijvoer.
+  eenheid: zakje
+  gram: 48
+  image: likken
+  aanvullend: true
+  intro: |
+    Felix Soup is soep met stukjes vis of vlees, en het belangrijkste om te weten is dat het geen complete maaltijd is. Het is bijvoer, een extraatje naast het gewone voer, en daarom staat er in de lijst geen prijs per dag en geen score van mij bij.
+
+    Dat maakt het niet slecht. Veel katten drinken te weinig, en een zakje soep is een makkelijke manier om er wat vocht bij te krijgen. Alleen moet je de prijs anders bekijken: per kilo is Felix Soup duur, dus ik zou het met korting kopen en het als traktatie geven, niet als vervanging van een maaltijd.
+  advies: |
+    Geef het naast het gewone eten, en tel het mee in wat je kat op een dag krijgt. Eén zakje soep per dag is voor de meeste katten ruim genoeg.
+  faq:
+    - q: Is Felix Soup een complete maaltijd?
+      a: "Nee, het is aanvullend voer. Je geeft het naast het gewone voer, als extraatje of om je kat meer vocht te laten binnenkrijgen."
+    - q: Hoeveel Felix Soup mag een kat per dag?
+      a: "Kijk naar de verpakking, maar meestal is één zakje per dag genoeg. Haal het van het gewone voer af als je kat de neiging heeft om aan te komen."
+  related: [/felix-natvoer-aanbieding/, /felix-kattenvoer-aanbieding/, /merken/felix/]
+
+- slug: /felix-brokken-aanbieding/
+  kw: Felix brokken aanbieding          # 110 + 90 (kattenbrokken) + 30 (brokjes) + 30 (droogvoer)
+  label: Felix brokken
+  query: brand=felix form=droog
+  synonyms: [felix kattenbrokken aanbieding, felix brokjes aanbieding, felix droogvoer aanbieding, aanbieding felix brokken]
+  meta_staart: Met de prijs per kilo, per dag en wat een goede prijs is voor een zak.
+  image: oranje
+  intro: |
+    Eerlijk gezegd zou ik de korting bij Felix eerder op de zakjes gebruiken dan op de brokken. De brokken zijn goedkoop per dag, maar ze scoren bij mij gemiddeld nog geen 4: er zitten veel granen in en weinig dierlijk eiwit. Het natvoer van hetzelfde merk komt rond de 7 uit.
+
+    Eet je kat de Felix-brokken al en wil je besparen, dan is een zak in de aanbieding natuurlijk prima. Let dan op de prijs per kilo en koop een zak die je binnen zes tot acht weken leeg hebt, want een open zak wordt daarna langzaam ranzig.
+  advies: |
+    Wil je bij Felix blijven maar je kat iets beters geven, vervang dan een deel van de brokken door zakjes. Eén zakje per dag naast de brokken maakt al verschil, en die zakjes zijn vaak ook in de aanbieding.
+  faq:
+    - q: Zijn Felix brokken goed?
+      a: "Ze zijn compleet, maar scoren bij mij laag door de vele granen en het lage dierlijke eiwit. Het natvoer van Felix is duidelijk beter."
+    - q: Hoe lang doe je met een zak Felix brokken?
+      a: "Een kat van 4 kilo eet zo'n 50 tot 55 gram brokken per dag als hij niets anders krijgt. Een zak van 4 kilo is dan in ongeveer tweeënhalve maand op."
+  related: [/felix-natvoer-aanbieding/, /felix-kattenvoer-aanbieding/, /felix-kattenbrokken/, /kattenbrokken-aanbieding/]
+
+- slug: /gourmet-gold-aanbieding/
+  kw: Gourmet Gold aanbieding           # 260 + 30 + 30 + 30
+  label: Gourmet Gold
+  query: brand=gourmet zoek="\bgold\b"
+  synonyms: [aanbieding gourmet gold, gourmet gold kattenvoer aanbieding, gourmet gold blikjes aanbieding, gourmet blikjes aanbieding, gourmet hartig torentje aanbieding]
+  meta_staart: Met de prijs per blikje, per dag en hoe de prijs bewoog.
+  eenheid: blikje
+  image: grijs
+  intro: |
+    Gourmet Gold zijn de kleine gouden blikjes, met lijnen als Mousse, Hartig Torentje en Fijne Pastei. Ze zien er luxe uit, maar op het etiket is het degelijk natvoer uit de middenmoot, en per dag ben je er meer aan kwijt dan aan de zakjes van Gourmet Perle, die bij mij juist iets hoger scoren.
+
+    Toch snap ik waarom mensen het kopen: veel katten zijn er dol op, en kieskeurige katten eten een blikje Gold vaak wel als ze de rest laten staan. Dan is een echte aanbieding de manier om het betaalbaar te houden. Wat in de lijst staat, is minstens 5% goedkoper dan de normale prijs van de afgelopen dertig dagen.
+  advies: |
+    Let bij Gold vooral op hoeveel blikjes er in de doos zitten. De dozen van 24 en 48 zijn per blikje een stuk goedkoper dan de pakjes van 4 of 8, ook als die laatste in de aanbieding zijn.
+  faq:
+    - q: Is Gourmet Gold beter dan Gourmet Perle?
+      a: "Op het etiket niet. De Perle-zakjes scoren bij mij gemiddeld iets hoger en zijn per dag goedkoper. Bij Gold betaal je vooral voor het blikje en de vorm."
+    - q: Hoeveel blikjes Gourmet Gold geef je per dag?
+      a: "Een volwassen kat van 4 kilo die alleen natvoer eet, heeft ongeveer drie blikjes van 85 gram per dag nodig."
+  related: [/gourmet-mousse-aanbieding/, /gourmet-kattenvoer-aanbieding/, /merken/gourmet/]
+
+- slug: /gourmet-mousse-aanbieding/
+  kw: Gourmet mousse aanbieding         # 170 + 210 (gold mousse) + 110 (mousse kattenvoer)
+  label: Gourmet mousse
+  query: brand=gourmet zoek=mousse
+  synonyms: [gourmet gold mousse aanbieding, gourmet mousse kattenvoer aanbieding, aanbieding gourmet mousse, gourmet mousse blikjes aanbieding]
+  meta_staart: Met de prijs per blikje, per dag en hoe de prijs bewoog.
+  eenheid: blikje
+  image: likken
+  intro: |
+    De mousse van Gourmet is vooral populair bij katten die moeilijk eten, oudere katten met een slecht gebit en katten die alles wat stukjes heeft laten liggen. Op het etiket zit het rond de 6 bij mij, niet slecht, maar per dag is het een van de duurdere manieren om Gourmet te geven.
+
+    Daarom zou ik mousse eigenlijk alleen met korting kopen, of als je kat echt niets anders wil. In de lijst staan alleen deals die minstens 5% onder de normale prijs van de afgelopen dertig dagen zitten, en geen kleine pakjes die per blikje duurder zijn dan de grote doos.
+  advies: |
+    Eet je kat mousse omdat stukjes lastig zijn, probeer dan ook eens paté. Die is vaak goedkoper per dag en net zo makkelijk te eten.
+  faq:
+    - q: Is Gourmet mousse goed voor oudere katten?
+      a: "Voor katten met een slecht gebit is de zachte structuur fijn. Op de samenstelling zelf scoort het bij mij rond de 6, dus het is prima voer, maar niet beter dan de gewone Gourmet."
+    - q: Is Gourmet Gold Mousse hetzelfde als Gourmet mousse?
+      a: "Ja, de mousse van Gourmet hoort bij de Gold-lijn in de kleine blikjes. Er zijn verschillende smaken, zoals kip, zalm en tonijn."
+  related: [/gourmet-gold-aanbieding/, /gourmet-kattenvoer-aanbieding/, /merken/gourmet/]
+
+- slug: /sheba-filets-aanbieding/
+  kw: Sheba filets aanbieding           # 110 + 20 (mini filets) + 20 (in saus) + 10 (fijne filets)
+  label: Sheba filets
+  query: brand=sheba zoek=filet
+  synonyms: [sheba mini filets aanbieding, sheba fijne filets aanbieding, sheba mini filets in saus aanbieding, aanbieding sheba filets]
+  meta_staart: Met de prijs per zakje, per dag en hoe de prijs bewoog.
+  eenheid: zakje
+  image: samen
+  intro: |
+    De Sheba filets zijn de zakjes met hele stukjes vlees of vis in saus, zoals de Mini Filets. Ze zien er mooi uit, maar per dag horen ze bij het duurste natvoer van Sheba, en op het etiket scoren ze bij mij niet hoger dan de gewone kuipjes. Een paar soorten zijn trouwens aanvullend voer en geen complete maaltijd, die staan niet in de lijst.
+
+    Als je kat de filets het liefst eet, is een aanbieding dus echt het moment om in te slaan. In de lijst staat alleen wat minstens 5% goedkoper is dan de normale prijs van de afgelopen dertig dagen.
+  advies: |
+    Geef je de filets vooral als traktatie, combineer ze dan met goedkoper natvoer of brokken. Zo houdt je kat het lekkere stukje en blijft het per maand betaalbaar.
+  faq:
+    - q: Zijn Sheba Mini Filets een complete maaltijd?
+      a: "De meeste wel, maar een paar soorten zijn aanvullend voer. Kijk op de verpakking of er 'compleet' of 'aanvullend' staat."
+    - q: Waarom zijn Sheba filets zo duur per dag?
+      a: "Je betaalt voor de kleine zakjes en de hele stukjes. Per gram eet je kat er niet meer of beter van dan van de gewone Sheba-kuipjes."
+  related: [/sheba-aanbieding/, /merken/sheba/, /kattenvoer-nat-aanbieding/]
+
+- slug: /purina-one-sterilcat-aanbieding/
+  kw: Purina ONE Sterilcat aanbieding   # 90
+  label: Purina ONE Sterilcat
+  query: brand=purina-one zoek=steril
+  synonyms: [purina one sterilcat kattenvoer aanbieding, aanbieding purina one sterilcat, purina one sterilcat 6 kg aanbieding, purina one sterilcat korting]
+  meta_staart: Met de prijs per kilo, per dag en wat een goede prijs is voor een zak.
+  image: oranje
+  intro: |
+    Sterilcat is de lijn van Purina ONE voor gecastreerde en gesteriliseerde katten, als brokken en als natvoer. De brokken zitten bij mij in de middenmoot, rond de 6, en per dag zijn ze goedkoop, zeker in de grote zakken. Het is een van de meest gekochte brokken in Nederland, dus er is bijna altijd wel ergens een actie.
+
+    Bij brokken gaat de korting vaak op de kleine zakken, en die zijn per kilo dan nog steeds duurder dan de grote zak zonder actie. Die laat ik weg. In de lijst staat alleen wat minstens 5% onder de normale prijs van de afgelopen dertig dagen zit.
+  advies: |
+    Een gecastreerde kat heeft minder energie nodig, dus let vooral op de hoeveelheid. Weeg het af in plaats van de bak vol te gooien, dan blijft je kat op gewicht en doe je ook langer met de zak.
+  faq:
+    - q: Is Purina ONE Sterilcat goed voor een gecastreerde kat?
+      a: "Het is prima voer, rond de 6 bij mij. De belofte op de zak zit vooral in minder calorieën. Belangrijker is dat je de hoeveelheid afweegt."
+    - q: Welke zak Purina ONE Sterilcat is het voordeligst?
+      a: "Per kilo bijna altijd de grootste. Reken de actieprijs om naar de prijs per kilo en vergelijk met de richtprijs op deze pagina."
+  related: [/purina-one-aanbieding/, /merken/purina-one/, /beste-kattenvoer-gesteriliseerde-kat/]
+
+- slug: /iams-kattenvoer-10-kg-aanbieding/
+  kw: IAMS kattenvoer 10 kg aanbieding  # 70 + 50 + 50 + 40 (kitten 10 kg)
+  label: IAMS kattenvoer 10 kg
+  query: brand=iams form=droog mingram=9000
+  synonyms: [iams 10 kg aanbieding, iams kattenvoer aanbieding 10 kg, iams kitten 10 kg aanbieding, iams kattenbrokken 10 kg aanbieding, iams grote zak aanbieding]
+  meta_staart: Met de prijs per kilo, per dag en hoe lang je met een zak doet.
+  image: bak
+  intro: |
+    IAMS koop je eigenlijk vooral in de zak van 10 kilo. Per dag kost je kat dan maar een paar dubbeltjes, ongeveer de helft van wat de kleine zakken kosten. Op het etiket zit IAMS bij mij rond de 5 à 6: er staat benoemd vlees vooraan, maar voor een vleeseter zit er vrij weinig eiwit in.
+
+    Een korting op zo'n grote zak tikt meteen aan, maar kijk wel of je hem op tijd leeg krijgt. In de lijst staan alleen zakken vanaf 9 kilo, met minstens 5% korting ten opzichte van de normale prijs van de afgelopen dertig dagen.
+  advies: |
+    Met één kat van 4 kilo doe je ruim vijf maanden met 10 kilo, terwijl een open zak zo'n zes tot acht weken echt vers blijft. Heb je één kat, verdeel de zak dan direct in een paar goed afsluitbare bakken, of neem een kleinere zak. Met twee of drie katten is 10 kilo wel ideaal.
+  faq:
+    - q: Hoe lang doe je met 10 kilo IAMS?
+      a: "Een kat van 4 kilo die alleen brokken eet, heeft ongeveer 55 gram per dag nodig. Met 10 kilo doe je dan zo'n vijf maanden."
+    - q: Hoe bewaar je een grote zak brokken?
+      a: "Rol de zak goed dicht of doe de brokken in een afsluitbare voerton, koel en droog. Of verdeel hem meteen in een paar kleinere bakken."
+  related: [/iams-kattenvoer-aanbieding/, /merken/iams/, /beste-kattenvoer-grootverpakking/]
