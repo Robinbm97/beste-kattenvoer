@@ -636,3 +636,4 @@ p{margin:0 0 1em}
 .kbar-v{font-size:.85rem;color:var(--ink-2);white-space:nowrap}
 .kbar-v b{color:var(--ink)}
 @media (max-width:560px){.kbar li{grid-template-columns:1fr auto}.kbar-bar{grid-column:1/-1;grid-row:2}}
+.q-lbl.q-deal{background:var(--mint-d);color:#fff}

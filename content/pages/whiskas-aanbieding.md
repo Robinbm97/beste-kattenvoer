@@ -3,24 +3,26 @@ title: Whiskas aanbieding
 slug: /whiskas-aanbieding/
 template: article
 primary_keyword: whiskas aanbieding
-synonyms: [whiskas kattenvoer aanbieding, whiskas natvoer aanbieding, whiskas brokken aanbieding]
+synonyms: [aanbieding whiskas, whiskas aanbiedingen, aanbiedingen whiskas, whiskas kattenvoer aanbieding, whiskas korting]
 breadcrumb: Whiskas aanbieding
-h1: "Whiskas aanbieding: goedkoop per dag, maar wat koop je?"
-antwoord: "Bij een Whiskas aanbieding zijn de brokken goedkoop, maar het natvoer is eigenlijk beter voer."
-lead: "Alle Whiskas-kortingen van bol.com en Zooplus, elke dag bijgewerkt. Met het verschil tussen de brokken en het natvoer in gewone cijfers."
-seo_title: "Whiskas aanbieding | Natvoer en brokken met korting"
-meta_description: "Whiskas aanbieding: alle kortingen van bol.com en Zooplus, elke dag bijgewerkt. Met het eerlijke verschil tussen Whiskas-brokken en Whiskas-natvoer."
+h1: "Whiskas aanbieding van week {{week}}"
+antwoord: "De beste Whiskas aanbieding van week {{week}} is {{top1_soort}}: {{top1_korting}} korting, voor {{top1_dag}} per dag. || De beste Whiskas aanbieding van week {{week}} is {{top1_soort}}, met {{top1_korting}} korting."
+lead: "Alle echte Whiskas-kortingen van bol.com en Zooplus, elke nacht opnieuw opgehaald. Natvoer en brokken apart, met de prijs per kilo en wat je kat er per dag van eet."
+seo_title: "Whiskas aanbieding week {{week}} | Tot {{top1_korting}} korting, nagerekend || Whiskas aanbieding week {{week}} | Natvoer en brokken met korting || Whiskas aanbieding week {{week}} | Tot {{top1_korting}} korting"
+meta_description: "Whiskas aanbieding: deze week {{top1_soort}} met {{top1_korting}} korting. Natvoer en brokken apart, met prijs per kilo en een richtprijs voor de folder. || Whiskas aanbieding: deze week {{top1_soort}} met {{top1_korting}} korting. Alle Whiskas-deals van bol.com en Zooplus, natvoer en brokken apart, met prijs per kilo. || Whiskas aanbieding: deze week {{top1_soort}} met {{top1_korting}} korting. Natvoer en brokken apart, met prijs per kilo."
 image: grijs
 image_alt: "Grijze kat bij een bak Whiskas uit de aanbieding"
-updated: 2026-12-06
+updated: 2026-12-09
 published: 2026-12-06
 sources: [zooplus_feed, bol_api, claims]
-related: [/merken/whiskas/, /beste-goedkope-kattenvoer/, /kennisbank/natvoer-of-droogvoer/]
+related: [/whiskas-natvoer-aanbieding/, /whiskas-brokken-aanbieding/, /merken/whiskas/, /beste-kattenvoer-aanbiedingen/]
 faq:
   - q: Is Whiskas slecht kattenvoer?
     a: "Nee, het is compleet voer en je kat komt er niets op tekort. De brokken hebben wel veel koolhydraten en weinig dierlijk eiwit. Het natvoer van Whiskas is een stuk beter dan veel mensen denken."
-  - q: Waar is Whiskas in de aanbieding?
-    a: "Vooral bij bol.com. Op 6 december stonden bijna alle Whiskas-kortingen daar, en nauwelijks bij Zooplus."
+  - q: Waar is Whiskas deze week in de aanbieding?
+    a: "Online kijk ik elke nacht bij bol.com en Zooplus, en de meeste Whiskas-kortingen staan meestal bij bol.com. Supermarkten zoals AH, Jumbo en PLUS en drogisterijen zoals Kruidvat hebben hun eigen folderacties. Die prijzen volg ik niet, maar met de richtprijs op deze pagina zie je meteen of een folderdeal echt goedkoop is."
+  - q: Is Whiskas bij Kruidvat of de supermarkt goedkoper?
+    a: "Soms, als er een folderactie loopt. Reken de prijs om naar de prijs per kilo en vergelijk die met de richtprijs hierboven. Zonder actie zijn de grote dozen van 40 of 80 zakjes online bijna altijd goedkoper per zakje dan de kleine pakjes in de winkel."
   - q: Kan ik Whiskas-brokken en -natvoer mengen?
     a: "Ja. Eén maaltijd natvoer per dag en verder brokken is voor de meeste katten een goede en betaalbare combinatie."
 top10: 'brand=whiskas korting=10 sort=korting permerk=nee'
@@ -28,17 +30,31 @@ top10_kw: 'Whiskas aanbiedingen'
 top_n: 10
 waarom: korting
 ---
-## Whiskas aanbieding: wat er nu te halen is
+## Whiskas aanbieding: wat er deze week te halen is
 
 [[dealinfo brand=whiskas]]
 
-Whiskas heeft bij kattenbaasjes een slechte naam, en ik begrijp waar dat vandaan komt. Toch is het merk niet één ding. De brokken en het natvoer zijn eigenlijk twee heel verschillende producten, en dat bepaalt of een aanbieding de moeite waard is.
+Whiskas heeft bij kattenbaasjes een slechte naam, en ik begrijp waar dat vandaan komt. Toch is het merk niet één ding. De brokken en het natvoer zijn eigenlijk twee heel verschillende producten, en dat bepaalt of een aanbieding de moeite waard is. Daarom zet ik ze hieronder apart.
 
-## De deals van vandaag
+## Natvoer: de zakjes met korting
 
-[[deals brand=whiskas minscore=0 korting=5 n=15 titel="Whiskas in de aanbieding"]]
+De zakjes en multipacks zijn het deel van Whiskas dat ik zelf zou kopen. Hier staan alle natvoerdeals van vandaag, de grootste korting bovenaan. Wil je alleen de zakjes zien, met welke smaak het meest oplevert, kijk dan bij [Whiskas natvoer aanbieding](/whiskas-natvoer-aanbieding/).
 
-Op 6 december stonden bijna alle Whiskas-kortingen bij bol.com. Bij Zooplus zag ik er twee.
+[[deals brand=whiskas form=nat minscore=0 korting=10 n=10 titel="Whiskas natvoer in de aanbieding"]]
+
+## Brokken: de zakken met korting
+
+Op brokken zie ik minder kortingen, en de brokken scoren bij mij ook lager. Staan ze toch in de aanbieding, dan zijn het meestal de grote zakken van 7 of 14 kilo. Meer daarover bij [Whiskas brokken aanbieding](/whiskas-brokken-aanbieding/).
+
+[[deals brand=whiskas form=droog minscore=0 korting=10 n=10 titel="Whiskas brokken in de aanbieding"]]
+
+## Whiskas in de folder van AH, Jumbo of Kruidvat?
+
+Veel Whiskas-acties lopen via de folder van de supermarkt of de drogist, en die prijzen volg ik niet. Wat je wel kunt doen: reken de actieprijs om naar de prijs per kilo en leg die naast deze richtprijzen. Dan zie je meteen of 2+1 gratis echt iets oplevert.
+
+[[richtprijs brand=whiskas form=nat]]
+
+[[richtprijs brand=whiskas form=droog]]
 
 ## Brokken naast natvoer
 
@@ -61,4 +77,4 @@ Een zak van 14 kilo brokken voor minder dan vijftig euro ziet er geweldig uit. V
 
 ## Zoek je goedkoop voer dat beter scoort?
 
-Whiskas is niet het enige voordelige merk. Bij [goedkoop kattenvoer dat wel deugt](/beste-goedkope-kattenvoer/) staan brokken die per dag weinig meer kosten maar meer eiwit hebben. Of je beter nat of droog kunt geven, lees je in [natvoer of droogvoer](/kennisbank/natvoer-of-droogvoer/).
+Whiskas is niet het enige voordelige merk. Bij [goedkoop kattenvoer dat wel deugt](/beste-goedkope-kattenvoer/) staan brokken die per dag weinig meer kosten maar meer eiwit hebben. Of je beter nat of droog kunt geven, lees je in [natvoer of droogvoer](/kennisbank/natvoer-of-droogvoer/). Mijn oordeel over het hele merk, met mijn top 10, staat bij [Whiskas kattenvoer](/merken/whiskas/).
