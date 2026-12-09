@@ -23,12 +23,11 @@ faq:
     a: "Een kat van 4 kilo eet zo'n 50 gram brokken per dag. Een zak van 10 kilo is dan na ruim zes maanden op. Een open zak blijft vier tot zes weken echt vers. Kies dus een dubbelpak met kleinere zakken, of doe de brokken in een luchtdichte bak."
   - q: Wanneer zijn er de meeste kortingen op kattenbrokken?
     a: "Rond Black Friday, in januari en bij de zomeracties van bol.com en Zooplus. Maar er staan eigenlijk altijd wel brokken met 10 tot 30% korting in de feeds. Deze pagina wordt elke dag opnieuw opgebouwd."
+deallijst: 'form=droog minscore=0 korting=5 n=60'
+deal_label: "kattenbrokken"
 ---
-## Kattenbrokken met de meeste korting
 
-[[deals form=droog minscore=0 korting=10 n=25 titel="Kattenbrokken in de aanbieding"]]
-
-In deze tabel staan alle brokken met minstens 10% korting bij bol.com en Zooplus. Ik heb dieetvoer en aanvullend voer eruit gelaten. De lijst wordt elke dag opnieuw opgebouwd uit de productfeeds.
+In de lijst bovenaan staan alle brokken met minstens 5% korting bij bol.com en Zooplus. Ik heb dieetvoer en aanvullend voer eruit gelaten. De lijst wordt elke dag opnieuw opgebouwd uit de productfeeds.
 
 ## Alleen aanbiedingen die ook goed voer zijn
 
@@ -38,7 +37,7 @@ In deze tweede lijst staan alleen brokken die bij mij een 6 of hoger scoren, zod
 
 ## Grote zakken in de aanbieding
 
-[[deals form=droog minscore=0 korting=10 mingram=7000 n=10 titel="Kattenbrokken van 7 kilo of meer met korting"]]
+[[deals form=droog minscore=0 korting=5 mingram=7000 n=10 titel="Kattenbrokken van 7 kilo of meer met korting"]]
 
 De meeste kortingen zitten op grote verpakkingen: zakken van 7 tot 15 kilo, of dubbelpakken. Per kilo is dat bijna altijd het goedkoopst. Maar een open zak brokken wordt na vier tot zes weken minder vers. De vetten worden dan ranzig en veel katten eten het minder graag.
 

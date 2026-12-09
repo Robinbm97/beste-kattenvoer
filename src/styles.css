@@ -637,3 +637,16 @@ p{margin:0 0 1em}
 .kbar-v b{color:var(--ink)}
 @media (max-width:560px){.kbar li{grid-template-columns:1fr auto}.kbar-bar{grid-column:1/-1;grid-row:2}}
 .q-lbl.q-deal{background:var(--mint-d);color:#fff}
+
+/* aanbiedingslijst bovenaan + prijsgrafieken */
+.deal-count b{display:block;font-size:1.05rem;color:var(--ink);margin-bottom:.3rem}
+.deal-spark{color:var(--mint-d);white-space:nowrap}
+.deal-spark .spark{display:block}
+.pchart{margin:1rem 0 1.5rem;padding:1rem 1.1rem;background:var(--paper);border:1px solid var(--line);border-radius:var(--r)}
+.pchart figcaption{font-size:.95rem;color:var(--ink-2);margin-bottom:.5rem}
+.pchart svg{width:100%;height:auto;display:block}
+.pc-line{fill:none;stroke:var(--mint-d);stroke-width:3;stroke-linejoin:round}
+.pc-dot{fill:var(--mint-d);stroke:var(--paper);stroke-width:2}
+.pc-grid{stroke:var(--line);stroke-width:1}
+.pc-old{stroke:var(--lila-d);stroke-width:1.5;stroke-dasharray:6 5}
+.pc-t{font:500 13px var(--body);fill:var(--ink-2)}

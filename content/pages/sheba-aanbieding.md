@@ -23,10 +23,12 @@ faq:
     a: "Het complete natvoer van Sheba scoort bij mij gemiddeld een 5,9. Er zit veel eiwit en weinig koolhydraten in, maar het is per dag duur."
   - q: Wat is de goedkoopste manier om Sheba te kopen?
     a: "Per dag zijn de grote megapacks met zakjes het voordeligst. Kuipjes van 85 gram kosten per kilo meer."
-top10: 'brand=sheba korting=10 sort=korting permerk=nee'
+top10: 'brand=sheba korting=5 sort=korting permerk=nee'
 top10_kw: 'Sheba aanbiedingen'
 top_n: 10
 waarom: korting
+deallijst: 'brand=sheba minscore=0 korting=5 n=60'
+deal_label: "Sheba"
 ---
 ## Sheba met korting: wat er nu te halen is
 
@@ -37,8 +39,6 @@ Sheba is het merk van de kleine kuipjes en de mooie reclames. Wie een aanbieding
 ## Alle Sheba-aanbiedingen
 
 In deze tabel staat alleen compleet voer. Filets en soepjes heb ik eruit gelaten.
-
-[[deals brand=sheba minscore=0 korting=5 n=20 titel="Sheba in de aanbieding"]]
 
 ## Maaltijd of extraatje: zo zie je het verschil
 

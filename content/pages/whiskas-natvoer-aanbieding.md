@@ -15,7 +15,7 @@ updated: 2026-12-09
 published: 2026-12-09
 sources: [zooplus_feed, bol_api, claims]
 related: [/whiskas-aanbieding/, /whiskas-brokken-aanbieding/, /merken/whiskas/, /kattenvoer-nat-aanbieding/]
-top10: 'brand=whiskas form=nat korting=10 sort=korting permerk=nee'
+top10: 'brand=whiskas form=nat korting=5 sort=korting permerk=nee'
 top10_kw: 'Whiskas natvoer aanbiedingen'
 top_n: 10
 waarom: korting
@@ -26,16 +26,14 @@ faq:
     a: "Per zakje meestal wel. Een doos van 40 of 80 zakjes zonder actie is vaak goedkoper per zakje dan een pakje van 12 met korting. Reken het even om naar de prijs per zakje."
   - q: Hoe lang kun je Whiskas-zakjes bewaren?
     a: "Dicht blijven ze lang goed, kijk naar de datum op de doos. Een open zakje bewaar je afgedekt in de koelkast en geef je binnen een dag."
+deallijst: 'brand=whiskas form=nat minscore=0 korting=5 n=60'
+deal_label: "Whiskas natvoer"
 ---
 ## Whiskas zakjes in de aanbieding: waar ik op let
 
 Het natvoer is het deel van Whiskas dat bij mij het best scoort. Als je het water wegrekent, zit er veel meer eiwit in dan in de brokken, en per dag is het nog steeds goedkoop natvoer. Een korting op de zakjes is dus een korting op het betere deel van het merk.
 
 Waar ik wel op let is de verpakking. Een pakje van 12 zakjes met 25% korting is per zakje vaak nog duurder dan de doos van 40 zonder actie. In de lijst hierboven tel ik zo'n korting daarom niet mee: alleen deals waarbij je het voer niet in een andere verpakking goedkoper koopt.
-
-## Alle Whiskas-natvoerdeals van vandaag
-
-[[deals brand=whiskas form=nat minscore=0 korting=10 n=20 titel="Whiskas natvoer in de aanbieding"]]
 
 ## Wat is een goede prijs per zakje?
 

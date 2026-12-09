@@ -23,20 +23,18 @@ faq:
     a: "Het natvoer van Felix scoort bij mij rond de 7, met veel eiwit en weinig koolhydraten. De brokken komen niet verder dan zo'n 4, omdat er veel granen en weinig dierlijk eiwit in zitten."
   - q: Is Felix bij Zooplus goedkoper dan bij bol.com?
     a: "Per kilo meestal wel. Bol.com heeft vaker een tijdelijke korting. Vergelijk daarom de prijs per dag, die staat bij elke deal in de tabel."
-top10: 'brand=felix korting=10 sort=korting permerk=nee'
+top10: 'brand=felix korting=5 sort=korting permerk=nee'
 top10_kw: 'Felix aanbiedingen'
 top_n: 10
 waarom: korting
+deallijst: 'brand=felix minscore=0 korting=5 n=60'
+deal_label: "Felix"
 ---
 ## Felix in de aanbieding: de stand van vandaag
 
 [[dealinfo brand=felix]]
 
 Bij een aanbieding kijk ik eerst naar het percentage, net als iedereen. Daarna draai ik de zak om. Bij Felix levert dat een vreemd beeld op: de dikste kortingen staan vaak op de brokken, en dat is precies het deel van het merk dat ik het minst goed vind.
-
-## Alle Felix-aanbiedingen op een rij
-
-[[deals brand=felix minscore=0 korting=5 n=20 titel="Felix kattenvoer in de aanbieding"]]
 
 ## Waarom ik Felix-brokken laat liggen, ook met 60% korting
 
