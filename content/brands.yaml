@@ -3,6 +3,7 @@
 - slug: smolke
   zooplus: { droog: kattenvoer_droog/smolke }
   name: Smolke
+  aanbieding_kw: "Smolke aanbieding"
   match: "^Smolke"
   owner: Nederlands merk
   price_class: Voordelig tot middenklasse
@@ -67,6 +68,7 @@
 - slug: edgard-en-cooper
   zooplus: { droog: kattenvoer_droog/edgarcooper_kat, nat: kattenvoer_blik/edgardcooper_kat_nat }
   name: Edgard & Cooper
+  aanbieding_kw: "Edgard & Cooper aanbieding"
   match: "Edgard"
   owner: Belgisch merk, opgericht in 2016
   price_class: Middenklasse tot duur
@@ -138,6 +140,7 @@
 
 - slug: renske
   name: Renske
+  aanbieding_kw: "Renske aanbieding"
   match: "^Renske"
   owner: Nederlands merk
   price_class: Middenklasse tot duur
@@ -929,6 +932,7 @@
 
 - slug: carocroc
   name: CaroCroc
+  aanbieding_kw: "CaroCroc aanbieding"
   match: "^CaroCroc"
   price_class: Voordelig
   score: 5.0

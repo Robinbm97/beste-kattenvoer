@@ -23,6 +23,10 @@ faq:
     a: "Het Gourmet-natvoer scoort bij mij gemiddeld een 6,4, met veel eiwit en weinig koolhydraten. De lijn Nature's Creations scoort het hoogst. Het grootste minpunt is de prijs per dag."
   - q: Waar is Gourmet in de aanbieding?
     a: "Op 6 december stonden de kortingen op Gourmet vooral bij bol.com, op dozen van 24 blikjes."
+top10: 'brand=gourmet korting=10 sort=korting permerk=nee'
+top10_kw: 'Gourmet aanbiedingen'
+top_n: 10
+waarom: korting
 ---
 ## Gourmet kattenvoer aanbieding: de stand van vandaag
 

@@ -23,6 +23,10 @@ faq:
     a: "Dat kan, maar alleen als je dierenarts het heeft voorgeschreven. Prescription Diet is dieetvoer voor een specifieke aandoening, zoals nier- of blaasproblemen."
   - q: Waarom staat er bij Hill's vaak geen score?
     a: "Voor de meeste Hill's-producten in de feeds kon ik geen complete voedingswaarden vinden. Zonder die cijfers reken ik geen score uit."
+top10: 'brand=hill-s korting=10 sort=korting permerk=nee'
+top10_kw: "Hill's aanbiedingen"
+top_n: 10
+waarom: korting
 ---
 ## Hill's in de aanbieding
 

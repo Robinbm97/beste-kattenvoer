@@ -23,6 +23,10 @@ faq:
     a: "Vooral bij bol.com. Op 6 december stonden bijna alle Whiskas-kortingen daar, en nauwelijks bij Zooplus."
   - q: Kan ik Whiskas-brokken en -natvoer mengen?
     a: "Ja. Eén maaltijd natvoer per dag en verder brokken is voor de meeste katten een goede en betaalbare combinatie."
+top10: 'brand=whiskas korting=10 sort=korting permerk=nee'
+top10_kw: 'Whiskas aanbiedingen'
+top_n: 10
+waarom: korting
 ---
 ## Whiskas aanbieding: wat er nu te halen is
 

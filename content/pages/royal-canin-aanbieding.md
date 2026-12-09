@@ -23,6 +23,10 @@ faq:
     a: "Nee. Rasvoer is vooral anders van brokvorm en energie. Een gezonde kat van elk ras doet het goed op compleet voer dat past bij zijn leeftijd en gewicht."
   - q: Waar is Royal Canin het goedkoopst?
     a: "Per kilo meestal bij Zooplus. Op 6 december was Zooplus bij 44 van de 53 producten die bij allebei te koop zijn goedkoper. Bol.com had wel de meeste kortingen op natvoer."
+top10: 'brand=royal-canin korting=10 sort=korting permerk=nee'
+top10_kw: 'Royal Canin aanbiedingen'
+top_n: 10
+waarom: korting
 ---
 ## Royal Canin in de aanbieding
 

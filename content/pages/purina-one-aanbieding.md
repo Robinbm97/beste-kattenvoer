@@ -23,6 +23,10 @@ faq:
     a: "Het is compleet voer met een redelijke prijs per dag. De brokken scoren bij mij gemiddeld een 5,5: zo'n 39% eiwit in de droge stof en ongeveer een derde koolhydraten. Het natvoer scoort hoger, maar is per dag duur."
   - q: Waar is Purina ONE het goedkoopst?
     a: "Per kilo meestal bij Zooplus. Bol.com heeft vaker een tijdelijke korting op de grote voordeelpakken. Vergelijk de prijs per dag in de tabel."
+top10: 'brand=purina-one korting=10 sort=korting permerk=nee'
+top10_kw: 'Purina ONE aanbiedingen'
+top_n: 10
+waarom: korting
 ---
 ## Purina ONE in de aanbieding
 
