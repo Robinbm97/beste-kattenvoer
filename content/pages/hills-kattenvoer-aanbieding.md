@@ -8,7 +8,7 @@ breadcrumb: Hill's aanbieding
 h1: "Hill's kattenvoer aanbieding: Science Plan met korting"
 antwoord: "Bijna elke Hill's kattenvoer aanbieding staat bij Zooplus, en meestal op Science Plan."
 lead: "Alle kortingen op Hill's van bol.com en Zooplus, elke dag bijgewerkt. Prescription Diet staat er bewust niet tussen."
-seo_title: "Hill's kattenvoer aanbieding | Science Plan met korting"
+seo_title: "Hill's kattenvoer aanbieding van deze week | Tot {{top1_korting}} echte korting || Hill's kattenvoer aanbieding van deze week | Tot {{top1_korting}} korting || Hill's kattenvoer aanbieding deze week | Tot {{top1_korting}} korting || Hill's kattenvoer aanbieding | Tot {{top1_korting}} korting deze week || Hill's kattenvoer aanbieding | Science Plan met korting"
 meta_description: "Hill's kattenvoer aanbieding: de kortingen op Science Plan bij Zooplus en bol.com, elke dag bijgewerkt. En waarom Prescription Diet er niet tussen staat."
 image: bak
 image_alt: "Kat eet Hill's Science Plan brokken uit een bak"

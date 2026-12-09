@@ -5,9 +5,9 @@ template: landing
 primary_keyword: "whiskas brokken aanbieding"
 synonyms: [aanbieding whiskas brokken, whiskas brokjes aanbieding, whiskas droogvoer aanbieding, whiskas kattenbrokken aanbieding, whiskas brokken korting, whiskas 14 kg aanbieding]
 breadcrumb: Whiskas brokken aanbieding
-h1: "Whiskas brokken aanbieding van week {{week}}"
-antwoord: "De beste Whiskas brokken aanbieding van week {{week}} is {{top1_soort}}: {{top1_korting}} korting, voor {{top1_dag}} per dag. || De beste Whiskas brokken aanbieding van week {{week}} is {{top1_soort}}, met {{top1_korting}} korting."
-seo_title: "Whiskas brokken aanbieding week {{week}} | Tot {{top1_korting}} korting || Whiskas brokken aanbieding | Tot {{top1_korting}} korting deze week || Whiskas brokken aanbieding | Grote zakken met korting"
+h1: "Whiskas brokken aanbieding van deze week"
+antwoord: "De beste Whiskas brokken aanbieding van deze week is {{top1_soort}}: {{top1_korting}} korting, voor {{top1_dag}} per dag. || De beste Whiskas brokken aanbieding van deze week is {{top1_soort}}, met {{top1_korting}} korting."
+seo_title: "Whiskas brokken aanbieding deze week | Tot {{top1_korting}} korting || Whiskas brokken aanbieding | Tot {{top1_korting}} korting deze week || Whiskas brokken aanbieding | Grote zakken met korting"
 meta_description: "Whiskas brokken aanbieding: deze week {{top1_soort}} met {{top1_korting}} korting. Alle Whiskas-brokken met korting, met prijs per kilo en wat een goede prijs is. || Whiskas brokken aanbieding: deze week {{top1_soort}} met {{top1_korting}} korting, met prijs per kilo."
 image: brokken
 image_alt: "Kat bij een bak Whiskas brokken uit de aanbieding"

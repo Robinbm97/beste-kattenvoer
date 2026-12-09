@@ -8,7 +8,7 @@ breadcrumb: Sheba aanbieding
 h1: "Sheba aanbieding: kuipjes, zakjes of filets?"
 antwoord: "Kies bij een Sheba aanbieding voor complete kuipjes of zakjes. De filets en soepjes zijn geen complete maaltijd."
 lead: "Alle Sheba-kortingen van bol.com en Zooplus, elke dag bijgewerkt. Met welke Sheba een echte maaltijd is en welke een extraatje."
-seo_title: "Sheba aanbieding | Kuipjes en zakjes met korting vergeleken"
+seo_title: "Sheba aanbieding van deze week | Tot {{top1_korting}} echte korting || Sheba aanbieding van deze week | Tot {{top1_korting}} korting || Sheba aanbieding deze week | Tot {{top1_korting}} korting || Sheba aanbieding | Tot {{top1_korting}} korting deze week || Sheba aanbieding | Kuipjes en zakjes met korting vergeleken"
 meta_description: "Sheba aanbieding: alle kortingen op Sheba bij bol.com en Zooplus, elke dag bijgewerkt. Met welke Sheba een maaltijd is en welke alleen een extraatje."
 image: tabbies
 image_alt: "Twee katten wachten op een kuipje Sheba uit de aanbieding"

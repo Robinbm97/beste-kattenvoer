@@ -8,7 +8,7 @@ breadcrumb: Gourmet aanbieding
 h1: "Gourmet kattenvoer aanbieding: kleine blikjes, grote rekening"
 antwoord: "Gourmet is per dag duur, dus bij een Gourmet kattenvoer aanbieding scheelt de korting echt geld."
 lead: "Alle kortingen op Gourmet van bol.com en Zooplus, elke dag bijgewerkt. Met wat een maand Gourmet je kost, met en zonder actie."
-seo_title: "Gourmet kattenvoer aanbieding | Gold en meer met korting"
+seo_title: "Gourmet kattenvoer aanbieding van deze week | Tot {{top1_korting}} echte korting || Gourmet kattenvoer aanbieding van deze week | Tot {{top1_korting}} korting || Gourmet kattenvoer aanbieding deze week | Tot {{top1_korting}} korting || Gourmet kattenvoer aanbieding | Tot {{top1_korting}} korting deze week || Gourmet kattenvoer aanbieding | Gold en meer met korting"
 meta_description: "Gourmet kattenvoer aanbieding: alle kortingen op Gourmet Gold en meer bij bol.com en Zooplus, elke dag bijgewerkt. Met wat het je per maand kost."
 image: oranje
 image_alt: "Oranje kat eet een blikje Gourmet uit de aanbieding"

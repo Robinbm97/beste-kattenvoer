@@ -4,9 +4,9 @@ slug: /beste-kattenvoer-aanbiedingen/
 template: landing
 primary_keyword: "kattenvoer aanbieding"
 breadcrumb: Kattenvoer aanbieding
-h1: "Kattenvoer aanbieding: de top {{top_n}} van week {{week}}"
-antwoord: "De beste kattenvoer aanbieding van week {{week}} is {{top1_merk}}, met {{top1_korting}} korting op voer dat ook zonder korting goed is."
-seo_title: "Kattenvoer aanbieding week {{week}} | Top {{top_n}} tot {{max_korting}} korting || Kattenvoer aanbieding week {{week}} | Tot {{max_korting}} korting || Kattenvoer aanbieding | Tot {{max_korting}} korting deze week"
+h1: "Kattenvoer aanbieding: de top {{top_n}} van deze week"
+antwoord: "De beste kattenvoer aanbieding van deze week is {{top1_merk}}, met {{top1_korting}} korting op voer dat ook zonder korting goed is."
+seo_title: "Kattenvoer aanbieding deze week | Top {{top_n}} tot {{max_korting}} korting || Kattenvoer aanbieding deze week | Tot {{max_korting}} korting || Kattenvoer aanbieding | Tot {{max_korting}} korting deze week"
 meta_description: "Kattenvoer aanbieding: nu {{top1_merk}} met {{top1_korting}} korting. Elke week de beste deals van bol.com en Zooplus, alleen op voer dat goed is. || Kattenvoer aanbieding: nu {{top1_merk}} met {{top1_korting}} korting. Elke week de beste deals, alleen op goed voer."
 image: samen
 image_alt: "Twee katten bij een bak kattenvoer uit de aanbieding"

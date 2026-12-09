@@ -5,10 +5,10 @@ template: article
 primary_keyword: whiskas aanbieding
 synonyms: [aanbieding whiskas, whiskas aanbiedingen, aanbiedingen whiskas, whiskas kattenvoer aanbieding, whiskas korting]
 breadcrumb: Whiskas aanbieding
-h1: "Whiskas aanbieding van week {{week}}"
-antwoord: "De beste Whiskas aanbieding van week {{week}} is {{top1_soort}}: {{top1_korting}} korting, voor {{top1_dag}} per dag. || De beste Whiskas aanbieding van week {{week}} is {{top1_soort}}, met {{top1_korting}} korting."
+h1: "Whiskas aanbieding van deze week"
+antwoord: "De beste Whiskas aanbieding van deze week is {{top1_soort}}: {{top1_korting}} korting, voor {{top1_dag}} per dag. || De beste Whiskas aanbieding van deze week is {{top1_soort}}, met {{top1_korting}} korting."
 lead: "Alle echte Whiskas-kortingen van bol.com en Zooplus, elke nacht opnieuw opgehaald. Natvoer en brokken apart, met de prijs per kilo en wat je kat er per dag van eet."
-seo_title: "Whiskas aanbieding week {{week}} | Tot {{top1_korting}} korting, nagerekend || Whiskas aanbieding week {{week}} | Natvoer en brokken met korting || Whiskas aanbieding week {{week}} | Tot {{top1_korting}} korting"
+seo_title: "Whiskas aanbieding van deze week | Tot {{top1_korting}} echte korting || Whiskas aanbieding van deze week | Tot {{top1_korting}} korting || Whiskas aanbieding deze week | Tot {{top1_korting}} echte korting || Whiskas aanbieding | Tot {{top1_korting}} korting deze week"
 meta_description: "Whiskas aanbieding: deze week {{top1_soort}} met {{top1_korting}} korting. Natvoer en brokken apart, met prijs per kilo en een richtprijs voor de folder. || Whiskas aanbieding: deze week {{top1_soort}} met {{top1_korting}} korting. Alle Whiskas-deals van bol.com en Zooplus, natvoer en brokken apart, met prijs per kilo. || Whiskas aanbieding: deze week {{top1_soort}} met {{top1_korting}} korting. Natvoer en brokken apart, met prijs per kilo."
 image: grijs
 image_alt: "Grijze kat bij een bak Whiskas uit de aanbieding"

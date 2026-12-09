@@ -195,7 +195,7 @@ function kortingMerken() {
   const rows = brands.map((b) => { const ds = brandDeals(b); return ds.length >= DEAL_MIN ? { b, n: ds.length, max: Math.max(...ds.map((p) => p.korting)), url: dealPageFor[b.slug] && pages.find((x) => x.slug === dealPageFor[b.slug] && x.index !== false) ? dealPageFor[b.slug] : `/merken/${b.slug}/` } : null; }).filter(Boolean).sort((a, c) => c.n - a.n || c.max - a.max).slice(0, 12);
   if (!rows.length) return '';
   const top = rows[0].n;
-  return `<figure class="kbar"><figcaption>Echte deals per merk in week ${vars.week} (minstens 10% korting, prijzen van ${nlDate(CHECKED)})</figcaption><ol>${rows.map((r) => `<li><a href="${r.url}">${esc(r.b.name)}</a><span class="kbar-bar"><span style="width:${Math.max(4, Math.round((r.n / top) * 100))}%"></span></span><span class="kbar-v"><b>${r.n}</b> ${r.n === 1 ? 'deal' : 'deals'} · tot ${Math.round(r.max * 100)}%</span></li>`).join('')}</ol></figure>`;
+  return `<figure class="kbar"><figcaption>Echte deals per merk deze week (minstens 10% korting, prijzen van ${nlDate(CHECKED)})</figcaption><ol>${rows.map((r) => `<li><a href="${r.url}">${esc(r.b.name)}</a><span class="kbar-bar"><span style="width:${Math.max(4, Math.round((r.n / top) * 100))}%"></span></span><span class="kbar-v"><b>${r.n}</b> ${r.n === 1 ? 'deal' : 'deals'} · tot ${Math.round(r.max * 100)}%</span></li>`).join('')}</ol></figure>`;
 }
 // ---------- richtprijs: wanneer is een folderaanbieding (AH, Jumbo, Kruidvat) echt goedkoop? [[richtprijs brand=whiskas form=nat]] ----------
 function richtprijs(q) {
@@ -455,7 +455,7 @@ const vars = {
   droog_mid_kg: eur(T.droog.p50), nat_mid_kg: eur(T.nat.p50),
   nat_mid_maand: eur0(T.nat.p50 * GRAMS_PER_DAY.nat / 1000 * 30.4), droog_mid_maand: eur0(T.droog.p50 * GRAMS_PER_DAY.droog / 1000 * 30.4),
   verschil_nat_droog: String(Math.round((T.nat.p50 * GRAMS_PER_DAY.nat) / (T.droog.p50 * GRAMS_PER_DAY.droog))),
-  goedkoopste_droog_dag: eur(cheapest('droog').ppd), datum: nlDate(CHECKED), jaar: '2026', week: String(isoWeek(CHECKED)),
+  goedkoopste_droog_dag: eur(cheapest('droog').ppd), datum: nlDate(CHECKED), jaar: String(new Date(CHECKED).getFullYear()), week: String(isoWeek(CHECKED)), maand: new Date(CHECKED).toLocaleDateString('nl-NL', { month: 'long' }),
   aanvullend_aantal: nf(ALL.filter((p) => p.flags.includes('aanvullend')).length), graanvrij_aantal: nf(FOOD.filter((p) => p.flags.includes('graanvrij')).length),
 };
 
@@ -690,12 +690,12 @@ Sla alleen in als je kat ${b.name} al eet en lust. Neem natvoer gerust voor een 
     synonyms: [...new Set([`${b.name} aanbieding`, `${b.name} kattenvoer aanbieding`, `aanbieding ${b.name}`, `${b.name} korting`, `${b.name} natvoer aanbieding`, `${b.name} brokken aanbieding`].map((x) => x.toLowerCase()).filter((x) => x !== k.toLowerCase()))],
     h1: k, index: n >= DEAL_MIN,
     ...(n ? {
-      antwoord: [`De beste ${k} van week {{week}} is {{top1_soort}}: {{top1_korting}} korting, voor {{top1_dag}} per dag.`, `De beste ${k} van deze week is {{top1_soort}}, met {{top1_korting}} korting.`].join(' || '),
-      seo_title: [`${k} week {{week}} | Tot {{top1_korting}} korting, nagerekend`, `${k} week {{week}} | Tot {{top1_korting}} korting`, `${k} | Tot {{top1_korting}} korting deze week`, `${k} | Deals van week {{week}}, nagerekend`, `${k} | Deals van week {{week}}`].join(' || '),
+      antwoord: [`De beste ${k} van deze week is {{top1_soort}}: {{top1_korting}} korting, voor {{top1_dag}} per dag.`, `De beste ${k} van deze week is {{top1_soort}}, met {{top1_korting}} korting.`].join(' || '),
+      seo_title: [`${k} van deze week | Tot {{top1_korting}} echte korting`, `${k} van deze week | Tot {{top1_korting}} korting`, `${k} deze week | Tot {{top1_korting}} korting`, `${k} deze week | Tot {{top1_korting}} echte korting`, `${k} | Tot {{top1_korting}} korting deze week`, `${k} | Tot {{top1_korting}} korting`].join(' || '),
       meta_description: (n === 1 ? [`${k}: deze week één echte deal bij bol.com en Zooplus, met {{top1_korting}} korting op {{top1_soort}}. Met prijs per dag en mijn score.`, `${k}: deze week één echte deal, {{top1_korting}} korting op {{top1_soort}}.`] : [`${k}: deze week {{top_n}} echte deals bij bol.com en Zooplus, tot {{top1_korting}} korting. Nummer 1 is {{top1_soort}}, met mijn score erbij.`, `${k}: deze week {{top_n}} echte deals, tot {{top1_korting}} korting. Nummer 1 is {{top1_soort}}, met mijn score erbij.`, `${k}: deze week tot {{top1_korting}} korting bij bol.com en Zooplus. Elke dag bijgewerkt, met prijs per dag en mijn score.`]).join(' || '),
     } : {
       antwoord: `Deze week is er geen ${b.name} met minstens 10% echte korting bij bol.com of Zooplus. Ik kijk elke nacht opnieuw.`,
-      seo_title: [`${k} | Week {{week}}, elke dag nagekeken`, `${k} | Elke dag de kortingen nagekeken`, `${k} | Week {{week}}, nagekeken`, `${k} | Week {{week}}`].join(' || '),
+      seo_title: [`${k} van deze week | Elke dag nagekeken`, `${k} deze week | Elke dag nagekeken`, `${k} | Elke dag de kortingen nagekeken`, `${k} | Kortingen van deze week`, `${k} | Elke dag nagekeken`].join(' || '),
       meta_description: [`${k}: elke nacht kijk ik bij bol.com en Zooplus of er echte korting op ${b.name} is. Met prijs per dag, mijn score en wat je beter laat liggen.`, `${k}: elke nacht kijk ik bij bol.com en Zooplus of er echte korting op ${b.name} is, met prijs per dag en mijn score.`].join(' || '),
     }),
     top10: `brand=${b.slug} korting=10 sort=korting permerk=nee`, top10_kw: `${b.name} aanbiedingen`, top_n: Math.max(1, Math.min(10, n)), waarom: 'korting', deal: b.slug,
@@ -1152,7 +1152,7 @@ await (async () => {
     const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
 <rect width="1200" height="630" fill="#173F42"/>
 <circle cx="1080" cy="110" r="260" fill="#24585B"/>
-<text x="70" y="110" font-family="Work Sans" font-weight="500" font-size="30" fill="#E3B5F5">Beste-kattenvoer.nl · week ${vars.week}</text>
+<text x="70" y="110" font-family="Work Sans" font-weight="500" font-size="30" fill="#E3B5F5">Beste-kattenvoer.nl · deze week</text>
 <text x="70" y="200" font-family="Archivo SemiBold" font-size="${kopSize}" fill="#FFFDF9">${x(kop)}</text>
 <text x="70" y="262" font-family="Work Sans" font-weight="500" font-size="32" fill="#DDF3EA">Top ${nr} ${nr === 1 ? 'deal' : 'deals'}, alleen echte korting</text>
 <rect x="70" y="320" width="1060" height="230" rx="28" fill="#FFFDF9"/>

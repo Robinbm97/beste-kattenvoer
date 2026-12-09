@@ -5,9 +5,9 @@ template: landing
 primary_keyword: "whiskas natvoer aanbieding"
 synonyms: [aanbieding whiskas natvoer, whiskas zakjes aanbieding, whiskas maaltijdzakjes aanbieding, whiskas pouch aanbieding, whiskas multipack aanbieding, whiskas natvoer korting]
 breadcrumb: Whiskas natvoer aanbieding
-h1: "Whiskas natvoer aanbieding van week {{week}}"
-antwoord: "De beste Whiskas natvoer aanbieding van week {{week}} is {{top1_soort}}: {{top1_korting}} korting, voor {{top1_dag}} per dag. || De beste Whiskas natvoer aanbieding van week {{week}} is {{top1_soort}}, met {{top1_korting}} korting."
-seo_title: "Whiskas natvoer aanbieding week {{week}} | Tot {{top1_korting}} korting || Whiskas natvoer aanbieding | Tot {{top1_korting}} korting deze week || Whiskas natvoer aanbieding | Zakjes met korting"
+h1: "Whiskas natvoer aanbieding van deze week"
+antwoord: "De beste Whiskas natvoer aanbieding van deze week is {{top1_soort}}: {{top1_korting}} korting, voor {{top1_dag}} per dag. || De beste Whiskas natvoer aanbieding van deze week is {{top1_soort}}, met {{top1_korting}} korting."
+seo_title: "Whiskas natvoer aanbieding deze week | Tot {{top1_korting}} korting || Whiskas natvoer aanbieding | Tot {{top1_korting}} korting deze week || Whiskas natvoer aanbieding | Zakjes met korting"
 meta_description: "Whiskas natvoer aanbieding: deze week {{top1_soort}} met {{top1_korting}} korting. Alle zakjes en multipacks met korting, met de prijs per zakje en per dag. || Whiskas natvoer aanbieding: deze week {{top1_soort}} met {{top1_korting}} korting, met de prijs per zakje en per dag."
 image: likken
 image_alt: "Kat likt na een zakje Whiskas natvoer uit de aanbieding"

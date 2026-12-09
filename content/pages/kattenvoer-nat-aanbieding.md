@@ -5,9 +5,9 @@ template: landing
 primary_keyword: "kattenvoer nat aanbieding"
 synonyms: [natvoer aanbieding, aanbieding kattenvoer nat, nat kattenvoer aanbieding, natvoer kat aanbieding, kattenvoer blik aanbieding, zakjes kattenvoer aanbieding]
 breadcrumb: Natvoer aanbieding
-h1: "Kattenvoer nat aanbieding: de top {{top_n}} van week {{week}}"
+h1: "Kattenvoer nat aanbieding: de top {{top_n}} van deze week"
 antwoord: "De beste aanbieding op nat kattenvoer is deze week {{top1_merk}}, met {{top1_korting}} korting voor {{top1_dag}} per dag."
-seo_title: "Kattenvoer nat aanbieding week {{week}} | Top {{top_n}} met prijs per dag || Kattenvoer nat aanbieding week {{week}} | Top {{top_n}} deals || Kattenvoer nat aanbieding | Top {{top_n}} deals deze week"
+seo_title: "Kattenvoer nat aanbieding deze week | Top {{top_n}} met prijs per dag || Kattenvoer nat aanbieding deze week | Top {{top_n}} natvoerdeals || Kattenvoer nat aanbieding deze week | Top {{top_n}} deals || Kattenvoer nat aanbieding | Top {{top_n}} deals deze week"
 meta_description: "Kattenvoer nat aanbieding: deze week {{top1_merk}} met {{top1_korting}} korting. Mijn top {{top_n}} natvoerdeals van bol.com en Zooplus, alleen op voer dat goed scoort. || Kattenvoer nat aanbieding: deze week {{top1_merk}} met {{top1_korting}} korting. Mijn top {{top_n}} natvoerdeals, alleen op goed voer."
 image: likken
 image_alt: "Kat likt na een portie natvoer uit de aanbieding"
