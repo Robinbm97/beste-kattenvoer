@@ -1,14 +1,14 @@
 ---
-title: Kattenvoer nat aanbieding
+title: Natvoer kat aanbieding
 slug: /kattenvoer-nat-aanbieding/
 template: landing
-primary_keyword: "kattenvoer nat aanbieding"
-synonyms: [natvoer aanbieding, aanbieding kattenvoer nat, nat kattenvoer aanbieding, natvoer kat aanbieding, kattenvoer blik aanbieding, zakjes kattenvoer aanbieding]
+primary_keyword: "natvoer kat aanbieding"
+synonyms: [natvoer katten aanbieding, kattenvoer nat aanbieding, natvoer aanbieding, aanbieding kattenvoer nat, nat kattenvoer aanbieding, aanbieding natvoer kat, katten natvoer aanbieding, kattenvoer blik aanbieding, zakjes kattenvoer aanbieding]
 breadcrumb: Natvoer aanbieding
-h1: "Kattenvoer nat aanbieding van deze week"
+h1: "Natvoer kat aanbieding van deze week"
 antwoord: "De beste aanbieding op nat kattenvoer is deze week {{top1_merk}}, met {{top1_korting}} korting voor {{top1_dag}} per dag."
-seo_title: "Kattenvoer nat aanbieding deze week | {{deal_n}} deals tot {{deal_max}} korting || Kattenvoer nat aanbieding deze week | Tot {{deal_max}} korting || Kattenvoer nat aanbieding | {{deal_n}} deals deze week"
-meta_description: "Kattenvoer nat aanbieding: deze week {{top1_merk}} met {{top1_korting}} korting. Alle {{deal_n}} natvoerdeals van bol.com en Zooplus, alleen op voer dat goed scoort. || Kattenvoer nat aanbieding: deze week {{top1_merk}} met {{top1_korting}} korting. Alle {{deal_n}} natvoerdeals, alleen op goed voer."
+seo_title: "Natvoer kat aanbieding deze week | {{deal_n}} deals tot {{deal_max}} korting || Natvoer kat aanbieding deze week | Tot {{deal_max}} korting || Natvoer kat aanbieding | {{deal_n}} deals deze week"
+meta_description: "Natvoer kat aanbieding: deze week {{top1_merk}} met {{top1_korting}} korting. Alle {{deal_n}} natvoerdeals van bol.com en Zooplus, alleen op voer dat goed scoort. || Natvoer kat aanbieding: deze week {{top1_merk}} met {{top1_korting}} korting. Alle {{deal_n}} natvoerdeals, alleen op goed voer."
 image: likken
 image_alt: "Kat likt na een portie natvoer uit de aanbieding"
 updated: 2026-12-09

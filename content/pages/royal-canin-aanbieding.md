@@ -3,7 +3,7 @@ title: Royal Canin kattenvoer aanbieding
 slug: /royal-canin-aanbieding/
 template: article
 primary_keyword: royal canin aanbieding
-synonyms: [royal canin kattenvoer aanbieding, royal canin natvoer aanbieding, royal canin brokken aanbieding]
+synonyms: [royal canin kattenvoer aanbieding, royal canin natvoer aanbieding, royal canin brokken aanbieding, royal canin kat aanbieding, aanbieding royal canin kat, royal canin kattenvoer 10 kg aanbieding, aanbieding royal canin 1 1 gratis, royal canin natvoer kat aanbieding, royal canin sterilised kat aanbieding]
 breadcrumb: Royal Canin aanbieding
 h1: "Royal Canin aanbieding: koop rasvoer en dieetvoer niet blind in"
 antwoord: "Een derde van Royal Canin is dieetvoer, dus koop dat niet zomaar bij een Royal Canin aanbieding."

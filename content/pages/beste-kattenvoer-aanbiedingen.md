@@ -13,7 +13,7 @@ image_alt: "Twee katten bij een bak kattenvoer uit de aanbieding"
 updated: 2026-12-06
 published: 2026-11-18
 sources: [zooplus_feed, bol_api]
-related: [/beste-goedkope-kattenvoer/, /beste-kattenvoer-grootverpakking/, /merken/felix/]
+related: [/beste-goedkope-kattenvoer/, /beste-kattenvoer-grootverpakking/, /merken/felix/, /kattenvoer-aanbieding-supermarkt/]
 faq:
   - q: Waar vind ik kattenvoer in de aanbieding?
     a: "Op deze pagina staan de aanbiedingen van bol.com en Zooplus, met de korting ten opzichte van de doorgestreepte prijs. De lijst wordt elke dag opnieuw opgebouwd."

@@ -13,7 +13,7 @@ image_alt: "Twee katten eten kattenvoer uit de supermarkt"
 updated: 2026-11-28
 published: 2026-11-18
 sources: [fediaf_label, claims, zooplus_feed, bol_api]
-related: [/merken/felix/, /merken/whiskas/, /beste-goedkope-kattenvoer/, /wat-is-goed-kattenvoer/]
+related: [/merken/felix/, /merken/whiskas/, /beste-goedkope-kattenvoer/, /wat-is-goed-kattenvoer/, /kattenvoer-aanbieding-supermarkt/]
 faq:
   - q: Is kattenvoer van de supermarkt slecht?
     a: "Nee, het is compleet voer en je kat kan er gezond op leven. Wel staat er vaker een vage omschrijving als 'vlees en dierlijke bijproducten' op, en bij brokken zit er vaak veel graan in."
