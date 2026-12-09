@@ -8,7 +8,7 @@ breadcrumb: Whiskas brokken aanbieding
 h1: "Whiskas brokken aanbieding van deze week"
 antwoord: "De beste Whiskas brokken aanbieding van deze week is {{top1_soort}}: {{top1_korting}} korting, voor {{top1_dag}} per dag. || De beste Whiskas brokken aanbieding van deze week is {{top1_soort}}, met {{top1_korting}} korting."
 seo_title: "Whiskas brokken aanbieding deze week | Tot {{top1_korting}} korting || Whiskas brokken aanbieding | Tot {{top1_korting}} korting deze week || Whiskas brokken aanbieding | Grote zakken met korting"
-meta_description: "Whiskas brokken aanbieding: deze week {{top1_soort}} met {{top1_korting}} korting. Alle Whiskas-brokken met korting, met prijs per kilo en wat een goede prijs is. || Whiskas brokken aanbieding: deze week {{top1_soort}} met {{top1_korting}} korting, met prijs per kilo."
+meta_description: "Whiskas brokken aanbieding: deze week {{deal_n}} echte deals, tot {{deal_max}} korting. Met de prijs per kilo, per dag en wat een goede prijs is voor een zak brokken. || Whiskas brokken aanbieding: deze week {{top1_soort}} met {{top1_korting}} korting. Alle Whiskas-brokken met korting, met prijs per kilo en wat een goede prijs is. || Whiskas brokken aanbieding: deze week {{top1_soort}} met {{top1_korting}} korting, met prijs per kilo."
 image: brokken
 image_alt: "Kat bij een bak Whiskas brokken uit de aanbieding"
 updated: 2026-12-09
@@ -29,13 +29,11 @@ faq:
 deallijst: 'brand=whiskas form=droog minscore=0 korting=5 n=60'
 deal_label: "Whiskas brokken"
 ---
-## Whiskas brokken in de aanbieding: is het de moeite?
+## Is een Whiskas brokken aanbieding de moeite?
 
-Eerlijk gezegd zijn de Whiskas-brokken niet het deel van het merk waar ik warm van word. Ze zijn goedkoop per dag, maar bijna de helft van de droge stof is zetmeel en er zit weinig dierlijk eiwit in. Een korting maakt ze goedkoper, niet beter. Eet je kat ze al en wil je besparen, dan is een grote zak in de aanbieding prima, zolang je hem op tijd leeg hebt.
+Eerlijk gezegd zijn de Whiskas-brokken niet het deel van het merk waar ik warm van word. Ze zijn goedkoop per dag, maar bijna de helft van de droge stof is zetmeel en er zit weinig dierlijk eiwit in. Een korting maakt ze goedkoper en niet beter. Eet je kat ze al en wil je besparen, dan is een grote zak in de aanbieding prima, zolang je hem binnen zes tot acht weken leeg hebt, want daarna wordt een open zak langzaam ranzig.
 
-## Geen korting? Dit zijn nu de voordeligste per dag
-
-Staat er deze week weinig in de aanbieding, dan zijn dit de Whiskas-brokken die je per dag het minst kosten:
+Staat er deze week weinig in de lijst hierboven, dan zijn dit de Whiskas-brokken die je per dag op dit moment het minst kosten, met of zonder korting:
 
 [[lijst brand=whiskas form=droog sort=ppd n=6 uitleg=0]]
 
@@ -43,8 +41,8 @@ Staat er deze week weinig in de aanbieding, dan zijn dit de Whiskas-brokken die 
 
 [[richtprijs brand=whiskas form=droog]]
 
-Daarmee kun je ook een folderactie bij AH, Jumbo of Kruidvat beoordelen. Die prijzen volg ik niet zelf, maar een zak van 7 kilo voor €20 is bijvoorbeeld €2,86 per kilo, en dan zie je meteen waar je staat.
+De folderprijzen van AH, Jumbo en Kruidvat haal ik niet op, maar je kunt het zelf in een paar seconden uitrekenen. Een zak van 7 kilo voor €20 is bijvoorbeeld €2,86 per kilo, en dan weet je meteen of je goed zit.
 
 ## Liever brokken die beter scoren?
 
-Voor ongeveer hetzelfde geld per dag koop je brokken met duidelijk meer eiwit. Die staan bij [goedkoop kattenvoer dat wel deugt](/beste-goedkope-kattenvoer/). Wil je bij Whiskas blijven, overweeg dan om een deel van de brokken te vervangen door [Whiskas natvoer uit de aanbieding](/whiskas-natvoer-aanbieding/). Alle Whiskas-kortingen staan bij [Whiskas aanbieding](/whiskas-aanbieding/).
+Voor ongeveer hetzelfde geld per dag koop je brokken met duidelijk meer eiwit, die staan bij [goedkoop kattenvoer dat wel deugt](/beste-goedkope-kattenvoer/). Wil je bij Whiskas blijven, dan zou ik een deel van de brokken vervangen door [Whiskas natvoer uit de aanbieding](/whiskas-natvoer-aanbieding/). Alle kortingen op het merk staan bij [Whiskas aanbieding](/whiskas-aanbieding/).
