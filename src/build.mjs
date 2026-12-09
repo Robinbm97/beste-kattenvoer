@@ -100,7 +100,7 @@ const zooBox = (links, titel, ref, brandName) => {
 // Een segment telt als ruis als er na het weghalen van woorden als 'kattenvoer', 'multipack' en gewichten
 // minder dan twee echte woorden overblijven. Zo blijft 'Whiskas - 1+ Adult Vis Selectie in Gelei' staan.
 const segNoise = (seg) => { const c = seg.replace(/\b(kattenvoer|kattenbrokken|kattenbrokjes|brokjes|brokken|natvoer|droogvoer|natte voeding|multipack|voordeelverpakking|voordeelpak|voordeel|kat|katten)\b/gi, ' ').replace(/\b\d+\s*x\s*\d+([.,]\d+)?\s*(g|gr|gram|kg|ml)\b/gi, ' ').replace(/\b\d+([.,]\d+)?\s*(kg|gr|gram|g|ml|stuks)\b/gi, ' ').replace(/\b\d+x\b/gi, ' '); return (c.match(/[a-zà-ÿ]{3,}/gi) || []).length < 2; };
-const shortOf = (name) => name.replace(/^\d+x\s+/i, '').replace(/\s*\([^)]*$/, '').split(/\s+[-–|]\s+/).filter((seg, i) => i === 0 || !segNoise(seg)).join(' - ').replace(/\s*-\s*\d+([.,]\d+)?\s*(x\b|kg\b|g\b|gr\b|gram\b|stuks\b|x\d).*$/i, '').replace(/\s+\d+\s*x\s*\d.*$/i, '').replace(/\s+\d+([.,]\d+)?\s*(kg|gr|gram|g)\b.*$/i, '').replace(/[\s,]*\([^)]*$/, '').replace(/[\s,'-]+$/, '').trim();
+const shortOf = (name) => name.replace(/^\d+x\s+/i, '').replace(/^\d+([.,]\d+)?\s*(g|gr|kg)\s+/i, '').replace(/\s*\([^)]*$/, '').split(/\s+[-–|]\s+/).filter((seg, i) => i === 0 || !segNoise(seg)).join(' - ').replace(/\s*-\s*\d+([.,]\d+)?\s*(x\b|kg\b|g\b|gr\b|gram\b|stuks\b|x\d).*$/i, '').replace(/\s+\d+\s*x\s*\d.*$/i, '').replace(/\s+\d+([.,]\d+)?\s*(kg|gr|gram|g)\b.*$/i, '').replace(/[\s,]*\([^)]*$/, '').replace(/[\s,'-]+$/, '').trim();
 for (const p of ALL) p.short = shortOf(p.name) || p.name;
 const HASPAGE = (p) => p.score && p.ppd && (p.form === 'droog' || p.form === 'nat');
 const purl = (p) => `/kattenvoer/${p.id}/`;
@@ -249,9 +249,14 @@ const dispName = (p) => { const s0 = p.short || p.name; return s0.replace(/[^a-z
 // ---------- de aanbiedingslijst bovenaan: telling in de kop, lijst en prijsgrafiek ----------
 const dealRows = (q) => {
   const ms = Number(q.minscore ?? 6);
-  let xs = FOOD.filter((p) => p.korting >= Number(q.korting || 5) / 100 && p.kortingV && (ms <= 0 || (p.score && p.score.total >= ms)) && !p.flags.includes('aanvullend') && (q.dieet === 'ja' || !p.flags.includes('dieet')));
+  const aanv = q.aanvullend === 'ja';
+  const base = aanv ? ALL.filter((p) => p.flags.includes('aanvullend') && p.ppk && p.inStock) : FOOD;
+  let xs = base.filter((p) => p.korting >= Number(q.korting || 5) / 100 && p.kortingV && (aanv || ms <= 0 || (p.score && p.score.total >= ms)) && (aanv || !p.flags.includes('aanvullend')) && (q.dieet === 'ja' || !p.flags.includes('dieet')));
   if (q.brand) { const bs = q.brand.split(','); xs = xs.filter((p) => bs.some((b) => { const B = brandBySlug[b]; return B ? new RegExp(B.match || B.name, 'i').test(p.brand) : slug(p.brand) === b; })); }
   if (q.form) xs = xs.filter((p) => q.form.split(',').includes(p.form));
+  if (q.zoek) { const re = new RegExp(q.zoek, 'i'); xs = xs.filter((p) => re.test(p.name)); }
+  if (q.shop) xs = xs.filter((p) => p.kortingV.shop === q.shop);
+  if (q.mingram) xs = xs.filter((p) => p.kortingV.grams >= Number(q.mingram));
   xs.sort((a, b) => b.korting - a.korting || (b.score ? b.score.total : 0) - (a.score ? a.score.total : 0));
   const seen = new Set();
   return xs.filter((p) => { const k = (p.brand + ' ' + (p.short || p.name)).toLowerCase(); return !seen.has(k) && seen.add(k); });
@@ -275,17 +280,10 @@ function dealTop(p) {
 // ---------- aanbiedingen als overzichtelijke lijst: [[deals form=nat minscore=6 n=20]] ----------
 function dealsTable(q) {
   const ms = Number(q.minscore ?? 6);
-  let xs = FOOD.filter((p) => p.korting >= Number(q.korting || 5) / 100 && p.kortingV && (ms <= 0 || (p.score && p.score.total >= ms)) && !p.flags.includes('aanvullend') && (q.dieet === 'ja' || !p.flags.includes('dieet')));
-  if (q.brand) { const bs = q.brand.split(','); xs = xs.filter((p) => bs.some((b) => { const B = brandBySlug[b]; return B ? new RegExp(B.match || B.name, 'i').test(p.brand) : slug(p.brand) === b; })); }
-  if (q.form) xs = xs.filter((p) => q.form.split(',').includes(p.form));
-  if (q.shop) xs = xs.filter((p) => p.kortingV.shop === q.shop);
-  if (q.mingram) xs = xs.filter((p) => p.kortingV.grams >= Number(q.mingram));
-  xs.sort((a, b) => b.korting - a.korting || (b.score ? b.score.total : 0) - (a.score ? a.score.total : 0));
-  const seen = new Set();
-  xs = xs.filter((p) => { const k = (p.brand + ' ' + (p.short || p.name)).toLowerCase(); return !seen.has(k) && seen.add(k); }).slice(0, Number(q.n || 20));
+  const xs = dealRows(q).slice(0, Number(q.n || 20));
   if (!xs.length) return q.brand ? `<p class="fine">Op dit moment staat er geen voer van dit merk met ${q.korting || 5}% korting of meer bij bol.com of Zooplus. De lijst wordt elke dag opnieuw opgebouwd. Kijk intussen bij <a href="/beste-kattenvoer-aanbiedingen/">alle kattenvoer aanbiedingen</a>.</p>` : '<p class="fine">Er staan op dit moment geen kortingen van 10% of meer op voer met een goede score. Kom over een paar dagen terug, of kijk bij <a href="/beste-goedkope-kattenvoer/">goedkoop kattenvoer</a>.</p>';
-  const rows = xs.map((p) => { const v = p.kortingV; const name = HASPAGE(p) ? `<a href="${purl(p)}">${esc(dispName(p))}</a>` : esc(dispName(p)); return `<tr><td class="deal-img"><img src="${esc(p.image)}" alt="${esc(p.short || p.name)}" loading="lazy" width="56" height="56"></td><th scope="row">${q.spark && lowestBadge(v) ? `<span class="q-lbl q-deal">${lowestBadge(v)}</span> ` : ''}${name}<small>${esc(p.brand)} · ${formLabel[p.form]} · ${esc(packLabel(v) || 'verpakking')} · ${esc(v.shop)}</small>${(() => { const o = shopOffers(p).find((x) => x.shop !== v.shop); return o ? `<small class="deal-alt">Bij ${esc(o.shop)}: <a href="${esc(affUrl(o, p))}" rel="sponsored nofollow noopener" target="_blank" data-out="${esc(p.id)}">${eur(o.price)} · ${esc(packLabel(o) || 'verpakking')}${o.ppk ? ` · ${eur(o.ppk)}/kg` : ''}</a></small>` : ''; })()}</th><td data-l="Prijs"><s>${eur(v.price_old)}</s><b>${eur(v.price)}</b></td><td data-l="Korting"><b class="deal-pct">-${Math.round(p.korting * 100)}%</b></td><td data-l="Per dag">${v.ppk && p.gpd ? eur((v.ppk * p.gpd) / 1000) : p.ppd ? eur(p.ppd) : '–'}</td><td data-l="Score">${p.score ? `<b class="sc">${score(p.score.total)}</b>` : '<span class="fine">geen etiket</span>'}</td>${q.spark ? `<td data-l="Prijsverloop" class="deal-spark">${sparkline(v)}</td>` : ''}<td class="deal-cta">${cta(p, v, 'Naar deal', 'btn btn-buy')}</td></tr>`; }).join('');
-  return `<div class="table-wrap"><table class="ttable deals"><caption>${esc(q.titel || 'Kattenvoer in de aanbieding')}, grootste korting eerst</caption><thead><tr><td class="deal-img"></td><th scope="col">Voer</th><th scope="col">Prijs</th><th scope="col">Korting</th><th scope="col">Per dag</th><th scope="col">Score</th>${q.spark ? '<th scope="col">Prijs, 3 weken</th>' : ''}<th scope="col"><span class="sr">Winkel</span></th></tr></thead><tbody>${rows}</tbody></table></div><p class="fine">Korting ten opzichte van de doorgestreepte prijs bij de winkel. ${ms > 0 ? `Alleen complete voeding met een score van ${String(ms).replace('.', ',')} of hoger.` : 'Alleen complete voeding. Zonder volledig etiket geef ik geen score.'} Prijzen van ${nlDate(CHECKED)}; de webshop is leidend, want aanbiedingen kunnen op zijn.</p>`;
+  const rows = xs.map((p) => { const v = p.kortingV; const name = HASPAGE(p) ? `<a href="${purl(p)}">${esc(dispName(p))}</a>` : esc(dispName(p)); return `<tr><td class="deal-img"><img src="${esc(p.image)}" alt="${esc(p.short || p.name)}" loading="lazy" width="56" height="56"></td><th scope="row">${q.spark && lowestBadge(v) ? `<span class="q-lbl q-deal">${lowestBadge(v)}</span> ` : ''}${name}<small>${esc(p.brand)} · ${formLabel[p.form]} · ${esc(packLabel(v) || 'verpakking')} · ${esc(v.shop)}</small>${(() => { const o = shopOffers(p).find((x) => x.shop !== v.shop); return o ? `<small class="deal-alt">Bij ${esc(o.shop)}: <a href="${esc(affUrl(o, p))}" rel="sponsored nofollow noopener" target="_blank" data-out="${esc(p.id)}">${eur(o.price)} · ${esc(packLabel(o) || 'verpakking')}${o.ppk ? ` · ${eur(o.ppk)}/kg` : ''}</a></small>` : ''; })()}</th><td data-l="Prijs"><s>${eur(v.price_old)}</s><b>${eur(v.price)}</b></td><td data-l="Korting"><b class="deal-pct">-${Math.round(p.korting * 100)}%</b></td><td data-l="Per dag">${p.flags.includes('aanvullend') ? '<span class="fine">bijvoer</span>' : v.ppk && p.gpd ? eur((v.ppk * p.gpd) / 1000) : p.ppd ? eur(p.ppd) : '–'}</td><td data-l="Score">${p.score ? `<b class="sc">${score(p.score.total)}</b>` : '<span class="fine">geen etiket</span>'}</td>${q.spark ? `<td data-l="Prijsverloop" class="deal-spark">${sparkline(v)}</td>` : ''}<td class="deal-cta">${cta(p, v, 'Naar deal', 'btn btn-buy')}</td></tr>`; }).join('');
+  return `<div class="table-wrap"><table class="ttable deals"><caption>${esc(q.titel || 'Kattenvoer in de aanbieding')}, grootste korting eerst</caption><thead><tr><td class="deal-img"></td><th scope="col">Voer</th><th scope="col">Prijs</th><th scope="col">Korting</th><th scope="col">Per dag</th><th scope="col">Score</th>${q.spark ? '<th scope="col">Prijs, 3 weken</th>' : ''}<th scope="col"><span class="sr">Winkel</span></th></tr></thead><tbody>${rows}</tbody></table></div><p class="fine">Korting ten opzichte van de doorgestreepte prijs bij de winkel. ${q.aanvullend === 'ja' ? 'Dit is aanvullend voer, geen complete maaltijd, dus zonder prijs per dag en zonder score.' : ms > 0 ? `Alleen complete voeding met een score van ${String(ms).replace('.', ',')} of hoger.` : 'Alleen complete voeding. Zonder volledig etiket geef ik geen score.'} Prijzen van ${nlDate(CHECKED)}; de webshop is leidend, want aanbiedingen kunnen op zijn.</p>`;
 }
 
 // ---------- grafiek: echte deals per merk deze week ----------
@@ -298,12 +296,13 @@ function kortingMerken() {
 // ---------- richtprijs: wanneer is een folderaanbieding (AH, Jumbo, Kruidvat) echt goedkoop? [[richtprijs brand=whiskas form=nat]] ----------
 function richtprijs(q) {
   const B = brandBySlug[q.brand]; const re = B ? new RegExp(B.match || B.name, 'i') : null;
-  const xs = FOOD.filter((p) => (!re || re.test(p.brand)) && (!q.form || p.form === q.form) && p.ppk && !p.flags.includes('aanvullend') && !p.flags.includes('dieet'));
+  const aanv = q.aanvullend === 'ja', zre = q.zoek ? new RegExp(q.zoek, 'i') : null;
+  const xs = (aanv ? ALL.filter((p) => p.flags.includes('aanvullend') && p.inStock) : FOOD).filter((p) => (!re || re.test(p.brand)) && (!q.form || p.form === q.form) && (!zre || zre.test(p.name)) && (!q.mingram || p.variants.some((v) => v.grams >= Number(q.mingram))) && p.ppk && (aanv || !p.flags.includes('aanvullend')) && !p.flags.includes('dieet'));
   if (xs.length < 5) return '';
   const ks = xs.map((p) => p.ppk).sort((a, b) => a - b), at = (f) => ks[Math.min(ks.length - 1, Math.floor(ks.length * f))];
-  const goed = at(0.25), mid = at(0.5), nm = B ? B.name : 'dit voer', soort = q.form === 'nat' ? 'natvoer' : q.form === 'droog' ? 'brokken' : 'voer';
-  const g = q.form === 'nat' ? 85 : null;
-  return `<div class="keuze"><p class="keuze-kop">Richtprijs voor de folder</p><p>Zie je ${esc(nm)} ${soort} in de aanbieding bij de supermarkt, Kruidvat of een andere winkel? Reken de prijs om naar de prijs per kilo. <b>Onder ${eur(goed)} per kilo is het een goede deal</b>${g ? ` (dat is ${eur((goed * g) / 1000)} per zakje van ${g} gram)` : ''}. Het midden van ${nf(xs.length)} soorten ${esc(nm)} ${soort} bij bol.com en Zooplus ligt op ${eur(mid)} per kilo${g ? `, oftewel ${eur((mid * g) / 1000)} per zakje` : ''}. Gemeten op ${nlDate(CHECKED)}.</p></div>`;
+  const goed = at(0.25), mid = at(0.5), nm = q.label || (B ? B.name : 'dit voer'), soort = q.label ? '' : q.form === 'nat' ? 'natvoer' : q.form === 'droog' ? 'brokken' : 'voer';
+  const eh = q.eenheid || 'zakje', g = q.gram ? Number(q.gram) : q.form === 'nat' || q.eenheid ? 85 : null;
+  return `<div class="keuze"><p class="keuze-kop">Richtprijs voor de folder</p><p>Zie je ${esc(nm)}${soort ? ' ' + soort : ''} in de aanbieding bij de supermarkt, Kruidvat of een andere winkel? Reken de prijs om naar de prijs per kilo. <b>Onder ${eur(goed)} per kilo is het een goede deal</b>${g ? ` (dat is ${eur((goed * g) / 1000)} per ${eh} van ${g} gram)` : ''}. Het midden van ${nf(xs.length)} soorten ${esc(nm)}${soort ? ' ' + soort : ''} bij bol.com en Zooplus ligt op ${eur(mid)} per kilo${g ? `, oftewel ${eur((mid * g) / 1000)} per ${eh}` : ''}. Gemeten op ${nlDate(CHECKED)}.</p></div>`;
 }
 // ---------- budgettabel ----------
 function budgetTable() {
@@ -779,7 +778,7 @@ Wil je inslaan, doe dat dan alleen met voer dat je kat al kent en lust. Natvoer 
   pages.push({
     title: k, slug: sl, template: 'landing', primary_keyword: k.toLowerCase(), breadcrumb: `${b.name} aanbieding`,
     synonyms: [...new Set([`${b.name} aanbieding`, `${b.name} kattenvoer aanbieding`, `aanbieding ${b.name}`, `${b.name} korting`, `${b.name} natvoer aanbieding`, `${b.name} brokken aanbieding`].map((x) => x.toLowerCase()).filter((x) => x !== k.toLowerCase()))],
-    h1: k, index: n >= DEAL_MIN,
+    h1: `${k} van deze week`, index: n >= DEAL_MIN,
     ...(n ? {
       antwoord: [`De beste ${k} van deze week is {{top1_soort}}: {{top1_korting}} korting, voor {{top1_dag}} per dag.`, `De beste ${k} van deze week is {{top1_soort}}, met {{top1_korting}} korting.`].join(' || '),
       seo_title: [`${k} van deze week | Tot {{top1_korting}} echte korting`, `${k} van deze week | Tot {{top1_korting}} korting`, `${k} deze week | Tot {{top1_korting}} korting`, `${k} deze week | Tot {{top1_korting}} echte korting`, `${k} | Tot {{top1_korting}} korting deze week`, `${k} | Tot {{top1_korting}} korting`].join(' || '),
@@ -799,6 +798,45 @@ Wil je inslaan, doe dat dan alleen met voer dat je kat al kent en lust. Natvoer 
     ],
     body, source: 'content/brands.yaml',
   });
+}
+
+// ---------- aanbiedings-subpagina's per productlijn (content/aanbiedingen.yaml) ----------
+const SUBDEALS = (() => { try { return yaml.load(fs.readFileSync(path.join(ROOT, 'content/aanbiedingen.yaml'), 'utf8')) || []; } catch (e) { console.warn('aanbiedingen.yaml:', e.message); return []; } })();
+for (const [di, d] of SUBDEALS.entries()) {
+  const q = parseArgs(d.query); const B = brandBySlug[q.brand]; const aanv = q.aanvullend === 'ja';
+  const K = d.kw, rows = dealRows({ ...q, minscore: 0, korting: 5 }), n = rows.length;
+  const rq = `${d.query} label="${d.label}"${d.eenheid ? ` eenheid=${d.eenheid}` : ''}${d.gram ? ` gram=${d.gram}` : ''}`;
+  const parent = B && dealPageFor[B.slug];
+  const fallback = !aanv && n < 3 ? `\n\nStaat er deze week weinig in de lijst, dan zijn dit de soorten die je per dag nu het minst kosten, met of zonder korting:\n\n[[lijst ${d.query} sort=ppd n=6 permerk=nee uitleg=0]]` : '';
+  const body = `## Waar ik op let bij ${d.label} in de aanbieding
+
+${String(d.intro || '').trim()}${fallback}
+
+## Wat is een goede prijs?
+
+[[richtprijs ${rq}]]
+
+De folders van AH, Jumbo, PLUS en Kruidvat volg ik zelf niet. Reken de actieprijs om naar de prijs per kilo${d.eenheid ? ` of per ${d.eenheid}` : ''}, dan zie je in een paar seconden of je onder de richtprijs zit.
+
+## ${aanv ? `Hoe ik ${d.label} zou geven` : `Welke ${d.label} zou ik pakken?`}
+
+${aanv ? '' : `Los van de korting zijn dit de soorten die bij mij het hoogst scoren:\n\n[[mini ${d.query} sort=score n=3]]\n\n`}${String(d.advies || '').trim()} ${parent ? `Alle kortingen op ${B.name} staan bij [${B.name} aanbieding](${parent}), en m` : 'M'}ijn oordeel over het hele merk lees je bij [${B ? B.name : 'het merk'} kattenvoer](/merken/${q.brand}/).`;
+  const meta = n === 1 ? [`${K}: deze week één echte deal, met {{deal_max}} korting. ${d.meta_staart || ''}`.trim()] : n ? [`${K}: deze week {{deal_n}} echte deals, tot {{deal_max}} korting. ${d.meta_staart || ''}`.trim(), `${K}: deze week {{deal_n}} echte deals bij bol.com en Zooplus, tot {{deal_max}} korting.`] : [`${K}: ik kijk elke nacht bij bol.com en Zooplus of er echte korting is. ${d.meta_staart || ''}`.trim(), `${K}: elke nacht nagekeken bij bol.com en Zooplus. ${d.meta_staart || ''}`.trim(), `${K}: elke nacht nagekeken bij bol.com en Zooplus, met de prijs per kilo en per dag.`];
+  pages.push({
+    title: K, slug: d.slug, template: 'landing', primary_keyword: K.toLowerCase(), synonyms: d.synonyms || [], breadcrumb: K,
+    h1: `${K} van deze week`, index: d.index !== false,
+    antwoord: n ? (aanv ? `De beste ${K} van deze week is {{top1_soort}}, met {{top1_korting}} korting.` : [`De beste ${K} van deze week is {{top1_soort}}: {{top1_korting}} korting, voor {{top1_dag}} per dag.`, `De beste ${K} van deze week is {{top1_soort}}, met {{top1_korting}} korting.`].join(' || ')) : `Deze week zie ik geen ${d.label} met echte korting bij bol.com of Zooplus. Ik kijk elke nacht opnieuw.`,
+    seo_title: (n ? [`${K} van deze week | Tot {{deal_max}} echte korting`, `${K} van deze week | Tot {{deal_max}} korting`, `${K} deze week | Tot {{deal_max}} korting`, `${K} | Tot {{deal_max}} korting deze week`, `${K} | Tot {{deal_max}} korting`] : [`${K} van deze week | Elke dag nagekeken`, `${K} | Elke dag de kortingen nagekeken`, `${K} | Kortingen van deze week`, `${K} | Elke dag nagekeken`]).join(' || '),
+    meta_description: meta.join(' || '),
+    top10: `${d.query}${aanv ? ' flag=aanvullend' : ''} korting=5 sort=korting permerk=nee`, top10_kw: `${d.label} aanbiedingen`, top_n: 10, waarom: 'korting',
+    deallijst: `${d.query} minscore=0 korting=5 n=60`, deal_label: d.label,
+    image: d.image || BIMG[di % BIMG.length], image_alt: `Kat bij een voerbak, ter illustratie bij ${K}`, updated: CHECKED, published: CHECKED,
+    sources: ['zooplus_feed', 'bol_api', 'claims'], related: d.related || (parent ? [parent, `/merken/${q.brand}/`] : [`/merken/${q.brand}/`]),
+    faq: d.faq || [], body, source: 'content/aanbiedingen.yaml',
+  });
+  // de hoofdpagina van het merk linkt naar deze subpagina
+  const pp = parent && pages.find((x) => x.slug === parent);
+  if (pp) { pp.related = [...new Set([...(pp.related || []), d.slug])]; }
 }
 
 // productpagina's voor alles met etiketgegevens
