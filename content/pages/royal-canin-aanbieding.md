@@ -8,7 +8,7 @@ breadcrumb: Royal Canin aanbieding
 h1: "Royal Canin aanbieding: koop rasvoer en dieetvoer niet blind in"
 antwoord: "Een derde van Royal Canin is dieetvoer, dus koop dat niet zomaar bij een Royal Canin aanbieding."
 lead: "De kortingen op Royal Canin van bol.com en Zooplus, elke dag bijgewerkt. Zonder dieetvoer, en met waar je bij rasvoer op moet letten."
-seo_title: "Royal Canin aanbieding | Kattenvoer met korting vergeleken"
+seo_title: "Royal Canin aanbieding van deze week | Tot {{top1_korting}} echte korting || Royal Canin aanbieding van deze week | Tot {{top1_korting}} korting || Royal Canin aanbieding deze week | Tot {{top1_korting}} korting || Royal Canin aanbieding | Tot {{top1_korting}} korting deze week || Royal Canin aanbieding | Kattenvoer met korting vergeleken"
 meta_description: "Royal Canin aanbieding: de kortingen van bol.com en Zooplus op Royal Canin kattenvoer, elke dag bijgewerkt. Met wat je beter niet op korting koopt."
 image: senior
 image_alt: "Oudere kat bij een bak Royal Canin uit de aanbieding"
@@ -23,6 +23,10 @@ faq:
     a: "Nee. Rasvoer is vooral anders van brokvorm en energie. Een gezonde kat van elk ras doet het goed op compleet voer dat past bij zijn leeftijd en gewicht."
   - q: Waar is Royal Canin het goedkoopst?
     a: "Per kilo meestal bij Zooplus. Op 6 december was Zooplus bij 44 van de 53 producten die bij allebei te koop zijn goedkoper. Bol.com had wel de meeste kortingen op natvoer."
+top10: 'brand=royal-canin korting=10 sort=korting permerk=nee'
+top10_kw: 'Royal Canin aanbiedingen'
+top_n: 10
+waarom: korting
 ---
 ## Royal Canin in de aanbieding
 

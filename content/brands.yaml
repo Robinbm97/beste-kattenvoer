@@ -3,6 +3,7 @@
 - slug: smolke
   zooplus: { droog: kattenvoer_droog/smolke }
   name: Smolke
+  aanbieding_kw: "Smolke aanbieding"
   match: "^Smolke"
   owner: Nederlands merk
   price_class: Voordelig tot middenklasse
@@ -67,6 +68,7 @@
 - slug: edgard-en-cooper
   zooplus: { droog: kattenvoer_droog/edgarcooper_kat, nat: kattenvoer_blik/edgardcooper_kat_nat }
   name: Edgard & Cooper
+  aanbieding_kw: "Edgard & Cooper aanbieding"
   match: "Edgard"
   owner: Belgisch merk, opgericht in 2016
   price_class: Middenklasse tot duur
@@ -138,6 +140,7 @@
 
 - slug: renske
   name: Renske
+  aanbieding_kw: "Renske aanbieding"
   match: "^Renske"
   owner: Nederlands merk
   price_class: Middenklasse tot duur
@@ -360,6 +363,10 @@
   owner: Spectrum Brands (in Europa)
   price_class: Voordelig
   score: 7.5
+  keuze: |
+    IAMS maakt vooral brokken, in grote zakken die per dag weinig kosten. De scores in deze lijst liggen dicht bij elkaar en zijn niet hoog, omdat er voor een vleeseter vrij weinig eiwit in de brokken zit. Wel staat er bij de meeste soorten van IAMS een benoemd dier vooraan op het etiket, en dat waardeer ik.
+
+    **Mijn nummer 1 is nu {{top1}}**: {{top1_eiwit}} eiwit in de droge stof voor {{top1_dag}} per dag. Koop IAMS in de zak van 10 kilo, dan betaal je per dag ongeveer de helft van wat de kleine zakken kosten. Sterilised scoort bij mij het laagst van het merk.
   verdict: "IAMS is de stille kracht van de budgetkeuze: compleet droogvoer met kip vooraan, in grote zakken die per dag goedkoop uitvallen."
   pros:
     - Een van de voordeligste complete brokken per dag
@@ -507,6 +514,10 @@
   owner: Nestlé Purina
   price_class: Voordelig tot middenklasse
   score: 7.0
+  keuze: |
+    Purina ONE zit qua prijs tussen supermarktvoer en premium in. Het natvoer van ONE scoort bij mij hoog, de brokken zitten in de middenmoot, met vaak tarwe of granen hoog op het etiket. Daarom zie je in deze lijst eerst de zakjes en daarna de brokken.
+
+    **Mijn nummer 1 is nu {{top1}}**: {{top1_eiwit}} eiwit in de droge stof voor {{top1_dag}} per dag. Geef je vooral brokken, dan is Sterilcat in de grote zak van 12 kilo per dag een van de voordeligste brokken in deze lijst.
   verdict: "Purina ONE is een redelijke middenweg tussen supermarktvoer en premium: compleet, veel varianten, prijs net onder het gemiddelde."
   pros:
     - Veel varianten voor indoor, sterilcat, senior en gevoelig
@@ -542,6 +553,10 @@
   owner: Nestlé Purina
   price_class: Middenklasse tot duur
   score: 7.3
+  keuze: |
+    Pro Plan is de duurdere lijn van Purina, met voor bijna elke situatie een eigen variant. Het natvoer scoort bij mij erg hoog, ook vergeleken met andere merken. Met de brokken van Pro Plan is ook weinig mis, zeker de Delicate Digestion en Vital Functions in de zak van 10 kilo.
+
+    **Mijn nummer 1 is nu {{top1}}**, met {{top1_eiwit}} eiwit in de droge stof voor {{top1_dag}} per dag. Een paar soorten noemen zich ondersteunend voor de nieren of de blaas. Heeft je kat daar echt last van, overleg dan eerst met je dierenarts, want dat is iets anders dan gewoon voer met een belofte op de zak.
   verdict: "Pro Plan is de serieuze lijn van Purina, met veel specifieke varianten. Goed onderbouwd, maar per dag niet goedkoop."
   pros:
     - Veel varianten voor specifieke behoeften
@@ -612,6 +627,10 @@
   owner: Mars
   price_class: Voordelig
   score: 6.0
+  keuze: |
+    Whiskas is goedkoop en compleet, alleen zegt het etiket weinig. Er staat vaak "vlees en dierlijke bijproducten" op, zonder te zeggen welk vlees en hoeveel. De zakjes natvoer komen er bij mij nog redelijk vanaf, de brokken scoren duidelijk lager en staan daarom achteraan.
+
+    **Mijn nummer 1 is nu {{top1}}**: {{top1_eiwit}} eiwit in de droge stof voor {{top1_dag}} per dag. De Whiskas-zakjes lijken onderling erg op elkaar, dus het maakt weinig uit of je vis of gevogelte pakt. Wil je voor ongeveer hetzelfde geld natvoer dat bij mij hoger scoort, kijk dan ook even bij Felix.
   verdict: "Whiskas is goedkoop en compleet, maar het etiket is vaag. Het is geen gif, wel het minimum."
   pros:
     - Een van de goedkoopste complete voeders per dag
@@ -647,6 +666,10 @@
   owner: Nestlé Purina
   price_class: Voordelig
   score: 6.0
+  keuze: |
+    Felix koop je om het natvoer. De zakjes hebben zonder het water veel eiwit en weinig koolhydraten, en per dag zijn ze goedkoper dan bijna elk ander natvoer in de supermarkt. De brokken van Felix scoren een stuk lager, daarom staan ze onderaan de lijst.
+
+    **Mijn nummer 1 is nu {{top1}}**: {{top1_eiwit}} eiwit in de droge stof voor {{top1_dag}} per dag. Het verschil tussen de Felix-zakjes onderling is klein, dus kies gerust de smaak die je kat het liefst eet en let vooral op de grootte van de doos. In een grote doos betaal je per zakje flink minder.
   verdict: "Felix is het goedkoopste complete voer per dag in de vergelijking. Katten zijn er gek op, maar het etiket zegt weinig."
   pros:
     - Goedkoopste complete natvoer per dag van de bekende merken
@@ -674,6 +697,8 @@
 
     De Dubbel Zo Lekker-brokken zijn erg goedkoop per dag. Let wel op de hoeveelheid: goedkope brokken zijn vaak energierijk en katten eten er snel te veel van. Lees [hoeveel kattenvoer per dag](/kennisbank/hoeveel-kattenvoer-per-dag/).
   faq:
+    - q: Is Felix goed kattenvoer?
+      a: "Het natvoer van Felix is goed voor wat het kost: als je het water wegrekent zit er veel eiwit in, en per dag is het een van de goedkoopste zakjes. De brokken van Felix scoren bij mij een stuk lager, met weinig eiwit en veel graan. Het etiket blijft vaag over welk vlees erin zit."
     - q: Waarom zijn katten zo gek op Felix?
       a: "Felix is ontwikkeld om lekker te zijn, met veel saus of gelei. Lekker zegt alleen niets over hoe goed het voer is."
     - q: Is Felix Soup compleet?
@@ -686,6 +711,10 @@
   owner: Nestlé Purina
   price_class: Middenklasse
   score: 6.3
+  keuze: |
+    Gourmet ziet er met die gouden blikjes luxe uit, maar het is gewoon degelijk natvoer uit de middenklasse. Op het etiket scoren bijna alle soorten van Gourmet hetzelfde, daarom bepaalt de prijs per dag hier grotendeels de volgorde.
+
+    **Mijn nummer 1 is nu {{top1}}**, met {{top1_eiwit}} eiwit in de droge stof voor {{top1_dag}} per dag. De Perle-zakjes zijn per dag goedkoper dan de Gold-blikjes, en ik merk daar op het etiket weinig verschil in. Voor de Gold-lijn betaal je eigenlijk vooral voor het blikje en de vorm, zoals de Hartig Torentjes.
   verdict: "Gourmet ziet er luxe uit, maar is vooral middenklasse natvoer in kleine blikjes. Lekker, niet bijzonder."
   pros:
     - Veel katten vinden het erg lekker
@@ -721,6 +750,10 @@
   owner: Mars
   price_class: Middenklasse tot duur
   score: 6.2
+  keuze: |
+    Sheba maakt alleen natvoer, in kuipjes en zakjes van 85 gram. Op het etiket doet het weinig onder voor Felix of Gourmet, maar per dag ben je bij Sheba meer kwijt, omdat je vooral voor die kleine verpakking betaalt.
+
+    **Mijn nummer 1 is nu {{top1}}**, met {{top1_eiwit}} eiwit in de droge stof voor {{top1_dag}} per dag. De zakjes zijn per dag duidelijk goedkoper dan de kuipjes, terwijl er ongeveer hetzelfde in zit. Lust je kat alleen de Finesse-mousse of de Sauce Collection, dan is dat prima, maar reken er dan op dat je per maand een stuk meer uitgeeft.
   verdict: "Sheba is natvoer in mooie kleine portiebakjes. Katten vinden het lekker, maar per dag betaal je vooral voor de verpakking."
   pros:
     - Handige kleine porties, weinig verspilling
@@ -756,6 +789,10 @@
   owner: Mars
   price_class: Middenklasse tot duur
   score: 7.4
+  keuze: |
+    Bij Royal Canin staat bovenin vooral natvoer. Dat komt doordat zakjes en blikjes, als je het water wegrekent, meer eiwit hebben dan de meeste brokken van het merk. Als hoofdmaaltijd zijn ze wel duur: al gauw 3 tot 6 euro per dag voor een kat van 4 kilo, waar je met brokken rond de 45 cent zit.
+
+    **Mijn nummer 1 is nu {{top1}}**, met {{top1_eiwit}} eiwit in de droge stof. Geef je liever brokken, kijk dan naar Bengal Adult of de Fussy-lijn verderop in de lijst. Die mag elke volwassen kat eten, ook als het geen Bengaal is. De Indoor-zakken haalden de lijst niet, daar zit voor een vleeseter te weinig eiwit in.
   verdict: "Royal Canin is sterk in voer voor specifieke rassen, leeftijden en medische situaties. Voor een gezonde huiskat betaal je wel vrij veel voor een etiket dat niet bijzonder vleesrijk is."
   pros:
     - Enorm assortiment voor ras, leeftijd en leefstijl
@@ -780,6 +817,8 @@
 
     Rasvoer heeft vaak een brok in een vorm die past bij de kaak van het ras. Dat kan handig zijn, bijvoorbeeld bij een Pers met een platte snuit. Voor de meeste katten is het geen must. Lees ook [het beste droogvoer voor katten](/beste-kattenbrokken/).
   faq:
+    - q: Is Royal Canin goed kattenvoer?
+      a: "Royal Canin is compleet voer van een fabrikant met veel voedingskennis, en voor rasvoer en dieetvoer via de dierenarts is het sterk. Per soort verschilt het wel flink: het natvoer en rasvoer zoals Bengal Adult scoren bij mij goed, de Indoor-brokken laag door weinig eiwit. Kies dus per soort, niet op de merknaam."
     - q: Van wie is Royal Canin?
       a: "Royal Canin is onderdeel van Mars, dat ook Whiskas, Sheba en Perfect Fit maakt."
     - q: Is Royal Canin dieetvoer zonder dierenarts te koop?
@@ -844,6 +883,10 @@
   owner: Mars
   price_class: Voordelig tot middenklasse
   score: 5.8
+  keuze: |
+    Perfect Fit is degelijke supermarktbrok van Mars. De meeste soorten van Perfect Fit zitten bij mij tussen de 4 en 5,5. Ze zijn compleet en niet duur, maar er zit veel graan in voor wat je betaalt, en daardoor komt geen enkele zak hoger uit.
+
+    **Mijn nummer 1 is nu {{top1}}**, met {{top1_eiwit}} eiwit in de droge stof voor {{top1_dag}} per dag. Neem de zak van 7 kilo als je kat het lust, die is per dag duidelijk voordeliger dan de kleine zakken. De Steriel-varianten scoren lager, terwijl je er meer voor betaalt.
   verdict: "Perfect Fit is degelijke supermarktbrok met een mooie naam. Niks mis mee, maar voor hetzelfde geld krijg je elders meer vlees en minder graan."
   pros:
     - Overzichtelijke lijnen voor binnenkatten, gesteriliseerde katten en senioren
@@ -889,6 +932,7 @@
 
 - slug: carocroc
   name: CaroCroc
+  aanbieding_kw: "CaroCroc aanbieding"
   match: "^CaroCroc"
   price_class: Voordelig
   score: 5.0

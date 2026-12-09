@@ -8,7 +8,7 @@ breadcrumb: Sheba aanbieding
 h1: "Sheba aanbieding: kuipjes, zakjes of filets?"
 antwoord: "Kies bij een Sheba aanbieding voor complete kuipjes of zakjes. De filets en soepjes zijn geen complete maaltijd."
 lead: "Alle Sheba-kortingen van bol.com en Zooplus, elke dag bijgewerkt. Met welke Sheba een echte maaltijd is en welke een extraatje."
-seo_title: "Sheba aanbieding | Kuipjes en zakjes met korting vergeleken"
+seo_title: "Sheba aanbieding van deze week | Tot {{top1_korting}} echte korting || Sheba aanbieding van deze week | Tot {{top1_korting}} korting || Sheba aanbieding deze week | Tot {{top1_korting}} korting || Sheba aanbieding | Tot {{top1_korting}} korting deze week || Sheba aanbieding | Kuipjes en zakjes met korting vergeleken"
 meta_description: "Sheba aanbieding: alle kortingen op Sheba bij bol.com en Zooplus, elke dag bijgewerkt. Met welke Sheba een maaltijd is en welke alleen een extraatje."
 image: tabbies
 image_alt: "Twee katten wachten op een kuipje Sheba uit de aanbieding"
@@ -23,6 +23,10 @@ faq:
     a: "Het complete natvoer van Sheba scoort bij mij gemiddeld een 5,9. Er zit veel eiwit en weinig koolhydraten in, maar het is per dag duur."
   - q: Wat is de goedkoopste manier om Sheba te kopen?
     a: "Per dag zijn de grote megapacks met zakjes het voordeligst. Kuipjes van 85 gram kosten per kilo meer."
+top10: 'brand=sheba korting=10 sort=korting permerk=nee'
+top10_kw: 'Sheba aanbiedingen'
+top_n: 10
+waarom: korting
 ---
 ## Sheba met korting: wat er nu te halen is
 

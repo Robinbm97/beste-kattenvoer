@@ -8,7 +8,7 @@ breadcrumb: Hill's aanbieding
 h1: "Hill's kattenvoer aanbieding: Science Plan met korting"
 antwoord: "Bijna elke Hill's kattenvoer aanbieding staat bij Zooplus, en meestal op Science Plan."
 lead: "Alle kortingen op Hill's van bol.com en Zooplus, elke dag bijgewerkt. Prescription Diet staat er bewust niet tussen."
-seo_title: "Hill's kattenvoer aanbieding | Science Plan met korting"
+seo_title: "Hill's kattenvoer aanbieding van deze week | Tot {{top1_korting}} echte korting || Hill's kattenvoer aanbieding van deze week | Tot {{top1_korting}} korting || Hill's kattenvoer aanbieding deze week | Tot {{top1_korting}} korting || Hill's kattenvoer aanbieding | Tot {{top1_korting}} korting deze week || Hill's kattenvoer aanbieding | Science Plan met korting"
 meta_description: "Hill's kattenvoer aanbieding: de kortingen op Science Plan bij Zooplus en bol.com, elke dag bijgewerkt. En waarom Prescription Diet er niet tussen staat."
 image: bak
 image_alt: "Kat eet Hill's Science Plan brokken uit een bak"
@@ -23,6 +23,10 @@ faq:
     a: "Dat kan, maar alleen als je dierenarts het heeft voorgeschreven. Prescription Diet is dieetvoer voor een specifieke aandoening, zoals nier- of blaasproblemen."
   - q: Waarom staat er bij Hill's vaak geen score?
     a: "Voor de meeste Hill's-producten in de feeds kon ik geen complete voedingswaarden vinden. Zonder die cijfers reken ik geen score uit."
+top10: 'brand=hill-s korting=10 sort=korting permerk=nee'
+top10_kw: "Hill's aanbiedingen"
+top_n: 10
+waarom: korting
 ---
 ## Hill's in de aanbieding
 

@@ -8,7 +8,7 @@ breadcrumb: Felix aanbieding
 h1: "Felix kattenvoer aanbieding: waar de korting wel iets oplevert"
 antwoord: "Een Felix kattenvoer aanbieding levert vooral iets op bij het natvoer. Op de brokken zou ik de korting laten liggen."
 lead: "Alle Felix-kortingen van bol.com en Zooplus, elke dag opnieuw opgehaald. Bij elke deal zie je wat je kat er per dag van eet en hoe het voer bij mij scoort."
-seo_title: "Felix kattenvoer aanbieding | Bol.com en Zooplus vergeleken"
+seo_title: "Felix kattenvoer aanbieding van deze week | Tot {{top1_korting}} echte korting || Felix kattenvoer aanbieding van deze week | Tot {{top1_korting}} korting || Felix kattenvoer aanbieding deze week | Tot {{top1_korting}} korting || Felix kattenvoer aanbieding | Tot {{top1_korting}} korting deze week || Felix kattenvoer aanbieding | Bol.com en Zooplus vergeleken"
 meta_description: "Felix kattenvoer aanbieding: alle kortingen van bol.com en Zooplus, elke dag bijgewerkt. Met prijs per dag en mijn oordeel over het voer achter de korting."
 image: likken
 image_alt: "Kat likt zijn lippen na een portie Felix natvoer uit de aanbieding"
@@ -23,6 +23,10 @@ faq:
     a: "Het natvoer van Felix scoort bij mij rond de 7, met veel eiwit en weinig koolhydraten. De brokken komen niet verder dan zo'n 4, omdat er veel granen en weinig dierlijk eiwit in zitten."
   - q: Is Felix bij Zooplus goedkoper dan bij bol.com?
     a: "Per kilo meestal wel. Bol.com heeft vaker een tijdelijke korting. Vergelijk daarom de prijs per dag, die staat bij elke deal in de tabel."
+top10: 'brand=felix korting=10 sort=korting permerk=nee'
+top10_kw: 'Felix aanbiedingen'
+top_n: 10
+waarom: korting
 ---
 ## Felix in de aanbieding: de stand van vandaag
 

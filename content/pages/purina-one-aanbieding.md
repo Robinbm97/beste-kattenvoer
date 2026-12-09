@@ -8,7 +8,7 @@ breadcrumb: Purina ONE aanbieding
 h1: "Purina ONE aanbieding: is die grote zak echt voordelig?"
 antwoord: "Een Purina ONE aanbieding op een grote zak is niet altijd voordelig. Reken eerst even na wat het je per dag kost."
 lead: "De kortingen op Purina ONE van bol.com en Zooplus, elke dag bijgewerkt. Met een rekensom of zo'n voordeelpak bij jouw kat past."
-seo_title: "Purina ONE aanbieding | Kortingen bol.com en Zooplus"
+seo_title: "Purina ONE aanbieding van deze week | Tot {{top1_korting}} echte korting || Purina ONE aanbieding van deze week | Tot {{top1_korting}} korting || Purina ONE aanbieding deze week | Tot {{top1_korting}} korting || Purina ONE aanbieding | Tot {{top1_korting}} korting deze week || Purina ONE aanbieding | Kortingen bol.com en Zooplus"
 meta_description: "Purina ONE aanbieding: de kortingen van bol.com en Zooplus, elke dag bijgewerkt. Plus de rekensom of een voordeelpak van 12 kilo bij jouw kat past."
 image: brokken
 image_alt: "Kattenbrokken van Purina ONE uit een voordeelverpakking"
@@ -23,6 +23,10 @@ faq:
     a: "Het is compleet voer met een redelijke prijs per dag. De brokken scoren bij mij gemiddeld een 5,5: zo'n 39% eiwit in de droge stof en ongeveer een derde koolhydraten. Het natvoer scoort hoger, maar is per dag duur."
   - q: Waar is Purina ONE het goedkoopst?
     a: "Per kilo meestal bij Zooplus. Bol.com heeft vaker een tijdelijke korting op de grote voordeelpakken. Vergelijk de prijs per dag in de tabel."
+top10: 'brand=purina-one korting=10 sort=korting permerk=nee'
+top10_kw: 'Purina ONE aanbiedingen'
+top_n: 10
+waarom: korting
 ---
 ## Purina ONE in de aanbieding
 
