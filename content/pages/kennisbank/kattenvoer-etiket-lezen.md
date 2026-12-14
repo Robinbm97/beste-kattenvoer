@@ -21,13 +21,13 @@ faq:
   - q: Wat is ruwe as op een kattenvoer etiket?
     a: "Ruwe as is wat overblijft als je het voer verbrandt: de mineralen. Het is geen toegevoegde as en zegt op zichzelf weinig over kwaliteit."
 ---
-## Stap 1 bij kattenvoer etiket lezen: compleet of aanvullend?
+## Stap 1: compleet of aanvullend?
 
 Dit is de belangrijkste regel van het hele etiket. Staat er **compleet diervoeder** (of volledig diervoeder), dan bevat het voer alles wat je kat nodig heeft. Staat er **aanvullend diervoeder** of complementary, dan is het een extraatje. Prima naast compleet voer, maar niet als enige maaltijd.
 
 > Dit is de fout die ik het vaakst zie. Mensen kopen mooie blikjes met hele stukken vis, denken dat ze hun kat iets heel goeds geven, en geven eigenlijk elke dag een snack. Zonde, want het is ook nog eens duur.
 
-## Stap 2: ‘met kip’ op het kattenvoer etiket
+## Stap 2: wat betekent ‘met kip’?
 
 De Europese diervoederindustrie heeft afspraken over hoe je een ingrediënt in de naam mag gebruiken:
 
@@ -42,18 +42,18 @@ Dus “met kip” kan betekenen dat er 4 procent kip in zit. De rest van het vle
 
 [[foto brokken "Brokken in een kom, kattenvoer etiket lezen"]]
 
-## Stap 3: open of gesloten samenstelling op het kattenvoer etiket
+## Stap 3: open of gesloten samenstelling
 
 Bij een **open samenstelling** lees je categorieën: “vlees en dierlijke bijproducten”, “granen”, “plantaardige eiwitextracten”. Bij een **gesloten samenstelling** worden ingrediënten bij naam genoemd: “kip (30%), rijst, zalmolie”. Gesloten is duidelijker. Open is legaal en niet automatisch slechter, maar je weet minder.
 
-## Stap 4: analytische bestanddelen op het kattenvoer etiket
+## Stap 4: de analytische bestanddelen
 
 Hier staan de percentages ruw eiwit, ruw vet, ruwe celstof, ruwe as en vocht. Twee tips bij het lezen van het kattenvoer etiket:
 
 - **Vergelijk nat en droog niet zomaar.** Natvoer bestaat voor zo’n 80 procent uit water, dus de percentages zijn veel lager. Om eerlijk te vergelijken moet je terugrekenen naar droge stof.
 - **Ruwe as is geen as die erin gestopt is.** Het zijn de mineralen.
 
-## Stap 5: de voertabel op het kattenvoer etiket
+## Stap 5: de voertabel
 
 Op de verpakking staat hoeveel gram je kat per dag nodig heeft. Gebruik dat om de echte prijs uit te rekenen. Dat doe ik voor je in de [kattenvoer-vergelijker](/kattenvoer-vergelijken/). Wil je weten wat jouw kat per maand kost, gebruik dan de [kostencalculator](/kennisbank/kosten-kattenvoer-per-maand/).
 
@@ -104,7 +104,7 @@ Op het etiket staat niet hoeveel koolhydraten erin zitten. Dat moet je zelf uitr
 
 Wil je niet zelf rekenen? Ik heb het voor {{etiket_aantal}} soorten voer al gedaan. Je vindt ze in [alle kattenvoer met score](/kattenvoer/), en de valkuilen met granen staan bij [kattenvoer met granen en weinig eiwit](/wat-is-goed-kattenvoer/).
 
-## Kattenvoer etiket lezen in de winkel
+## In de winkel
 
 In de winkel heb je geen rekenmachine nodig. Kijk naar drie dingen: staat er "compleet" op, staat er een benoemde vleessoort vooraan, en hoe hoog is het eiwit? Voor brokken is boven de 34% op het etiket een goed teken; voor natvoer boven de 10%. Dat is niet precies, maar het helpt je snel de slechtste keuzes over te slaan. Thuis kun je dan de analyse van het voer opzoeken voor het hele verhaal.
 

@@ -62,7 +62,8 @@ const eur0 = (n) => '€' + Math.round(n).toLocaleString('nl-NL');
 const abs = (u) => site.url + u;
 const score = (n) => Number(n).toFixed(1).replace('.', ',');
 const nf = (n) => Number(n).toLocaleString('nl-NL');
-const imgUrl = (k, w = 1200, h = 0) => images[k].src + `?auto=format&fit=crop&w=${w}${h ? '&h=' + h : ''}&q=70`;
+// Eigen foto's staan in static/foto/ (src begint met '/'): die gaan zonder Unsplash-parameters de pagina in.
+const imgUrl = (k, w = 1200, h = 0) => images[k].src.startsWith('/') ? images[k].src : images[k].src + `?auto=format&fit=crop&w=${w}${h ? '&h=' + h : ''}&q=70`;
 const formLabel = { droog: 'Droogvoer', nat: 'Natvoer', vers: 'Vers vlees', snack: 'Snack', melk: 'Kattenmelk', overig: 'Overig' };
 const stageLabel = { kitten: 'Kitten', adult: 'Volwassen', senior: 'Senior' };
 const flagLabel = { graanvrij: 'Graanvrij', gesteriliseerd: 'Gesteriliseerd', gewicht: 'Light', gevoelig: 'Gevoelige maag', urinewegen: 'Urinewegen', haarballen: 'Haarballen', bio: 'Biologisch', binnenkat: 'Binnenkat', aanvullend: 'Aanvullend voer', dieet: 'Dieetvoer' };
@@ -986,7 +987,7 @@ function top10Html(pg) {
   const qrow = (r, i) => { const p = r.p; const os = shopOffers(p); const list = os.length ? os : [p.best]; const o = list[0];
     const btns = list.map((v, j) => `<a class="qb${j === 0 ? ' is-cheap' : ''}" href="${esc(affUrl(v, p))}" rel="sponsored nofollow noopener" target="_blank" data-out="${esc(p.id)}"><b>${eur(v.price)}</b><span>bij ${esc(v.shop)}</span>${list.length > 1 && v.ppk ? `<small>${eur(v.ppk)}/kg</small>` : ''}</a>`).join('');
     return `<tr><td class="q-img"><span class="q-nr">${i + 1}</span><img src="${esc(p.image)}" alt="${esc(p.short || p.name)}" loading="lazy" width="64" height="64"></td><th scope="row">${rows.mode === 'korting' && p.korting ? `<span class="q-lbl q-deal">-${Math.round(p.korting * 100)}%${p.kortingV ? ` · was ${eur(p.kortingV.price_old)}` : ''}</span> ` : ''}${r.label ? `<span class="q-lbl">${esc(r.label)}</span>` : ''}<a href="#top-${i + 1}">${esc(p.short || p.name)}</a><small>${p.score ? `<b class="q-sc">${score(p.score.total)}</b> ` : ''}${esc(p.brand)} · ${formLabel[p.form]} · ${esc(packLabel(o) || '')}</small></th><td data-l="Score">${p.score ? `<b class="sc">${score(p.score.total)}</b>` : '–'}</td><td data-l="Per dag" class="q-dag">${p.ppd ? eur(p.ppd) : '–'}</td><td data-l="Totaal">${eur(o.price)}</td><td data-l="Per kilo">${o.ppk ? eur(o.ppk) : '–'}</td><td class="q-buy">${btns}</td></tr>`; };
-  const quick = `<p class="q-intro">${esc(intro)} ${esc(rows.mode === 'korting' && !/minscore/.test(pg.top10 || '') ? 'De grootste echte korting staat bovenaan. Mijn score staat erbij, zodat je ziet of het voer ook zonder korting de moeite waard is.' : ORDER_TXT[rows.mode] || ORDER_TXT.score)}</p><div class="table-wrap"><table class="ttable qlist"><caption class="sr">Top ${rows.length} ${kw} met prijzen</caption><thead><tr><td></td><th scope="col">Voer</th><th scope="col">Score</th><th scope="col">Per dag</th><th scope="col">Totaal</th><th scope="col">Per kilo</th><th scope="col">Winkel</th></tr></thead><tbody>${rows.map(qrow).join('')}</tbody></table></div>`;
+  const quick = `<p class="q-intro">${esc(intro)} ${esc(rows.mode === 'korting' && !/minscore/.test(pg.top10 || '') ? 'De grootste echte korting staat bovenaan. Mijn score staat erbij, zodat je ziet of het voer ook zonder korting de moeite waard is.' : ORDER_TXT[rows.mode] || ORDER_TXT.score)}</p><div class="table-wrap"><table class="ttable qlist"><caption class="sr">Score, prijs per dag en winkel per product</caption><thead><tr><td></td><th scope="col">Voer</th><th scope="col">Score</th><th scope="col">Per dag</th><th scope="col">Totaal</th><th scope="col">Per kilo</th><th scope="col">Winkel</th></tr></thead><tbody>${rows.map(qrow).join('')}</tbody></table></div>`;
   const why = (r) => { const t = whyFor(r.p, pg); return t ? `<p class="why"><b>Waarom deze?</b> ${esc(t)}</p>` : ''; };
   return `<section class="top10" aria-labelledby="top10-kop">${quick}${fine}</section>${keuze}<section class="top10 top10-detail"><h2 id="top10-kop">Mijn top ${rows.length} ${kw} en wat ik eraan goed vind</h2>
 <div class="pgrid top10-grid">${rows.map((r, i) => `<div class="top10-item" id="top-${i + 1}"><span class="top10-nr" aria-label="Plek ${i + 1}">${i + 1}</span>${card(r.p, { pick: r.label || undefined, why: why(r) })}</div>`).join('')}</div></section>`;
@@ -1111,7 +1112,7 @@ ${site.google_verification ? `<meta name="google-site-verification" content="${s
 <body class="t-${p.template}">
 <a class="skip" href="#inhoud">Naar de inhoud</a>
 <script>(function(){var b=document.body,t=0;function f(){var s=window.scrollY>90;if(s!==t){t=s;b.classList.toggle('is-scrolled',s);}}addEventListener('scroll',f,{passive:true});f();document.addEventListener('click',function(e){var d=document.querySelector('.mobile-nav[open]');if(d&&!d.contains(e.target))d.removeAttribute('open');});})();</script>
-<div class="topbar" role="note"><div class="wrap"><span>Prijzen dagelijks bijgewerkt</span><span>${vars.aantal} producten van bol.com en Zooplus</span><span>Onafhankelijk: jij betaalt niets extra</span></div></div>
+<div class="topbar" role="note"><div class="wrap"><span>Prijzen dagelijks bijgewerkt</span><span>Gemaakt door Robin, baasje van Mila en Nala</span><span>Onafhankelijk: jij betaalt niets extra</span></div></div>
 <header class="site-header"><div class="wrap"><div class="header-pill">
 <a class="brand" href="/" aria-label="Beste kattenvoer, naar home">${logo}</a>
 <nav class="main-nav" aria-label="Hoofdmenu">${nav}</nav>
@@ -1313,6 +1314,14 @@ await (async () => {
   }
   console.log(`og: ${made} deelplaatjes gemaakt`);
 })();
+// DUMP=1 node src/build.mjs schrijft alle complete voeders naar reports/voer.json (voor het prijsonderzoek).
+if (process.env.DUMP) fs.mkdirSync(path.join(ROOT, 'reports'), { recursive: true }), fs.writeFileSync(path.join(ROOT, 'reports/voer.json'), JSON.stringify(FOOD.map((p) => ({ id: p.id, name: p.name, brand: p.brand, ean: p.ean, form: p.form, stage: p.stage, flags: p.flags, ppk: p.ppk, ppd: p.ppd, p100: p.p100, score: p.score && p.score.total, open: p.score && p.score.open, pDM: p.nut && p.nut.pDM, nfe: p.nut && p.nut.nfeDM, tier: p.tier, korting: p.korting, variants: p.variants.map((v) => ({ shop: v.shop, price: v.price, ppk: v.ppk, grams: v.grams, stock: v.in_stock })) }))));
+// ---------- aanbiedingspagina's: alleen de hub in Google ----------
+// Na de spam-update van 8-9 december 2026: tientallen bijna gelijke aanbiedingspagina's per merk en productlijn
+// lezen als doorway/scaled content. Ze blijven bestaan voor bezoekers (en interne links), maar met noindex
+// en buiten de sitemap. Alleen de hub met alle aanbiedingen mag de index in.
+const DEAL_HUB = '/beste-kattenvoer-aanbiedingen/';
+for (const p of pages) if (/aanbieding/.test(p.slug) && p.slug !== DEAL_HUB) p.index = false;
 const manifest = [];
 for (const p of pages) {
   if (p.status === 'draft') continue;

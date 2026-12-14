@@ -21,7 +21,7 @@ faq:
   - q: Hoe weet ik of mijn kat te dik is?
     a: "Je moet de ribben kunnen voelen zonder te drukken, en van bovenaf zie je een lichte taille. Twijfel je, laat het dan bij de dierenarts checken."
 ---
-## Hoeveel kattenvoer per dag: de vuistregel
+## De vuistregel
 
 Een gemiddelde volwassen huiskat van 4 kilo heeft per dag ruwweg 190 tot 250 kilocalorieën nodig: een rustige, gecastreerde binnenkat aan de onderkant, een actieve buitenkat aan de bovenkant. Hoeveel gram voer dat is, hangt af van hoe energierijk het voer is. Daarom verschilt het per merk. Deze tabel is een startpunt; de voertabel op de verpakking gaat altijd voor.
 
@@ -38,19 +38,19 @@ Geef je nat en droog door elkaar, deel dan allebei ongeveer door twee. Snoepjes 
 
 [[foto oranje "Rode kat eet de juiste hoeveelheid kattenvoer per dag"]]
 
-## Hoeveel kattenvoer per dag na sterilisatie?
+## Na sterilisatie
 
 Na sterilisatie of castratie daalt de energiebehoefte. Veel dierenartsen adviseren dan zo’n 20 procent minder te geven, of over te stappen op voer voor gesteriliseerde katten. Meer daarover bij [kattenvoer voor een gesteriliseerde kat](/beste-kattenvoer-gesteriliseerde-kat/).
 
-## Hoeveel kattenvoer per dag voor een kitten?
+## Voor een kitten
 
 Kittens hebben per kilo lichaamsgewicht veel meer energie nodig. Volg de voertabel van het kittenvoer, die gaat uit van leeftijd en gewicht. Lees verder bij [kittenvoer](/beste-kittenvoer/).
 
-## Te dik of te dun van het kattenvoer per dag?
+## Wordt je kat te dik of te dun?
 
 Voel aan de ribben: die moet je kunnen voelen onder een dun laagje vet. Van bovenaf zie je een lichte taille. Is je kat te zwaar, verminder dan geleidelijk met ongeveer 10 procent en weeg na een maand opnieuw. Valt je kat af zonder dat je iets veranderd hebt, ga dan naar de dierenarts.
 
-## Wat kost die hoeveelheid kattenvoer per dag?
+## Wat kost dat per dag?
 
 Met deze hoeveelheden reken ik op deze site de prijs per dag uit. Zo zie je dat gemiddeld droogvoer {{droog_mid_dag}} per dag kost en gemiddeld natvoer {{nat_mid_dag}}. Reken het voor jouw kat uit met de [kostencalculator](/kennisbank/kosten-kattenvoer-per-maand/).
 
@@ -87,10 +87,10 @@ Een kat in het wild eet tien tot twintig kleine prooien per dag. Daarom vinden v
 
 Heb je meerdere katten, let dan op wie wat eet. Vaak eet de ene kat zijn eigen bak leeg en daarna die van de ander. Voeren in aparte ruimtes lost dat op. Wat die porties per maand kosten, zie je bij [kosten kattenvoer per maand](/kennisbank/kosten-kattenvoer-per-maand/).
 
-## Hoeveel kattenvoer per dag bij een drachtige of zogende poes
+## Een drachtige of zogende poes
 
 Een drachtige poes heeft in de laatste weken meer energie nodig, en een poes die kittens zoogt al snel twee tot drie keer zoveel als normaal. Dan mag ze gerust zoveel eten als ze wil, het liefst kittenvoer: dat heeft meer energie en eiwit. Na het spenen bouw je de portie weer langzaam af naar haar normale hoeveelheid. Overleg bij twijfel met je dierenarts.
 
-## Hoeveel kattenvoer per dag als je weg bent
+## Als je een paar dagen weg bent
 
 Ga je een weekend weg, dan is een voerautomaat met een timer handiger dan een grote bak brokken neerzetten. Met een volle bak eet de ene kat alles in één dag op en heeft de andere niets meer. Een automaat geeft op vaste tijden een afgewogen portie. Voor langer dan een dag of twee is een oppas die ook even naar je kat kijkt nog altijd het beste.

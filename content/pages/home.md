@@ -32,7 +32,7 @@ Op dit moment vergelijk ik **{{aantal}} kattenproducten** van **{{aantal_merken}
 
 Wil je meteen weten wat ik zelf zou kopen, kijk dan bij [het beste kattenvoer](/beste-kattenvoer/). En wil je vooral besparen, dan staan de [kattenvoer aanbiedingen van deze week](/beste-kattenvoer-aanbiedingen/) voor je klaar.
 
-## Kattenvoer kiezen voor jouw kat
+## Welk voer past bij jouw kat?
 
 Waar ben je naar op zoek? Kies hieronder, dan zie je meteen het voer dat past en wat het per dag kost.
 
@@ -44,7 +44,7 @@ Dit zijn de bedragen die ik vandaag in de feed zie. Voordelig is de goedkoopste 
 
 [[budgettabel]]
 
-Het grootste verschil zit niet tussen merken, maar tussen **nat en droog**. Gemiddeld natvoer kost per dag ongeveer {{verschil_nat_droog}} keer zoveel als gemiddeld droogvoer. Dat betekent niet dat natvoer onzin is. Het extra vocht is fijn voor veel katten. Maar het betekent wel dat je met slim combineren veel kunt besparen.
+Het grootste verschil zit niet tussen merken maar tussen nat en droog: gemiddeld natvoer kost per dag ongeveer {{verschil_nat_droog}} keer zoveel als gemiddeld droogvoer. Natvoer is daarmee geen onzin, want het extra vocht is fijn voor veel katten, maar door slim te combineren hou je de maand wel betaalbaar. In mijn [prijsonderzoek van december 2026](/kattenvoer-prijsonderzoek-2026/) heb ik 600 voeders en vier weken prijzen naast elkaar gelegd. Duurder voer scoorde daar niet beter, en een flink deel van de aanbiedingen was minder goedkoop dan het leek.
 
 [[band samen "Goed voer hoeft niet duur" "Het grootste verschil zit niet in het merk, maar in nat of droog. Met slim combineren geef je je kat het beste en houd je de maand betaalbaar." "/beste-goedkope-kattenvoer/|Bekijk voordelig voer"]]
 
@@ -56,7 +56,7 @@ Je hoeft niet het duurste voer te kopen om goed voor je kat te zorgen. Dit zijn 
 
 Wil je meer weten over wat je voor weinig geld kunt kopen? Kijk bij [goedkoop kattenvoer](/beste-goedkope-kattenvoer/). Daar zet ik ook op een rij wanneer goedkoop juist duurkoop is.
 
-## Mijn favoriete kattenvoer per categorie
+## Mijn favorieten per categorie
 
 Mijn oordeel per merk is gebaseerd op het etiket, het assortiment en de prijs per dag. Ik test niet in een lab, en dat zal ik ook nooit doen alsof. Wat ik wel doe: lezen wat er staat, rekenen wat het kost en eerlijk zeggen wat ik ervan vind.
 
@@ -79,13 +79,13 @@ Een benoemde vleessoort. “Kip” zegt meer dan “vlees en dierlijke bijproduc
 
 Iets wat je kunt volhouden. Het beste voer is voer dat je kat goed verdraagt en dat jij elke maand kunt betalen. Wisselen kost je kat elke keer gewenning.
 
-## Kattenvoer vergelijken op jouw manier
+## Zelf vergelijken
 
 In de [kattenvoer-vergelijker](/kattenvoer-vergelijken/) filter je op nat of droog, leeftijd, graanvrij, gesteriliseerd en gevoelige maag. Je ziet bij elk product meteen de prijs per dag. En met de [kostencalculator](/kennisbank/kosten-kattenvoer-per-maand/) reken je uit wat jouw kat per maand kost.
 
 [[calc]]
 
-## Beste kattenvoer kiezen zonder gedoe
+## Snel kiezen zonder gedoe
 
 Heb je weinig tijd? Dan is dit mijn snelle route. Kies eerst nat, droog of een mix. Bepaal daarna wat je per dag wilt uitgeven. Open dan de vergelijker, zet dat bedrag als maximum en sorteer op hoogste score. Lees van de bovenste twee de analyse, en koop er één in een kleine verpakking. Lust je kat het en blijft zijn ontlasting goed, dan heb je je voer gevonden. Zo simpel kan het zijn.
 

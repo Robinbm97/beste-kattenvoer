@@ -33,7 +33,7 @@ keuze: |
 
   **De beste Purina ONE kattenbrokken zijn nu {{top1}}**: {{top1_eiwit}} eiwit in de droge stof voor {{top1_dag}} per dag.
 ---
-## Purina ONE in het kort
+## In het kort
 
 Purina ONE is een merk van Nestlé Purina, net als Felix, Gourmet en Pro Plan. In Nederland koop je het in de supermarkt, bij de dierenwinkel en online. De brokken zijn er voor elke levensfase: Junior voor kittens, Adult, Sterilcat voor gesteriliseerde katten, en varianten voor binnenkatten en een gevoelige maag.
 
@@ -57,7 +57,7 @@ Purina ONE zit qua prijs in het midden. In een losse zak van 1,5 kilo betaal je 
 
 Purina ONE staat daarom vaak in de aanbieding als voordeelpak. Alle kortingen van vandaag staan bij [Purina ONE aanbieding](/purina-one-aanbieding/). Wat ik van het merk als geheel vind, ook het natvoer, lees je bij [mijn oordeel over Purina ONE](/merken/purina-one/).
 
-## Beter dan Purina ONE voor hetzelfde geld
+## Beter voor hetzelfde geld
 
 Wil je meer eiwit voor ongeveer dezelfde prijs per dag? Dit zijn de brokken die bij mij hoger scoren en niet duurder zijn dan een gemiddelde Purina ONE:
 

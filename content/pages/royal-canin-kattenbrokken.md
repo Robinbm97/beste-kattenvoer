@@ -33,7 +33,7 @@ keuze: |
 
   **De beste Royal Canin kattenbrokken zijn nu {{top1}}**: {{top1_eiwit}} eiwit in de droge stof voor {{top1_dag}} per dag.
 ---
-## Royal Canin in het kort
+## In het kort
 
 Royal Canin is een Frans merk dat bij Mars hoort, net als Whiskas, Sheba en Perfect Fit. Het is groot geworden via dierenartsen en fokkers. In de feeds van bol.com en Zooplus staan meer dan honderd soorten Royal Canin-brokken. Van een groot deel daarvan ken ik de voedingswaarden, en die heb ik allemaal doorgerekend.
 
@@ -59,7 +59,7 @@ Royal Canin staat bijna altijd ergens in de aanbieding. De kortingen van vandaag
 
 Naast het gewone voer maakt Royal Canin dieetvoer, zoals Urinary S/O, Renal en Gastrointestinal. Dat is voer voor een kat met een aandoening, en dat geef je alleen als je dierenarts het adviseert. Een korting is geen reden om ermee te beginnen of te stoppen. Wat ik over dieetvoer weet, staat bij [kattenvoer volgens de dierenarts](/beste-kattenvoer-volgens-dierenarts/).
 
-## Royal Canin of iets anders?
+## Of toch iets anders?
 
 Royal Canin is een goede keuze als je kat het graag eet en je een van de betere soorten kiest. Wil je meer eiwit voor minder geld? Dit zijn brokken die bij mij hoger scoren:
 

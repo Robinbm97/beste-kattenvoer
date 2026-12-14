@@ -43,7 +43,7 @@ Droogvoer is per dag veel goedkoper. Gemiddeld kost natvoer ongeveer {{verschil_
 
 > Mijn eerlijke advies: natvoer of droogvoer is voor de meeste katten geen keuze die je hoeft te maken. Eén maaltijd nat per dag en verder droog. Dan heeft je kat het vocht en jij een betaalbare maand.
 
-## Natvoer of droogvoer: wat kost het per maand?
+## Wat kost het per maand?
 
 [[budgettabel]]
 
@@ -77,7 +77,7 @@ Een paar praktische tips bij het combineren:
 
 > Twijfel je wat je kat het liefst heeft, zet dan een keer beide neer. De meeste katten kiezen het natvoer. Dat zegt ook iets.
 
-## Natvoer of droogvoer voor de tanden?
+## Wat is beter voor de tanden?
 
 Je hoort vaak dat brokken de tanden schoonhouden. Dat klopt maar een beetje. Een gewone brok breekt meteen als je kat erop bijt, en schuurt nauwelijks langs de tanden. Er bestaan speciale tandbrokken die wel iets doen, maar tandenpoetsen en controle bij de dierenarts doen veel meer. Kies dus niet voor droogvoer vanwege de tanden alleen.
 
@@ -90,7 +90,7 @@ Je hoort vaak dat brokken de tanden schoonhouden. Dat klopt maar een beetje. Een
 
 Welk natvoer en welke brokken goed scoren, zie je bij [het beste natvoer](/beste-natvoer-kat/) en [het beste droogvoer](/beste-kattenbrokken/).
 
-## Natvoer of droogvoer voor een kitten
+## Voor een kitten
 
 Kittens kunnen beide eten, en het is juist slim om ze aan allebei te laten wennen. Katten krijgen op jonge leeftijd een voorkeur voor bepaalde geuren en structuren. Een kat die als kitten alleen brokken heeft gehad, weigert later soms natvoer, en dat is lastig als hij ooit voor zijn blaas of nieren meer vocht nodig heeft. Geef een kitten dus allebei, het liefst van een paar verschillende soorten. Bekijk het beste voer voor jonge katten bij [kittenvoer](/beste-kittenvoer/).
 
