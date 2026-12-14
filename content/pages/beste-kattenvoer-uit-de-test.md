@@ -31,7 +31,7 @@ keuze: |
 
   Natvoer past het best bij wat de Consumentenbond goed voer noemt: veel vocht, veel eiwit, weinig koolhydraten. **Mijn eigen nummer 1 daarbinnen is nu {{top1}}**, met een score van {{top1_score}} voor {{top1_dag}} per dag.
 ---
-## Wat de kattenvoer test van de Consumentenbond zegt
+## Wat de Consumentenbond zegt
 
 De Consumentenbond kijkt vooral naar de samenstelling. Hun expert noemt goed voer: veel vocht, veel eiwit en zo weinig mogelijk koolhydraten zoals zetmeel. Dat sluit aan bij onderzoek naar wat wilde katten eten: vooral eiwit en vet.
 

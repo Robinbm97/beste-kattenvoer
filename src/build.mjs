@@ -62,7 +62,8 @@ const eur0 = (n) => '€' + Math.round(n).toLocaleString('nl-NL');
 const abs = (u) => site.url + u;
 const score = (n) => Number(n).toFixed(1).replace('.', ',');
 const nf = (n) => Number(n).toLocaleString('nl-NL');
-const imgUrl = (k, w = 1200, h = 0) => images[k].src + `?auto=format&fit=crop&w=${w}${h ? '&h=' + h : ''}&q=70`;
+// Eigen foto's staan in static/foto/ (src begint met '/'): die gaan zonder Unsplash-parameters de pagina in.
+const imgUrl = (k, w = 1200, h = 0) => images[k].src.startsWith('/') ? images[k].src : images[k].src + `?auto=format&fit=crop&w=${w}${h ? '&h=' + h : ''}&q=70`;
 const formLabel = { droog: 'Droogvoer', nat: 'Natvoer', vers: 'Vers vlees', snack: 'Snack', melk: 'Kattenmelk', overig: 'Overig' };
 const stageLabel = { kitten: 'Kitten', adult: 'Volwassen', senior: 'Senior' };
 const flagLabel = { graanvrij: 'Graanvrij', gesteriliseerd: 'Gesteriliseerd', gewicht: 'Light', gevoelig: 'Gevoelige maag', urinewegen: 'Urinewegen', haarballen: 'Haarballen', bio: 'Biologisch', binnenkat: 'Binnenkat', aanvullend: 'Aanvullend voer', dieet: 'Dieetvoer' };
@@ -1111,7 +1112,7 @@ ${site.google_verification ? `<meta name="google-site-verification" content="${s
 <body class="t-${p.template}">
 <a class="skip" href="#inhoud">Naar de inhoud</a>
 <script>(function(){var b=document.body,t=0;function f(){var s=window.scrollY>90;if(s!==t){t=s;b.classList.toggle('is-scrolled',s);}}addEventListener('scroll',f,{passive:true});f();document.addEventListener('click',function(e){var d=document.querySelector('.mobile-nav[open]');if(d&&!d.contains(e.target))d.removeAttribute('open');});})();</script>
-<div class="topbar" role="note"><div class="wrap"><span>Prijzen dagelijks bijgewerkt</span><span>${vars.aantal} producten van bol.com en Zooplus</span><span>Onafhankelijk: jij betaalt niets extra</span></div></div>
+<div class="topbar" role="note"><div class="wrap"><span>Prijzen dagelijks bijgewerkt</span><span>Gemaakt door Robin, baasje van Mila en Nala</span><span>Onafhankelijk: jij betaalt niets extra</span></div></div>
 <header class="site-header"><div class="wrap"><div class="header-pill">
 <a class="brand" href="/" aria-label="Beste kattenvoer, naar home">${logo}</a>
 <nav class="main-nav" aria-label="Hoofdmenu">${nav}</nav>
@@ -1313,6 +1314,14 @@ await (async () => {
   }
   console.log(`og: ${made} deelplaatjes gemaakt`);
 })();
+// DUMP=1 node src/build.mjs schrijft alle complete voeders naar reports/voer.json (voor het prijsonderzoek).
+if (process.env.DUMP) fs.mkdirSync(path.join(ROOT, 'reports'), { recursive: true }), fs.writeFileSync(path.join(ROOT, 'reports/voer.json'), JSON.stringify(FOOD.map((p) => ({ id: p.id, name: p.name, brand: p.brand, ean: p.ean, form: p.form, stage: p.stage, flags: p.flags, ppk: p.ppk, ppd: p.ppd, p100: p.p100, score: p.score && p.score.total, open: p.score && p.score.open, pDM: p.nut && p.nut.pDM, nfe: p.nut && p.nut.nfeDM, tier: p.tier, korting: p.korting, variants: p.variants.map((v) => ({ shop: v.shop, price: v.price, ppk: v.ppk, grams: v.grams, stock: v.in_stock })) }))));
+// ---------- aanbiedingspagina's: alleen de hub in Google ----------
+// Na de spam-update van 8-9 december 2026: tientallen bijna gelijke aanbiedingspagina's per merk en productlijn
+// lezen als doorway/scaled content. Ze blijven bestaan voor bezoekers (en interne links), maar met noindex
+// en buiten de sitemap. Alleen de hub met alle aanbiedingen mag de index in.
+const DEAL_HUB = '/beste-kattenvoer-aanbiedingen/';
+for (const p of pages) if (/aanbieding/.test(p.slug) && p.slug !== DEAL_HUB) p.index = false;
 const manifest = [];
 for (const p of pages) {
   if (p.status === 'draft') continue;

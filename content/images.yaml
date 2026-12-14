@@ -15,3 +15,6 @@ poot: { src: "https://images.unsplash.com/photo-1511275539165-cc46b1ee89bf", cre
 tabbies: { src: "https://images.unsplash.com/photo-1527416876370-fb74d128c3dc", credit: "Nathalie Jolie / Unsplash" }
 egel: { src: "https://images.unsplash.com/photo-1605369179729-4036b4d829cb", credit: "Alexas_Fotos / Unsplash" }
 hondkat: { src: "https://images.unsplash.com/photo-1509205477838-a534e43a849f", credit: "Anusha Barwa / Unsplash" }
+# Eigen foto's: zet het bestand in static/foto/ en voeg een regel toe zoals hieronder.
+# Gebruik ze in plaats van Unsplash op /over-mij/ en bij productnotities: dat is het sterkste bewijs dat je de katten en het voer echt kent.
+# mila-nala: { src: "/foto/mila-nala.jpg", credit: "Robin" }

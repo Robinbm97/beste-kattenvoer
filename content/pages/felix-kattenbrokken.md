@@ -33,7 +33,7 @@ keuze: |
 
   **De beste Felix kattenbrokken zijn nu {{top1}}**: {{top1_eiwit}} eiwit in de droge stof voor {{top1_dag}} per dag.
 ---
-## Felix brokken in het kort
+## In het kort
 
 Felix is een merk van Nestlé Purina. De brokken heten meestal Dubbel Zo Lekker: twee soorten brokjes door elkaar, bijvoorbeeld kip en rund. Er zijn ook varianten voor kittens (Junior) en voor binnenkatten (Inhome). Je koopt ze in de meeste supermarkten, en online in grotere zakken.
 
@@ -47,7 +47,7 @@ Daarnaast is het etiket vaag. Op de zak staat vaak "granen" en "vlees en dierlij
 
 Het natvoer van Felix scoort juist goed. Als je het water wegrekent, heeft dat veel eiwit en weinig koolhydraten, voor weinig geld. Mijn oordeel over het hele merk staat bij [Felix kattenvoer](/merken/felix/).
 
-## Felix brokken: kitten en binnenkat
+## Voor kittens en binnenkatten
 
 **Felix Junior** heeft iets meer eiwit dan de gewone Felix en scoort daardoor beter. Toch zou ik voor een kitten verder kijken. Kittens groeien hard en hebben juist veel eiwit nodig. Betere keuzes staan bij [het beste kittenvoer](/beste-kittenvoer/).
 

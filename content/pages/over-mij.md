@@ -9,27 +9,23 @@ seo_title: "Over Robin | Kattenbaasje en maker van Beste-kattenvoer.nl"
 meta_description: "Wie maakt Beste-kattenvoer.nl? Robin, baasje van Mila en Nala. Hoe ik kattenvoer vergelijk, waar de prijzen vandaan komen en hoe ik eerlijk geld verdien."
 image: duo
 image_alt: "Twee katten eten samen uit een voerbak"
-updated: 2026-11-21
+updated: 2026-12-14
 published: 2026-11-18
 ---
 ## Mila en Nala
 
-Mila en Nala zijn mijn twee katten. **Mila is een zwarte Europese korthaar, Nala een zilvergrijze Britse korthaar.** Het zijn binnenkatten, en op TikTok volgen ruim 7.500 mensen hun avonturen via [@katplezier](https://www.tiktok.com/@katplezier). Naast mijn websites ben ik vrijwilliger bij een dierenasiel.
+Mila en Nala zijn mijn twee katten. Mila is een zwarte Europese korthaar, Nala een zilvergrijze Britse korthaar, en het zijn allebei binnenkatten. Op TikTok volgen ruim 7.500 mensen hun avonturen via [@katplezier](https://www.tiktok.com/@katplezier), en naast mijn websites ben ik vrijwilliger bij een dierenasiel.
 
-## Waarom een site over kattenvoer?
+## Waarom ik over kattenvoer schrijf
 
-Met twee katten gaat er elke maand flink wat voer doorheen. Ik merkte dat ik vooral kocht op gevoel en op de voorkant van de zak. Toen ik ging rekenen per dag en het etiket ging lezen, vielen er dingen op die ik niet had verwacht: mooi natvoer dat eigenlijk aanvullend was, en goedkope merken die beter waren dan ik dacht.
+Met twee katten gaat er elke maand flink wat voer doorheen, en lange tijd kocht ik vooral op gevoel en op wat er voorop de zak stond. Pas toen ik ging rekenen per dag en het etiket echt ging lezen, vielen me dingen op die ik niet had verwacht: mooi natvoer dat eigenlijk aanvullend voer bleek te zijn, en goedkope merken die beter in elkaar zaten dan ik dacht. Dat wilde ik delen, zonder iemand een schuldgevoel aan te praten, want niet iedereen heeft hetzelfde budget en duur is lang niet altijd beter. In mijn [prijsonderzoek van december 2026](/kattenvoer-prijsonderzoek-2026/) zie je dat ook terug: bij natvoer kostten de soorten met de hoogste score per dag zelfs minder dan de soorten met de laagste.
 
-Dat wilde ik delen. Zonder iemand een schuldgevoel aan te praten, want niet iedereen heeft hetzelfde budget. En zonder te doen alsof duur altijd beter is.
+## Hoe ik vergelijk, en wat ik niet doe
 
-[[foto samen "Twee katten liggen samen op een bank"]]
-
-## Hoe ik vergelijk
-
-De prijzen en producten komen elke dag van bol.com en Zooplus. Ik reken de prijs per kilo uit en de prijs per dag voor een volwassen kat van 4 kilo. Per merk lees ik het etiket en bekijk ik het assortiment, en daar geef ik mijn eigen oordeel over. **Ik test niet in een lab en ik heb niet elk voer aan mijn eigen katten gegeven.** Dat zeg ik er eerlijk bij.
+De prijzen en producten haal ik elke nacht op bij bol.com en Zooplus. Daarmee reken ik de prijs per kilo en per dag uit voor een volwassen kat van 4 kilo, en ik bewaar elke prijs, zodat ik kan zien of een aanbieding echt goedkoper is dan normaal. Per merk lees ik het etiket en bekijk ik het assortiment, en daar geef ik mijn eigen oordeel over. Ik test niet in een lab en ik heb lang niet elk voer aan mijn eigen katten gegeven. Staat er bij een product een stukje "mijn ervaring", dan hebben Mila en Nala het echt gegeten. Staat dat er niet, dan is het een analyse van het etiket en de prijs, en dat zeg ik er dan ook bij.
 
 ## Hoe ik geld verdien
 
-Knoppen naar webshops zijn partnerlinks. Koop je via zo’n link, dan krijg ik een kleine vergoeding van de webshop. Jij betaalt niets extra. Een merk kan geen hogere plek of score kopen.
+De knoppen naar webshops zijn partnerlinks. Koop je via zo'n link, dan krijg ik een kleine vergoeding van de webshop en betaal jij niets extra. Een merk kan bij mij geen hogere plek of score kopen.
 
 Vragen, tips of een fout gezien? Laat het me weten via [contact](/contact/).

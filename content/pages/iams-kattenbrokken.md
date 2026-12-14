@@ -31,7 +31,7 @@ keuze: |
 
   **De beste IAMS kattenbrokken zijn nu {{top1}}**: {{top1_eiwit}} eiwit in de droge stof voor {{top1_dag}} per dag.
 ---
-## IAMS in het kort
+## In het kort
 
 IAMS is een Amerikaans merk dat nu van Spectrum Brands is. In Nederland koop je het vooral online, bij bol.com en Zooplus, en bij sommige dierenwinkels. Bijna alles is droogvoer. Je ziet twee lijnen: Proactive Health en Advanced Nutrition, met varianten voor kittens, volwassen katten, gesteriliseerde katten en oudere katten.
 

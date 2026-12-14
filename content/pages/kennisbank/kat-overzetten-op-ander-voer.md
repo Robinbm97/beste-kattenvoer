@@ -36,7 +36,7 @@ Heeft je kat een gevoelige maag, neem dan twee weken in plaats van tien dagen.
 
 [[foto kittens "Twee kittens op een krabpaal, kat overzetten op ander voer"]]
 
-## Kat overzetten op ander voer: tips voor kieskeurige katten
+## Tips voor kieskeurige katten
 
 Meng goed. Bij brokken: schud oud en nieuw door elkaar, zodat je kat niet alleen de oude eruit vist.
 
@@ -46,7 +46,7 @@ Blijf rustig. Katten voelen het als je staat te wachten tot ze eten. Zet de bak 
 
 Geen snoepjes. Tijdens het overstappen geen snacks, anders wacht je kat op iets beters.
 
-## Wanneer stop je met je kat overzetten op ander voer?
+## Wanneer stop je ermee?
 
 Krijgt je kat diarree, gaat hij braken of eet hij een dag niet, ga dan terug naar het oude voer en bel bij aanhoudende klachten de dierenarts. Soms past een voer gewoon niet. Lees verder bij [kattenvoer voor een gevoelige maag](/beste-kattenvoer-gevoelige-maag/).
 
@@ -67,7 +67,7 @@ Ook zijn katten gewoontedieren. Geur, vorm en structuur van het voer doen er voo
 - Maak de brokken eerst iets vochtig met een scheutje lauw water, en maak ze steeds droger.
 - Zet altijd vers water neer. Een kat die van nat naar droog gaat, moet ineens veel meer drinken.
 
-## Kat overzetten op ander voer bij een gevoelige maag
+## Bij een gevoelige maag
 
 Heeft je kat snel last van zijn maag, neem dan twee weken in plaats van één. Begin met tien procent nieuw voer en verhoog pas als de ontlasting drie dagen goed is. Gaat het mis, ga dan een stap terug en blijf daar een paar dagen.
 
@@ -84,7 +84,7 @@ Wissel ook niet te veel tegelijk. Als je van merk wisselt, kies dan bij voorkeur
 
 Twijfel je welk voer het moet worden, gebruik dan de [vergelijker](/kattenvoer-vergelijken/) om op eiwit en prijs per dag te filteren, of lees eerst [wat goed kattenvoer is](/wat-is-goed-kattenvoer/).
 
-## Kat overzetten op ander voer met meerdere katten
+## Met meerdere katten in huis
 
 Heb je meer katten en wil je iedereen op hetzelfde nieuwe voer zetten, doe het dan bij iedereen tegelijk en in hetzelfde tempo. Anders gaat de ene kat het nieuwe voer van de ander stelen, of juist het oude. Moet één kat een dieet, voer hem dan apart, bijvoorbeeld in een andere kamer of met een voerbak die alleen opengaat voor zijn chip. Zo weet je zeker dat het dieet ook echt bij de juiste kat terechtkomt.
 
