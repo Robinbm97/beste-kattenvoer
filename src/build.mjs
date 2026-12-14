@@ -995,6 +995,8 @@ function top10Html(pg) {
 for (const p of pages) {
   if (!p.top10) continue;
   p._top10 = top10Of(p);
+  // Een 'beste'-lijst met minder dan 3 producten is geen vergelijking: wel bereikbaar, niet in Google.
+  if (p._top10 && p._top10.length < 3 && p.slug.startsWith('/beste-')) p.index = false;
   // aanbiedingspagina's: cijfers uit dezelfde lijst als de tabel bovenaan
   const dl = p.deallijst ? dealRows(parseArgs(p.deallijst)) : null;
   const t = dl ? dl[0] : p._top10 && p._top10[0].p;
