@@ -11,7 +11,7 @@ meta_description: "Beste kattenvoer: nu {{top1_merk}}, met {{top1_eiwit}} eiwit 
 image: kom
 image_alt: "Kat eet het beste kattenvoer uit een metalen voerbak"
 featured: smolke
-updated: 2026-12-06
+updated: 2026-12-15
 published: 2026-11-18
 sources: [fediaf, claims, wsava]
 related: [/beste-goedkope-kattenvoer/, /kattenvoer-vergelijken/, /kennisbank/kattenvoer-etiket-lezen/, /merken/]
@@ -68,7 +68,7 @@ Prima voer, maar het verschil met de goedkope top is kleiner dan de prijs doet v
 
 ## Bekende merken die ik zou laten liggen
 
-[[mini ids=royal-canin-indoor-27-kattenvoer-10kg-voor-de-volwassen-binnenkat-xn12c,edgard-en-cooper-kattenvoer-adult-kip-4-kg-1384y,renske-kat-senior-cmid4]]
+[[mini ids=royal-canin-indoor-27-kattenvoer-voor-de-volwassen-binnenkat-xn12c,edgard-en-cooper-adult-kattenvoer-brokjes-verse-kip-graanvrij-1th9b,renske-kat-adult-verse-kattenbrokken-eend-1lvvo]]
 
 Slecht voor je kat is het niet, het is allemaal compleet voer. Maar je betaalt meer voor minder eiwit, en voor hetzelfde geld koop je gewoon beter voer. Dat zeg ik liever eerlijk dan dat ik doe alsof een bekende naam automatisch goed is.
 

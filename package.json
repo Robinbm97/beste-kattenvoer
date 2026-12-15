@@ -1,8 +1,8 @@
 {
-  "name": "bestekattenverzekering",
+  "name": "beste-kattenvoer",
   "private": true,
   "type": "module",
-  "description": "SEO-first vergelijkingssite voor kattenverzekeringen. Statisch gebouwd, gehost op Cloudflare Pages.",
+  "description": "Vergelijkingssite voor kattenvoer (beste-kattenvoer.nl). Statisch gebouwd, gehost op Cloudflare Pages.",
   "scripts": {
     "build": "node src/build.mjs && node src/seo-check.mjs",
     "seo": "node src/seo-check.mjs",

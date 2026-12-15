@@ -14,13 +14,13 @@ meta_description: "Beste kattenbrokken: nu {{top1_merk}}, met {{top1_eiwit}} eiw
 image: bak
 image_alt: "Grijze kat zit in een voerbak, het beste droogvoer voor katten"
 featured: iams
-updated: 2026-12-08
+updated: 2026-12-15
 published: 2026-11-18
 sources: [consumentenbond, fediaf, wsava, claims]
 related: [/beste-natvoer-kat/, /beste-eiwitrijk-kattenvoer/, /beste-kattenvoer-grootverpakking/, /beste-goedkope-kattenvoer/, /beste-kattenvoer/]
 faq:
   - q: Welk droogvoer is het beste voor katten?
-    a: "In mijn vergelijking scoort Natural Health Graanvrij Adult Carnivore het hoogst: {{p:natural-health-graanvrij-kattenvoer-adult-carnivore-10-kg-kat-1u0sh:eiwit}} eiwit en ongeveer {{p:natural-health-graanvrij-kattenvoer-adult-carnivore-10-kg-kat-1u0sh:kh}} koolhydraten in droge stof, voor {{p:natural-health-graanvrij-kattenvoer-adult-carnivore-10-kg-kat-1u0sh:dag}} per dag. Wil je het beste droogvoer voor katten voor weinig geld, dan is IAMS Adult Kip in de zak van 10 kilo mijn keuze."
+    a: "In mijn vergelijking scoort Natural Health Graanvrij Adult Carnivore het hoogst: {{p:natural-health-graanvrij-kattenvoer-adult-carnivore-kat-1u0sh:eiwit}} eiwit en ongeveer {{p:natural-health-graanvrij-kattenvoer-adult-carnivore-kat-1u0sh:kh}} koolhydraten in droge stof, voor {{p:natural-health-graanvrij-kattenvoer-adult-carnivore-kat-1u0sh:dag}} per dag. Wil je het beste droogvoer voor katten voor weinig geld, dan is IAMS Adult Kip in de zak van 10 kilo mijn keuze."
   - q: Wat is volgens de Consumentenbond het beste kattenvoer?
     a: "De Consumentenbond noemt voer het best als het veel vocht, veel eiwit en zo weinig mogelijk koolhydraten bevat. Brokken zijn volgens hun deskundige prima, maar niet ideaal, omdat er geen vocht in zit. Zoek je het beste droogvoer voor katten, let dan vooral op een hoog eiwitgehalte en weinig koolhydraten, en zorg voor genoeg water."
   - q: Welk kattenvoer raden dierenartsen aan?
@@ -93,7 +93,7 @@ Op brokken zie ik de meeste kortingen, vaak op grote zakken. Ik zet alle korting
 
 ## Brokken die ik zou laten staan
 
-[[mini ids=royal-canin-indoor-27-kattenvoer-10kg-voor-de-volwassen-binnenkat-xn12c,edgard-en-cooper-kattenvoer-adult-kip-4-kg-1384y,whiskas-kattenbrokken-adult-ihqsu]]
+[[mini ids=royal-canin-indoor-27-kattenvoer-voor-de-volwassen-binnenkat-xn12c,edgard-en-cooper-adult-kattenvoer-brokjes-verse-kip-graanvrij-1th9b,whiskas-adult-1-kip-kattenbrokken-1cr8l]]
 
 Bekend betekent niet beter. Weinig eiwit, en bij de eerste twee betaal je er ook nog flink voor.
 

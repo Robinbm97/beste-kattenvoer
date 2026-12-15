@@ -12,7 +12,7 @@ meta_description: "IAMS kattenbrokken nagerekend: nu wint {{top1_merk}} met {{to
 image: bak
 image_alt: "Kat eet IAMS kattenbrokken uit een bak"
 featured: iams
-updated: 2026-12-08
+updated: 2026-12-15
 published: 2026-12-08
 sources: [fediaf, claims, zooplus_feed, bol_api]
 related: [/merken/iams/, /beste-kattenbrokken/, /beste-goedkope-kattenvoer/, /beste-kattenvoer-grootverpakking/]
@@ -45,13 +45,13 @@ Met één kat is een zak van 10 kilo ruim zes maanden open, en zo lang blijven b
 
 Meer over grote zakken lees je bij [kattenvoer in grootverpakking](/beste-kattenvoer-grootverpakking/).
 
-## Wat zit er in IAMS-brokken?
+## Wat zit er in de zak?
 
 Op de zak van IAMS Adult staat kip vooraan, gevolgd door granen zoals maïs en tarwe. Het eiwit komt daardoor uit op zo'n 36 tot 40% van de droge stof. Bij de Kitten & Junior-brokken is het iets hoger.
 
 De koolhydraten zijn wat hoger dan bij de beste brokken in mijn vergelijking. Voor een gezonde kat is dat geen probleem, maar weeg de portie af: met zulke brokken geef je snel te veel. Hoeveel gram je geeft, staat bij [hoeveel kattenvoer per dag](/kennisbank/hoeveel-kattenvoer-per-dag/).
 
-## IAMS voor kittens, gesteriliseerde en oudere katten
+## Voor kittens, gesteriliseerde en oudere katten
 
 Kitten & Junior heeft het meeste eiwit en scoort het best. Voor een kitten is dat een goede, betaalbare keuze; andere opties staan bij [het beste kittenvoer](/beste-kittenvoer/). Sterilised of Light heeft minder calorieën, voor een geholpen kat die makkelijk aankomt. Senior 7+ is bedoeld voor katten vanaf een jaar of zeven. Daarvoor kun je ook kijken bij [voer voor oudere katten](/beste-kattenvoer-oudere-katten/).
 
