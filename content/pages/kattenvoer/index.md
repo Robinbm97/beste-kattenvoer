@@ -11,9 +11,9 @@ seo_title: "Alle kattenvoer | {{etiket_aantal}} soorten met score en prijs per d
 meta_description: "Alle kattenvoer met mijn score: {{etiket_aantal}} soorten waarvan ik het etiket ken, met eiwit, koolhydraten en prijs per dag. Zoek je eigen zak op."
 image: tabbies
 image_alt: "Twee gestreepte katten, alle kattenvoer met score"
-updated: 2026-11-21
+updated: 2026-12-15
 published: 2026-11-18
 ---
-Hieronder staat elk droog- en natvoer waarvan ik het etiket heb kunnen lezen, gegroepeerd per merk. Achter elke naam staat onze score van 1 tot 10. Hoe die score tot stand komt, lees je bij [hoe ik kattenvoer score](/hoe-wij-scoren/). Wil je filteren op prijs of leeftijd, gebruik dan de [vergelijker](/kattenvoer-vergelijken/).
+Hieronder staat per merk het voer met de hoogste score van 1 tot 10, met een link naar alle soorten van dat merk. Hoe die score tot stand komt, lees je bij [hoe ik kattenvoer score](/hoe-wij-scoren/). Wil je filteren op prijs of leeftijd, gebruik dan de [vergelijker](/kattenvoer-vergelijken/).
 
 [[alleproducten]]

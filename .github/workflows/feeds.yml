@@ -22,11 +22,17 @@ jobs:
         run: node scripts/fetch-feeds.mjs
       - name: Prijsgeschiedenis bijwerken
         run: node scripts/prijshistorie.mjs
+      - name: URL-register bijwerken
+        # Bouwt de site één keer met de nieuwe feed, zodat data/product-urls.json de URL's van vandaag kent.
+        # Zo houden producten hun URL als bol.com of Zooplus een titel aanpast (zie src/url-registry.mjs).
+        run: |
+          npm ci --no-audit --no-fund
+          URL_REGISTRY_WRITE=1 node src/build.mjs
       - name: Wijzigingen opslaan
         run: |
           git config user.name "feed-bot"
           git config user.email "feed-bot@users.noreply.github.com"
-          git add data/feed data/prijshistorie.json
+          git add data/feed data/prijshistorie.json data/product-urls.json
           git diff --cached --quiet && echo "geen wijzigingen" && exit 0
           git commit -m "Productfeeds bijgewerkt"
           git pull --rebase

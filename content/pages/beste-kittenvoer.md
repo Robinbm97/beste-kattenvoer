@@ -13,7 +13,7 @@ meta_description: "Beste kittenvoer: nu {{top1_merk}}, veel eiwit en de juiste c
 image: kittens
 image_alt: "Twee kittens op een krabpaal wachten op kittenvoer"
 featured: edgard-en-cooper
-updated: 2026-11-28
+updated: 2026-12-15
 published: 2026-11-18
 sources: [fediaf, fediaf_mineralen, wsava]
 related: [/beste-kattenvoer/, /kennisbank/hoeveel-kattenvoer-per-dag/, /kennisbank/kat-overzetten-op-ander-voer/]
@@ -54,7 +54,7 @@ Gaat het je vooral om eiwit? Kijk dan hier. Gewoon kattenvoer is voor een kitten
 
 Sommig kittenvoer zou ik zelf laten staan. Royal Canin Kitten krijg je vaak mee van de fokker. Prima voer, maar elders krijg je meer eiwit voor minder geld.
 
-[[mini ids=royal-canin-kitten-kattenvoer-10kg-kittens-van-4-tot-12-maanden-1oflk,orijen-kitten-kattenvoer-2x-1-8-kg-1mkqf]]
+[[mini ids=royal-canin-kitten-kattenvoer-kittens-van-4-tot-12-maanden-1oflk,orijen-kitten-kattenvoer-1mkqf]]
 
 ## Hoeveel voer krijgt een kitten per dag?
 

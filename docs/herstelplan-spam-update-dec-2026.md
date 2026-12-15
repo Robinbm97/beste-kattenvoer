@@ -22,3 +22,13 @@ Wat er die dagen live ging: op 8 en 9 december kwamen er tientallen automatisch 
 4. Een TikTok over het prijsonderzoek (bijvoorbeeld de doorgestreepte prijzen) met een link naar de pagina. Dat is ook de eerste echte backlink-kans.
 5. Een paar weken niets nieuws in bulk publiceren. Liever één pagina per week die beter is dan wat er nu rankt.
 6. Geduld: Google zegt dat herstel na een spam-update maanden kan duren. Houd ook de core-update van december in de gaten.
+
+## Vervolg 15 december 2026
+
+Uit de Cloudflare-cijfers bleek dat Googlebot veel tijd kwijt was aan 404's op productpagina's en aan honderden noindex-pagina's. Aangepast:
+
+- **Vaste product-URL's.** De URL hing af van de feedtitel, dus elke dagelijkse feed-update liet 33 tot 60 product-URL's zonder doorverwijzing verdwijnen. Nu onthoudt `data/product-urls.json` per URL de EAN-codes (zie `src/url-registry.mjs`). Het register is gevuld met alle 2.598 product-URL's die sinds 18 november live hebben gestaan; 989 oude URL's krijgen een 301 naar hetzelfde product, de rest is voer dat echt uit de feeds is verdwenen en geeft een 404.
+- **Aanbiedingspagina's per merk en productlijn bestaan niet meer.** Ze gaan met een 301 naar `/beste-kattenvoer-aanbiedingen/`. Interne links wijzen automatisch naar die pagina.
+- **/kattenvoer/ linkt niet meer naar alle ~850 productpagina's** (dat waren 1.691 links, de pagina was 339 kB): per merk de 3 best scorende en een link naar de merkpagina. Elke productpagina is nog steeds via een merkpagina of lijst bereikbaar.
+- Zoekwoord uit een paar H2's gehaald (Felix-, IAMS- en Royal Canin-kattenbrokken, Smolke). SEO-check: 0 medium.
+- 32 verouderde product-id's in de teksten bijgewerkt, zodat er geen producten meer uit lijstjes vallen.

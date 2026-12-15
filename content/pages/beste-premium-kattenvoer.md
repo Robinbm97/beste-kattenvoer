@@ -10,7 +10,7 @@ seo_title: "Beste premium kattenvoer | Top {{top_n}} die het geld waard is"
 meta_description: "Beste premium kattenvoer: nu {{top1_merk}}, {{top1_dag}} per dag. Soms is premium de moeite waard, maar vaak krijg je evenveel eiwit voor minder."
 image: tabbies
 image_alt: "Twee katten bij een bak premium kattenvoer"
-updated: 2026-11-28
+updated: 2026-12-15
 published: 2026-11-18
 sources: [fediaf, zooplus_feed, bol_api]
 related: [/beste-eiwitrijk-kattenvoer/, /beste-kattenvoer/, /merken/orijen/, /kattenvoer-vergelijken/]
@@ -53,7 +53,7 @@ Mijn favorieten: 42% eiwit of meer, voor weinig geld per gram eiwit.
 
 ## Dure merken die tegenvallen
 
-[[mini ids=royal-canin-indoor-27-kattenvoer-10kg-voor-de-volwassen-binnenkat-xn12c,edgard-en-cooper-kattenvoer-adult-kip-4-kg-1384y,renske-kat-senior-cmid4,yarrah-biologisch-grain-free-zeiae]]
+[[mini ids=royal-canin-indoor-27-kattenvoer-voor-de-volwassen-binnenkat-xn12c,edgard-en-cooper-adult-kattenvoer-brokjes-verse-kip-graanvrij-1th9b,renske-kat-adult-verse-kattenbrokken-eend-1lvvo,yarrah-biologisch-grain-free-gesteriliseerd-kattenbrokken-kip-zeiae]]
 
 Niet slecht. Maar per gram eiwit betaal je hier vaak twee keer zoveel als bij het voer hierboven.
 

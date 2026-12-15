@@ -12,7 +12,7 @@ meta_description: "Felix kattenbrokken nagerekend: lekker en goedkoop, maar met 
 image: brokken
 image_alt: "Kat eet Felix kattenbrokken uit een voerbak"
 featured: felix
-updated: 2026-12-08
+updated: 2026-12-15
 published: 2026-12-08
 sources: [fediaf_label, claims, zooplus_feed, bol_api]
 related: [/merken/felix/, /felix-kattenvoer-aanbieding/, /beste-kattenbrokken/, /beste-kattenvoer-supermarkt/]
@@ -39,7 +39,7 @@ Felix is een merk van Nestlé Purina. De brokken heten meestal Dubbel Zo Lekker:
 
 Ik heb ruim twintig soorten Felix-brokken doorgerekend. De beste komen uit op een 5, de meeste zitten rond de 3,5 tot 4. Dat is laag in mijn vergelijking.
 
-## Waarom Felix-brokken zo laag scoren
+## Waarom deze brokken zo laag scoren
 
 Om te beginnen zit er weinig eiwit in. De meeste Felix-brokken hebben zo'n 34 tot 38% eiwit in de droge stof. Bij goede brokken is dat 40% of meer. Een kat is een vleeseter, dus eiwit is voor mij het belangrijkste getal.
 
@@ -53,7 +53,7 @@ Het natvoer van Felix scoort juist goed. Als je het water wegrekent, heeft dat v
 
 **Felix Inhome** is bedoeld voor een binnenkat die weinig beweegt. Dezelfde kanttekening: weinig eiwit voor wat je betaalt. Brokken die beter bij een binnenkat passen, staan bij [kattenvoer voor binnenkatten](/beste-indoor-kattenvoer/).
 
-## Wat kost Felix per dag?
+## Wat kost het per dag?
 
 Felix-brokken zijn goedkoop: zo'n 25 tot 30 cent per dag voor een kat van 4 kilo. Maar voor ongeveer hetzelfde geld koop je brokken die een stuk meer eiwit hebben:
 

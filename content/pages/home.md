@@ -11,7 +11,7 @@ meta_description: "Kattenvoer eerlijk vergeleken: ik rekende {{etiket_aantal}} e
 image: hero
 image_alt: "Rode kat kijkt omhoog naar zijn baasje, wachtend op kattenvoer"
 featured: smolke
-updated: 2026-11-21
+updated: 2026-12-14
 published: 2026-11-18
 sources: [fediaf, claims, wsava]
 faq:

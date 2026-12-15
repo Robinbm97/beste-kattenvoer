@@ -6,6 +6,7 @@ import yaml from 'js-yaml';
 import { marked } from 'marked';
 import { loadCatalog, tiers, budgetClass, gramsFor, GRAMS_PER_DAY, slug } from './catalog.mjs';
 import { buildRankings, animalSources } from './rankings.mjs';
+import { applyRegistry } from './url-registry.mjs';
 import { firstIngredient, meatFirst, vagueMeat, KCAL_DAY, OPEN_LABEL, labelCheck, nameClaim, energySplit, perMcal, mgPer100kcal } from './nutrition.mjs';
 
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
@@ -21,6 +22,8 @@ const words = (t) => String(t || '').trim().split(/\s+/).filter(Boolean).length;
 const MIN_NOTE_WORDS = 60;
 const cat = loadCatalog(ROOT);
 const ALL = cat.products;
+// Vaste product-URL's: zie src/url-registry.mjs. Moet vóór alles wat p.id gebruikt.
+const REG = applyRegistry(ROOT, ALL, (p) => p.score && p.ppd && (p.form === 'droog' || p.form === 'nat'), String(cat.fetched || new Date().toISOString()).slice(0, 10));
 const T = tiers(ALL);
 const FOOD = ALL.filter((p) => ['droog', 'nat', 'vers'].includes(p.form) && p.ppk && p.inStock);
 // Normale prijs: de mediaan per dag over de afgelopen 30 dagen (uit data/prijshistorie.json), vanaf 14 dagen geschiedenis.
@@ -347,11 +350,14 @@ const band = (k, title, text, link) => { const [lu, lt] = (link || '').split('|'
 
 // ---------- productlijsten met score ----------
 const scoreTable = (xs) => xs.length ? `<div class="table-wrap"><table class="ttable stable"><thead><tr><th scope="col">Voer</th><th scope="col">Score</th><th scope="col">Eiwit (droge stof)</th><th scope="col">Per 100 g eiwit</th><th scope="col">Per dag</th></tr></thead><tbody>${xs.map((p) => `<tr><th scope="row"><a href="${purl(p)}">${esc(p.name)}</a><small>${esc(p.brand)} · ${formLabel[p.form]}</small></th><td><b class="sc">${score(p.score.total)}</b></td><td>${pct1(p.nut.pDM)}</td><td>${eur(p.p100)}</td><td>${eur(p.ppd)}</td></tr>`).join('')}</tbody></table></div>` : '';
+// Overzicht per merk. Bewust niet meer alle ~850 productpagina's als link (dat waren er 1.691 op één pagina, allemaal
+// noindex): per merk de 3 best scorende, en de rest via de merkpagina of de vergelijker. Scheelt Google veel crawlwerk.
 function allProducts() {
   const xs = ALL.filter(HASPAGE).sort((a, b) => a.brand.localeCompare(b.brand, 'nl') || b.score.total - a.score.total);
   const by = {};
   for (const p of xs) (by[p.brand] = by[p.brand] || []).push(p);
-  return `<div class="allp">${Object.entries(by).map(([b, ps]) => `<details${ps.length > 12 ? '' : ' open'}><summary>${esc(b)} <small>${ps.length} producten · beste score ${score(Math.max(...ps.map((p) => p.score.total)))}</small></summary><ul>${ps.map((p) => `<li><a href="${purl(p)}">${esc(p.name)}</a> <span>${score(p.score.total)}</span></li>`).join('')}</ul></details>`).join('')}</div>`;
+  const rest = (b, ps) => { if (ps.length <= 3) return ''; const bp = brandFor(ps[0]); return `<li class="more">${bp ? `<a href="/merken/${bp.slug}/">Alle ${ps.length} soorten van ${esc(b)} met score</a>` : `Nog ${ps.length - 3} soorten: zoek ze op in de <a href="/kattenvoer-vergelijken/">vergelijker</a>`}</li>`; };
+  return `<div class="allp">${Object.entries(by).map(([b, ps]) => `<details${ps.length > 12 ? '' : ' open'}><summary>${esc(b)} <small>${ps.length} producten · beste score ${score(Math.max(...ps.map((p) => p.score.total)))}</small></summary><ul>${ps.slice(0, 3).map((p) => `<li><a href="${purl(p)}">${esc(p.name)}</a> <span>${score(p.score.total)}</span></li>`).join('')}${rest(b, ps)}</ul></details>`).join('')}</div>`;
 }
 
 // ---------- productreview (opgebouwd uit het etiket) ----------
@@ -1256,7 +1262,7 @@ function articlePage(p) {
   return `${pageHead(p)}<div class="wrap content"><div class="prose">${p.deallijst ? dealTop(p) : top10Html(p)}${zooBox(p.zooplus ? { alle: p.zooplus } : null, p.zooplus_titel || `Meer ${String(p.primary_keyword || p.title).toLowerCase()} bij Zooplus`, p.slug.replace(/\//g, ''))}${md(p.body, p)}${faqHtml(p)}${p.template === 'page' || p.template === 'contact' ? '' : sourcesHtml(p)}${related(p)}</div></div>`;
 }
 function hubPage(p) {
-  const kids = pages.filter((x) => x.slug !== p.slug && x.slug.startsWith(p.slug) && x.slug.split('/').length === p.slug.split('/').length + 1 && x.template !== 'review');
+  const kids = pages.filter((x) => x.slug !== p.slug && x.slug.startsWith(p.slug) && x.slug.split('/').length === p.slug.split('/').length + 1 && x.template !== 'review' && x.template !== 'product');
   const list = kids.length ? `<div class="hub-list">${kids.map((k) => `<a href="${k.slug}"><b>${esc(k.breadcrumb || k.h1)}</b><span>${esc(k.lead || k.meta_description)}</span></a>`).join('')}</div>` : '';
   return `${pageHead(p)}<div class="wrap content"><div class="prose">${md(p.body, p)}${list}${faqHtml(p)}</div></div>`;
 }
@@ -1269,13 +1275,28 @@ fs.mkdirSync(DIST, { recursive: true });
 fs.cpSync(path.join(ROOT, 'static'), DIST, { recursive: true });
 fs.mkdirSync(path.join(DIST, 'assets'), { recursive: true });
 fs.copyFileSync(path.join(ROOT, 'src/app.js'), path.join(DIST, 'assets/app.js'));
-// Productpagina's hadden tot dec 2026 een URL op basis van de goedkoopste variant van die dag. Die oude vorm
-// sturen we door naar de vaste URL, zodat links en Search Console-vermeldingen blijven werken.
+// ---------- aanbiedingspagina's: alleen de hub bestaat nog ----------
+// Na de spam-update van 8-9 december 2026: tientallen bijna gelijke aanbiedingspagina's per merk en productlijn
+// lazen als doorway/scaled content. Eerst stonden ze op noindex; nu worden ze niet meer gebouwd en gaan ze met
+// een 301 naar de hub met alle aanbiedingen. Interne links ernaartoe wijzen naar de hub (op de hub zelf: gewone tekst).
+// content/aanbiedingen.yaml en de merk-aanbiedingen blijven bestaan als bron, voor als je ze later per stuk terug wilt.
+const DEAL_HUB = '/beste-kattenvoer-aanbiedingen/';
+const DEAL_GONE = new Set(pages.filter((p) => /aanbieding/.test(p.slug) && p.slug !== DEAL_HUB).map((p) => p.slug));
+for (const p of pages) if (DEAL_GONE.has(p.slug)) p.index = false;
+fs.appendFileSync(path.join(DIST, '_redirects'), '\n# aanbiedingspagina\'s per merk en productlijn naar de hub (dec 2026)\n' + [...DEAL_GONE].map((s) => `${s} ${DEAL_HUB} 301`).join('\n') + '\n');
+const unlinkDeals = (html, self) => html.replace(/<a\b([^>]*?)\shref="([^"]+)"([^>]*)>([\s\S]*?)<\/a>/g, (m, a, href, b, txt) => !DEAL_GONE.has(href) ? m : self === DEAL_HUB ? txt : `<a${a} href="${DEAL_HUB}"${b}>${txt}</a>`);
+// Doorverwijzingen voor product-URL's. Cloudflare Pages accepteert maximaal 2000 vaste regels in _redirects,
+// dus: eerst de hernoemde producten uit het URL-register (nieuwste eerst), daarna de oude vorm van vóór dec 2026
+// (URL op basis van de goedkoopste variant van die dag).
 {
-  const oldStyle = new Map();
-  for (const p of ALL.filter(HASPAGE)) { const old = slug(p.best.base).slice(0, 70) + '-' + p.id.split('-').pop(); if (old !== p.id && !oldStyle.has(old)) oldStyle.set(old, p.id); }
-  const lines = [...oldStyle].slice(0, 1800).map(([o, n]) => `/kattenvoer/${o}/ /kattenvoer/${n}/ 301`);
-  fs.appendFileSync(path.join(DIST, '_redirects'), '\n# oude product-URL\'s (variant-gebaseerd) naar vaste URL\n' + lines.join('\n') + '\n');
+  const live = new Set(ALL.filter(HASPAGE).map((p) => p.id));
+  const map = new Map();
+  for (const r of REG.redirects) if (!live.has(r.from) && live.has(r.to)) map.set(r.from, r.to);
+  for (const p of ALL.filter(HASPAGE)) { const old = slug(p.best.base).slice(0, 70) + '-' + (p.idFeed || p.id).split('-').pop(); if (old !== p.id && !live.has(old) && !map.has(old)) map.set(old, p.id); }
+  const vast = fs.readFileSync(path.join(DIST, '_redirects'), 'utf8').split('\n').filter((l) => l.trim() && !l.startsWith('#')).length;
+  const lines = [...map].slice(0, 1990 - vast).map(([o, n]) => `/kattenvoer/${o}/ /kattenvoer/${n}/ 301`);
+  if (map.size > lines.length) console.warn(`_redirects: ${map.size - lines.length} product-doorverwijzingen vallen buiten de limiet van 2000`);
+  fs.appendFileSync(path.join(DIST, '_redirects'), '\n# product-URL\'s: hernoemd (url-register) en oude vorm, naar de vaste URL\n' + lines.join('\n') + '\n');
 }
 // ---------- deelplaatjes (Open Graph) voor aanbiedingspagina's: beste deal van de week ----------
 // Gebouwd met resvg. Lukt dat niet (geen native binary op de buildserver), dan valt de pagina terug op de gewone foto.
@@ -1316,16 +1337,11 @@ await (async () => {
 })();
 // DUMP=1 node src/build.mjs schrijft alle complete voeders naar reports/voer.json (voor het prijsonderzoek).
 if (process.env.DUMP) fs.mkdirSync(path.join(ROOT, 'reports'), { recursive: true }), fs.writeFileSync(path.join(ROOT, 'reports/voer.json'), JSON.stringify(FOOD.map((p) => ({ id: p.id, name: p.name, brand: p.brand, ean: p.ean, form: p.form, stage: p.stage, flags: p.flags, ppk: p.ppk, ppd: p.ppd, p100: p.p100, score: p.score && p.score.total, open: p.score && p.score.open, pDM: p.nut && p.nut.pDM, nfe: p.nut && p.nut.nfeDM, tier: p.tier, korting: p.korting, variants: p.variants.map((v) => ({ shop: v.shop, price: v.price, ppk: v.ppk, grams: v.grams, stock: v.in_stock })) }))));
-// ---------- aanbiedingspagina's: alleen de hub in Google ----------
-// Na de spam-update van 8-9 december 2026: tientallen bijna gelijke aanbiedingspagina's per merk en productlijn
-// lezen als doorway/scaled content. Ze blijven bestaan voor bezoekers (en interne links), maar met noindex
-// en buiten de sitemap. Alleen de hub met alle aanbiedingen mag de index in.
-const DEAL_HUB = '/beste-kattenvoer-aanbiedingen/';
-for (const p of pages) if (/aanbieding/.test(p.slug) && p.slug !== DEAL_HUB) p.index = false;
 const manifest = [];
 for (const p of pages) {
   if (p.status === 'draft') continue;
-  const html = layout(p, render(p));
+  if (DEAL_GONE.has(p.slug)) continue;
+  const html = unlinkDeals(layout(p, render(p)), p.slug);
   const file = p.template === 'notfound' ? '404.html' : path.join(p.slug.slice(1), 'index.html');
   fs.mkdirSync(path.join(DIST, path.dirname(file)), { recursive: true });
   fs.writeFileSync(path.join(DIST, file), html);

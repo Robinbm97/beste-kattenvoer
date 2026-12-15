@@ -12,7 +12,7 @@ meta_description: "Royal Canin kattenbrokken nagerekend: nu wint {{top1_merk}} m
 image: grijs
 image_alt: "Grijze kat naast een bak Royal Canin kattenbrokken"
 featured: royal-canin
-updated: 2026-12-08
+updated: 2026-12-15
 published: 2026-12-08
 sources: [wsava, fediaf, claims, zooplus_feed, bol_api]
 related: [/merken/royal-canin/, /royal-canin-aanbieding/, /beste-kattenbrokken/, /beste-kattenvoer-per-ras/]
@@ -39,17 +39,17 @@ Royal Canin is een Frans merk dat bij Mars hoort, net als Whiskas, Sheba en Perf
 
 De scores lopen uiteen van ruim 1 tot 6,5, dus bij Royal Canin moet je per soort kijken.
 
-## Welke Royal Canin-brokken het geld waard zijn
+## Welke soorten het geld waard zijn
 
 De hoogste scores zie ik bij rasvoer zoals Bengal Adult en bij de Fussy-lijn (Exigent) voor kieskeurige eters. Die hebben allebei zo'n 43% eiwit in de droge stof. Sterilised 37, de bekendste zak voor een geholpen kat, heeft rond de 40% eiwit. Dat is redelijk voor de prijs, zeker in de bonusbag van 12 kilo.
 
 Bengal Adult mag elke volwassen kat eten, ook als het geen Bengaal is. Meer over voer per ras staat bij [kattenvoer per ras](/beste-kattenvoer-per-ras/).
 
-## Welke Royal Canin-brokken ik zou laten staan
+## Welke ik zou laten staan
 
 De **Indoor-lijn** scoort bij mij het laagst. Indoor 27, Indoor 7+ en Indoor Long Hair hebben zo'n 24 tot 29% eiwit in de droge stof. Dat is weinig voor een vleeseter, en per dag betaal je er flink voor. De gedachte achter Indoor is minder calorieën voor een kat die weinig beweegt. Maar dat kan ook met voer dat meer eiwit heeft. Betere keuzes staan bij [kattenvoer voor binnenkatten](/beste-indoor-kattenvoer/).
 
-## Wat kost Royal Canin per dag?
+## Wat kost het per dag?
 
 Royal Canin-brokken kosten gemiddeld zo'n 50 cent per dag voor een kat van 4 kilo. Het midden van alle brokken in mijn vergelijking ligt rond de 44 cent. Royal Canin is dus wat duurder dan gemiddeld. Het scheelt veel welke zak je koopt: een bonusbag van 10 of 12 kilo is per dag een stuk goedkoper dan een zak van 2 kilo.
 
