@@ -11,7 +11,7 @@ seo_title: "Kattenvoer score | Zo reken ik elk etiket eerlijk door"
 meta_description: "Kattenvoer score uitgelegd: eiwit 40%, prijs per eiwit 25%, koolhydraten 20% en etiket 15%. Plus waarom een open etiket bij mij niet boven een 7 komt."
 image: brokken
 image_alt: "Brokken in een kom, de basis van onze kattenvoer score"
-updated: 2026-12-06
+updated: 2026-12-17
 published: 2026-11-18
 sources: [fediaf, fediaf_label, nrc_energie, fediaf_energie, wsava]
 related: [/beste-eiwitrijk-kattenvoer/, /kattenvoer/, /kennisbank/kattenvoer-etiket-lezen/]
@@ -54,6 +54,8 @@ Waar het etiket genoeg informatie geeft, reken ik de energie uit met de NRC-form
 
 De score zegt niets over smaak, over hoe jouw kat het verdraagt, of over medische diëten. Dieetvoer geef je in overleg met je dierenarts. En ik test niet in een lab: ik reken met wat de fabrikant op het etiket zet.
 
+Veterinair dieetvoer, zoals voer voor de nieren of de blaas, krijgt bij mij geen score. Het heeft bewust minder eiwit, fosfor of magnesium, omdat dat bij die aandoening helpt. Mijn score beloont eiwit, dus nierdieetvoer zou daardoor onderaan staan, terwijl het voor een kat met nierproblemen juist het goede voer kan zijn. Bij dieetvoer zie je daarom wel de voedingswaarden en de prijs, maar geen cijfer.
+
 ## Een voorbeeld, stap voor stap
 
 Stel, op een zak brokken staat: ruw eiwit 32%, ruw vet 14%, ruwe celstof 2,5%, ruwe as 7%, vocht 8%. Dan reken ik zo:
@@ -95,3 +97,11 @@ Natvoer en droogvoer krijgen elk hun eigen schaal. Bij droogvoer is 25% eiwit in
 ## Wat ik met jouw feedback doe
 
 Zie je een etiket dat niet klopt, of een voer dat volgens jou onterecht hoog of laag staat? Laat het me weten via de [contactpagina](/contact/). Ik kijk dan naar het etiket van de fabrikant en pas de gegevens aan als er iets mis is gegaan. De rekenregels zelf verander ik alleen als er een goede reden voor is, en dan voor alle voeders tegelijk. Zo blijft het eerlijk.
+
+## Versies van de score
+
+| Versie | Datum | Wat er veranderde |
+|---|---|---|
+| 1.0 | 18 november 2026 | Eerste versie: eiwit 40%, prijs per eiwit 25%, koolhydraten 20%, etiket 15% |
+| 1.1 | december 2026 | Met een open samenstelling kom je niet boven een 7. Etiketten met een onmogelijk eiwitgetal tellen niet mee. |
+| 1.2 | 17 december 2026 | Veterinair dieetvoer krijgt geen score meer, alleen voedingswaarden en prijs |

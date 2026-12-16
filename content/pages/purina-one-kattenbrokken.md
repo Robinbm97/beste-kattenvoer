@@ -1,6 +1,8 @@
 ---
 title: Purina ONE kattenbrokken
 slug: /purina-one-kattenbrokken/
+# Gepubliceerd in de bulk van 8 december 2026; uit de index tot er na de spam-update weer schone data is.
+index: false
 template: landing
 primary_keyword: "purina one kattenbrokken"
 synonyms: ["kattenbrokken purina one", "purina one brokken", "purina one droogvoer", "purina kattenbrokken", "purina one sterilcat"]

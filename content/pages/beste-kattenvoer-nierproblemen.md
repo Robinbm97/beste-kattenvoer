@@ -2,6 +2,7 @@
 title: Kattenvoer bij nierproblemen
 slug: /beste-kattenvoer-nierproblemen/
 template: landing
+dierenarts: true
 primary_keyword: "kattenvoer nierproblemen"
 breadcrumb: Nierproblemen
 h1: "Beste kattenvoer bij nierproblemen"

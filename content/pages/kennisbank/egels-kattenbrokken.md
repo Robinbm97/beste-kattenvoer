@@ -1,6 +1,8 @@
 ---
 title: Mogen egels kattenbrokken?
 slug: /kennisbank/egels-kattenbrokken/
+# Gepubliceerd in de bulk van 8 december 2026; uit de index tot er na de spam-update weer schone data is.
+index: false
 template: article
 primary_keyword: mogen egels kattenbrokken
 synonyms: [egels kattenbrokken, kattenbrokken voor egels, egel kattenbrokken, mag een egel kattenbrokken, eten egels kattenbrokken, egels kattenbrokken geven]

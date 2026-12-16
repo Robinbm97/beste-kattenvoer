@@ -32,3 +32,18 @@ Uit de Cloudflare-cijfers bleek dat Googlebot veel tijd kwijt was aan 404's op p
 - **/kattenvoer/ linkt niet meer naar alle ~850 productpagina's** (dat waren 1.691 links, de pagina was 339 kB): per merk de 3 best scorende en een link naar de merkpagina. Elke productpagina is nog steeds via een merkpagina of lijst bereikbaar.
 - Zoekwoord uit een paar H2's gehaald (Felix-, IAMS- en Royal Canin-kattenbrokken, Smolke). SEO-check: 0 medium.
 - 32 verouderde product-id's in de teksten bijgewerkt, zodat er geen producten meer uit lijstjes vallen.
+
+## Vervolg 17 december 2026
+
+Op basis van de Search Console-export van 16 december (19 november tot en met 14 december) en een SEO-audit.
+
+- **Bulk van 8 december uit de index.** De vier `-kattenbrokken`-pagina's (Felix, IAMS, Royal Canin, Purina ONE) en de kennisbankpagina's over honden en egels zijn op 8 december tegelijk gepubliceerd en hadden nog geen klikken. Ze staan nu op `noindex,follow` en zijn uit de sitemap; ze blijven bestaan voor bezoekers. De lijst op /beste-kattenbrokken/ linkt nu naar de merkpagina's, die voor dezelfde merken wel klikken haalden. Over acht weken opnieuw bekijken.
+- **Farmina en Applaws terug in de index.** Die automatische merkpagina's haalden klikken (Farmina 2, positie 9; Applaws 1, positie 5). Ze staan in `site.yaml` onder `merken_auto_index`. `/merken/bf-petfood/` en `/merken/inaba/` gaven een 404 en gaan nu met een 301 naar /merken/.
+- **Interne links naar wat werkt.** Op de homepage staat een blok met de acht onderwerpen waar het meest op gezocht wordt. Merkpagina's linken naar twee merken uit dezelfde hoek en naar twee passende lijsten. Lijsten linken naar hun buren (gezondheid, budget, leeftijd). De merknaam in elke productkaart linkt naar de merkpagina. /beste-kattenvoer/ heeft een sectie met de lijsten per situatie. Productpagina's linken naar de lijst die bij het voer past.
+- **Minder links naar productpagina's.** In de scoretabel op merkpagina's krijgen alleen de 15 best scorende een link. Op /merken/felix/ gaat het aantal productlinks van 71 naar 30.
+- **Dieetvoer zonder score.** Veterinair dieetvoer krijgt geen cijfer meer, alleen een label en de voedingswaarden. Royal Canin Renal Select stond op een 1,3 omdat de score eiwit beloont. Vastgelegd als versie 1.2 op /hoe-wij-scoren/.
+- **Gezondheidspagina's** (nieren, urinary, gevoelige maag, volgens dierenarts, hypoallergeen) beginnen met een blok "Eerst naar de dierenarts" (frontmatter `dierenarts: true`).
+- **Productpagina's:** geen dubbele H1's of titels meer, geen code tussen haakjes in titels, en het oordeel in de description noemt een cijfer van dat voer in plaats van een van drie vaste zinnen.
+- **Vertrouwen:** contactpagina uitgebreid met een werkende mailto (buiten de e-mailversleuteling van Cloudflare), Over mij legt de rol van Bunt Digital uit en dat alleen bol.com en Zooplus vergeleken worden, de topbalk noemt de prijsdatum per winkel en zegt "partnerlinks" in plaats van "onafhankelijk". Over mij krijgt een Person in het schema, lijsten en homepage een CollectionPage.
+
+Nog door Robin te doen: KvK-naam invullen in `site.yaml` → `contact.legal_name`, een dierenarts of voedingsdeskundige zoeken die de gezondheidspagina's naleest, en een eigen foto als deelafbeelding.

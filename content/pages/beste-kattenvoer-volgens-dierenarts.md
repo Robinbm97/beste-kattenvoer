@@ -2,6 +2,7 @@
 title: Beste kattenvoer volgens de dierenarts
 slug: /beste-kattenvoer-volgens-dierenarts/
 template: landing
+dierenarts: true
 primary_keyword: "beste kattenvoer volgens dierenarts"
 synonyms: [dierenartsvoer, dieetvoer, voer van de dierenarts, speciaal kattenvoer, advies van de dierenarts, dierenartsen aanraden, veterinary diet, prescription diet]
 breadcrumb: Volgens de dierenarts

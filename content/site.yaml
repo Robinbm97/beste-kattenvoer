@@ -11,6 +11,12 @@ awin:
   zooplus: "8139"
 bol:
   site_id: "1561042"
+# Contactgegevens voor de Organization in het schema. legal_name: de naam zoals bij de KvK ingeschreven (nog invullen).
+contact:
+  email: redactie@beste-kattenvoer.nl
+  legal_name: ""
+# Automatische merkpagina's die toch in Google mogen: ze haalden klikken in Search Console (nov-dec 2026).
+merken_auto_index: [farmina, applaws]
 author:
   name: Robin
   url: /over-mij/
