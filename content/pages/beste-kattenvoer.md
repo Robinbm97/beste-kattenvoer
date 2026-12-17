@@ -72,6 +72,18 @@ Prima voer, maar het verschil met de goedkope top is kleiner dan de prijs doet v
 
 Slecht voor je kat is het niet, het is allemaal compleet voer. Maar je betaalt meer voor minder eiwit, en voor hetzelfde geld koop je gewoon beter voer. Dat zeg ik liever eerlijk dan dat ik doe alsof een bekende naam automatisch goed is.
 
+## Kattenvoer voor jouw situatie
+
+Niet elke kat zoekt hetzelfde voer. Voor een paar situaties heb ik een aparte lijst gemaakt, met dezelfde score en prijs per dag:
+
+- Heeft je kat last van zijn maag of darmen, kijk dan bij [kattenvoer voor een gevoelige maag](/beste-kattenvoer-gevoelige-maag/).
+- Bij blaasgruis of plasproblemen staat het voer dat ik zou overwegen bij [urinary kattenvoer](/beste-urinary-kattenvoer/).
+- Is je kat bij de dierenarts geweest voor zijn nieren, lees dan eerst [kattenvoer bij nierproblemen](/beste-kattenvoer-nierproblemen/).
+- Een gecastreerde of gesteriliseerde kat komt makkelijk aan. Daarvoor is [kattenvoer voor een gesteriliseerde kat](/beste-kattenvoer-gesteriliseerde-kat/).
+- Een kitten groeit hard en heeft meer eiwit nodig. Zie [het beste kittenvoer](/beste-kittenvoer/).
+
+Bij nier- en urinaryproblemen beslist je dierenarts welk voer je geeft. Mijn lijst helpt je om de opties te begrijpen en te vergelijken op prijs.
+
 ## Wat is goed kattenvoer?
 
 Goed kattenvoer is compleet, heeft veel dierlijk eiwit en weinig koolhydraten. Kijk op de zak of er "compleet" staat en niet "aanvullend", want dan is het een snack. Kijk of er een dier vooraan in de samenstelling staat, zoals kip of zalm, en of het eiwit bij brokken boven de 40% in de droge stof uitkomt; dat reken ik bij elk product voor je uit. En de laatste check doe je thuis: eet je kat het graag en blijft hij op gewicht? Een voer met een 8 dat hij laat staan, is voor hem geen goed voer. Uitgebreider lees je het bij [wat is goed kattenvoer](/wat-is-goed-kattenvoer/).
@@ -80,23 +92,23 @@ Goed kattenvoer is compleet, heeft veel dierlijk eiwit en weinig koolhydraten. K
 
 Dit zijn de merken waar het vaakst naar gezocht wordt. Het is allemaal compleet voer, maar met grote verschillen in eiwit en prijs. Per merk zie je hieronder het product dat in mijn vergelijking het best scoort.
 
-**Purina One:**
+**[Purina One](/merken/purina-one/):**
 
 [[mini brand=purina-one sort=score n=1]]
 
-**IAMS:**
+**[IAMS](/merken/iams/):**
 
 [[mini brand=iams sort=score n=1]]
 
-**Royal Canin:**
+**[Royal Canin](/merken/royal-canin/):**
 
 [[mini brand=royal-canin sort=score n=1]]
 
-**Whiskas:**
+**[Whiskas](/merken/whiskas/):**
 
 [[mini brand=whiskas sort=score n=1]]
 
-**Felix:**
+**[Felix](/merken/felix/):**
 
 [[mini brand=felix sort=score n=1]]
 

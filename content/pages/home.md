@@ -7,7 +7,7 @@ h1: "Kattenvoer eerlijk vergeleken"
 antwoord: "Ik reken elk etiket door op eiwit en op wat het kattenvoer je per dag kost."
 lead: "Ik vergelijk kattenvoer op wat het écht kost per dag en wat er écht op het etiket staat. Voor als je het beste wilt voor je kat, ook als je portemonnee wat kleiner is."
 seo_title: "Kattenvoer eerlijk vergeleken | {{etiket_aantal}} etiketten doorgerekend || Kattenvoer eerlijk vergeleken | Etiket en prijs per dag"
-meta_description: "Kattenvoer eerlijk vergeleken: ik rekende {{etiket_aantal}} etiketten door op eiwit en prijs per dag. Goed voer hoeft niet duur te zijn, zie bol.com en Zooplus. || Kattenvoer eerlijk vergeleken: ik rekende {{etiket_aantal}} etiketten door op eiwit en prijs per dag, met prijzen van bol.com en Zooplus."
+meta_description: "Kattenvoer: duurder voer scoorde in mijn prijsonderzoek niet beter. Ik rekende {{etiket_aantal}} etiketten door op eiwit en prijs per dag, bij bol.com en Zooplus. || Kattenvoer: duurder voer scoorde in mijn prijsonderzoek niet beter. Ik rekende {{etiket_aantal}} etiketten door op eiwit en prijs per dag."
 image: hero
 image_alt: "Rode kat kijkt omhoog naar zijn baasje, wachtend op kattenvoer"
 featured: smolke
@@ -26,11 +26,22 @@ faq:
 
 Een zak brokken van €12 lijkt goedkoper dan een zak van €30. Tot je ziet dat de ene 2 kilo is en de andere 7. En natvoer in bakjes van 85 gram voelt goedkoop per stuk, maar kost per maand soms zes keer zoveel als brokken. Daarom reken ik alles om naar **prijs per dag**: wat kost het om één volwassen kat van 4 kilo een dag te voeden met dit voer?
 
-Op dit moment vergelijk ik **{{aantal}} kattenproducten** van **{{aantal_merken}} merken**, waarvan {{aantal_voer}} complete maaltijden. De prijzen komen elke dag vers van bol.com en Zooplus.
+Op dit moment staan er **{{aantal}} kattenproducten** van **{{aantal_merken}} merken** in mijn database, waarvan {{aantal_voer}} complete maaltijden. Van {{etiket_aantal}} daarvan ken ik het volledige etiket: die krijgen een score. De prijzen van bol.com haal ik elke nacht op, die van Zooplus komen uit een momentopname van {{zooplus_datum}}.
 
 > Bij mij thuis lopen twee katten rond, Mila en Nala. Ik weet dus hoe snel een zak voer leeg is en hoe vaak je jezelf afvraagt of het niet goedkoper kan. Daar is deze site voor: eerlijk zeggen wat goed is, en wat gewoon goede marketing is.
 
 Wil je meteen weten wat ik zelf zou kopen, kijk dan bij [het beste kattenvoer](/beste-kattenvoer/). En wil je vooral besparen, dan staan de [kattenvoer aanbiedingen van deze week](/beste-kattenvoer-aanbiedingen/) voor je klaar.
+
+## Waar de meeste mensen naar zoeken
+
+- [Het beste kattenvoer van {{jaar}}](/beste-kattenvoer/)
+- [Is Felix goed kattenvoer?](/merken/felix/)
+- [Is Royal Canin goed kattenvoer?](/merken/royal-canin/)
+- [Het beste kattenvoer uit de supermarkt](/beste-kattenvoer-supermarkt/)
+- [Kattenvoer voor een gevoelige maag](/beste-kattenvoer-gevoelige-maag/)
+- [Urinary kattenvoer bij blaasgruis](/beste-urinary-kattenvoer/)
+- [Kattenvoer bij nierproblemen](/beste-kattenvoer-nierproblemen/)
+- [Kattenvoer in grootverpakking](/beste-kattenvoer-grootverpakking/)
 
 ## Welk voer past bij jouw kat?
 

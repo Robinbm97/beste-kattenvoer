@@ -2,6 +2,7 @@
 title: Urinary kattenvoer
 slug: /beste-urinary-kattenvoer/
 template: landing
+dierenarts: true
 zooplus_titel: "Urinary kattenvoer bij Zooplus"
 zooplus: kattenvoer_droog/urinary
 primary_keyword: "urinary kattenvoer"

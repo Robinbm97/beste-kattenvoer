@@ -77,12 +77,12 @@ Dit zijn de goedkoopste brokken met minstens 45% eiwit in de droge stof. Een hoo
 
 ## Kattenbrokken per merk
 
-Veel mensen zoeken op hun eigen merk. Daarom heb ik de bekendste merken apart doorgerekend:
+Veel mensen zoeken op hun eigen merk. Op de merkpagina's staan de brokken en het natvoer van elk merk met score:
 
-- [Purina ONE kattenbrokken](/purina-one-kattenbrokken/) is degelijk middenvoer, waarvan de Junior- en Sterilcat-brokken het best scoren.
-- [Felix kattenbrokken](/felix-kattenbrokken/) zijn goedkoop en katten zijn er gek op, alleen zit er weinig eiwit in. Het natvoer van Felix is beter.
-- [IAMS kattenbrokken](/iams-kattenbrokken/) zijn per dag een van de goedkoopste brokken met redelijk eiwit, vooral in de zak van 10 kilo.
-- Van [Royal Canin kattenbrokken](/royal-canin-kattenbrokken/) is er voor bijna elk ras en elke situatie een zak, en je betaalt er veel voor per dag.
+- [Purina ONE](/merken/purina-one/) is degelijk middenvoer, waarvan de Junior- en Sterilcat-brokken het best scoren.
+- [Felix](/merken/felix/) maakt goedkope brokken waar katten gek op zijn, alleen zit er weinig eiwit in. Het natvoer van Felix is beter.
+- [IAMS](/merken/iams/) heeft per dag een van de goedkoopste brokken met redelijk eiwit, vooral in de zak van 10 kilo.
+- Van [Royal Canin](/merken/royal-canin/) is er voor bijna elk ras en elke situatie een zak, en je betaalt er veel voor per dag.
 - Van de meeste Hill's-kattenbrokken staan geen volledige voedingswaarden in de feeds, dus die kan ik niet doorrekenen. Wat ik wel weet, staat bij [mijn oordeel over Hill's](/merken/hill-s/).
 
 Zoek je brokken voor een speciale situatie? Kijk dan bij [kittenvoer](/beste-kittenvoer/), [voer voor oudere katten](/beste-kattenvoer-oudere-katten/), [gesteriliseerde katten](/beste-kattenvoer-gesteriliseerde-kat/) of [urinary voer bij blaasgruis](/beste-urinary-kattenvoer/).

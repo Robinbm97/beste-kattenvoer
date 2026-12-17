@@ -2,6 +2,7 @@
 title: Hypoallergeen kattenvoer
 slug: /beste-hypoallergeen-kattenvoer/
 template: landing
+dierenarts: true
 primary_keyword: "hypoallergeen kattenvoer"
 breadcrumb: Hypoallergeen kattenvoer
 h1: "Beste hypoallergeen kattenvoer"

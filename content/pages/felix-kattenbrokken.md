@@ -1,6 +1,8 @@
 ---
 title: Felix kattenbrokken
 slug: /felix-kattenbrokken/
+# Gepubliceerd in de bulk van 8 december 2026; uit de index tot er na de spam-update weer schone data is.
+index: false
 template: landing
 primary_keyword: "felix kattenbrokken"
 synonyms: ["kattenbrokken felix", "felix droogvoer", "felix brokken", "felix dubbel zo lekker", "felix kattenbrokken aanbieding"]

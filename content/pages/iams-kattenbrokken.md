@@ -1,6 +1,8 @@
 ---
 title: IAMS kattenbrokken
 slug: /iams-kattenbrokken/
+# Gepubliceerd in de bulk van 8 december 2026; uit de index tot er na de spam-update weer schone data is.
+index: false
 template: landing
 primary_keyword: "iams kattenbrokken"
 synonyms: ["kattenbrokken iams", "iams droogvoer", "iams brokken", "iams kattenvoer 10 kg", "iams kattenbrokken aanbieding"]

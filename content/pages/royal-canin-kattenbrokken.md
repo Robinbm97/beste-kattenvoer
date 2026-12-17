@@ -1,6 +1,8 @@
 ---
 title: Royal Canin kattenbrokken
 slug: /royal-canin-kattenbrokken/
+# Gepubliceerd in de bulk van 8 december 2026; uit de index tot er na de spam-update weer schone data is.
+index: false
 template: landing
 primary_keyword: "royal canin kattenbrokken"
 synonyms: ["kattenbrokken royal canin", "royal canin droogvoer", "royal canin brokken", "royal canin sterilised", "royal canin indoor"]

@@ -1,6 +1,8 @@
 ---
 title: Hond eet kattenbrokken
 slug: /kennisbank/hond-eet-kattenbrokken/
+# Gepubliceerd in de bulk van 8 december 2026; uit de index tot er na de spam-update weer schone data is.
+index: false
 template: article
 primary_keyword: hond eet kattenbrokken
 synonyms: [mag een hond kattenbrokken eten, mogen honden kattenbrokken, hond heeft kattenbrokken gegeten, kan een hond kattenbrokken eten, kattenvoer voor hond]
