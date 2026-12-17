@@ -10,7 +10,7 @@ antwoord: "De beste Whiskas natvoer aanbieding van deze week is {{top1_soort}}: 
 seo_title: "Whiskas natvoer aanbieding deze week | Tot {{top1_korting}} korting || Whiskas natvoer aanbieding | Tot {{top1_korting}} korting deze week || Whiskas natvoer aanbieding | Zakjes met korting"
 meta_description: "Whiskas natvoer aanbieding: deze week {{deal_n}} echte deals op zakjes en multipacks, tot {{deal_max}} korting. Met de prijs per zakje, per dag en hoe de prijs bewoog. || Whiskas natvoer aanbieding: deze week {{deal_n}} echte deals, tot {{deal_max}} korting. Met de prijs per zakje, per dag en hoe de prijs bewoog."
 image: likken
-image_alt: "Kat likt na een zakje Whiskas natvoer uit de aanbieding"
+image_alt: "Kat likt haar lippen"
 updated: 2026-12-09
 published: 2026-12-09
 sources: [zooplus_feed, bol_api, claims]

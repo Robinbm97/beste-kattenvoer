@@ -10,7 +10,7 @@ lead: "Het etiket op de achterkant vertelt meer dan de hele voorkant. Zo lees je
 seo_title: "Kattenvoer etiket lezen | In 5 minuten zie je wat erin zit"
 meta_description: "Kattenvoer etiket lezen: kijk of het compleet is, wat het eerste ingrediënt is en hoeveel eiwit in droge stof zit. Zo zie je snel wat er echt in zit."
 image: bak
-image_alt: "Kat zit in een voerbak terwijl het baasje het kattenvoer etiket leest"
+image_alt: "Grijze kat zit in een voerbak"
 updated: 2026-11-21
 published: 2026-11-18
 sources: [fediaf_label, claims, fediaf, wsava]

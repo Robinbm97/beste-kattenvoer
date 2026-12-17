@@ -10,7 +10,7 @@ antwoord: "Het beste kattenvoer bij nierproblemen is nu {{top1_merk}}. Kies het 
 seo_title: "Beste kattenvoer nierproblemen | Nierdiëten op fosfor"
 meta_description: "Beste kattenvoer bij nierproblemen: een nierdieet met weinig fosfor, nu het laagst bij {{top1_merk}}. Kies het altijd samen met je dierenarts. || Beste kattenvoer bij nierproblemen: een nierdieet met weinig fosfor. Kies het altijd samen met je dierenarts."
 image: senior
-image_alt: "Oudere kat met nierproblemen bij een bak renal kattenvoer"
+image_alt: "Oudere gestreepte kat kijkt rustig opzij"
 updated: 2026-11-28
 published: 2026-11-18
 sources: [iris, iris_dieet, summers2020, wsava]

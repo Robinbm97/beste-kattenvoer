@@ -9,7 +9,7 @@ antwoord: "Het beste vloeibare kattenvoer is een likbare snack zonder onnodige v
 seo_title: "Beste vloeibaar kattenvoer | Top {{top_n}} likbare snacks met prijs"
 meta_description: "Beste vloeibaar kattenvoer: een likbare snack waar katten gek op zijn, maar geen echte maaltijd. Bekijk de top {{top_n}} met prijs per verpakking."
 image: likken
-image_alt: "Kat likt aan vloeibaar kattenvoer uit een tube"
+image_alt: "Kat likt haar lippen"
 updated: 2026-11-28
 published: 2026-11-18
 sources: [fediaf]

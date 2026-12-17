@@ -11,7 +11,7 @@ lead: "Elke top-lijst op één plek. Kies de situatie van je kat en je ziet dire
 seo_title: "Beste kattenvoer lijstjes | Alle top-lijsten per situatie"
 meta_description: 'Beste kattenvoer lijstjes op één plek: per leeftijd, gezondheid, soort voer en budget. Kies je situatie en zie direct mijn nummer 1 met prijs per dag.'
 image: samen
-image_alt: "Twee katten liggen samen, overzicht van alle beste kattenvoer lijstjes"
+image_alt: "Twee katten liggen samen op de bank"
 updated: 2026-11-28
 published: 2026-11-28
 related: [/beste-kattenvoer/, /kattenvoer-vergelijken/, /hoe-wij-scoren/]

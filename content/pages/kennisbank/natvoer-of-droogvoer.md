@@ -10,7 +10,7 @@ lead: "De eeuwige vraag onder kattenbaasjes. Mijn antwoord: het hoeft niet of-of
 seo_title: "Natvoer of droogvoer? | Combineren is vaak de slimste keuze"
 meta_description: "Natvoer of droogvoer? Allebei: natvoer voor het vocht, brokken omdat ze goedkoper zijn. Natvoer kost per dag zo'n {{verschil_nat_droog}} keer zoveel. Alle voor- en nadelen."
 image: kom
-image_alt: "Kat eet uit een bak, natvoer of droogvoer"
+image_alt: "Kom met kattenvoer op een keukenvloer"
 updated: 2026-11-21
 published: 2026-11-18
 sources: [fediaf, wsava]

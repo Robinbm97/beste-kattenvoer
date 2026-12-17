@@ -11,7 +11,7 @@ antwoord: "Het beste kattenvoer uit mijn test is nu {{top1_merk}}, voor {{top1_d
 seo_title: "Beste kattenvoer test 2026 | Consumentenbond en mijn top {{top_n}}"
 meta_description: "Beste kattenvoer uit de test: de Consumentenbond zit achter een betaalmuur, mijn top {{top_n}} niet. Nu op 1: {{top1_merk}}, {{top1_dag}} per dag."
 image: brokken
-image_alt: "Verschillende soorten kattenvoer naast elkaar voor een test"
+image_alt: "Kom met brokken kattenvoer"
 updated: 2026-11-28
 published: 2026-11-28
 sources: [consumentenbond, test_aankoop, plantinga, fediaf]

@@ -11,7 +11,7 @@ lead: "Alle kortingen op Hill's van bol.com en Zooplus, elke dag bijgewerkt. Pre
 seo_title: "Hill's kattenvoer aanbieding van deze week | Tot {{top1_korting}} echte korting || Hill's kattenvoer aanbieding van deze week | Tot {{top1_korting}} korting || Hill's kattenvoer aanbieding deze week | Tot {{top1_korting}} korting || Hill's kattenvoer aanbieding | Tot {{top1_korting}} korting deze week || Hill's kattenvoer aanbieding | Science Plan met korting"
 meta_description: "Hill's kattenvoer aanbieding: de kortingen op Science Plan bij Zooplus en bol.com, elke dag bijgewerkt. En waarom Prescription Diet er niet tussen staat."
 image: bak
-image_alt: "Kat eet Hill's Science Plan brokken uit een bak"
+image_alt: "Grijze kat zit in een voerbak"
 updated: 2026-12-06
 published: 2026-12-06
 sources: [zooplus_feed, bol_api, wsava]

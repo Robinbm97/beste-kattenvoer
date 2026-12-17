@@ -10,7 +10,7 @@ lead: "Reken uit wat jouw kat per maand aan voer kost: voordelig, gemiddeld en d
 seo_title: "Kosten kattenvoer per maand | Rond {{droog_mid_maand}} voor brokken"
 meta_description: "Kosten kattenvoer per maand: reken op zo'n {{droog_mid_maand}} voor brokken en {{nat_mid_maand}} voor natvoer bij een kat van 4 kilo. Reken het hier uit voor jouw kat."
 image: duo
-image_alt: "Twee katten bij een voerbak, kosten kattenvoer per maand"
+image_alt: "Twee katten eten samen uit een voerbak"
 updated: 2026-11-21
 published: 2026-11-18
 sources: [fediaf]

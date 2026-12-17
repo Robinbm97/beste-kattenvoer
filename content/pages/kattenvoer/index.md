@@ -10,7 +10,7 @@ lead: "Elk voer waarvan ik het etiket ken, met een eigen analyse: eiwit in droge
 seo_title: "Alle kattenvoer | {{etiket_aantal}} soorten met score en prijs per dag || Alle kattenvoer | Score, eiwit en prijs per dag"
 meta_description: "Alle kattenvoer met mijn score: {{etiket_aantal}} soorten waarvan ik het etiket ken, met eiwit, koolhydraten en prijs per dag. Zoek je eigen zak op."
 image: tabbies
-image_alt: "Twee gestreepte katten, alle kattenvoer met score"
+image_alt: "Twee gestreepte katten"
 updated: 2026-12-15
 published: 2026-11-18
 ---

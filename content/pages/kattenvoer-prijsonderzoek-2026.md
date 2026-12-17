@@ -10,7 +10,7 @@ lead: "Ik heb 600 complete voeders van bol.com en Zooplus naast elkaar gelegd, e
 seo_title: "Wat kost kattenvoer? Prijsonderzoek 2026, 600 voeders"
 meta_description: "Wat kost kattenvoer per dag, is duur voer beter en zijn aanbiedingen echt? Eigen onderzoek: 600 voeders, vier weken prijzen."
 image: brokken
-image_alt: "Kattenbrokken in een voerbak"
+image_alt: "Kom met brokken kattenvoer"
 updated: 2026-12-14
 published: 2026-12-14
 sources: [bol_api, zooplus_feed, fediaf]

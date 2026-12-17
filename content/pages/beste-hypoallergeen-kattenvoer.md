@@ -10,7 +10,7 @@ antwoord: "Het beste hypoallergene kattenvoer is nu {{top1_merk}}, voor {{top1_d
 seo_title: "Beste hypoallergeen kattenvoer | Top {{top_n}}, één eiwitbron"
 meta_description: "Beste hypoallergeen kattenvoer: voer met één dierlijke eiwitbron, nu {{top1_merk}} voor {{top1_dag}} per dag. Plus wanneer je dieetvoer nodig hebt. || Beste hypoallergeen kattenvoer: voer met één dierlijke eiwitbron, nu {{top1_merk}} voor {{top1_dag}} per dag."
 image: grijs
-image_alt: "Grijze kat met een gevoelige huid bij een bak hypoallergeen kattenvoer"
+image_alt: "Grijze kat eet uit een metalen voerbak"
 updated: 2026-11-28
 published: 2026-11-18
 sources: [wsava, fediaf]

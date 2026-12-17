@@ -9,7 +9,7 @@ antwoord: "Het beste goedkope kattenvoer is nu {{top1_merk}}, voor {{top1_dag}} 
 seo_title: "Beste goedkope kattenvoer | Vanaf {{top1_dag}} per dag, wél goed"
 meta_description: "Beste goedkope kattenvoer: nu {{top1_merk}}, {{top1_dag}} per dag en toch een voldoende. Alleen voer dat deugt in mijn top {{top_n}}, met prijzen per winkel."
 image: duo
-image_alt: "Twee katten eten samen goedkoop kattenvoer uit een voerbak"
+image_alt: "Twee katten eten samen uit een voerbak"
 featured: iams
 updated: 2026-11-28
 published: 2026-11-18

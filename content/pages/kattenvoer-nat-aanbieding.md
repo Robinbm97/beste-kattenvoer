@@ -10,7 +10,7 @@ antwoord: "De beste aanbieding op nat kattenvoer is deze week {{top1_merk}}, met
 seo_title: "Natvoer kat aanbieding deze week | {{deal_n}} deals tot {{deal_max}} korting || Natvoer kat aanbieding deze week | Tot {{deal_max}} korting || Natvoer kat aanbieding | {{deal_n}} deals deze week"
 meta_description: "Natvoer kat aanbieding: deze week {{top1_merk}} met {{top1_korting}} korting. Alle {{deal_n}} natvoerdeals van bol.com en Zooplus, alleen op voer dat goed scoort. || Natvoer kat aanbieding: deze week {{top1_merk}} met {{top1_korting}} korting. Alle {{deal_n}} natvoerdeals, alleen op goed voer."
 image: likken
-image_alt: "Kat likt na een portie natvoer uit de aanbieding"
+image_alt: "Kat likt haar lippen"
 updated: 2026-12-09
 published: 2026-12-09
 sources: [zooplus_feed, bol_api, claims]

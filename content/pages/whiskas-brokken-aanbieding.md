@@ -10,7 +10,7 @@ antwoord: "De beste Whiskas brokken aanbieding van deze week is {{top1_soort}}: 
 seo_title: "Whiskas brokken aanbieding deze week | Tot {{top1_korting}} korting || Whiskas brokken aanbieding | Tot {{top1_korting}} korting deze week || Whiskas brokken aanbieding | Grote zakken met korting"
 meta_description: "Whiskas brokken aanbieding: deze week {{deal_n}} echte deals, tot {{deal_max}} korting. Met de prijs per kilo, per dag en wat een goede prijs is voor een zak brokken. || Whiskas brokken aanbieding: deze week {{top1_soort}} met {{top1_korting}} korting. Alle Whiskas-brokken met korting, met prijs per kilo en wat een goede prijs is. || Whiskas brokken aanbieding: deze week {{top1_soort}} met {{top1_korting}} korting, met prijs per kilo."
 image: brokken
-image_alt: "Kat bij een bak Whiskas brokken uit de aanbieding"
+image_alt: "Kom met brokken kattenvoer"
 updated: 2026-12-09
 published: 2026-12-09
 sources: [zooplus_feed, bol_api, claims]

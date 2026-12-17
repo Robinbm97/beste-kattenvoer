@@ -9,7 +9,7 @@ antwoord: "Het beste kattenvoer is nu {{top1_merk}}, met {{top1_eiwit}} eiwit al
 seo_title: "Beste kattenvoer 2026 | Top {{top_n}} nagerekend, met prijs per dag"
 meta_description: "Beste kattenvoer: nu {{top1_merk}}, met {{top1_eiwit}} eiwit voor {{top1_dag}} per dag. Bekijk mijn top {{top_n}} met prijzen van bol.com en Zooplus, en welke merken tegenvallen. || Beste kattenvoer: nu {{top1_merk}}, met {{top1_eiwit}} eiwit voor {{top1_dag}} per dag. Bekijk mijn top {{top_n}} met prijzen van bol.com en Zooplus."
 image: kom
-image_alt: "Kat eet het beste kattenvoer uit een metalen voerbak"
+image_alt: "Kom met kattenvoer op een keukenvloer"
 featured: smolke
 updated: 2026-12-15
 published: 2026-11-18

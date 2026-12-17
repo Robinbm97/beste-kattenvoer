@@ -9,7 +9,7 @@ antwoord: "Het beste premium kattenvoer is nu {{top1_merk}}, voor {{top1_dag}} p
 seo_title: "Beste premium kattenvoer | Top {{top_n}} die het geld waard is"
 meta_description: "Beste premium kattenvoer: nu {{top1_merk}}, {{top1_dag}} per dag. Soms is premium de moeite waard, maar vaak krijg je evenveel eiwit voor minder."
 image: tabbies
-image_alt: "Twee katten bij een bak premium kattenvoer"
+image_alt: "Twee gestreepte katten"
 updated: 2026-12-15
 published: 2026-11-18
 sources: [fediaf, zooplus_feed, bol_api]

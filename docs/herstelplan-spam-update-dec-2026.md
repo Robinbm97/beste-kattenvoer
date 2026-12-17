@@ -47,3 +47,9 @@ Op basis van de Search Console-export van 16 december (19 november tot en met 14
 - **Vertrouwen:** contactpagina uitgebreid met een werkende mailto (buiten de e-mailversleuteling van Cloudflare), Over mij legt de rol van Bunt Digital uit en dat alleen bol.com en Zooplus vergeleken worden, de topbalk noemt de prijsdatum per winkel en zegt "partnerlinks" in plaats van "onafhankelijk". Over mij krijgt een Person in het schema, lijsten en homepage een CollectionPage.
 
 Nog door Robin te doen: KvK-naam invullen in `site.yaml` → `contact.legal_name`, een dierenarts of voedingsdeskundige zoeken die de gezondheidspagina's naleest, en een eigen foto als deelafbeelding.
+
+## Vervolg 17 december 2026 (avond)
+
+- **lastmod alleen bij een echte tekstwijziging.** Merk-, product- en automatische pagina's kregen elke dag de feeddatum als lastmod. Nu bepaalt een vingerafdruk van de tekst in `<main>` (zonder cijfers, prijzen, maanden en scripts) of de datum verandert. Opslag in `data/lastmod.json`, bijgewerkt door de feed-workflow. Een handmatige `updated:` in de frontmatter gaat voor.
+- **Tijdelijke opruimsitemap** `/sitemap-opruimen.xml` (tot 15 februari 2027) met alle pagina's op noindex, zodat Google de productpagina's uit de eerste weken sneller opnieuw bezoekt en uit de index haalt. Search Console meldt daar 'Ingediend maar noindex'; dat is de bedoeling. Meld hem aan onder Sitemaps.
+- **Eerlijke alt-teksten.** De Unsplash-foto's beschrijven nu wat er echt op staat ('Oudere gestreepte kat kijkt rustig opzij') in plaats van een situatie die niet klopt ('Oudere kat met nierproblemen bij een bak renal kattenvoer').

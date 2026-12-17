@@ -9,7 +9,7 @@ lead: "Ik vergelijk kattenvoer op wat het écht kost per dag en wat er écht op 
 seo_title: "Kattenvoer eerlijk vergeleken | {{etiket_aantal}} etiketten doorgerekend || Kattenvoer eerlijk vergeleken | Etiket en prijs per dag"
 meta_description: "Kattenvoer: duurder voer scoorde in mijn prijsonderzoek niet beter. Ik rekende {{etiket_aantal}} etiketten door op eiwit en prijs per dag, bij bol.com en Zooplus. || Kattenvoer: duurder voer scoorde in mijn prijsonderzoek niet beter. Ik rekende {{etiket_aantal}} etiketten door op eiwit en prijs per dag."
 image: hero
-image_alt: "Rode kat kijkt omhoog naar zijn baasje, wachtend op kattenvoer"
+image_alt: "Rode kat kijkt omhoog"
 featured: smolke
 updated: 2026-12-14
 published: 2026-11-18

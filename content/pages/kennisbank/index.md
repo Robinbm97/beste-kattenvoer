@@ -10,7 +10,7 @@ lead: "Etiketten lezen, hoeveel je geeft, nat of droog en wat het kost. Kort en 
 seo_title: "Kattenvoer kennisbank | Etiket, hoeveelheid en kosten"
 meta_description: "Kattenvoer kennisbank: hoe je een etiket leest, hoeveel voer per dag, nat of droog, overstappen en wat het per maand kost. In gewone taal."
 image: kittens
-image_alt: "Twee kittens op een krabpaal, kennisbank kattenvoer"
+image_alt: "Twee kittens naast elkaar"
 updated: 2026-11-18
 published: 2026-11-18
 ---

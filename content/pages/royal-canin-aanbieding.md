@@ -11,7 +11,7 @@ lead: "De kortingen op Royal Canin van bol.com en Zooplus, elke dag bijgewerkt. 
 seo_title: "Royal Canin aanbieding van deze week | Tot {{top1_korting}} echte korting || Royal Canin aanbieding van deze week | Tot {{top1_korting}} korting || Royal Canin aanbieding deze week | Tot {{top1_korting}} korting || Royal Canin aanbieding | Tot {{top1_korting}} korting deze week || Royal Canin aanbieding | Kattenvoer met korting vergeleken"
 meta_description: "Royal Canin aanbieding: de kortingen van bol.com en Zooplus op Royal Canin kattenvoer, elke dag bijgewerkt. Met wat je beter niet op korting koopt."
 image: senior
-image_alt: "Oudere kat bij een bak Royal Canin uit de aanbieding"
+image_alt: "Oudere gestreepte kat kijkt rustig opzij"
 updated: 2026-12-06
 published: 2026-12-06
 sources: [zooplus_feed, bol_api, wsava]

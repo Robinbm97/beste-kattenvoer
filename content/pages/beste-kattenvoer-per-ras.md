@@ -11,7 +11,7 @@ antwoord: "Het beste kattenvoer per ras is gewoon goed, compleet voer, want dat 
 seo_title: "Beste kattenvoer per ras | Maine Coon, Ragdoll en Korthaar"
 meta_description: "Beste kattenvoer per ras: voor een Maine Coon nu {{top1_merk}}, {{top1_dag}} per dag. Eerlijk gezegd past elk compleet kattenvoer bij elk ras."
 image: grijs
-image_alt: "Grijze Britse Korthaar kat naast een voerbak"
+image_alt: "Grijze kat eet uit een metalen voerbak"
 updated: 2026-12-15
 published: 2026-11-28
 sources: [wsava, fediaf, fediaf_energie]

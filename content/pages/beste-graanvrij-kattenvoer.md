@@ -11,7 +11,7 @@ antwoord: "Het beste graanvrije kattenvoer is nu {{top1_merk}}, met {{top1_eiwit
 seo_title: "Beste graanvrij kattenvoer | Top {{top_n}} met weinig zetmeel"
 meta_description: "Beste graanvrij kattenvoer: nu {{top1_merk}}, graanvrij én weinig koolhydraten, voor {{top1_dag}} per dag. Want graanvrij alleen zegt weinig. || Beste graanvrij kattenvoer: nu {{top1_merk}}, met weinig koolhydraten voor {{top1_dag}} per dag."
 image: grijs
-image_alt: "Kat eet graanvrij kattenvoer uit een metalen voerbak"
+image_alt: "Grijze kat eet uit een metalen voerbak"
 featured: wellness-core
 updated: 2026-11-28
 published: 2026-11-18

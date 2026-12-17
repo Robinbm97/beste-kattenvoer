@@ -11,7 +11,7 @@ lead: "Alle echte Whiskas-kortingen van bol.com en Zooplus, elke nacht opnieuw o
 seo_title: "Whiskas aanbieding van deze week | Tot {{top1_korting}} echte korting || Whiskas aanbieding van deze week | Tot {{top1_korting}} korting || Whiskas aanbieding deze week | Tot {{top1_korting}} echte korting || Whiskas aanbieding | Tot {{top1_korting}} korting deze week"
 meta_description: "Whiskas aanbieding: deze week {{top1_soort}} met {{top1_korting}} korting. Natvoer en brokken apart, met prijs per kilo en een richtprijs voor de folder. || Whiskas aanbieding: deze week {{top1_soort}} met {{top1_korting}} korting. Alle Whiskas-deals van bol.com en Zooplus, natvoer en brokken apart, met prijs per kilo. || Whiskas aanbieding: deze week {{top1_soort}} met {{top1_korting}} korting. Natvoer en brokken apart, met prijs per kilo."
 image: grijs
-image_alt: "Grijze kat bij een bak Whiskas uit de aanbieding"
+image_alt: "Grijze kat eet uit een metalen voerbak"
 updated: 2026-12-09
 published: 2026-12-06
 sources: [zooplus_feed, bol_api, claims]

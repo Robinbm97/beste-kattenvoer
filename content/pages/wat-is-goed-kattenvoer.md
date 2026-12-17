@@ -9,7 +9,7 @@ antwoord: "Goed kattenvoer is compleet, heeft veel dierlijk eiwit en weinig kool
 seo_title: "Goed kattenvoer | 5 checks om het zelf te herkennen"
 meta_description: "Goed kattenvoer is compleet, heeft veel dierlijk eiwit en weinig koolhydraten. Met deze vijf checks beoordeel je elke zak zelf, in een minuut."
 image: kom
-image_alt: "Kom met goed kattenvoer op een houten vloer"
+image_alt: "Kom met kattenvoer op een keukenvloer"
 updated: 2026-11-28
 published: 2026-11-18
 sources: [fediaf, fediaf_label, wsava, plantinga]

@@ -9,7 +9,7 @@ antwoord: "Het beste kattenvoer uit de supermarkt is nu {{top1_merk}}, voor {{to
 seo_title: "Beste kattenvoer supermarkt | Felix, Whiskas en Gourmet"
 meta_description: "Beste kattenvoer uit de supermarkt: nu {{top1_merk}}, voor {{top1_dag}} per dag. Felix en Gourmet scoren redelijk, maar het etiket blijft vaag."
 image: duo
-image_alt: "Twee katten eten kattenvoer uit de supermarkt"
+image_alt: "Twee katten eten samen uit een voerbak"
 updated: 2026-11-28
 published: 2026-11-18
 sources: [fediaf_label, claims, zooplus_feed, bol_api]
