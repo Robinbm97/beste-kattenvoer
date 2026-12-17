@@ -12,7 +12,7 @@ antwoord: "Van de Royal Canin kattenbrokken is {{top1}} nu het meest zijn geld w
 seo_title: "Royal Canin kattenbrokken | Alle soorten met score en prijs"
 meta_description: "Royal Canin kattenbrokken nagerekend: nu wint {{top1_merk}} met {{top1_eiwit}} eiwit voor {{top1_dag}} per dag. Welke soorten zijn het geld waard, welke niet?"
 image: grijs
-image_alt: "Grijze kat naast een bak Royal Canin kattenbrokken"
+image_alt: "Grijze kat eet uit een metalen voerbak"
 featured: royal-canin
 updated: 2026-12-15
 published: 2026-12-08

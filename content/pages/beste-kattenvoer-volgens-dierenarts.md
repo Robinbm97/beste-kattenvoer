@@ -11,7 +11,7 @@ antwoord: "Het beste kattenvoer volgens de dierenarts hangt af van het probleem,
 seo_title: "Beste kattenvoer volgens dierenarts | Top {{top_n}} per probleem"
 meta_description: "Beste kattenvoer volgens de dierenarts verschilt per probleem: blaas, nieren, maag of gewicht. Bij blaasproblemen is dat nu {{top1_merk}}."
 image: kitten
-image_alt: "Kitten bij de dierenarts naast een bak met het beste kattenvoer volgens de dierenarts"
+image_alt: "Britse korthaar kitten eet uit een bakje"
 featured: royal-canin
 updated: 2026-12-15
 published: 2026-11-18

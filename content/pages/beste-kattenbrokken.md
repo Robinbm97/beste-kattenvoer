@@ -12,7 +12,7 @@ antwoord: "De beste kattenbrokken zijn nu die van {{top1_merk}}, met {{top1_eiwi
 seo_title: "Beste kattenbrokken 2026 | Top {{top_n}} met prijs per dag"
 meta_description: "Beste kattenbrokken: nu {{top1_merk}}, met {{top1_eiwit}} eiwit voor {{top1_dag}} per dag. Alleen brokken met minstens 40% eiwit in mijn top {{top_n}}."
 image: bak
-image_alt: "Grijze kat zit in een voerbak, het beste droogvoer voor katten"
+image_alt: "Grijze kat zit in een voerbak"
 featured: iams
 updated: 2026-12-15
 published: 2026-11-18

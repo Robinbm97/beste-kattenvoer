@@ -10,7 +10,7 @@ lead: "Een kat is een gewoontedier, en zijn maag ook. Zo stap je over op nieuw v
 seo_title: "Kat overzetten op ander voer | 10 dagen, zonder diarree"
 meta_description: "Kat overzetten op ander voer: meng het nieuwe voer in tien dagen steeds verder door het oude. Met schema per dag en tips voor kieskeurige katten."
 image: kom
-image_alt: "Kat eet uit een bak tijdens het overzetten op ander voer"
+image_alt: "Kom met kattenvoer op een keukenvloer"
 updated: 2026-11-21
 published: 2026-11-18
 sources: [wsava]

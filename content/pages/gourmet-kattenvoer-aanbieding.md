@@ -11,7 +11,7 @@ lead: "Alle kortingen op Gourmet van bol.com en Zooplus, elke dag bijgewerkt. Me
 seo_title: "Gourmet kattenvoer aanbieding van deze week | Tot {{top1_korting}} echte korting || Gourmet kattenvoer aanbieding van deze week | Tot {{top1_korting}} korting || Gourmet kattenvoer aanbieding deze week | Tot {{top1_korting}} korting || Gourmet kattenvoer aanbieding | Tot {{top1_korting}} korting deze week || Gourmet kattenvoer aanbieding | Gold en meer met korting"
 meta_description: "Gourmet kattenvoer aanbieding: alle kortingen op Gourmet Gold en meer bij bol.com en Zooplus, elke dag bijgewerkt. Met wat het je per maand kost."
 image: oranje
-image_alt: "Oranje kat eet een blikje Gourmet uit de aanbieding"
+image_alt: "Rode kat eet uit een zwarte kom"
 updated: 2026-12-06
 published: 2026-12-06
 sources: [zooplus_feed, bol_api]

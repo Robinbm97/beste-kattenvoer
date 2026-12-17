@@ -11,7 +11,7 @@ lead: "De kortingen op Purina ONE van bol.com en Zooplus, elke dag bijgewerkt. M
 seo_title: "Purina ONE aanbieding van deze week | Tot {{top1_korting}} echte korting || Purina ONE aanbieding van deze week | Tot {{top1_korting}} korting || Purina ONE aanbieding deze week | Tot {{top1_korting}} korting || Purina ONE aanbieding | Tot {{top1_korting}} korting deze week || Purina ONE aanbieding | Kortingen bol.com en Zooplus"
 meta_description: "Purina ONE aanbieding: de kortingen van bol.com en Zooplus, elke dag bijgewerkt. Plus de rekensom of een voordeelpak van 12 kilo bij jouw kat past."
 image: brokken
-image_alt: "Kattenbrokken van Purina ONE uit een voordeelverpakking"
+image_alt: "Kom met brokken kattenvoer"
 updated: 2026-12-06
 published: 2026-12-06
 sources: [zooplus_feed, bol_api, fediaf]

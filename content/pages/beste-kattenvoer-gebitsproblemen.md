@@ -11,7 +11,7 @@ antwoord: "Het beste kattenvoer bij gebitsproblemen is nu {{top1_merk}}. Heeft j
 seo_title: "Beste kattenvoer gebitsproblemen | Dental of zacht voer?"
 meta_description: "Beste kattenvoer bij gebitsproblemen: een dental brok tegen tandplak, nu {{top1_merk}}. Heeft je kat al pijn? Dan geef je juist zacht voer. || Beste kattenvoer bij gebitsproblemen: een dental brok tegen tandplak. Heeft je kat pijn? Geef dan zacht voer."
 image: senior
-image_alt: "Oudere kat met slechte tanden eet zacht kattenvoer uit een bakje"
+image_alt: "Oudere gestreepte kat kijkt rustig opzij"
 updated: 2026-11-28
 published: 2026-11-28
 sources: [wsava, fediaf]

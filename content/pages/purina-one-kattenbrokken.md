@@ -12,7 +12,7 @@ antwoord: "De beste Purina ONE kattenbrokken zijn nu {{top1}}. Purina ONE is ver
 seo_title: "Purina ONE kattenbrokken | Alle soorten met score en prijs"
 meta_description: "Purina ONE kattenbrokken nagerekend: nu wint {{top1_merk}} met {{top1_eiwit}} eiwit voor {{top1_dag}} per dag. Alle soorten met score, eiwit en prijs per dag."
 image: brokken
-image_alt: "Kat eet Purina ONE kattenbrokken uit een bak"
+image_alt: "Kom met brokken kattenvoer"
 featured: purina-one
 updated: 2026-12-08
 published: 2026-12-08

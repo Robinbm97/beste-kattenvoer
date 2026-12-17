@@ -9,7 +9,7 @@ antwoord: "Het beste kattenvoer in grootverpakking is nu {{top1_merk}}, voor {{t
 seo_title: "Kattenvoer grootverpakking | Tot {{groot_besparing}} goedkoper per kilo"
 meta_description: "Kattenvoer grootverpakking: nu {{top1_merk}}, het meeste eiwit per euro in een grote zak, {{top1_dag}} per dag. Top {{top_n}} met kiloprijzen. || Kattenvoer grootverpakking: nu {{top1_merk}}, {{top1_dag}} per dag. Grote zakken zijn gemiddeld {{groot_besparing}} goedkoper per kilo."
 image: brokken
-image_alt: "Grote zak kattenvoer in grootverpakking met brokken in een schep"
+image_alt: "Kom met brokken kattenvoer"
 updated: 2026-12-06
 published: 2026-11-18
 sources: [zooplus_feed, bol_api]

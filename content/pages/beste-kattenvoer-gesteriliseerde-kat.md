@@ -11,7 +11,7 @@ antwoord: "Het beste kattenvoer voor een gesteriliseerde kat is nu {{top1_merk}}
 seo_title: "Beste kattenvoer gesteriliseerde kat | Top {{top_n}} met prijzen"
 meta_description: "Beste kattenvoer voor een gesteriliseerde kat: nu {{top1_merk}}, minder kcal en veel eiwit voor {{top1_dag}} per dag. Bekijk de top {{top_n}} met prijzen. || Beste kattenvoer voor een gesteriliseerde kat: nu {{top1_merk}}, minder kcal en veel eiwit voor {{top1_dag}} per dag."
 image: duo
-image_alt: "Twee katten eten kattenvoer voor een gesteriliseerde kat"
+image_alt: "Twee katten eten samen uit een voerbak"
 featured: purina-one
 updated: 2026-12-06
 published: 2026-11-18

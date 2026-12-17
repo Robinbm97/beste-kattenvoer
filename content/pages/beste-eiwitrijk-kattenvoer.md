@@ -9,7 +9,7 @@ antwoord: "Het beste eiwitrijke kattenvoer is nu {{top1_merk}}, met {{top1_eiwit
 seo_title: "Beste eiwitrijk kattenvoer | Top {{top_n}}: meeste eiwit per euro"
 meta_description: "Beste eiwitrijk kattenvoer: nu {{top1_merk}}, {{top1_eiwit}} eiwit en het minst betalen per gram eiwit. Bekijk de top {{top_n}} met prijzen van bol.com en Zooplus. || Beste eiwitrijk kattenvoer: nu {{top1_merk}}, {{top1_eiwit}} eiwit en het minst betalen per gram eiwit. Bekijk de top {{top_n}} met prijzen."
 image: oranje
-image_alt: "Rode kat eet eiwitrijk kattenvoer uit een zwarte kom"
+image_alt: "Rode kat eet uit een zwarte kom"
 featured: wellness-core
 updated: 2026-11-28
 published: 2026-11-18

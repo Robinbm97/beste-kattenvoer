@@ -11,7 +11,7 @@ antwoord: "Het beste kattenvoer in blik is nu {{top1_merk}}, voor {{top1_dag}} p
 seo_title: "Beste kattenvoer in blik | Top {{top_n}} op eiwit en prijs"
 meta_description: "Beste kattenvoer in blik: nu {{top1_merk}}, {{top1_eiwit}} eiwit voor {{top1_dag}} per dag. Blik is per kilo {{blik_verschil}} {{blik_goedkoper}} dan losse zakjes. || Beste kattenvoer in blik: nu {{top1_merk}}, {{top1_eiwit}} eiwit voor {{top1_dag}} per dag."
 image: kom
-image_alt: "Kom met kattenvoer uit blik op een keukenvloer"
+image_alt: "Kom met kattenvoer op een keukenvloer"
 updated: 2026-11-28
 published: 2026-11-18
 sources: [zooplus_feed, bol_api]

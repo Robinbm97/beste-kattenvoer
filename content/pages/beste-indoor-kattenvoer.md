@@ -9,7 +9,7 @@ antwoord: "Het beste indoor kattenvoer is nu {{top1_merk}}, voor {{top1_dag}} pe
 seo_title: "Beste indoor kattenvoer | Top {{top_n}}, en of het nodig is"
 meta_description: "Beste indoor kattenvoer: nu {{top1_merk}}, voor {{top1_dag}} per dag. Maar eerlijk: minder geven van gewoon goed voer werkt vaak net zo goed. || Beste indoor kattenvoer: nu {{top1_merk}}, {{top1_dag}} per dag. Al werkt minder geven vaak net zo goed."
 image: senior
-image_alt: "Binnenkat op de bank naast een bak indoor kattenvoer"
+image_alt: "Oudere gestreepte kat kijkt rustig opzij"
 updated: 2026-11-28
 published: 2026-11-18
 sources: [fediaf]

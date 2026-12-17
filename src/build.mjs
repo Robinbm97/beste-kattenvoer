@@ -1,6 +1,7 @@
 // Statische generator voor beste-kattenvoer.nl
 // content/pages/**/*.md + content/brands.yaml + data/feed/*.json → dist/
 import fs from 'node:fs';
+import crypto from 'node:crypto';
 import path from 'node:path';
 import yaml from 'js-yaml';
 import { marked } from 'marked';
@@ -1402,6 +1403,29 @@ await (async () => {
 })();
 // DUMP=1 node src/build.mjs schrijft alle complete voeders naar reports/voer.json (voor het prijsonderzoek).
 if (process.env.DUMP) fs.mkdirSync(path.join(ROOT, 'reports'), { recursive: true }), fs.writeFileSync(path.join(ROOT, 'reports/voer.json'), JSON.stringify(FOOD.map((p) => ({ id: p.id, name: p.name, brand: p.brand, ean: p.ean, form: p.form, stage: p.stage, flags: p.flags, ppk: p.ppk, ppd: p.ppd, p100: p.p100, score: p.score && p.score.total, open: p.score && p.score.open, pDM: p.nut && p.nut.pDM, nfe: p.nut && p.nut.nfeDM, tier: p.tier, korting: p.korting, variants: p.variants.map((v) => ({ shop: v.shop, price: v.price, ppk: v.ppk, grams: v.grams, stock: v.in_stock })) }))));
+// ---------- lastmod alleen bij een echte tekstwijziging ----------
+// Pagina's zonder eigen `updated:` kregen de datum van de dagelijkse feed als lastmod, dus elke dag 'alles gewijzigd'.
+// Google gaat lastmod dan negeren, ook de juiste data. Nu: een vingerafdruk van de tekst in <main>, zonder cijfers,
+// prijzen, datums en scripts. Verandert alleen een prijs, dan blijft de datum staan. Bewaard in data/lastmod.json,
+// dat alleen de feed-workflow bijwerkt (URL_REGISTRY_WRITE=1), net als het URL-register.
+const LASTMOD_FILE = path.join(ROOT, 'data/lastmod.json');
+const LASTMOD_OUD = (() => { try { return JSON.parse(fs.readFileSync(LASTMOD_FILE, 'utf8')).urls || {}; } catch { return {}; } })();
+const LASTMOD_NIEUW = {};
+const MAANDEN = /\b(januari|februari|maart|april|mei|juni|juli|augustus|september|oktober|november|december)\b/gi;
+const vingerafdruk = (html) => {
+  const main = (html.match(/<main[^>]*>([\s\S]*)<\/main>/) || [])[1] || html;
+  const tekst = main.replace(/<script[\s\S]*?<\/script>/g, ' ').replace(/<style[\s\S]*?<\/style>/g, ' ').replace(/<[^>]+>/g, ' ')
+    .replace(/&[a-z#0-9]+;/gi, ' ').replace(/[\d.,€%]+/g, ' ').replace(MAANDEN, ' ').replace(/\s+/g, ' ').trim();
+  return crypto.createHash('sha1').update(tekst).digest('hex').slice(0, 16);
+};
+const lastmodVoor = (p, html) => {
+  if (p.updated && p.updated !== CHECKED) return p.updated; // handmatige datum gaat voor; CHECKED is alleen de feeddatum
+  const afdruk = vingerafdruk(html);
+  const oud = LASTMOD_OUD[p.slug];
+  const datum = oud && oud[0] === afdruk ? oud[1] : CHECKED;
+  LASTMOD_NIEUW[p.slug] = [afdruk, datum];
+  return datum;
+};
 const manifest = [];
 for (const p of pages) {
   if (p.status === 'draft') continue;
@@ -1410,14 +1434,21 @@ for (const p of pages) {
   const file = p.template === 'notfound' ? '404.html' : path.join(p.slug.slice(1), 'index.html');
   fs.mkdirSync(path.join(DIST, path.dirname(file)), { recursive: true });
   fs.writeFileSync(path.join(DIST, file), html);
-  manifest.push({ url: p.slug, file, template: p.template, updated: p.updated || CHECKED, primary_keyword: p.primary_keyword || '', synonyms: p.synonyms || [], index: p.index !== false && p.template !== 'notfound', title: p.seo_title, description: p.meta_description, source: p.source });
+  manifest.push({ url: p.slug, file, template: p.template, updated: lastmodVoor(p, html), primary_keyword: p.primary_keyword || '', synonyms: p.synonyms || [], index: p.index !== false && p.template !== 'notfound', title: p.seo_title, description: p.meta_description, source: p.source });
 }
 const indexable = manifest.filter((m) => m.index);
+if (process.env.URL_REGISTRY_WRITE) fs.writeFileSync(LASTMOD_FILE, JSON.stringify({ about: 'lastmod per URL: [vingerafdruk van de tekst, datum]. Bijgewerkt door de feed-workflow, zie src/build.mjs.', urls: Object.fromEntries(Object.entries(LASTMOD_NIEUW).sort()) }, null, 0).replace(/\],"/g, '],\n"') + '\n');
 fs.writeFileSync(path.join(DIST, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${indexable.map((m) => `<url><loc>${abs(m.url)}</loc><lastmod>${isoDate(m.updated)}</lastmod></url>`).join('\n')}\n</urlset>\n`);
 // Aparte sitemap met alleen de beste-lijstjes, om los in Search Console te volgen.
 const besteUrls = indexable.filter((m) => /^\/beste-/.test(m.url));
 fs.writeFileSync(path.join(DIST, 'sitemap-beste.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${besteUrls.map((m) => `<url><loc>${abs(m.url)}</loc><lastmod>${isoDate(m.updated)}</lastmod></url>`).join('\n')}\n</urlset>\n`);
-fs.writeFileSync(path.join(DIST, 'robots.txt'), `User-agent: *\nAllow: /\nDisallow: /seo-rapport/\n\n# AI-zoekmachines zijn welkom\nUser-agent: GPTBot\nUser-agent: OAI-SearchBot\nUser-agent: ChatGPT-User\nUser-agent: PerplexityBot\nUser-agent: ClaudeBot\nUser-agent: Claude-SearchBot\nUser-agent: Google-Extended\nAllow: /\nDisallow: /seo-rapport/\n\nSitemap: ${abs('/sitemap.xml')}\nSitemap: ${abs('/sitemap-beste.xml')}\n`);
+// Tijdelijke opruimsitemap (tot 15 februari 2027): productpagina's die op noindex staan maar die Google uit de eerste
+// weken nog in de index heeft. In een sitemap bezoekt Google ze sneller opnieuw, ziet de noindex en haalt ze weg.
+// Daarna verdwijnt deze sitemap vanzelf. Search Console meldt 'Ingediend maar noindex': dat is hier de bedoeling.
+const OPRUIMEN_TOT = '2027-02-15';
+const opruimen = CHECKED <= OPRUIMEN_TOT ? manifest.filter((m) => !m.index && m.template !== 'notfound') : [];
+if (opruimen.length) fs.writeFileSync(path.join(DIST, 'sitemap-opruimen.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${opruimen.map((m) => `<url><loc>${abs(m.url)}</loc><lastmod>${isoDate(CHECKED)}</lastmod></url>`).join('\n')}\n</urlset>\n`);
+fs.writeFileSync(path.join(DIST, 'robots.txt'), `User-agent: *\nAllow: /\nDisallow: /seo-rapport/\n\n# AI-zoekmachines zijn welkom\nUser-agent: GPTBot\nUser-agent: OAI-SearchBot\nUser-agent: ChatGPT-User\nUser-agent: PerplexityBot\nUser-agent: ClaudeBot\nUser-agent: Claude-SearchBot\nUser-agent: Google-Extended\nAllow: /\nDisallow: /seo-rapport/\n\nSitemap: ${abs('/sitemap.xml')}\nSitemap: ${abs('/sitemap-beste.xml')}\n${opruimen.length ? `Sitemap: ${abs('/sitemap-opruimen.xml')}\n` : ''}`);
 {
   const clean = (b) => subst(String(b || '')).replace(/\[\[[^\]]*\]\]/g, '').replace(/\]\(\//g, `](${abs('/')}`).replace(/\n{3,}/g, '\n\n').trim();
   const content = pages.filter((x) => x.index !== false && x.template !== 'notfound' && x.template !== 'product' && x.body);

@@ -12,7 +12,7 @@ antwoord: "Felix kattenbrokken zijn lekker en goedkoop, maar er zit weinig eiwit
 seo_title: "Felix kattenbrokken | Is het goed? Score en prijs per dag"
 meta_description: "Felix kattenbrokken nagerekend: lekker en goedkoop, maar met weinig eiwit. Nu scoort {{top1_merk}} het best, voor {{top1_dag}} per dag. Plus betere brokken."
 image: brokken
-image_alt: "Kat eet Felix kattenbrokken uit een voerbak"
+image_alt: "Kom met brokken kattenvoer"
 featured: felix
 updated: 2026-12-15
 published: 2026-12-08

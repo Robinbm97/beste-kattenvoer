@@ -11,7 +11,7 @@ lead: "Alle kortingen op kattenbrokken bij bol.com en Zooplus, elke dag opnieuw 
 seo_title: "Kattenbrokken aanbieding | Alle kortingen van vandaag"
 meta_description: "Kattenbrokken aanbieding: alle kortingen op brokken bij bol.com en Zooplus, elke dag bijgewerkt. Met score en prijs per dag, dus je ziet wat echt loont."
 image: brokken
-image_alt: "Kattenbrokken in de aanbieding uit een grote zak"
+image_alt: "Kom met brokken kattenvoer"
 updated: 2026-12-08
 published: 2026-12-08
 sources: [zooplus_feed, bol_api, fediaf]

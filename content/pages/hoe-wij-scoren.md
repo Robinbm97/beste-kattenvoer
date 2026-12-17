@@ -10,7 +10,7 @@ lead: "Geen gevoel, geen sponsoring: elke score is berekend uit het etiket en de
 seo_title: "Kattenvoer score | Zo reken ik elk etiket eerlijk door"
 meta_description: "Kattenvoer score uitgelegd: eiwit 40%, prijs per eiwit 25%, koolhydraten 20% en etiket 15%. Plus waarom een open etiket bij mij niet boven een 7 komt."
 image: brokken
-image_alt: "Brokken in een kom, de basis van onze kattenvoer score"
+image_alt: "Kom met brokken kattenvoer"
 updated: 2026-12-17
 published: 2026-11-18
 sources: [fediaf, fediaf_label, nrc_energie, fediaf_energie, wsava]

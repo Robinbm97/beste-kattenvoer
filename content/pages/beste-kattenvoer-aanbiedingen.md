@@ -9,7 +9,7 @@ antwoord: "De beste kattenvoer aanbieding van deze week is {{top1_merk}}, met {{
 seo_title: "Kattenvoer aanbieding deze week | {{deal_n}} deals tot {{deal_max}} korting || Kattenvoer aanbieding deze week | Tot {{deal_max}} korting || Kattenvoer aanbieding | {{deal_n}} deals deze week"
 meta_description: "Kattenvoer aanbieding: nu {{top1_merk}} met {{top1_korting}} korting. Elke week de beste deals van bol.com en Zooplus, alleen op voer dat goed is. || Kattenvoer aanbieding: nu {{top1_merk}} met {{top1_korting}} korting. Elke week de beste deals, alleen op goed voer."
 image: samen
-image_alt: "Twee katten bij een bak kattenvoer uit de aanbieding"
+image_alt: "Twee katten liggen samen op de bank"
 updated: 2026-12-06
 published: 2026-11-18
 sources: [zooplus_feed, bol_api]

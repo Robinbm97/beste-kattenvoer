@@ -11,7 +11,7 @@ lead: "Alle Felix-kortingen van bol.com en Zooplus, elke dag opnieuw opgehaald. 
 seo_title: "Felix kattenvoer aanbieding van deze week | Tot {{top1_korting}} echte korting || Felix kattenvoer aanbieding van deze week | Tot {{top1_korting}} korting || Felix kattenvoer aanbieding deze week | Tot {{top1_korting}} korting || Felix kattenvoer aanbieding | Tot {{top1_korting}} korting deze week || Felix kattenvoer aanbieding | Bol.com en Zooplus vergeleken"
 meta_description: "Felix kattenvoer aanbieding: alle kortingen van bol.com en Zooplus, elke dag bijgewerkt. Met prijs per dag en mijn oordeel over het voer achter de korting."
 image: likken
-image_alt: "Kat likt zijn lippen na een portie Felix natvoer uit de aanbieding"
+image_alt: "Kat likt haar lippen"
 updated: 2026-12-06
 published: 2026-12-06
 sources: [zooplus_feed, bol_api, claims]

@@ -11,7 +11,7 @@ antwoord: "Het beste biologische kattenvoer is nu {{top1_merk}}, voor {{top1_dag
 seo_title: "Beste biologisch kattenvoer | Top {{top_n}} met prijs per dag"
 meta_description: "Beste biologisch kattenvoer: nu {{top1_merk}}, voor {{top1_dag}} per dag. Beter voor boer en dier, maar niet automatisch beter voor je kat."
 image: oranje
-image_alt: "Rode kat bij een bak biologisch kattenvoer"
+image_alt: "Rode kat eet uit een zwarte kom"
 updated: 2026-11-28
 published: 2026-11-18
 sources: [fediaf]

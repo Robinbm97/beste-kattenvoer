@@ -10,7 +10,7 @@ antwoord: "Een folderactie op kattenvoer is pas goed als de prijs per kilo onder
 seo_title: "Kattenvoer aanbieding supermarkt en Kruidvat | Is het echt goedkoop? || Kattenvoer aanbieding supermarkt en Kruidvat | Richtprijs per merk || Kattenvoer aanbieding supermarkt | Richtprijs per merk"
 meta_description: "Kattenvoer aanbieding in de supermarkt of bij Kruidvat? Met de richtprijs per merk zie je of 1+1 gratis echt goedkoop is, plus de echte online deals van deze week. || Kattenvoer aanbieding in de supermarkt of bij Kruidvat? Met de richtprijs per merk zie je of een folderactie echt goedkoop is."
 image: kom
-image_alt: "Kat bij een volle voerbak met kattenvoer uit de supermarkt"
+image_alt: "Kom met kattenvoer op een keukenvloer"
 updated: 2026-12-09
 published: 2026-12-09
 sources: [zooplus_feed, bol_api]

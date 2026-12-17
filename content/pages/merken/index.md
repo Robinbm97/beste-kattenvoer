@@ -10,7 +10,7 @@ lead: "Van Whiskas tot Orijen: per merk mijn oordeel, wat het per dag kost en wa
 seo_title: "Kattenvoer merken | Eerlijk oordeel, van Whiskas tot Orijen"
 meta_description: "Kattenvoer merken: geen merk wint op alles, binnen elk merk zit goed en minder goed voer. Mijn cijfer per merk op etiket en prijs, van Whiskas tot Orijen."
 image: tabbies
-image_alt: "Twee gestreepte katten, kattenvoer merken vergeleken"
+image_alt: "Twee gestreepte katten"
 updated: 2026-11-21
 published: 2026-11-18
 ---

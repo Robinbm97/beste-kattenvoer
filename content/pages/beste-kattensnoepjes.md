@@ -11,7 +11,7 @@ antwoord: "De beste kattensnoepjes zijn nu {{top1}}. Geef ze als beloning en hou
 seo_title: "Beste kattensnoepjes | Top {{top_n}} met prijs en wat erin zit"
 meta_description: "Beste kattensnoepjes: nu {{top1_merk}}, voor {{top1_dag}}. Prima als beloning, zolang het onder een tiende blijft van wat je kat per dag eet. || Beste kattensnoepjes: nu {{top1_merk}}. Prima als beloning, zolang het onder een tiende van de dag blijft."
 image: poot
-image_alt: "Kat likt zijn poot na kattensnoepjes"
+image_alt: "Kat likt zijn poot"
 updated: 2026-11-28
 published: 2026-11-18
 sources: [fediaf]

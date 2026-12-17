@@ -11,7 +11,7 @@ lead: "Alle Sheba-kortingen van bol.com en Zooplus, elke dag bijgewerkt. Met wel
 seo_title: "Sheba aanbieding van deze week | Tot {{top1_korting}} echte korting || Sheba aanbieding van deze week | Tot {{top1_korting}} korting || Sheba aanbieding deze week | Tot {{top1_korting}} korting || Sheba aanbieding | Tot {{top1_korting}} korting deze week || Sheba aanbieding | Kuipjes en zakjes met korting vergeleken"
 meta_description: "Sheba aanbieding: alle kortingen op Sheba bij bol.com en Zooplus, elke dag bijgewerkt. Met welke Sheba een maaltijd is en welke alleen een extraatje."
 image: tabbies
-image_alt: "Twee katten wachten op een kuipje Sheba uit de aanbieding"
+image_alt: "Twee gestreepte katten"
 updated: 2026-12-06
 published: 2026-12-06
 sources: [zooplus_feed, bol_api, claims]

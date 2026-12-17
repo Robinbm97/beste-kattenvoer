@@ -11,7 +11,7 @@ antwoord: "Het beste senior kattenvoer is nu {{top1_merk}}, voor {{top1_dag}} pe
 seo_title: "Beste senior kattenvoer | Top {{top_n}} voor je oudere kat"
 meta_description: "Beste senior kattenvoer: nu {{top1_merk}}, genoeg eiwit en weinig fosfor voor {{top1_dag}} per dag. Plus wanneer je seniorvoer niet nodig hebt. || Beste senior kattenvoer: nu {{top1_merk}}, genoeg eiwit en weinig fosfor voor {{top1_dag}} per dag."
 image: senior
-image_alt: "Oudere grijze kat rust bij zijn voerbak met senior kattenvoer"
+image_alt: "Oudere gestreepte kat kijkt rustig opzij"
 featured: iams
 updated: 2026-11-28
 published: 2026-11-18
