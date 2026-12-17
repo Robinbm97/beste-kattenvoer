@@ -1210,7 +1210,7 @@ function brandAnalysis(b, hasTop = false) {
   const top = sc.slice(0, 3);
   if (!hasTop) out.push(`<h2>Mijn favorieten</h2><p>Als een vriend me vraagt welk ${esc(b.name)}-voer hij moet pakken, noem ik deze ${top.length === 1 ? 'ene' : top.length}. Ik kijk daarbij naar mijn score, dus naar eiwit, koolhydraten, etiket en wat je per gram eiwit betaalt.</p>${top.map((p) => uitleg(p, seed)).join('')}`);
   const bottom = sc.length >= 6 ? sc.slice(-2).reverse() : [];
-  if (bottom.length) out.push(`<h2>Wat ik zou laten staan</h2><p>Niet alles van een merk is even goed. Dit zijn de twee producten van ${esc(b.name)} die bij mij het laagst scoren. Ze zijn compleet, je kat komt er niets tekort op, maar binnen hetzelfde merk kun je beter kiezen.</p>${bottom.map((p) => uitleg(p, seed + 7)).join('')}`);
+  if (bottom.length) out.push(`<h2>Wat ik zou laten staan</h2><p>De twee laagste scores binnen ${esc(b.name)} zijn een ${score(bottom[0].score.total)} en een ${score(bottom[1].score.total)}, tegen een ${score(sc[0].score.total)} voor de beste soort. Je kat komt er niets op tekort, want ze zijn compleet, maar voor hetzelfde geld haal je binnen dit merk meer uit het etiket.</p>${bottom.map((p) => uitleg(p, seed + 7)).join('')}`);
   // levensfase en doel
   const seg = [['kitten', (p) => p.stage === 'kitten', 'kittens'], ['senior', (p) => p.stage === 'senior', 'oudere katten'], ['steri', (p) => p.flags.includes('gesteriliseerd'), 'gesteriliseerde katten'], ['gevoelig', (p) => p.flags.includes('gevoelig'), 'katten met een gevoelige maag']]
     .map(([k, fn, l]) => { const a = sc.filter(fn); return a.length ? `voor ${l} ${a.length === 1 ? 'is er één soort' : `zijn er ${a.length}`} (beste: <a href="${purl(a[0])}">${esc(a[0].short)}</a>, ${score(a[0].score.total)})` : null; }).filter(Boolean);
@@ -1238,10 +1238,29 @@ function brandAnalysis(b, hasTop = false) {
     const snacks = xs.filter((p) => p.form === 'snack').length, aanv = xs.filter((p) => p.flags.includes('aanvullend')).length;
     if (vs.length) {
       const small = vs.reduce((a, o) => (o.v.grams < a.v.grams ? o : a)), big = vs.reduce((a, o) => (o.v.grams > a.v.grams ? o : a)), cheap = vs.reduce((a, o) => (o.v.ppk < a.v.ppk ? o : a));
-      out.push(`<h2>Waar koop je het, en in welke verpakking?</h2><p>In mijn vergelijking zie ik ${esc(b.name)} bij ${shops.join(' en ')}, in ${vs.length} verschillende verpakkingen. De kleinste is ${packLabel(small.v)} (${esc(small.p.short)}) voor ${eur(small.v.price)}, de grootste ${packLabel(big.v)} voor ${eur(big.v.price)}. Per kilo is ${esc(cheap.p.short)} in ${packLabel(cheap.v)} het voordeligst: ${eur(cheap.v.ppk)} per kilo. Wil je het merk eerst proberen, begin dan klein; weet je dat je kat het lust, dan bespaar je met de grote verpakking.${snacks ? ` Verder staan er van ${esc(b.name)} ${snacks} snacks in de feed. Leuk als beloning, maar houd ze onder de tien procent van wat je kat per dag eet.` : ''}${aanv ? ` Let op: ${aanv} producten zijn aanvullend voer. Die lijken op een maaltijd, maar zijn het niet.` : ''}</p>`);
+      out.push(`<h2>Waar koop je het, en in welke verpakking?</h2><p>In mijn vergelijking zie ik ${esc(b.name)} bij ${shops.join(' en ')}, in ${vs.length} verschillende verpakkingen. De kleinste is ${packLabel(small.v)} (${esc(small.p.short)}) voor ${eur(small.v.price)}, de grootste ${packLabel(big.v)} voor ${eur(big.v.price)}. Per kilo is ${esc(cheap.p.short)} in ${packLabel(cheap.v)} het voordeligst: ${eur(cheap.v.ppk)} per kilo. ${big.v.ppk && small.v.ppk && small.v.ppk > big.v.ppk * 1.25 ? ` Per kilo is de grootste verpakking ${Math.round(100 - (100 * big.v.ppk) / small.v.ppk)}% goedkoper dan de kleinste, dus het loont om groot te kopen zodra je weet dat je kat het lust.` : ' Het verschil per kilo tussen klein en groot is hier klein, dus je hoeft niet groot in te slaan om goedkoop uit te zijn.'}${snacks ? ` Verder staan er van ${esc(b.name)} ${snacks} snacks in de feed. Leuk als beloning, maar houd ze onder de tien procent van wat je kat per dag eet.` : ''}${aanv ? ` Let op: ${aanv} producten zijn aanvullend voer. Die lijken op een maaltijd, maar zijn het niet.` : ''}</p>`);
     }
   }
-  out.push(`<h2>Mijn advies bij het kopen</h2><p>Kies binnen het merk op het etiket, niet op de verpakking: dezelfde naam kan van een 4 tot een 8 scoren. Koop droogvoer in een zak die je in zes tot acht weken leeg hebt, en houd de aanbiedingen in de gaten als je toch al bij dit merk blijft. Twijfel je tussen twee soorten, kies dan die met de meeste eiwit per euro; die staat bij elke productanalyse. En als je overstapt van een ander merk: doe het rustig, verdeeld over een week, zoals ik uitleg in <a href="/kennisbank/kat-overzetten-op-ander-voer/">overstappen op ander voer</a>.</p>`);
+  {
+    // Advies per merk uit de eigen cijfers, zodat dit blok op elke merkpagina iets anders zegt.
+    const zinnen = [];
+    const hiS = sc[0].score.total, loS = sc[sc.length - 1].score.total;
+    if (sc.length >= 3 && hiS - loS >= 1.5) zinnen.push(`Binnen ${esc(b.name)} lopen mijn scores uiteen van ${score(loS)} tot ${score(hiS)}, dus de naam op de zak zegt weinig: kijk per soort naar het etiket.`);
+    else if (sc.length >= 3) zinnen.push(`De soorten van ${esc(b.name)} liggen dicht bij elkaar (${score(loS)} tot ${score(hiS)}), dus je kunt hier vooral kiezen op smaak en prijs.`);
+    const metEiwit = sc.filter((p) => p.p100);
+    if (metEiwit.length >= 2) {
+      const goedkoopst = metEiwit.reduce((a, p) => (p.p100 < a.p100 ? p : a));
+      zinnen.push(`Let je op eiwit per euro, dan is <a href="${purl(goedkoopst)}">${esc(goedkoopst.short)}</a> de zuinigste keus binnen het merk: ${eur(goedkoopst.p100)} per 100 gram eiwit.`);
+    }
+    const nDroog = sc.filter((p) => p.form === 'droog').length, nNat = sc.filter((p) => p.form === 'nat').length;
+    if (nDroog && nNat) {
+      const pd = m(sc.filter((p) => p.form === 'droog').map((p) => p.ppd)), pn = m(sc.filter((p) => p.form === 'nat').map((p) => p.ppd));
+      if (pd && pn && pn > pd * 1.5) zinnen.push(`Natvoer van ${esc(b.name)} kost je gemiddeld ${eur(pn)} per dag, brokken ${eur(pd)}. Wie wil besparen zonder van merk te wisselen, geeft natvoer als aanvulling op de brokken.`);
+    } else if (nNat && !nDroog) zinnen.push(`${esc(b.name)} is bij mij vooral natvoer. Dat geeft je kat extra vocht, maar per dag is het duurder dan brokken.`);
+    else if (nDroog && !nNat) zinnen.push(`Van ${esc(b.name)} ken ik vooral brokken. Koop een zak die je in zes tot acht weken leeg hebt, dan blijft hij vers.`);
+    zinnen.push(`Stap je over van een ander merk, doe het dan verdeeld over een week (zie <a href="/kennisbank/kat-overzetten-op-ander-voer/">overstappen op ander voer</a>).`);
+    out.push(`<h2>Mijn koopadvies</h2><p>${zinnen.join(' ')}</p>`);
+  }
   return out.join('');
 }
 const BRAND_LINKS = 15;
