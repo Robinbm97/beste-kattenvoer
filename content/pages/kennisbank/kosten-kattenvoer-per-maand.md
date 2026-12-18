@@ -29,7 +29,7 @@ Kies het gewicht van je kat, wat hij eet en hoeveel katten je hebt. De calculato
 
 ## Waar het verschil vandaan komt
 
-Het grootste verschil zit niet in het merk, maar in nat of droog. Een kat die alleen natvoer eet, kost per maand al snel {{nat_mid_maand}}. Alleen droogvoer kost gemiddeld {{droog_mid_maand}}. Met één natvoermaaltijd per dag zit je daar mooi tussenin.
+Of je nat of droog geeft, bepaalt je maandbedrag meer dan het merk. Een kat die alleen natvoer eet, kost per maand al snel {{nat_mid_maand}}. Alleen droogvoer kost gemiddeld {{droog_mid_maand}}. Met één natvoermaaltijd per dag zit je daar mooi tussenin.
 
 > Toen ik dit voor het eerst uitrekende, schrok ik echt van het verschil. Niet omdat natvoer slecht is, maar omdat ik nooit had stilgestaan bij wat al die kleine bakjes samen kosten.
 

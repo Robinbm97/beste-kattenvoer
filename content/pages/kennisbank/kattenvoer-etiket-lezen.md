@@ -92,7 +92,7 @@ Sommige woorden op een zak hebben een vaste betekenis, andere niet. Een spiekbri
 
 ## Let op de volgorde
 
-Ingrediënten staan op volgorde van gewicht vóór het verwerken. Dat heeft een gevolg dat weinig mensen weten. Vers vlees bestaat voor zo'n 70% uit water. "Verse kip" kan dus bovenaan staan, terwijl er na het drogen van de brok maar weinig van overblijft. "Gedroogde kip" of "kippenmeel" verderop kan in de brok juist meer eiwit leveren. Kijk daarom niet alleen naar plek één, maar naar de eerste drie tot vijf ingrediënten samen.
+Ingrediënten staan op volgorde van gewicht vóór het verwerken. Dat heeft een gevolg dat weinig mensen weten. Vers vlees bestaat voor zo'n 70% uit water. "Verse kip" kan dus bovenaan staan, terwijl er na het drogen van de brok maar weinig van overblijft. "Gedroogde kip" of "kippenmeel" verderop kan in de brok juist meer eiwit leveren. Kijk daarom naar de eerste drie tot vijf ingrediënten samen; plek één alleen zegt weinig.
 
 Een tweede truc is het opsplitsen. "Maïs, maïsmeel, maïsgluten" los vermeld, staan alle drie lager dan de kip. Samen wegen ze misschien het dubbele.
 

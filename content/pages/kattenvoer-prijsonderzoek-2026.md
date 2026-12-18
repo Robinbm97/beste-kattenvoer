@@ -29,7 +29,7 @@ Sinds 18 november haal ik elke nacht de prijzen op van al het kattenvoer dat bol
 
 Het middelste droogvoer kost €0,46 per dag, dus zo'n €14 per maand. Het goedkoopste kwart zit onder de €0,31, het duurste kwart boven de €0,63. Natvoer is een heel ander verhaal: daar ligt het midden op €2,35 per dag, ongeveer €71 per maand, en het duurste kwart begint bij €3,40 per dag. Met twee katten die alleen natvoer eten kom je zo op ruim €1.700 per jaar. Dat verschil komt vooral door het water: natvoer is voor ongeveer 80% vocht, dus je betaalt per bakje voor veel minder voedingsstoffen. Wil je weten wat jouw kat kost, dan rekent de [calculator voor kosten per maand](/kennisbank/kosten-kattenvoer-per-maand/) het voor je uit met de prijzen van vandaag.
 
-De grootste besparing zit eerlijk gezegd niet in het merk, maar in de verpakking. Ik vond 1.151 voeders die in een kleine en een minstens twee keer zo grote verpakking te koop waren, en de grote was per kilo in het midden 19% goedkoper. Toch was de grote zak in 34 gevallen juist duurder per kilo, dus ik reken het altijd even na voordat ik insla.
+De grootste besparing haal je eerlijk gezegd uit de verpakking. Ik vond 1.151 voeders die in een kleine en een minstens twee keer zo grote verpakking te koop waren, en de grote was per kilo in het midden 19% goedkoper. Toch was de grote zak in 34 gevallen juist duurder per kilo, dus ik reken het altijd even na voordat ik insla.
 
 ## Duur voer scoorde niet beter
 

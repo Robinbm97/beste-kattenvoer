@@ -25,9 +25,9 @@ faq:
 
 | Dag | Oud voer | Nieuw voer |
 |---|---|---|
-| 1 – 3 | 75% | 25% |
-| 4 – 6 | 50% | 50% |
-| 7 – 9 | 25% | 75% |
+| 1 t/m 3 | 75% | 25% |
+| 4 t/m 6 | 50% | 50% |
+| 7 t/m 9 | 25% | 75% |
 | 10 | 0% | 100% |
 
 Heeft je kat een gevoelige maag, neem dan twee weken in plaats van tien dagen.
