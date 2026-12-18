@@ -1098,9 +1098,9 @@ function schemaFor(p, bc) {
       // geen Review-schema: dit is een automatische analyse, geen review door een persoon
       offers: { '@type': 'AggregateOffer', priceCurrency: 'EUR', lowPrice: Math.min(...prices).toFixed(2), highPrice: Math.max(...prices).toFixed(2), offerCount: pr.variants.length } });
   }
-  if (p._top10 && p.slug !== '/beste-kattenvoer/') g.push({ '@type': 'ItemList', name: `Top ${p._top10.length} ${p.top10_kw || p.primary_keyword}`, itemListOrder: 'https://schema.org/ItemListOrderDescending', numberOfItems: p._top10.length, itemListElement: p._top10.map((r, i) => ({ '@type': 'ListItem', position: i + 1, name: r.p.short || r.p.name, ...(HASPAGE(r.p) ? { url: abs(purl(r.p)) } : {}) })) });
+  if (p._top10 && p.slug !== '/beste-kattenvoer/') g.push({ '@type': 'ItemList', name: `Top ${p._top10.length} ${p.top10_kw || p.primary_keyword}`, itemListOrder: 'https://schema.org/ItemListOrderDescending', numberOfItems: p._top10.length, itemListElement: p._top10.map((r, i) => ({ '@type': 'ListItem', position: i + 1, name: r.p.short || r.p.name, url: abs(`${p.slug}#top-${i + 1}`) })) });
   if (p.slug === '/merken/') g.push({ '@type': 'ItemList', name: 'Kattenvoermerken beoordeeld', itemListElement: brands.map((b, i) => ({ '@type': 'ListItem', position: i + 1, name: `${b.name} kattenvoer`, url: abs(`/merken/${b.slug}/`) })) });
-  if (p.slug === '/beste-kattenvoer/') g.push({ '@type': 'ItemList', name: 'Best scorend kattenvoer', itemListElement: ALL.filter(HASPAGE).sort((a, c) => c.score.total - a.score.total).slice(0, 10).map((x, i) => ({ '@type': 'ListItem', position: i + 1, name: x.name, url: abs(purl(x)) })) });
+  if (p.slug === '/beste-kattenvoer/') g.push({ '@type': 'ItemList', name: 'Best scorend kattenvoer', itemListElement: ALL.filter(HASPAGE).sort((a, c) => c.score.total - a.score.total).slice(0, 10).map((x, i) => ({ '@type': 'ListItem', position: i + 1, name: x.name })) });
   if (p.faq && p.faq.length) g.push({ '@type': 'FAQPage', mainEntity: p.faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: subst(f.a) } })) });
   return JSON.stringify({ '@context': 'https://schema.org', '@graph': g });
 }
@@ -1370,19 +1370,25 @@ const DEAL_GONE = new Set(pages.filter((p) => /aanbieding/.test(p.slug) && p.slu
 for (const p of pages) if (DEAL_GONE.has(p.slug)) p.index = false;
 fs.appendFileSync(path.join(DIST, '_redirects'), '\n# aanbiedingspagina\'s per merk en productlijn naar de hub (dec 2026)\n' + [...DEAL_GONE].map((s) => `${s} ${DEAL_HUB} 301`).join('\n') + '\n');
 const unlinkDeals = (html, self) => html.replace(/<a\b([^>]*?)\shref="([^"]+)"([^>]*)>([\s\S]*?)<\/a>/g, (m, a, href, b, txt) => !DEAL_GONE.has(href) ? m : self === DEAL_HUB ? txt : `<a${a} href="${DEAL_HUB}"${b}>${txt}</a>`);
-// Doorverwijzingen voor product-URL's. Cloudflare Pages accepteert maximaal 2000 vaste regels in _redirects,
-// dus: eerst de hernoemde producten uit het URL-register (nieuwste eerst), daarna de oude vorm van vóór dec 2026
-// (URL op basis van de goedkoopste variant van die dag).
-{
-  const live = new Set(ALL.filter(HASPAGE).map((p) => p.id));
-  const map = new Map();
-  for (const r of REG.redirects) if (!live.has(r.from) && live.has(r.to)) map.set(r.from, r.to);
-  for (const p of ALL.filter(HASPAGE)) { const old = slug(p.best.base).slice(0, 70) + '-' + (p.idFeed || p.id).split('-').pop(); if (old !== p.id && !live.has(old) && !map.has(old)) map.set(old, p.id); }
-  const vast = fs.readFileSync(path.join(DIST, '_redirects'), 'utf8').split('\n').filter((l) => l.trim() && !l.startsWith('#')).length;
-  const lines = [...map].slice(0, 1990 - vast).map(([o, n]) => `/kattenvoer/${o}/ /kattenvoer/${n}/ 301`);
-  if (map.size > lines.length) console.warn(`_redirects: ${map.size - lines.length} product-doorverwijzingen vallen buiten de limiet van 2000`);
-  fs.appendFileSync(path.join(DIST, '_redirects'), '\n# product-URL\'s: hernoemd (url-register) en oude vorm, naar de vaste URL\n' + lines.join('\n') + '\n');
+// ---------- opgeruimd na de spam-update (18 dec 2026) ----------
+// Alleen pagina's die eerst presteerden blijven bestaan. Weg zijn:
+//  - alle productpagina's (/kattenvoer/<naam>/): automatisch uit de feeds, samen ~80% van de index, 2 klikken in 4 weken.
+//    Die geven nu een 404; links ernaartoe worden gewone tekst (de koopknoppen gaan al direct naar de winkel).
+//  - pagina's die op noindex stonden (automatische merkpagina's, de -kattenbrokken-pagina's, kennisbank honden/egels).
+//  - de zwakke pagina's in site.yaml → pagina_weg, met een 301 naar de pagina erachter.
+// Het oude productregister (data/product-urls.json) blijft bestaan, voor als productpagina's ooit terugkomen.
+const GONE = new Map(Object.entries(site.pagina_weg || {}));
+for (const p of pages) {
+  if (GONE.has(p.slug) || DEAL_GONE.has(p.slug)) continue;
+  if (p.template === 'product') GONE.set(p.slug, null);
+  else if (p.index === false && p.template !== 'notfound') {
+    const merk = p.slug.match(/^\/([a-z0-9-]+)-kattenbrokken\/$/);
+    GONE.set(p.slug, p.slug.startsWith('/merken/') ? '/merken/' : p.slug.startsWith('/kennisbank/') ? '/kennisbank/' : merk && pages.some((x) => x.slug === `/merken/${merk[1]}/` && x.index !== false && !GONE.has(x.slug)) ? `/merken/${merk[1]}/` : '/beste-kattenvoer/');
+  }
 }
+const goneTarget = (href) => { const u = href.split('#')[0]; return GONE.has(u) ? (GONE.get(u) || '') : undefined; };
+const unlinkGone = (html, self) => html.replace(/<a\b([^>]*?)\shref="(\/[^"]*)"([^>]*)>([\s\S]*?)<\/a>/g, (m, a, href, b, txt) => { const to = goneTarget(href); if (to === undefined) return m; return !to || to === self ? txt : `<a${a} href="${to}"${b}>${txt}</a>`; });
+fs.appendFileSync(path.join(DIST, '_redirects'), '\n# opgeruimd na de spam-update (dec 2026): naar de pagina erachter\n' + [...GONE].filter(([, to]) => to).map(([s, to]) => `${s} ${to} 301`).join('\n') + '\n');
 // ---------- deelplaatjes (Open Graph) voor aanbiedingspagina's: beste deal van de week ----------
 // Gebouwd met resvg. Lukt dat niet (geen native binary op de buildserver), dan valt de pagina terug op de gewone foto.
 await (async () => {
@@ -1448,8 +1454,8 @@ const lastmodVoor = (p, html) => {
 const manifest = [];
 for (const p of pages) {
   if (p.status === 'draft') continue;
-  if (DEAL_GONE.has(p.slug)) continue;
-  const html = unlinkDeals(layout(p, render(p)), p.slug);
+  if (DEAL_GONE.has(p.slug) || GONE.has(p.slug)) continue;
+  const html = unlinkGone(unlinkDeals(layout(p, render(p)), p.slug), p.slug);
   const file = p.template === 'notfound' ? '404.html' : path.join(p.slug.slice(1), 'index.html');
   fs.mkdirSync(path.join(DIST, path.dirname(file)), { recursive: true });
   fs.writeFileSync(path.join(DIST, file), html);
@@ -1465,7 +1471,7 @@ fs.writeFileSync(path.join(DIST, 'sitemap-beste.xml'), `<?xml version="1.0" enco
 // weken nog in de index heeft. In een sitemap bezoekt Google ze sneller opnieuw, ziet de noindex en haalt ze weg.
 // Daarna verdwijnt deze sitemap vanzelf. Search Console meldt 'Ingediend maar noindex': dat is hier de bedoeling.
 const OPRUIMEN_TOT = '2027-02-15';
-const opruimen = CHECKED <= OPRUIMEN_TOT ? manifest.filter((m) => !m.index && m.template !== 'notfound') : [];
+const opruimen = []; // vervallen 18 dec 2026: de noindex-pagina's bestaan niet meer (404/301)
 if (opruimen.length) fs.writeFileSync(path.join(DIST, 'sitemap-opruimen.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${opruimen.map((m) => `<url><loc>${abs(m.url)}</loc><lastmod>${isoDate(CHECKED)}</lastmod></url>`).join('\n')}\n</urlset>\n`);
 fs.writeFileSync(path.join(DIST, 'robots.txt'), `User-agent: *\nAllow: /\nDisallow: /seo-rapport/\n\n# AI-zoekmachines zijn welkom\nUser-agent: GPTBot\nUser-agent: OAI-SearchBot\nUser-agent: ChatGPT-User\nUser-agent: PerplexityBot\nUser-agent: ClaudeBot\nUser-agent: Claude-SearchBot\nUser-agent: Google-Extended\nAllow: /\nDisallow: /seo-rapport/\n\nSitemap: ${abs('/sitemap.xml')}\nSitemap: ${abs('/sitemap-beste.xml')}\n${opruimen.length ? `Sitemap: ${abs('/sitemap-opruimen.xml')}\n` : ''}`);
 {
@@ -1474,7 +1480,7 @@ fs.writeFileSync(path.join(DIST, 'robots.txt'), `User-agent: *\nAllow: /\nDisall
   const full = content.map((x) => `# ${x.h1 || x.title}\n\nURL: ${abs(x.slug)}\nBijgewerkt: ${isoDate(x.updated || CHECKED)}\n\n${x.lead ? subst(x.lead) + '\n\n' : ''}${clean(x.body)}${x.faq && x.faq.length ? '\n\n## Veelgestelde vragen\n\n' + x.faq.map((f) => `**${f.q}**\n${subst(f.a)}`).join('\n\n') : ''}`).join('\n\n---\n\n');
   fs.writeFileSync(path.join(DIST, 'llms-full.txt'), `# Beste-kattenvoer.nl – volledige tekst\n\n${full}\n`);
 }
-fs.writeFileSync(path.join(DIST, 'llms.txt'), `# Beste-kattenvoer.nl\n\n> Onafhankelijke vergelijking van kattenvoer in Nederland op prijs per kilo en prijs per dag, met een kritische blik op het etiket. Gemaakt door Robin, baasje van Mila en Nala. Elk voer is omgerekend naar eiwit in droge stof, koolhydraten en prijs per 100 gram eiwit.\n\n- [Volledige tekst van alle gidsen](${abs('/llms-full.txt')})\n- [Sitemap](${abs('/sitemap.xml')})\n\n## Gidsen en merken\n\n${indexable.filter((m) => m.template !== 'product').map((m) => `- [${m.title}](${abs(m.url)}): ${m.description}`).join('\n')}\n\n## Productanalyses\n\nAlle voer met score staat op ${abs('/kattenvoer/')}. ${indexable.filter((m) => m.template === 'product').length} producten hebben ook een eigen notitie van Robin.\n`);
+fs.writeFileSync(path.join(DIST, 'llms.txt'), `# Beste-kattenvoer.nl\n\n> Onafhankelijke vergelijking van kattenvoer in Nederland op prijs per kilo en prijs per dag, met een kritische blik op het etiket. Gemaakt door Robin, baasje van Mila en Nala. Elk voer is omgerekend naar eiwit in droge stof, koolhydraten en prijs per 100 gram eiwit.\n\n- [Volledige tekst van alle gidsen](${abs('/llms-full.txt')})\n- [Sitemap](${abs('/sitemap.xml')})\n\n## Gidsen en merken\n\n${indexable.filter((m) => m.template !== 'product').map((m) => `- [${m.title}](${abs(m.url)}): ${m.description}`).join('\n')}\n`);
 fs.writeFileSync(path.join(DIST, 'build-manifest.json'), JSON.stringify({ built: new Date().toISOString(), pages: manifest }, null, 1));
 console.log(`✓ ${manifest.length} pagina's, ${ALL.length} producten (${FOOD.length} voer), feed ${CHECKED}`);
 

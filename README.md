@@ -32,15 +32,9 @@ docs/                   herstelplan spam-update dec 2026, opschaalplan merken
 
 ## Productpagina's en URL's
 
-Elk voer met een score krijgt een pagina onder `/kattenvoer/<naam>-<code>/`. Die pagina's staan op `noindex` tot er een eigen notitie van minstens 60 woorden in `content/product-notes.yaml` staat en de etiketdata compleet is.
+Sinds 18 december 2026 worden er geen productpagina's meer gebouwd (zie het herstelplan in `docs/`). Elk voer staat nog wel in de lijsten, de merkpagina's en de vergelijker, met koopknoppen direct naar de winkel. `data/product-urls.json` blijft bijgehouden, voor als productpagina's ooit per stuk terugkomen.
 
-De URL komt uit merk en productnaam in de feed. Omdat bol.com titels soms aanpast, onthoudt `data/product-urls.json` per URL de EAN-codes. Daardoor:
-
-- houdt een product zijn URL, ook als de feedtitel verandert;
-- krijgt een oude URL een 301 naar de nieuwe als het product onder een andere naam terugkomt;
-- geeft een URL van voer dat echt uit de feeds is verdwenen een 404.
-
-Cloudflare Pages accepteert maximaal 2000 vaste regels in `_redirects`; de build bewaakt dat.
+Pagina's die weg zijn en een 301 krijgen staan in `content/site.yaml` → `pagina_weg`.
 
 ## Aanbiedingen
 

@@ -16,6 +16,20 @@ contact:
   email: redactie@beste-kattenvoer.nl
   legal_name: ""
 # Automatische merkpagina's die toch in Google mogen: ze haalden klikken in Search Console (nov-dec 2026).
+# Opgeruimd na de spam-update (18 dec 2026): deze pagina's bestaan niet meer en gaan met een 301 naar de pagina erachter.
+# Productpagina's (/kattenvoer/<naam>/) en pagina's die op noindex stonden worden ook niet meer gebouwd (zie build.mjs).
+# Wil je een pagina terug: haal hem hier weg (en zet bij een merk een eigen oordeel in brands.yaml).
+pagina_weg:
+  /kattenvoer/: /kattenvoer-vergelijken/
+  /merken/lilys-kitchen/: /merken/
+  /merken/acana/: /merken/
+  /merken/schesir/: /merken/
+  /merken/orijen/: /merken/
+  /merken/hill-s/: /merken/
+  /merken/perfect-fit/: /merken/
+  /merken/carocroc/: /merken/
+  /beste-kattenvoer-per-ras/: /beste-kattenvoer/
+  /beste-kattenvoer-uit-de-test/: /beste-kattenvoer/
 merken_auto_index: [farmina, applaws]
 author:
   name: Robin

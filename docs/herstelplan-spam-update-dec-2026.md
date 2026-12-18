@@ -53,3 +53,13 @@ Nog door Robin te doen: KvK-naam invullen in `site.yaml` → `contact.legal_name
 - **lastmod alleen bij een echte tekstwijziging.** Merk-, product- en automatische pagina's kregen elke dag de feeddatum als lastmod. Nu bepaalt een vingerafdruk van de tekst in `<main>` (zonder cijfers, prijzen, maanden en scripts) of de datum verandert. Opslag in `data/lastmod.json`, bijgewerkt door de feed-workflow. Een handmatige `updated:` in de frontmatter gaat voor.
 - **Tijdelijke opruimsitemap** `/sitemap-opruimen.xml` (tot 15 februari 2027) met alle pagina's op noindex, zodat Google de productpagina's uit de eerste weken sneller opnieuw bezoekt en uit de index haalt. Search Console meldt daar 'Ingediend maar noindex'; dat is de bedoeling. Meld hem aan onder Sitemaps.
 - **Eerlijke alt-teksten.** De Unsplash-foto's beschrijven nu wat er echt op staat ('Oudere gestreepte kat kijkt rustig opzij') in plaats van een situatie die niet klopt ('Oudere kat met nierproblemen bij een bak renal kattenvoer').
+
+## Vervolg 18 december 2026: alleen houden wat presteerde
+
+Op basis van de Search Console-export van 18 december (19 november tot en met 16 december) en de dekking (585 geïndexeerde URL's, waarvan 468 productpagina's).
+
+- **Productpagina's bestaan niet meer.** Alle ~850 pagina's onder `/kattenvoer/<naam>/` geven een 404. Ze waren automatisch uit de feeds gebouwd, samen 80% van de index, en haalden 2 klikken. Links ernaartoe zijn gewone tekst; de koopknoppen gaan al direct naar bol.com en Zooplus. Schema-lijsten wijzen naar het ankertje op de lijstpagina (`#top-1`). Het URL-register blijft bestaan.
+- **Noindex-pagina's bestaan niet meer.** Automatische merkpagina's, de vier `-kattenbrokken`-pagina's en de kennisbankstukken over honden en egels gaan met een 301 naar de pagina erachter.
+- **Zwakke pagina's weg** (`site.yaml` → `pagina_weg`, met 301): `/kattenvoer/`, zeven merkpagina's zonder klikken (Lily's Kitchen, Acana, Schesir, Orijen, Hill's, Perfect Fit, CaroCroc), `/beste-kattenvoer-per-ras/` en `/beste-kattenvoer-uit-de-test/`. De teksten in `brands.yaml` blijven staan.
+- **Opruimsitemap vervallen**: de pagina's bestaan niet meer, dus een 404 of 301 doet het werk. In Search Console zijn verwijderverzoeken ingediend.
+- De site bestaat nu uit 58 pagina's. Plan: per week één lijstje of merkpagina opwaarderen met eigen ervaring, foto's en eigen data. Geen bulk.
