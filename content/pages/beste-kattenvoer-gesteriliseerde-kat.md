@@ -36,7 +36,7 @@ keuze: |
 ---
 ## Kattenvoer voor een gesteriliseerde kat: wat er eigenlijk verandert
 
-Na de sterilisatie of castratie heeft je kat flink minder energie nodig, tot zo'n derde minder, terwijl de behoefte aan eiwit gewoon hetzelfde blijft en de eetlust vaak juist toeneemt. Geef je daarna precies evenveel als ervoor, dan komt bijna elke kat aan. Daarom kijk ik bij deze lijst niet alleen naar eiwit in de droge stof, maar vooral naar hoeveel eiwit je kat binnenkrijgt per 100 kcal, want dan zie je of een voer je kat sterk houdt zonder dat er ongemerkt te veel energie in zit.
+Na de sterilisatie of castratie heeft je kat flink minder energie nodig, tot zo'n derde minder, terwijl de behoefte aan eiwit gewoon hetzelfde blijft en de eetlust vaak juist toeneemt. Geef je daarna precies evenveel als ervoor, dan komt bijna elke kat aan. Daarom kijk ik bij deze lijst vooral naar hoeveel eiwit je kat binnenkrijgt per 100 kcal. Dan zie je of een voer je kat sterk houdt zonder dat er ongemerkt te veel energie in zit.
 
 Dan de vraag of dat "sterilised"-label op de zak er echt toe doet. Ik heb het nagerekend: van de {{steri_n_label}} droogvoeders met zo'n label die ik ken, ligt de middelste waarde op {{steri_kcal_label}} kcal per 100 gram, tegen {{steri_kcal_rest}} kcal bij gewone brokken voor volwassen katten. {{steri_conclusie}} Toch hoef je het niet per se te kopen, want gewoon goed voer in een iets kleinere portie werkt net zo goed. Het voordeel van speciaal voer is eigenlijk vooral dat je de portie minder hoeft te verkleinen, waardoor je kat minder honger heeft en minder bedelt.
 

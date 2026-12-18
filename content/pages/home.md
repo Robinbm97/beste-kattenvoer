@@ -55,9 +55,9 @@ Dit zijn de bedragen die ik vandaag in de feed zie. Voordelig is de goedkoopste 
 
 [[budgettabel]]
 
-Het grootste verschil zit niet tussen merken maar tussen nat en droog: gemiddeld natvoer kost per dag ongeveer {{verschil_nat_droog}} keer zoveel als gemiddeld droogvoer. Natvoer is daarmee geen onzin, want het extra vocht is fijn voor veel katten, maar door slim te combineren hou je de maand wel betaalbaar. In mijn [prijsonderzoek van december 2026](/kattenvoer-prijsonderzoek-2026/) heb ik 600 voeders en vier weken prijzen naast elkaar gelegd. Duurder voer scoorde daar niet beter, en een flink deel van de aanbiedingen was minder goedkoop dan het leek.
+Het grootste prijsverschil is dat tussen nat en droog: gemiddeld natvoer kost per dag ongeveer {{verschil_nat_droog}} keer zoveel als gemiddeld droogvoer. Natvoer is daarmee geen onzin, want het extra vocht is fijn voor veel katten, maar door slim te combineren hou je de maand wel betaalbaar. In mijn [prijsonderzoek van december 2026](/kattenvoer-prijsonderzoek-2026/) heb ik 600 voeders en vier weken prijzen naast elkaar gelegd. Duurder voer scoorde daar niet beter, en een flink deel van de aanbiedingen was minder goedkoop dan het leek.
 
-[[band samen "Goed voer hoeft niet duur" "Het grootste verschil zit niet in het merk, maar in nat of droog. Met slim combineren geef je je kat het beste en houd je de maand betaalbaar." "/beste-goedkope-kattenvoer/|Bekijk voordelig voer"]]
+[[band samen "Goed voer hoeft niet duur" "Nat of droog scheelt je per maand meer dan welk merk je kiest. Met slim combineren geef je je kat het beste en houd je de maand betaalbaar." "/beste-goedkope-kattenvoer/|Bekijk voordelig voer"]]
 
 ## Goedkoop kattenvoer dat wel deugt
 
