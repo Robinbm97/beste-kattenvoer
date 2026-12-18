@@ -14,7 +14,7 @@ meta_description: "Beste kattenbrokken: nu {{top1_merk}}, met {{top1_eiwit}} eiw
 image: bak
 image_alt: "Grijze kat zit in een voerbak"
 featured: iams
-updated: 2026-12-15
+updated: 2026-12-18
 published: 2026-11-18
 sources: [consumentenbond, fediaf, wsava, claims]
 related: [/beste-natvoer-kat/, /beste-eiwitrijk-kattenvoer/, /beste-kattenvoer-grootverpakking/, /beste-goedkope-kattenvoer/, /beste-kattenvoer/]
@@ -43,75 +43,55 @@ keuze: |
 
   **De beste kattenbrokken zijn nu {{top1}}**: {{top1_eiwit}} eiwit in de droge stof voor {{top1_dag}} per dag.
 ---
-## De beste kattenbrokken met weinig geld
+## Kattenbrokken die weinig kosten en toch deugen
 
-Goede brokken kosten rond de 22 tot 25 cent per dag. Deze scoren toch een 6 of hoger:
+Goede brokken kosten rond de 22 tot 25 cent per dag, en deze scoren toch een 6 of hoger. Op dit moment kost een gemiddelde brok voor volwassen katten in mijn vergelijking € 0,52 per dag, dus dit is minder dan de helft.
 
 [[mini form=droog stage=adult minscore=6 sort=ppd n=3]]
 
-Mijn tip: neem een zak van 7 tot 10 kilo, dat is per dag het goedkoopst. Heb je één kat? Doe de brokken in een afsluitbare bak, anders worden ze oud.
+Het goedkoopst per dag is meestal een zak van 7 tot 10 kilo. Heb je één kat, doe de brokken dan in een afsluitbare bak, anders worden ze oud voordat de zak op is. Rekenen doe je bij [kattenvoer in grootverpakking](/beste-kattenvoer-grootverpakking/).
 
-## Met het meeste eiwit
+## Brokken met het meeste eiwit
 
 [[mini form=droog stage=adult sort=eiwit n=3]]
 
-Een kat is een vleeseter. Dus eiwit is het eerste waar ik naar kijk. Onder de 35% vind ik brokken mager.
-
-## Als geld niet uitmaakt
-
-[[mini form=droog stage=adult class=premium sort=score n=3]]
-
-Mooie brokken. Maar mijn nummer 1 scoort hoger en is goedkoper. Premium hoeft dus echt niet.
-
-## Graanvrije kattenbrokken
-
-[[mini form=droog stage=adult flag=graanvrij sort=score n=3]]
-
-Graanvrij klinkt gezond, maar kijk wat er in de plaats van het graan zit. Vaak is dat aardappel of erwt, en dan heb je net zoveel koolhydraten. Het eiwitgetal zegt meer. Alle opties staan bij [graanvrij kattenvoer](/beste-graanvrij-kattenvoer/).
-
-## Kattenbrokken met veel vlees
+Een kat is een vleeseter, dus eiwit is het eerste waar ik naar kijk. Een gemiddelde brok zit bij mij op 37% eiwit in de droge stof, en onder de 35% vind ik brokken mager. Wil je het meeste vlees voor je geld, dan zijn dit de goedkoopste brokken met minstens 45% eiwit:
 
 [[mini form=droog stage=adult mineiwit=45 sort=ppd n=3]]
 
-Dit zijn de goedkoopste brokken met minstens 45% eiwit in de droge stof. Een hoog vleespercentage op de zak is mooi, maar het eiwitgetal laat beter zien hoeveel dier er echt in zit. Meer keuze vind je bij [eiwitrijk kattenvoer](/beste-eiwitrijk-kattenvoer/).
+Een hoog vleespercentage op de zak is mooi, maar het eiwitgetal laat beter zien hoeveel dier er echt in zit. Meer keuze staat bij [eiwitrijk kattenvoer](/beste-eiwitrijk-kattenvoer/).
 
-## Kattenbrokken per merk
+## Dure en graanvrije kattenbrokken
 
-Veel mensen zoeken op hun eigen merk. Op de merkpagina's staan de brokken en het natvoer van elk merk met score:
+[[mini form=droog stage=adult class=premium sort=score n=3]]
 
-- [Purina ONE](/merken/purina-one/) is degelijk middenvoer, waarvan de Junior- en Sterilcat-brokken het best scoren.
-- [Felix](/merken/felix/) maakt goedkope brokken waar katten gek op zijn, alleen zit er weinig eiwit in. Het natvoer van Felix is beter.
-- [IAMS](/merken/iams/) heeft per dag een van de goedkoopste brokken met redelijk eiwit, vooral in de zak van 10 kilo.
-- Van [Royal Canin](/merken/royal-canin/) is er voor bijna elk ras en elke situatie een zak, en je betaalt er veel voor per dag.
-- Van de meeste Hill's-kattenbrokken staan geen volledige voedingswaarden in de feeds, dus die kan ik niet doorrekenen. Wat ik wel weet, staat bij [mijn oordeel over Hill's](/merken/hill-s/).
+Mooie brokken, maar mijn nummer 1 scoort hoger en is goedkoper. Premium hoeft dus echt niet. Graanvrij klinkt ook gezond, maar kijk wat er in plaats van het graan zit. Vaak is dat aardappel of erwt, en dan heb je net zoveel koolhydraten. Het eiwitgetal zegt meer. Alle opties staan bij [graanvrij kattenvoer](/beste-graanvrij-kattenvoer/).
 
-Zoek je brokken voor een speciale situatie? Kijk dan bij [kittenvoer](/beste-kittenvoer/), [voer voor oudere katten](/beste-kattenvoer-oudere-katten/), [gesteriliseerde katten](/beste-kattenvoer-gesteriliseerde-kat/) of [urinary voer bij blaasgruis](/beste-urinary-kattenvoer/).
+[[mini form=droog stage=adult flag=graanvrij sort=score n=3]]
 
-## Kattenbrokken in de aanbieding
-
-Op brokken zie ik de meeste kortingen, vaak op grote zakken. Ik zet alle kortingen van bol.com en Zooplus elke dag op een rij bij [kattenbrokken in de aanbieding](/kattenbrokken-aanbieding/).
-
-## Brokken die ik zou laten staan
+## Bekende brokken die ik zou laten staan
 
 [[mini ids=royal-canin-indoor-27-kattenvoer-voor-de-volwassen-binnenkat-xn12c,edgard-en-cooper-adult-kattenvoer-brokjes-verse-kip-graanvrij-1th9b,whiskas-adult-1-kip-kattenbrokken-1cr8l]]
 
-Bekend betekent niet beter. Weinig eiwit, en bij de eerste twee betaal je er ook nog flink voor.
+Bekend betekent niet beter. Deze hebben weinig eiwit, en bij de eerste twee betaal je er ook nog flink voor.
 
-## Is alleen droogvoer wel goed?
+## Per merk
 
-Ja, als er "compleet" op de zak staat. Eén ding: er zit bijna geen vocht in. Dus:
+Veel mensen zoeken op hun eigen merk, en op de merkpagina's staan de brokken en het natvoer van elk merk met score. [Purina ONE](/merken/purina-one/) is degelijk middenvoer, waarvan de Junior- en Sterilcat-brokken het best scoren. [Felix](/merken/felix/) maakt goedkope brokken waar katten gek op zijn, maar met weinig eiwit; het natvoer van Felix is een stuk beter. [IAMS](/merken/iams/) heeft per dag een van de goedkoopste brokken met redelijk eiwit, vooral in de zak van 10 kilo. En van [Royal Canin](/merken/royal-canin/) is er voor bijna elk ras en elke situatie een zak, maar je betaalt er veel voor per dag.
 
-- Zet water op een paar plekken in huis.
-- Probeer een drinkfontein. Veel katten drinken daar meer uit.
-- Of geef één zakje natvoer per dag erbij.
+Zoek je brokken voor een speciale situatie, kijk dan bij [kittenvoer](/beste-kittenvoer/), [voer voor oudere katten](/beste-kattenvoer-oudere-katten/), [gesteriliseerde katten](/beste-kattenvoer-gesteriliseerde-kat/) of [urinary voer bij blaasgruis](/beste-urinary-kattenvoer/). Kortingen op brokken staan bij [kattenvoer aanbiedingen](/beste-kattenvoer-aanbiedingen/).
+
+## Alleen droogvoer geven
+
+Dat kan prima, als er volledig op de zak staat. Het enige nadeel is dat er bijna geen vocht in zit, terwijl katten van zichzelf weinig drinken. Zet water op een paar plekken in huis, probeer een drinkfontein, of geef één zakje natvoer per dag erbij. Een kat van 4 kilo op alleen brokken moet bijna een glas water per dag drinken, en veel katten halen dat niet.
 
 ## Zo check je een zak in tien seconden
 
-Draai de zak om. Staat er een dier vooraan, zoals kip of zalm? Goed teken. Staat er "granen" of "vlees en dierlijke bijproducten"? Dan weet je minder goed wat erin zit. Meer uitleg bij [etiket lezen](/kennisbank/kattenvoer-etiket-lezen/).
+Draai de zak om. Staat er een dier vooraan, zoals kip of zalm, liefst met een percentage, dan is dat een goed teken. Staat er "granen" of "vlees en dierlijke bijproducten" bovenaan, dan weet je minder goed wat erin zit. Meer uitleg bij [het etiket lezen](/kennisbank/kattenvoer-etiket-lezen/).
 
-## Hoeveel gram geef je per dag?
+## Hoeveel gram kattenbrokken per dag
 
-Een volwassen kat van 4 kilo eet ongeveer 52 gram brokken per dag. Dat is gerekend met een gemiddelde brok van 380 kcal per 100 gram.
+Een volwassen kat van 4 kilo eet ongeveer 52 gram brokken per dag, gerekend met een gemiddelde brok van 380 kcal per 100 gram.
 
 | Gewicht kat | Gram brokken per dag |
 |---|---|
@@ -120,20 +100,10 @@ Een volwassen kat van 4 kilo eet ongeveer 52 gram brokken per dag. Dat is gereke
 | 5 kg | ±60 gram |
 | 6 kg | ±68 gram |
 
-Gesteriliseerd of een rustige binnenkat? Dan is 35 tot 50 gram vaak genoeg voor een kat van 4 kilo. Zie [kattenvoer voor een gesteriliseerde kat](/beste-kattenvoer-gesteriliseerde-kat/). Geef je ook natvoer? Elk zakje vervangt ongeveer 18 gram brokken.
+Gesteriliseerd of een rustige binnenkat? Dan is 35 tot 50 gram vaak genoeg voor een kat van 4 kilo. Geef je ook natvoer, dan vervangt elk zakje ongeveer 18 gram brokken.
 
-## Hoe lang blijft een open zak goed?
+## Bewaren, weken en zachte brokken
 
-- **Dichte zak:** tot de datum op de verpakking.
-- **Open zak:** vier tot zes weken. Daarna worden de vetten ranzig en eet je kat het minder graag.
-- **In het voerbakje:** ververs het elke dag en was het bakje een paar keer per week.
+Een dichte zak blijft goed tot de datum, een open zak vier tot zes weken. Daarna worden de vetten ranzig en eet je kat het minder graag. Laat de brokken in de originele zak en zet die in een afgesloten bak, dan blijven ze vers en heb je de houdbaarheidsdatum nog. Ververs het voerbakje elke dag en was het een paar keer per week.
 
-Mijn tip: laat de brokken in de originele zak en zet die zak in een afgesloten bak. Dan blijven ze vers en heb je de houdbaarheidsdatum nog.
-
-## Zachte kattenbrokken en brokken weken
-
-Zachte brokken (semi-moist) blijven zacht door bevochtigers zoals glycerine, en er zit vaak suiker in. Als hoofdvoer raad ik ze niet aan. Wil je zachte brokken voor een kitten of een oude kat met slechte tanden, week dan gewone brokken.
-
-Weken is handig voor kittens, oude katten en katten met slechte tanden. Zet de brokken tien tot vijftien minuten in lauw water. Geweekte brokken bederven net zo snel als natvoer: haal ze na een paar uur weg.
-
-Heeft je kat gebitsproblemen? Kijk bij [kattenvoer bij gebitsproblemen](/beste-kattenvoer-gebitsproblemen/).
+Zachte brokken uit de winkel blijven zacht door bevochtigers zoals glycerine, en er zit vaak suiker in. Als hoofdvoer zou ik ze niet geven. Wil je zachte brokken voor een kitten of een oude kat met slechte tanden, week dan gewone brokken tien tot vijftien minuten in lauw water. Haal geweekte brokken na een paar uur weg, ze bederven net zo snel als natvoer. Meer bij [kattenvoer bij gebitsproblemen](/beste-kattenvoer-gebitsproblemen/).

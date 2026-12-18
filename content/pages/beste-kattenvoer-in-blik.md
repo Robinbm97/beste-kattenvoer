@@ -12,54 +12,42 @@ seo_title: "Beste kattenvoer in blik | Top {{top_n}} op eiwit en prijs"
 meta_description: "Beste kattenvoer in blik: nu {{top1_merk}}, {{top1_eiwit}} eiwit voor {{top1_dag}} per dag. Blik is per kilo {{blik_verschil}} {{blik_goedkoper}} dan losse zakjes. || Beste kattenvoer in blik: nu {{top1_merk}}, {{top1_eiwit}} eiwit voor {{top1_dag}} per dag."
 image: kom
 image_alt: "Kom met kattenvoer op een keukenvloer"
-updated: 2026-11-28
+updated: 2026-12-18
 published: 2026-11-18
 sources: [zooplus_feed, bol_api]
 related: [/beste-natvoer-kat/, /beste-goedkope-kattenvoer/, /beste-kattenvoer-aanbiedingen/, /kennisbank/kosten-kattenvoer-per-maand/]
 faq:
-  - q: Is kattenvoer in blik goedkoper dan zakjes?
-    a: "In mijn vergelijking kost natvoer in blik gemiddeld {{blik_kg}} per kilo, en natvoer in zakjes {{zak_kg}}. Blik is dus {{blik_verschil}} {{blik_goedkoper}}. Grote blikken zijn per kilo meestal het voordeligst."
-  - q: Hoe lang kun je een open blik kattenvoer bewaren?
-    a: "Afgedekt in de koelkast ongeveer twee dagen. Laat het voor het voeren even op kamertemperatuur komen; koud voer ruikt minder en katten laten het dan vaker staan."
-  - q: "Hoeveel blikvoer geef je een kat per dag?"
-    a: "Een kat van 4 kilo die alleen natvoer eet, heeft ongeveer 240 gram per dag nodig. Dat is iets meer dan een half blik van 400 gram, of ruim een blik van 200 gram."
-  - q: "Hoe lang is een dicht blik kattenvoer houdbaar?"
-    a: "Meestal een tot drie jaar. Kijk op de datum op het blik. Bewaar het koel en droog, en gebruik geen blik met een bolle of beschadigde bovenkant."
-  - q: "Is blikvoer gezond voor katten?"
-    a: "Ja, compleet blikvoer is net zo gezond als zakjes. Het heeft veel vocht en vaak veel eiwit. Kijk wel of er compleet op staat, niet aanvullend."
+  - q: Is kattenvoer in blik gezond?
+    a: "Ja, volledig blikvoer is net zo gezond als zakjes: veel vocht en vaak veel eiwit. Let op of er volledig of aanvullend op staat. Blikjes met filets of in bouillon zijn vaak aanvullend, en dan is het een snack."
+  - q: Hoe lang blijft een open blik kattenvoer goed?
+    a: "Afgedekt in de koelkast ongeveer twee dagen. Haal het een kwartier van tevoren eruit, want koud voer ruikt minder en dan eten veel katten slechter."
+  - q: Is blik of zakjes beter?
+    a: "Voor je kat maakt het niet uit, voor je portemonnee wel. Blik is per kilo meestal goedkoper en geeft minder afval. Zakjes zijn handiger als je één kat hebt of als hij elke maaltijd iets anders wil."
+  - q: Hoeveel blikvoer geef je per dag?
+    a: "Een kat van 4 kilo eet ongeveer 240 gram natvoer per dag als hij niets anders krijgt. Dat is iets meer dan een half blik van 400 gram, of ruim één blik van 200 gram."
 top10: 'form=nat zoek=blik|\bcan\b|dose sort=score'
 top10_kw: 'kattenvoer in blik'
 top_n: 5
 keuze: |
-  Ik ben eigenlijk best fan van blik. Een groot blik is per kilo vaak voordeliger dan losse zakjes, je hebt minder afval en met een plastic deksel bewaar je de rest prima een dag in de koelkast.
+  Kattenvoer in blik is per kilo meestal goedkoper dan zakjes en je gooit minder plastic weg. Wat veel mensen niet weten: het zit vaak ook vol eiwit. De blikken in mijn vergelijking hebben gemiddeld 54% eiwit op droge stof en nauwelijks koolhydraten. Ik kijk daarnaast of er volledig op het blik staat, want veel blikjes met filets in bouillon zijn een snack.
 
-  **Het beste kattenvoer in blik is nu {{top1}}**, met een score van {{top1_score}} voor {{top1_dag}} per dag.
+  **In blik kies ik nu {{top1}}**, voor {{top1_dag}} per dag. Heb je één kat, neem dan kleine blikjes, dan gooi je minder weg.
 ---
-## Waarom kiezen voor deze verpakking?
+## Waarom ik voor kattenvoer in blik zou kiezen
 
-Natvoer in blik kost gemiddeld {{blik_kg}} per kilo, in zakjes {{zak_kg}}. Ook gooi je minder plastic weg.
+Natvoer in blik kost gemiddeld {{blik_kg}} per kilo, in zakjes {{zak_kg}}. Daarnaast heb je één blik in plaats van drie of vier plastic zakjes, en dat scheelt in de afvalbak. Op voeding doet blik er niet voor onder: de blikken die ik heb doorgerekend, hebben gemiddeld veel eiwit en heel weinig koolhydraten.
 
-## Goedkoopste goede keuze
+## Goedkope blikjes die deugen
 
 [[mini form=nat zoek=blik|\bcan\b|dose minscore=5 sort=ppd n=3]]
 
-## Meeste eiwit
+## Blikvoer met het meeste eiwit
 
 [[mini form=nat zoek=blik|\bcan\b|dose sort=eiwit n=3]]
 
-## Zo bewaar je een open verpakking
+## Groot blik of klein blik
 
-- Deksel erop en de koelkast in.
-- Binnen twee dagen opmaken.
-- Een kwartier van tevoren eruit halen. Koud voer ruikt naar niks, en dan eten veel katten het slechter.
-
-## Mijn mening
-
-Eén kat? Neem kleine blikjes van 200 gram. Iets duurder per kilo, maar je gooit minder weg.
-
-## Hoeveel blikvoer geef je per dag?
-
-Een kat van 4 kilo eet ongeveer 240 gram natvoer per dag als hij niets anders krijgt. 
+Een groot blik van 400 gram is per kilo het goedkoopst, maar bij één kat blijft er elke keer de helft over, en die moet binnen twee dagen op. Bij één kat zou ik daarom blikken van 200 gram of minder nemen. Iets duurder per kilo, maar je gooit minder weg, en weggegooid voer is de duurste soort.
 
 | Gewicht kat | Gram per dag | Blik van 400 gram | Blik van 200 gram |
 |---|---|---|---|
@@ -67,23 +55,12 @@ Een kat van 4 kilo eet ongeveer 240 gram natvoer per dag als hij niets anders kr
 | 4 kg | ±240 gram | ruim half blik | 1,2 blik |
 | 5 kg | ±280 gram | 0,7 blik | 1,4 blik |
 
-Eén kat en een groot blik? Dan blijft er elke keer de helft over. Die moet binnen twee dagen op. Bij één kat zijn blikken van 200 gram of minder vaak handiger.
+## Volledig of aanvullend: kijk op het blik
 
-## Blik of zakjes: wat is beter?
+Veel blikjes met "filets", "in bouillon" of "in gelei" zijn aanvullend voer. Dat ziet er heel natuurlijk uit, maar het is een snack, geen maaltijd, omdat er vitamines en mineralen ontbreken. Kijk daarom altijd naar het woord volledig. En paté heeft vaak meer vlees dan brokjes in saus of gelei: bij die laatste betaal je deels voor water en bindmiddel.
 
-Voor je kat maakt het niet uit, voor je portemonnee wel. Blik is per kilo meestal goedkoper en geeft minder afval. Zakjes zijn handig als je kat elke maaltijd iets anders wil, of als je maar één kat hebt.
+## Kattenvoer in blik bewaren en serveren
 
-## Hoe lang blijft een dichte verpakking goed?
+Doe er een deksel op en zet het in de koelkast, en maak het binnen twee dagen op. Haal het een kwartier voor het eten eruit, of roer er een scheutje warm water door, want koud voer ruikt naar weinig en een kat eet op zijn neus. Zet het blik zelf nooit in de magnetron. Een dicht blik blijft meestal een tot drie jaar goed, maar gebruik geen blik met een bolle bovenkant, een flinke deuk in de naad of roest. Dan kan er lucht bij zijn gekomen.
 
-Meestal een tot drie jaar. Kijk op de datum. Gebruik geen blik met een bolle bovenkant, een flinke deuk in de naad of roest. Dan kan er lucht bij zijn gekomen.
-
-## Is blikvoer gezond voor katten?
-
-Ja, compleet blikvoer is net zo gezond als zakjes. Het heeft dezelfde voordelen: veel vocht en vaak veel eiwit. Let op twee dingen:
-
-- **Compleet of aanvullend?** Veel blikjes met "filets" of "in bouillon" zijn aanvullend. Dat is een snack.
-- **Paté of brokjes in saus?** Paté heeft vaak meer vlees. Saus en gelei zijn lekker, maar je betaalt voor water en bindmiddel.
-
-## Hoe serveer je een restje uit de koelkast?
-
-**Laat het een kwartier op kamertemperatuur komen,** of roer er een scheutje warm water door. Koud voer ruikt minder, en een kat eet op zijn neus. Doe het blik nooit in de magnetron: zet een portie op een schoteltje en verwarm dat kort.
+Meer over natvoer in het algemeen, ook in zakjes, lees je bij [het beste natvoer voor katten](/beste-natvoer-kat/). Wil je weten hoe nat en droog zich tot elkaar verhouden, kijk dan bij [natvoer of droogvoer](/kennisbank/natvoer-of-droogvoer/).

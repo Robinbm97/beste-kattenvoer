@@ -43,7 +43,7 @@ In deze grafiek zie je per merk hoeveel echte deals er deze week zijn en wat de 
 
 [[kortingmerken]]
 
-Zoek je vooral natvoer, kijk dan bij [kattenvoer nat in de aanbieding](/kattenvoer-nat-aanbieding/). Voor brokken is er [kattenbrokken in de aanbieding](/kattenbrokken-aanbieding/).
+Hieronder staan alle deals van deze week op een rij, natvoer en brokken door elkaar.
 
 ## Wanneer is een aanbieding echt een koopje?
 
