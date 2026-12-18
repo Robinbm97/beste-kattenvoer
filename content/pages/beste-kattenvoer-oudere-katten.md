@@ -37,18 +37,18 @@ top10: 'ranking=senior'
 top10_kw: "senior kattenvoer"
 top_n: 7
 keuze: |
-  Een oudere kat verliest makkelijk spieren, dus eiwit wordt eerder belangrijker dan minder belangrijk. Tegelijk wil je de nieren niet onnodig belasten met veel fosfor. Op die twee dingen beoordeel ik senior kattenvoer. Niet op de "7+" of de foto van een grijze kat op de zak.
+  Een oudere kat verliest makkelijk spieren, dus eiwit wordt eerder belangrijker dan minder belangrijk. Tegelijk wil je de nieren niet onnodig belasten met veel fosfor. Op die twee dingen beoordeel ik senior kattenvoer. De "7+" of de foto van een grijze kat op de zak tellen voor mij niet mee.
 
   **Mijn keuze is nu {{top1}}**: genoeg eiwit en geen bovengemiddelde fosfor, voor {{top1_dag}} per dag. Eerlijk is eerlijk: natvoer van dit niveau is per maand flink geld. Mixen met goede brokken scheelt veel, zie hieronder.
 ---
 ## Wat ik in het dierenasiel zag bij oudere katten
 
-In het dierenasiel heb ik veel senior katten gezien. Wat mij het meest opviel: de meeste waren niet te dik, maar te dun. Je voelde de rug en de heupen, en vaak at de kat wel maar kwam hij toch niet aan.
+In het dierenasiel heb ik veel senior katten gezien. Wat mij het meest opviel: de meeste waren te dun. Je voelde de rug en de heupen, en vaak at de kat wel maar kwam hij toch niet aan.
 
 Daarom zijn er voor mij twee dingen het belangrijkst bij kattenvoer voor oudere katten: genoeg goed eiwit, en speciale voeding als de kat ziek is. Dit is waarom:
 
 - **Eiwit houdt de spieren vast.** Een oude kat bouwt spieren slechter op en verliest ze sneller. Krijgt hij te weinig eiwit, dan haalt zijn lijf het uit de spieren. Hij wordt zwakker, springt minder hoog en kan ziektes slechter aan.
-- **Een oude kat verteert slechter.** Uit hetzelfde voer haalt hij minder eiwit en vet dan toen hij jong was. Hij heeft dus goed verteerbaar voer nodig met genoeg eiwit, niet minder.
+- **Een oude kat verteert slechter.** Uit hetzelfde voer haalt hij minder eiwit en vet dan toen hij jong was. Hij heeft dus goed verteerbaar voer nodig met genoeg eiwit.
 - **Te dunne oude katten hebben het zwaarder.** Volgens de richtlijnen van dierenartsen worden te magere oudere katten vaker ziek en sterven ze eerder dan katten op een gezond gewicht.
 - **Bij ziekte is speciale voeding een deel van de behandeling.** Bij oudere katten spelen vaak de nieren, de schildklier of het gebit op. Dan is gewoon seniorvoer niet genoeg. Een nierdieet met weinig fosfor ontziet de nieren, en zacht voer zorgt dat een kat met pijn in zijn bek wél eet.
 
@@ -60,7 +60,7 @@ Kort gezegd: bij een gezonde oude kat let ik eerst op genoeg eiwit. Bij een ziek
 
 - **Minder eiwit is alleen nodig bij slechte nieren.** De Amerikaanse richtlijnen van dierenartsen (AAHA, 2021) zeggen het duidelijk: een gezonde oudere kat hoort géén eiwitbeperking te krijgen. Ze noemen minimaal 30 tot 45% eiwit op droge stof.
 - **Minder calorieën past bij een kat van 8, niet bij een kat van 15.** Tussen 7 en 12 jaar worden veel katten te dik. Daarna draait het om: veel oude katten worden juist te dun.
-- **Je ziet de nieren niet aan de buitenkant.** Of eiwit omlaag moet, bepaal je niet met een etiket, maar met een bloedtest bij de dierenarts.
+- **Je ziet de nieren niet aan de buitenkant.** Of eiwit omlaag moet, zie je in een bloedtest bij de dierenarts. Het etiket zegt daar niets over.
 
 Staat er 7+ op en zit er weinig eiwit in? Dan laat ik het liggen.
 
