@@ -20,3 +20,7 @@ aafp_lifestage: { title: "AAFP/AAHA Feline Life Stage Guidelines (2021): levensf
 egelbescherming: { title: "Egelbescherming Nederland – Egels in de tuin (bijvoeren, water, voerhuisje)", url: "https://www.egelbescherming.nl/de-egel/egels-in-uw-tuin/" }
 egelbescherming_nood: { title: "Egelbescherming Nederland – Wanneer heeft een egel hulp nodig?", url: "https://www.egelbescherming.nl/dier-in-nood/wanneer-is-hulp-nodig/" }
 petmd_hond: { title: "PetMD (J. Coates, DVM) – Can Dogs Eat Cat Food?", url: "https://www.petmd.com/dog/nutrition/can-dogs-eat-cat-food" }
+aaha_senior_kat: { title: "AAHA Feline Life Stage Guidelines (2021) – voeding van rijpere en oudere katten: geen eiwitbeperking bij gezonde senioren", url: "https://aaha.org/aaha-guidelines/life-stage-feline-2021/nutrition-and-weight-management/mature-adult-and-senior-cats/" }
+aaha_senior_care: { title: "AAHA Senior Care Guidelines for Dogs and Cats (2023) – voeding, spierverlies en ondergewicht bij oudere dieren", url: "https://www.aaha.org/resources/2023-aaha-senior-care-guidelines-for-dogs-and-cats/nutrition/" }
+aafp_senior: { title: "AAFP Feline Senior Care Guidelines (2021), Journal of Feline Medicine and Surgery", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC10812122/" }
+vetdigest_oud: { title: "Fat digestibility is reduced in old cats with subnormal cobalamin concentrations (J Nutr Sci, 2014)", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC4473153/" }
