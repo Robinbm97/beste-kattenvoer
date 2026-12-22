@@ -562,6 +562,7 @@ function md(src, page) {
   src = src.replace(/\[\[band (\w+) "([^"]+)" "([^"]+)"(?: "([^"]+)")?\]\]/g, (_, k, t, txt, link) => '\n\n' + band(k, t, txt, link) + '\n\n');
   src = src.replace(/\[\[top ([^\]]+)\]\]/g, (_, a) => '\n\n' + topList(a) + '\n\n');
   src = src.replace(/\[\[mini ([^\]]+)\]\]/g, (_, a) => '\n\n' + miniList(a) + '\n\n');
+  src = src.replace(/\[\[zakken ?([^\]]*)\]\]/g, (_, a) => '\n\n' + zakkenTabel(parseArgs(a)) + '\n\n');
   src = ptok(src);
   src = src.replace(/\{\{(\w+)\}\}/g, (_, k) => vars[k] ?? `{{${k}}}`);
   let html = marked.parse(src);
@@ -615,6 +616,7 @@ for (const form of ['droog', 'nat']) {
     korting_aantal: nf(FOOD.filter((p) => p.korting >= 0.1).length), korting_goed: nf(FOOD.filter((p) => p.korting >= 0.1 && p.score && p.score.total >= 6).length),
     blik_kg: blik ? eur(blik) : '–', zak_kg: zak ? eur(zak) : '–', blik_verschil: blik && zak ? pct(Math.abs(1 - blik / zak) * 100) : '–', blik_goedkoper: blik && zak && blik < zak ? 'goedkoper' : 'duurder',
     groot_besparing: r ? pct((1 - r) * 100) : '–', groot_aantal: nf(ratios.length),
+    groot_zakken: nf(FOOD.filter((p) => p.form === 'droog' && p.score && p.nut && p.variants.some((v) => v.in_stock !== false && v.grams >= 6000)).length),
     claim_met: nf(sc.filter((p) => { const c = nameClaim(p.name); return c && c.min <= 4; }).length),
   });
 }
@@ -629,6 +631,30 @@ const BYID = new Proxy(BYID0, { get: (t, id) => (typeof id === 'string' ? t[id] 
 const PFIELD = { score: (p) => score(p.score.total), eiwit: (p) => pct(p.nut.pDM), eiwit1: (p) => pct1(p.nut.pDM), kh: (p) => pct(p.nut.nfeDM), dag: (p) => eur(p.ppd), maand: (p) => eur0(p.ppd * 30.4), kg: (p) => eur(p.ppk), naam: (p) => p.short || p.name, url: (p) => purl(p) };
 const ptok = (t) => String(t).replace(/\{\{p:([\w-]+):(\w+)\}\}/g, (m, id, f) => { const p = BYID[id]; if (!p || !PFIELD[f]) { console.warn('onbekende producttoken', m); return m; } try { return PFIELD[f](p); } catch { console.warn('geen waarde voor', m); return m; } });
 const subst = (t) => ptok(t).replace(/\{\{(\w+)\}\}/g, (_, k) => vars[k] ?? `{{${k}}}`);
+// ---------- grote zakken per formaat: [[zakken form=droog stage=adult minscore=6.5 mineiwit=40 n=4 katten=2]] ----------
+// Rekent per verpakking en niet per product: de zak van 6 kilo en het dubbelpak van 2 x 10 kilo van hetzelfde voer
+// zijn hier aparte regels. Per formaat de goedkoopste per kilo, één per merk.
+// Ingedeeld op het gewicht van één zak, want dat bepaalt hoe lang hij open staat. Een dubbelpak van 2 x 6 kilo valt dus bij 5 tot 7 kilo.
+const ZAK_KLASSEN = [['Zakken van 5 tot 7 kilo', 5000, 6999], ['Zakken van 7 tot 9 kilo', 7000, 9999], ['Zakken van 10 kilo en groter', 10000, Infinity]];
+const zakNaam = (p) => String(p.short || p.name).replace(/\s*(dubbelpak|voordeelpak)\s*:?\s*$/i, '').split(', ')[0];
+const zakGewicht = (v) => (v.units > 1 && v.unitG ? v.unitG : v.grams); // gewicht van één zak, ook bij een dubbelpak
+const wekenOpen = (p, v, katten = 2) => Math.max(1, Math.round(zakGewicht(v) / (katten * (p.gpd || GRAMS_PER_DAY[p.form])) / 7));
+function zakkenTabel(q) {
+  const form = q.form || 'droog', katten = Number(q.katten || 2), n = Number(q.n || 4);
+  const xs = FOOD.filter((p) => p.form === form && p.score && p.nut && !DIEET(p) && !p.flags.includes('aanvullend') && (!q.stage || p.stage === q.stage) && p.score.total >= Number(q.minscore || 0) && p.nut.pDM >= Number(q.mineiwit || 0));
+  const kg = (g) => `${nf(+(g / 1000).toFixed(1))} kg`;
+  const pak = (v) => (v.units > 1 && v.unitG ? `${v.units} x ${kg(v.unitG)}` : kg(v.grams));
+  let rijen = 0;
+  const body = ZAK_KLASSEN.map(([label, lo, hi]) => {
+    const kand = xs.map((p) => ({ p, v: p.variants.filter((v) => v.in_stock !== false && v.price && v.ppk && v.grams && zakGewicht(v) >= lo && zakGewicht(v) <= hi).sort((a, b) => a.ppk - b.ppk)[0] })).filter((r) => r.v).sort((a, b) => a.v.ppk - b.v.ppk);
+    const seen = new Set(); const top = kand.filter((r) => !seen.has(r.p.brand) && seen.add(r.p.brand)).slice(0, n);
+    if (!top.length) return '';
+    rijen += top.length;
+    return `<tr class="tgroup"><th colspan="7" scope="colgroup">${esc(label)}</th></tr>` + top.map(({ p, v }) => `<tr><th scope="row">${esc(zakNaam(p))}</th><td>${pak(v)}</td><td>${eur(v.ppk)}</td><td>${pct(p.nut.pDM)}</td><td>${score(p.score.total)}</td><td>±${wekenOpen(p, v, katten)} weken</td><td><a href="${esc(affUrl(v, p))}" rel="sponsored nofollow noopener" target="_blank" data-out="${esc(p.id)}">${eur(v.price)} bij ${esc(v.shop)}</a></td></tr>`).join('');
+  }).join('');
+  if (!rijen) { console.warn('zakken: leeg', JSON.stringify(q)); return ''; }
+  return `<div class="table-wrap"><table class="ttable rtable zakken"><caption>Grote zakken per formaat, per formaat de goedkoopste per kilo eerst. Prijzen van ${nlDate(CHECKED)}.</caption><thead><tr><th scope="col">Voer</th><th scope="col">Verpakking</th><th scope="col">Per kilo</th><th scope="col">Eiwit*</th><th scope="col">Score</th><th scope="col">Eén zak op met ${katten} katten</th><th scope="col">Prijs</th></tr></thead><tbody>${body}</tbody></table></div>`;
+}
 // genummerde, redactionele toplijst: [[top id:Label|id:Label|...]] met live cijfers uit de feed
 function topList(arg) {
   let cap = 'het beste droogvoer voor katten';
@@ -982,7 +1008,16 @@ function whyFor(p, pg) {
     case 'goedkoop': return `Kost je ${eur(p.ppd)} per dag, waar je gemiddeld ${eur(A.ppd)} kwijt bent, en het etiket is toch goed voor een ${score(p.score.total)}.`;
     case 'eiwit': return `Voor 100 gram eiwit betaal je hier ${eur(p.p100)}, waar dat gemiddeld ${eur(A.p100)} is. En zonder het water is het ${pct1(n.pDM)} eiwit.`;
     case 'korting': return p.korting ? `Nu ${Math.round(p.korting * 100)}% goedkoper: ${eur(p.kortingV.price)} in plaats van ${eur(p.kortingV.price_old)}. Het voer zelf krijgt van mij een ${score(p.score.total)}.` : `Krijgt van mij een ${score(p.score.total)} en kost ${eur(p.ppd)} per dag.`;
-    case 'groot': return `In de grote zak betaal je ${eur(p.ppk)} per kilo. Voor een gemiddelde zak brokken is dat ${eur(S.ppk)}.`;
+    case 'groot': {
+      // Per voer uitgerekend: wat de grote zak scheelt tegenover de kleine zak van hetzelfde voer, en hoe lang hij open staat.
+      const vs = p.variants.filter((v) => v.in_stock !== false && v.grams && v.ppk);
+      const gr = vs.filter((v) => v.grams >= 6000).sort((a, b) => a.ppk - b.ppk)[0] || p.best;
+      const kl = vs.filter((v) => v.grams <= 2500).sort((a, b) => a.ppk - b.ppk)[0];
+      const katten = Math.max(1, Math.ceil(zakGewicht(gr) / ((p.gpd || GRAMS_PER_DAY.droog) * 61)));
+      const duur = katten <= 2 ? `Met twee katten is ${gr.units > 1 ? 'één zak' : 'de zak'} binnen twee maanden op.` : `${gr.units > 1 ? 'Eén zak' : 'De zak'} is binnen twee maanden op als er ${katten} katten van eten.`;
+      if (kl && kl.ppk > gr.ppk * 1.05) return `${pct1(n.pDM)} eiwit zonder het water. In de verpakking van ${packLabel(gr)} betaal je ${eur(gr.ppk)} per kilo, in de kleine zak van ${packLabel(kl)} van hetzelfde voer ${eur(kl.ppk)}. Dat scheelt ${Math.round((1 - gr.ppk / kl.ppk) * 100)}%. ${duur}`;
+      return `${pct1(n.pDM)} eiwit zonder het water, voor ${eur(gr.ppk)} per kilo in een verpakking van ${packLabel(gr)}. ${duur}`;
+    }
     case 'steri': return `Met ${n.kcal100} kcal per 100 gram zit het ${cmp(n.kcal100, S.kcal, 'iets boven', 'onder')} het gemiddelde van ${Math.round(S.kcal)}, en je kat krijgt ${n1(gpk)} gram eiwit per 100 kcal.`;
     case 'gevoelig': return `Niet te vet (${pct1(n.fDM)} zonder het water, gemiddeld is ${pct(S.fat)})${fibDM != null ? ` en met weinig ruwe celstof (${pct1(fibDM)})` : ''}, dus licht voor de darmen.`;
     case 'nier': return pm ? `Er zit ${n1(pm, 2)} gram fosfor in per 1000 kcal, waar gewoon voer rond de ${n1(MST.pM)} gram zit. Geef dit alleen als je dierenarts het adviseert.` : 'Dit is nierdieetvoer, dus geef het alleen als je dierenarts dat adviseert.';
